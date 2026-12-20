@@ -1,0 +1,1068 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+<!-- seo:debut -->
+<meta name="description" content="Fiches de révision interactives, QCM corrigés et contrôles type brevet corrigés par le coach, de la 5ème à la Terminale. Spécial brevet 3ème.">
+<link rel="canonical" href="https://toncoachscolaire.fr/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ton Coach Scolaire">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Ton Coach Scolaire — Fiches, QCM et contrôles corrigés, collège et lycée (brevet 3ème)">
+<meta property="og:description" content="Fiches de révision interactives, QCM corrigés et contrôles type brevet corrigés par le coach, de la 5ème à la Terminale. Spécial brevet 3ème.">
+<meta property="og:url" content="https://toncoachscolaire.fr/">
+<meta property="og:image" content="https://toncoachscolaire.fr/og-image.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="favicon.png">
+<meta name="theme-color" content="#58CC02">
+<!-- seo:fin -->
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="Ton Coach Scolaire">
+  <meta name="copyright" content="© 2026 Ton Coach Scolaire — Tous droits réservés">
+<title>Ton Coach Scolaire — Fiches, QCM et contrôles corrigés, collège et lycée (brevet 3ème)</title>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #F7F9FC;
+      --card: #FFFFFF;
+      --surface2: #EEF3F9;
+      --border: #E2E8F0;
+      --ink: #1A2B3C;
+      --ink2: #5B6B7D;
+      --ink3: #94A3B3;
+      --brand: #58CC02;
+      --brand-dark: #3D9401;
+      --brand-light: #E8F9DA;
+      --accent: #FFC800;
+      --shadow-card: 0 2px 8px rgba(26,43,60,.06);
+      --shadow-pop: 0 6px 18px rgba(26,43,60,.12);
+    }
+    [data-theme="dark"] {
+      --bg: #131B24;
+      --card: #1C2733;
+      --surface2: #22303E;
+      --border: #2E3D4C;
+      --ink: #F0F4F8;
+      --ink2: #B8C4D0;
+      --ink3: #7E8C9A;
+      --brand: #6FE01A;
+      --brand-dark: #58CC02;
+      --brand-light: #1E3210;
+      --accent: #FFD433;
+      --shadow-card: 0 2px 8px rgba(0,0,0,.3);
+      --shadow-pop: 0 6px 18px rgba(0,0,0,.4);
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { color-scheme: light; }
+    html[data-theme="dark"] { color-scheme: dark; }
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      min-height: 100vh;
+      font-size: 17px;
+      line-height: 1.6;
+      transition: background-color .25s ease, color .25s ease;
+    }
+    header {
+      padding: 16px 24px;
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 16px; flex-wrap: wrap;
+      position: sticky; top: 0; z-index: 100;
+      background: var(--bg);
+      box-shadow: var(--shadow-card);
+    }
+    .header-left { display: flex; align-items: center; gap: 12px; }
+    .header-logo {
+      width: 44px; height: 44px; border-radius: 14px; object-fit: contain;
+      background: var(--surface2); padding: 4px;
+    }
+    .header-title { font-size: 1.2rem; font-weight: 800; }
+    .header-title span { color: var(--brand-dark); }
+    .header-right { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+    .social-btn {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 9px 16px; border-radius: 12px; text-decoration: none;
+      font-size: .83rem; font-weight: 700; transition: transform .15s;
+      color: var(--ink); background: var(--surface2);
+    }
+    .social-btn:hover { transform: translateY(-2px); box-shadow: var(--shadow-card); }
+    .theme-toggle {
+      width: 42px; height: 42px; border-radius: 12px;
+      border: none; background: var(--surface2);
+      cursor: pointer; display: flex; align-items: center; justify-content: center;
+      font-size: 1.1rem; transition: transform .15s; flex-shrink: 0;
+    }
+    .theme-toggle:hover { transform: translateY(-2px); box-shadow: var(--shadow-card); }
+    .hero { text-align: center; padding: 56px 20px 40px; }
+    .hero h1 {
+      font-size: clamp(2rem, 6vw, 3.2rem);
+      font-weight: 800; line-height: 1.15; margin-bottom: 14px;
+    }
+    .hero h1 .accent { color: var(--brand-dark); }
+    .hero-sub { color: var(--ink2); font-size: 1.08rem; max-width: 480px; margin: 0 auto; line-height: 1.6; font-weight: 500; }
+    .ad-banner { display: block; max-width: 900px; margin: 0 auto; padding: 0 16px; text-decoration: none; }
+    .ad-banner-inner {
+      display: flex; align-items: center; gap: 14px;
+      background: var(--card); border-radius: 18px;
+      padding: 14px 18px; margin-top: 8px; transition: transform .15s;
+      box-shadow: var(--shadow-card);
+    }
+    .ad-banner:hover .ad-banner-inner { transform: translateY(-2px); box-shadow: var(--shadow-pop); }
+    .ad-banner-tag {
+      flex-shrink: 0; font-size: .62rem; font-weight: 700; letter-spacing: .06em;
+      text-transform: uppercase; color: var(--ink2); background: var(--surface2);
+      border-radius: 20px; padding: 3px 10px;
+    }
+    .ad-banner-icon {
+      flex-shrink: 0; width: 46px; height: 46px; object-fit: contain;
+      background: var(--surface2); border-radius: 12px; padding: 4px;
+    }
+    .ad-banner-text { flex: 1; min-width: 0; }
+    .ad-banner-title { font-size: .96rem; font-weight: 800; color: var(--ink); margin-bottom: 2px; }
+    .ad-banner-sub { font-size: .83rem; color: var(--ink2); font-weight: 500; }
+    .ad-banner-cta {
+      flex-shrink: 0; font-size: .8rem; font-weight: 800; color: var(--ink);
+      background: var(--accent); padding: 8px 16px; border-radius: 12px;
+      white-space: nowrap;
+    }
+    @media (max-width: 560px) { .ad-banner-sub { display: none; } .ad-banner-tag { display: none; } }
+
+    /* ── Zone Contrôles ── */
+    .ctrl-section { padding: 28px 16px 12px; max-width: 920px; margin: 0 auto; }
+    .ctrl-box { background: var(--card); border: 1px solid var(--border); border-radius: 20px; padding: 20px; box-shadow: var(--shadow-card); }
+    .ctrl-title { font-size: 1.05rem; font-weight: 800; margin-bottom: 4px; }
+    .ctrl-sub { font-size: .85rem; color: var(--ink2); margin-bottom: 14px; }
+    .ctrl-row-label { font-size: .72rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: var(--ink2); margin: 10px 0 6px; }
+    .ctrl-pills { display: flex; flex-wrap: wrap; gap: 8px; }
+    .ctrl-pill { font: inherit; font-weight: 700; font-size: .85rem; padding: 8px 14px; border-radius: 99px; border: 2px solid var(--border); background: var(--surface2); color: var(--ink); cursor: pointer; }
+    .ctrl-pill.on { background: #7A4BC9; border-color: #7A4BC9; color: #fff; }
+    .ctrl-pill.off { opacity: .45; }
+    .ctrl-list { margin-top: 12px; display: flex; flex-direction: column; gap: 8px; }
+    .tiles-section { padding: 36px 16px 12px; max-width: 920px; margin: 0 auto; }
+    .tiles-label {
+      font-size: .8rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase;
+      color: var(--ink2); margin-bottom: 18px; padding-left: 2px;
+    }
+    .tiles-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 16px; }
+    @media (max-width: 760px) { .tiles-grid { grid-template-columns: repeat(3, 1fr); } }
+    @media (max-width: 460px) { .tiles-grid { grid-template-columns: repeat(2, 1fr); gap: 12px; } }
+    .tile {
+      position: relative; border-radius: 20px; padding: 22px 17px 18px;
+      cursor: pointer; background: var(--card);
+      min-height: 150px; display: flex; flex-direction: column;
+      user-select: none; box-shadow: var(--shadow-card);
+      transition: transform .18s ease, box-shadow .18s ease;
+      animation: tileIn .35s ease both;
+    }
+    .tile:nth-child(1) { animation-delay: .04s; }
+    .tile:nth-child(2) { animation-delay: .08s; }
+    .tile:nth-child(3) { animation-delay: .12s; }
+    .tile:nth-child(4) { animation-delay: .16s; }
+    .tile:nth-child(5) { animation-delay: .2s; }
+    @keyframes tileIn { from { opacity: 0; transform: translateY(14px); } }
+    .tile:hover { transform: translateY(-4px); box-shadow: var(--shadow-pop); }
+    .tile.active { transform: translateY(-4px); box-shadow: var(--shadow-pop); }
+    .tile-5e  { background: #E8F9DA; }
+    .tile-4e  { background: #E3F5FE; }
+    .tile-3e  { background: #F5E9FE; }
+    .tile-2nd { background: #FFF1DE; }
+    .tile-1re { background: #FFE8E8; }
+    .tile-term { background: #DCE6FA; }
+    [data-theme="dark"] .tile-5e  { background: #1E3210; }
+    [data-theme="dark"] .tile-4e  { background: #16303E; }
+    [data-theme="dark"] .tile-3e  { background: #2C1E3A; }
+    [data-theme="dark"] .tile-2nd { background: #3A2A12; }
+    [data-theme="dark"] .tile-1re { background: #3A1A1A; }
+    [data-theme="dark"] .tile-term { background: #16233F; }
+    .tile-emoji {
+      font-size: 1.6rem; line-height: 1; margin-bottom: 10px;
+      width: 46px; height: 46px; border-radius: 14px;
+      display: flex; align-items: center; justify-content: center;
+      background: rgba(255,255,255,.55);
+    }
+    [data-theme="dark"] .tile-emoji { background: rgba(0,0,0,.2); }
+    .tile-badge {
+      position: absolute; top: 14px; right: 14px; font-size: .62rem; font-weight: 800;
+      letter-spacing: .04em; text-transform: uppercase; background: rgba(255,255,255,.7);
+      border-radius: 20px; padding: 4px 10px; color: var(--ink);
+    }
+    [data-theme="dark"] .tile-badge { background: rgba(0,0,0,.3); }
+    .tile-level { font-size: 1.35rem; font-weight: 800; color: var(--ink); line-height: 1; margin-bottom: 3px; }
+    .tile-name { font-size: .78rem; font-weight: 500; color: var(--ink2); margin-bottom: 12px; line-height: 1.3; }
+    .tile-pills { display: flex; flex-wrap: wrap; gap: 5px; margin-top: auto; }
+    .tile-pill {
+      font-size: .66rem; font-weight: 700; padding: 4px 9px; border-radius: 10px;
+      background: rgba(255,255,255,.6); color: var(--ink2); white-space: nowrap;
+    }
+    [data-theme="dark"] .tile-pill { background: rgba(0,0,0,.25); }
+    #reveal-panel { max-width: 920px; margin: 0 auto; padding: 0 16px; }
+    @keyframes panelIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+    .panel-inner {
+      background: var(--card); border-radius: 22px;
+      margin-top: 18px; margin-bottom: 28px; overflow: hidden;
+      animation: panelIn .25s ease both; box-shadow: var(--shadow-pop);
+    }
+    .panel-header {
+      padding: 20px 24px 16px;
+      display: flex; align-items: center; justify-content: space-between; gap: 12px;
+      background: var(--surface2);
+    }
+    .panel-header-left { display: flex; align-items: center; gap: 10px; }
+    .panel-dot { width: 14px; height: 14px; border-radius: 5px; flex-shrink: 0; }
+    .panel-header h3 { font-size: 1.15rem; font-weight: 800; }
+    .panel-close {
+      width: 34px; height: 34px; border-radius: 10px; background: var(--card);
+      border: none; color: var(--ink); cursor: pointer;
+      display: flex; align-items: center; justify-content: center; font-size: .9rem;
+      transition: transform .15s; flex-shrink: 0;
+    }
+    .panel-close:hover { transform: scale(1.08); }
+    .panel-matieres { padding: 18px; display: grid; grid-template-columns: repeat(auto-fill, minmax(420px, 1fr)); gap: 12px; }
+    @media (max-width: 900px) { .panel-matieres { grid-template-columns: 1fr; } }
+    .mat-block { background: var(--surface2); border-radius: 16px; overflow: hidden; }
+    .mat-block-header { display: flex; align-items: center; gap: 10px; padding: 14px 16px; cursor: pointer; transition: background .15s; user-select: none; }
+    .mat-block-header:hover { background: var(--card); }
+    .mat-ico {
+      width: 36px; height: 36px; border-radius: 11px; display: flex; align-items: center; justify-content: center;
+      font-size: 1.05rem; flex-shrink: 0; background: var(--card);
+    }
+    .mat-block-title { flex: 1; font-size: .94rem; font-weight: 800; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .mat-block-counts { display: flex; flex-direction: column; align-items: flex-end; gap: 3px; flex-shrink: 0; margin-left: auto; }
+    .mat-block-count { font-size: .68rem; font-weight: 700; color: var(--ink2); background: var(--card); padding: 2px 9px; border-radius: 20px; white-space: nowrap; }
+    .mat-block-arrow { font-size: .7rem; color: var(--ink3); transition: transform .2s; flex-shrink: 0; }
+    .mat-block.open .mat-block-arrow { transform: rotate(90deg); }
+    .mat-block-content { display: none; padding: 0 14px 14px; }
+    .mat-block.open .mat-block-content { display: block; }
+    .mat-columns { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    @media (max-width: 560px) {
+      .mat-columns { grid-template-columns: 1fr; }
+      .mat-col-qcms { order: -1; margin-bottom: 4px; }
+    }
+    .mat-col-label {
+      font-size: .68rem; font-weight: 800; text-transform: uppercase; letter-spacing: .04em;
+      color: var(--ink3); margin-bottom: 8px; padding-top: 10px;
+    }
+    .qcm-nb-badge {
+      font-size: .64rem; font-weight: 800; color: var(--brand-dark); background: var(--brand-light);
+      padding: 2px 8px; border-radius: 20px; margin-left: auto; flex-shrink: 0;
+    }
+    .fiche-link {
+      display: flex; align-items: flex-start; gap: 10px; padding: 10px 10px; border-radius: 12px;
+      text-decoration: none; color: var(--ink2); font-size: .85rem; font-weight: 500;
+      margin-top: 5px; transition: all .15s; line-height: 1.35;
+    }
+    .fiche-link:hover { background: var(--card); color: var(--ink); }
+    .fiche-ico {
+      width: 26px; height: 26px; border-radius: 8px; background: var(--card);
+      display: flex; align-items: center; justify-content: center; font-size: .7rem; flex-shrink: 0;
+      margin-top: 1px;
+    }
+    .fiche-text { flex: 1; min-width: 0; }
+    .empty-msg { padding: 14px 10px; font-size: .85rem; color: var(--ink3); font-style: italic; }
+    footer {
+      text-align: center; padding: 36px 20px; color: var(--ink2); font-size: .85rem;
+      margin-top: 20px; line-height: 1.9;
+    }
+    footer a { color: var(--brand-dark); text-decoration: none; font-weight: 700; }
+    footer a:hover { text-decoration: underline; }
+    .footer-copy { font-size: .77rem; color: var(--ink3); margin-top: 8px; }
+    .footer-copy strong { color: var(--ink2); }
+    .fab-request {
+      position: fixed; bottom: 20px; right: 20px; z-index: 999;
+      display: inline-flex; align-items: center; gap: 9px;
+      background: var(--brand); color: #fff; text-decoration: none;
+      padding: 16px 24px; border-radius: 18px;
+      font-size: .92rem; font-weight: 800;
+      box-shadow: 0 4px 0 var(--brand-dark), var(--shadow-pop);
+      transition: transform .15s; border: none;
+    }
+    .fab-request:hover { transform: translateY(-2px); }
+    .fab-request:active { transform: translateY(2px); box-shadow: var(--shadow-card); }
+    .fab-request-icon { font-size: 1.15rem; line-height: 1; }
+    .fab-request-text { white-space: nowrap; }
+    @media (max-width: 480px) {
+      .fab-request { bottom: 14px; right: 14px; padding: 14px 18px; font-size: .84rem; }
+      .fab-request-text { display: none; }
+      .fab-request-icon { font-size: 1.3rem; }
+    }
+    .hero-cta { display:flex; gap:10px; justify-content:center; flex-wrap:wrap; margin-top:18px; }
+    .hero-btn { display:inline-block; padding:11px 18px; border-radius:14px; background:var(--brand); color:#fff; font-weight:800; font-size:.92rem; text-decoration:none; transition:transform .15s; }
+    .hero-btn.sec { background:var(--surface2); color:var(--ink); }
+    .hero-btn:hover { transform:translateY(-2px); box-shadow:var(--shadow-card); }
+    .footer-links { margin-top:8px; }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="header-left">
+    <img src="TonCoachScolaire.png" alt="Logo" class="header-logo">
+    <div class="header-title">Ton <span>Coach</span> Scolaire</div>
+  </div>
+  <div class="header-right">
+    <a href="https://www.youtube.com/@TonCoachScolaire" target="_blank" class="social-btn">▶ YouTube</a>
+    <a href="https://www.instagram.com/toncoachscolaire?igsh=bHo0em05OHk3bDVt&utm_source=qr" target="_blank" class="social-btn">◈ Instagram</a>
+    <button class="theme-toggle" id="theme-toggle" aria-label="Changer de thème" title="Mode clair / sombre">🌙</button>
+  </div>
+</header>
+
+<div class="hero">
+  <h1>Révise <span class="accent">intelligemment</span><br>avec tes fiches interactives</h1>
+  <p class="hero-sub">Cours · Exercices · Corrections · Du collège au lycée</p>
+  <div class="hero-cta"><a href="brevet-3eme.html" class="hero-btn">🎓 Spécial brevet 3ème</a><a href="#controles" class="hero-btn sec">📝 Contrôles corrigés</a><a href="parents.html" class="hero-btn sec">👪 Parents</a></div>
+</div>
+
+<div class="tiles-section">
+  <div class="tiles-label">Choisis ton niveau</div>
+  <div class="tiles-grid" id="tiles-grid"></div>
+</div>
+
+<div id="reveal-panel"></div>
+
+<div class="ctrl-section" id="controles">
+  <div class="ctrl-box">
+    <div class="ctrl-title">📝 Contrôles</div>
+    <div class="ctrl-sub">Choisis ta classe puis ta matière.</div>
+    <div class="ctrl-row-label">1. Classe</div>
+    <div class="ctrl-pills" id="ctrl-classes"></div>
+    <div class="ctrl-row-label">2. Matière</div>
+    <div class="ctrl-pills" id="ctrl-matieres"></div>
+    <div class="ctrl-list" id="ctrl-liste"></div>
+  </div>
+</div>
+
+
+<a href="https://maguen-chalom.com/collection" target="_blank" class="ad-banner">
+  <div class="ad-banner-inner">
+    <span class="ad-banner-tag">Publicité</span>
+    <img src="maguen-chalom-logo.png" alt="Maguen-Chalom" class="ad-banner-icon">
+    <div class="ad-banner-text">
+      <div class="ad-banner-title">Maguen-Chalom</div>
+      <div class="ad-banner-sub">Découvre la collection de montres — style et élégance</div>
+    </div>
+    <div class="ad-banner-cta">Voir la collection →</div>
+  </div>
+</a>
+
+<footer>
+  Fait avec soin pour bien réviser ✏️ &nbsp;·&nbsp;
+  <a href="https://www.youtube.com/@TonCoachScolaire" target="_blank">YouTube</a> &nbsp;·&nbsp;
+  <a href="https://www.instagram.com/toncoachscolaire?igsh=bHo0em05OHk3bDVt&utm_source=qr" target="_blank">Instagram</a>
+  <div class="footer-links"><a href="brevet-3eme.html">Brevet 3ème</a> &nbsp;·&nbsp; <a href="parents.html">Parents</a> &nbsp;·&nbsp; <a href="revisions-3eme.html">Révisions par matière</a> &nbsp;·&nbsp; <a href="etudes.html">Études juives</a></div>
+  <div class="footer-copy">
+    <strong>© 2026 Ton Coach Scolaire</strong> — Tous droits réservés.<br>
+    Reproduction, copie ou diffusion interdites sans autorisation écrite de l'auteur.<br>
+    Ce contenu est protégé par le droit d'auteur (L.111-1 du Code de la propriété intellectuelle).
+  </div>
+</footer>
+
+<script>
+const data = {
+  '5e': {
+    label: 'Classe de 5ème', color: '#7FB89C',
+    matieres: [
+      { id: 'svt-5e', label: 'SVT', ico: '🌿', cls: 'ico-svt', fiches: [
+        { name: 'Reproduction Asexuée', href: 'fiche_reproduction_asexuee.html' },
+        { name: 'Le Devenir des Aliments dans le tube digestif', href: 'fiche_leDevenirDesAlimentsDansLeTubeDigestif.html' },
+        { name: 'Le Devenir des Aliments (fiche + contrôle)', href: 'fiche_leDevenirDesAlimentsDansLeTubeDigestifControle.html' },
+        { name: 'La Respiration et la Nutrition chez l\'Homme', href: 'fiche_respirationEtNutritionChezLHomme_cinquieme.html' },
+        { name: 'La Respiration et la Nutrition (exercices)', href: 'fiche_Exo_respirationEtNutritionChezLHomme_cinquieme.html' },
+      ]},
+      { id: 'pc-5e', label: 'Physique-Chimie', ico: '⚗️', cls: 'ico-physique', fiches: [
+        { name: 'Mélanges de Liquides et Solides', href: 'fiche_melangessolidesetliquides.html' },
+        { name: 'Dissolution des Gaz dans l\'Eau', href: 'fiche_dissolutiondesgazdansleau_cinquieme.html' },
+        { name: 'Description de la Transformation Chimique', href: 'fiche_DescriptionDeLaTransformationChimique_cinquieme.html' },
+      ]},
+      { id: 'maths-5e', label: 'Maths', ico: '📐', cls: 'ico-maths', fiches: [
+        { name: 'Les Quadrilatères', href: 'fiche_quadrilatères_cinquieme.html' },
+        { name: 'Le Calcul Littéral', href: 'fiche_calcul_litteral_cinquieme.html' },
+      ]},
+      { id: 'rev-5e', label: 'Révisions d\'été — Objectifs 4ème', ico: '☀️', cls: 'ico-rev', fiches: [
+        { name: 'Les Priorités Opératoires', href: 'fiche_Priorités_opératoires_revisions_cinquieme.html' },
+        { name: 'Addition et Soustraction de Fractions', href: 'fiche_Addition_Soustraction_Fractions_revisions_cinquieme.html' },
+        { name: 'Multiplication de Fractions', href: 'fiche_Produits_Fractions_revisions_cinquieme.html' },
+        { name: 'Les Puissances de 10', href: 'fiche_Puissances_de_10_revisions_cinquieme.html' },
+        { name: 'Calculer une Fraction d\'un Nombre', href: 'fiche_Fraction_D_Un_Nombre_cinquieme.html' },
+        { name: 'Proportionnalité et Échelles', href: 'fiche_Proportionnalite_et_Echelles_revisions_cinquieme.html' },
+        { name: 'Nombres Relatifs', href: 'fiche_Nombres_Relatifs_revisions_cinquieme.html' },
+      ]},
+    ]
+  },
+  '4e': {
+    label: 'Classe de 4ème', color: '#7F9CD4',
+    matieres: [
+      { id: 'svt-4e', label: 'SVT', ico: '🌿', cls: 'ico-svt', fiches: [
+        { name: 'Le Système Nerveux', href: 'fiche_Le_système_nerveux_quatrieme.html' },
+        { name: 'Séismes Et Volcans', href: 'fiche_Séismes_Et_Volcans_quatrieme.html' },
+      ]},
+      { id: 'maths-4e', label: 'Maths', ico: '📐', cls: 'ico-maths', fiches: [
+        { name: 'Multiplication & Division des Nombres Relatifs', href: 'fiche_Multiplication_Division_des_nombres_relatifs_quatrieme.html' },
+        { name: 'Géométrie dans l\'Espace – Volumes et Conversions', href: 'fiche_Géométrie_dans_l_espace_quatrieme.html' },
+        { name: 'Le Rôle de la Lettre et du Signe Égal', href: 'fiche_Role_de_la_lettre_et_du_signe_egal_quatrieme.html' },
+        { name: 'Calcul Littéral – Réduire, Factoriser, Développer', href: 'fiche_Calcul_Litteral_quatrieme.html' },
+        { name: 'Équations du 1er degré', href: 'fiche_Equations_du_1er_degre.html' },
+        { name: 'Statistiques et Probabilités', href: 'fiche_Statistiques_et_Probabilités_quatrieme.html' },
+        { name: 'Puissances', href: 'fiche_Puissances_quatrieme.html' },
+      ]},
+      { id: 'ang-4e', label: 'Anglais', ico: '🇬🇧', cls: 'ico-anglais', fiches: [
+        { name: 'Prétérit Simple & Prétérit en -ING', href: 'fiche_Prétérit_quatrieme.html' },
+        { name: 'Passive Voice & Slavery in America', href: 'fiche_Slavery_in_America_Grammar_quatrieme.html' },
+      ]},
+      { id: 'pc-4e', label: 'Physique-Chimie', ico: '⚡', cls: 'ico-physique', fiches: [
+        { name: 'Tension et Intensité : Mesures', href: 'fiche_TensionEtIntensité_Mesure_quatrieme.html' },
+        { name: 'Lois de l\'électricité', href: 'fiche_LoisElectricite_quatrieme.html' },
+        { name: 'Mouvement et Vitesse', href: 'fiche_Mouvements_Et_Vitesse_quatrieme.html' },
+        { name: 'Sources de lumière', href: 'fiche_Les_sources_de_lumière_quatrieme.html' }
+      ]},
+      { id: 'tech-4e', label: 'Technologie', ico: '🔧', cls: 'ico-techno', fiches: [
+        { name: 'TP – Réalisation d\'un Quizz Électrique', href: 'fiche_TP_Quizz_Electrique_quatrieme.html' },
+        { name: 'Démarche de projet', href: 'fiche_Démarche_de_projet_et_planification_quatrieme.html' },
+        { name: 'Réalité virtuelle / Réalité augmentée', href: 'fiche_Réalité_virtuelle_et_réalité_augmentée_quatrieme.html' },
+        { name: 'Le prototypage', href: 'fiche_Le_prototypage_quatrieme.html' }
+      ]},
+    ]
+  },
+  '3e': {
+    label: 'Classe de 3ème', color: '#C295D6',
+    matieres: [
+      { id: 'svt-3e', label: 'SVT', ico: '🌿', cls: 'ico-svt', fiches: [
+        { name: 'Evolution et Parente entre les Etres Vivants', href: 'fiche_Evolution_et_parente_troisieme.html' },
+        { name: 'Le programme génétique et sa transmission', href: 'fiche_le_programme_genetique_et_sa_transmission_troisieme.html' },
+        { name: 'Le système immunitaire et la réaction inflammatoire', href: 'fiche_le_systeme_immunitaire_et_la_reaction_inflammatoire_troisieme.html' },
+        { name: 'Brassage Genetique et Reproduction Sexuee', href: 'fiche_brassage_genetique_reproduction_sexuee_troisieme.html' },
+        { name: 'Le Systeme Nerveux et les Reflexes', href: 'fiche_systeme_nerveux_reflexes_troisieme.html' },
+        { name: 'Le Risque Infectieux et les Comportements Responsables', href: 'fiche_risque_infectieux_troisieme.html' },
+        { name: 'Ecosystemes et Biodiversite', href: 'fiche_ecosystemes_biodiversite_troisieme.html' },
+        { name: 'La Prevention des Risques Sismiques et Volcaniques', href: 'fiche_prevention_risques_sismiques_volcaniques_troisieme.html' },
+        { name: 'Le Climat et les Risques Climatiques', href: 'fiche_climat_risques_climatiques_troisieme.html' },
+        { name: 'L Exploitation des Ressources Naturelles', href: 'fiche_exploitation_ressources_naturelles_troisieme.html' },
+        { name: 'Nutrition et Organisation des Plantes', href: 'fiche_nutrition_organisation_plantes_troisieme.html' },
+      ],
+      qcms: [
+        { name: 'Le Programme Génétique et sa Transmission', href: 'qcm_programme_genetique_transmission_troisieme.html', nbQuestions: 18 },
+        { name: 'Le Système Immunitaire et la Réaction Inflammatoire', href: 'qcm_systeme_immunitaire_reaction_inflammatoire_troisieme.html', nbQuestions: 15 },
+        { name: 'Écosystèmes et Biodiversité', href: 'qcm_ecosystemes_biodiversite_troisieme.html', nbQuestions: 13 },
+        { name: 'Nutrition et Organisation des Plantes', href: 'qcm_nutrition_organisation_plantes_troisieme.html', nbQuestions: 12 },
+        { name: 'La Prévention des Risques Sismiques et Volcaniques', href: 'qcm_prevention_risques_sismiques_volcaniques_troisieme.html', nbQuestions: 12 },
+        { name: 'Le Climat et les Risques Climatiques', href: 'qcm_climat_risques_climatiques_troisieme.html', nbQuestions: 12 },
+        { name: 'Évolution et Parenté entre les Êtres Vivants', href: 'qcm_evolution_et_parente_troisieme.html', nbQuestions: 13 },
+        { name: 'L\'Exploitation des Ressources Naturelles', href: 'qcm_exploitation_ressources_naturelles_troisieme.html', nbQuestions: 12 },
+        { name: 'Le Risque Infectieux et les Comportements Responsables', href: 'qcm_risque_infectieux_troisieme.html', nbQuestions: 12 },
+        { name: 'Le Système Nerveux et les Réflexes', href: 'qcm_systeme_nerveux_reflexes_troisieme.html', nbQuestions: 12 },
+      ] },
+      { id: 'maths-3e', label: 'Maths', ico: '📐', cls: 'ico-maths', fiches: [
+        { name: 'Théorème de Thalès', href: 'fiche_Theoreme_de_Thales_troisieme.html' },
+        { name: 'Fonctions Lineaires et Affines', href: 'fiche_Fonctions_lineaires_affines_troisieme.html' },
+        { name: 'Theoreme de Thales et sa Reciproque', href: 'fiche_Thales_reciproque_troisieme.html' },
+        { name: 'Théorème de Pythagore', href: 'fiche_theoreme_pythagore_troisieme.html' },
+        { name: 'Racines carrées', href: 'fiche_racines_carrees_troisieme.html' },
+        { name: 'Trigonométrie dans le triangle rectangle', href: 'fiche_trigonometrie_dans_le_triangle_rectangle_troisieme.html' },
+        { name: 'Calcul littéral - Développement et factorisation', href: 'fiche_calcul_litteral_developpement_et_factorisation_troisieme.html' },
+        { name: 'Equations et inéquations du premier degré', href: 'fiche_equations_et_inequations_du_premier_degre_troisieme.html' },
+        { name: 'Puissances et Notation Scientifique', href: 'fiche_puissances_notation_scientifique_troisieme.html' },
+        { name: 'PGCD et Fractions Irreductibles', href: 'fiche_pgcd_fractions_irreductibles_troisieme.html' },
+        { name: 'Statistiques - Moyenne, Mediane, Quartiles', href: 'fiche_statistiques_moyenne_mediane_quartiles_troisieme.html' },
+        { name: 'Geometrie dans l Espace - Sections et Volumes', href: 'fiche_geometrie_espace_sections_volumes_troisieme.html' },
+        { name: 'Grandeurs Composees et Changements d Unites', href: 'fiche_grandeurs_composees_unites_troisieme.html' },
+        { name: 'Proportionnalité, Pourcentages, Vitesse et Échelle', href: 'fiche_proportionnalite_pourcentages_troisieme.html' },
+        { name: 'Vecteurs et Translations', href: 'fiche_vecteurs_translations_troisieme.html' },
+        { name: 'Homotheties', href: 'fiche_homotheties_troisieme.html' },
+        { name: 'Probabilites', href: 'fiche_probabilites_troisieme.html' },
+      ],
+      qcms: [
+        { name: 'Le Théorème de Thalès', href: 'qcm_theoreme_thales_troisieme.html', nbQuestions: 15 },
+        { name: 'Puissances et Notation Scientifique', href: 'qcm_puissances_notation_scientifique_troisieme.html', nbQuestions: 15 },
+        { name: 'Les Racines Carrées', href: 'qcm_racines_carrees_troisieme.html', nbQuestions: 14 },
+        { name: 'La Trigonométrie dans le Triangle Rectangle', href: 'qcm_trigonometrie_triangle_rectangle_troisieme.html', nbQuestions: 13 },
+        { name: 'Fonctions Linéaires et Affines', href: 'qcm_fonctions_lineaires_affines_troisieme.html', nbQuestions: 14 },
+        { name: 'Statistiques : Moyenne, Médiane, Quartiles', href: 'qcm_statistiques_moyenne_mediane_quartiles_troisieme.html', nbQuestions: 14 },
+        { name: 'Géométrie dans l\'Espace : Sections et Volumes', href: 'qcm_geometrie_espace_sections_volumes_troisieme.html', nbQuestions: 13 },
+        { name: 'Les Homothéties', href: 'qcm_homotheties_troisieme.html', nbQuestions: 14 },
+        { name: 'PGCD et Fractions Irréductibles', href: 'qcm_pgcd_fractions_irreductibles_troisieme.html', nbQuestions: 14 },
+        { name: 'Vecteurs et Translations', href: 'qcm_vecteurs_translations_troisieme.html', nbQuestions: 14 },
+        { name: 'Calcul Littéral - Développement et Factorisation', href: 'qcm_calcul_litteral_developpement_et_factorisation_troisieme.html', nbQuestions: 14 },
+        { name: 'Grandeurs Composées et Changements d\'Unités', href: 'qcm_grandeurs_composees_unites_troisieme.html', nbQuestions: 14 },
+        { name: 'Proportionnalité, Pourcentages, Vitesse et Échelle', href: 'qcm_proportionnalite_pourcentages_troisieme.html', nbQuestions: 15 },
+        { name: 'Les Probabilités', href: 'qcm_probabilites_troisieme.html', nbQuestions: 15 },
+        { name: 'Le Théorème de Thalès et sa Réciproque', href: 'qcm_thales_reciproque_troisieme.html', nbQuestions: 13 },
+        { name: 'Théorème de Pythagore — Révision', href: 'qcm_pythagore_revision_troisieme.html', nbQuestions: 14 },
+        { name: 'Équations, équations produit et inéquations du premier degré', href: 'qcm_equations_et_inequations_du_premier_degre_troisieme.html', nbQuestions: 15 },
+      ] },
+      { id: 'pc-3e', label: 'Physique-Chimie', ico: '⚗️', cls: 'ico-physique', fiches: [
+        { name: 'Ions et Tests Caracteristiques', href: 'fiche_Ions_et_tests_caracteristiques_troisieme.html' },
+        { name: 'Circuits Electriques en Serie et en Derivation', href: 'fiche_Circuits_serie_derivation_troisieme.html' },
+        { name: 'Energie Cinetique et Energie Potentielle', href: 'fiche_energie_cinetique_potentielle_troisieme.html' },
+        { name: 'Mouvement et Vitesse', href: 'fiche_mouvement_vitesse_troisieme.html' },
+        { name: 'La Masse Volumique', href: 'fiche_masse_volumique_troisieme.html' },
+        { name: 'Puissance et Resistance Electrique', href: 'fiche_puissance_resistance_electrique_troisieme.html' },
+        { name: 'Poids et Masse', href: 'fiche_poids_masse_troisieme.html' },
+        { name: 'Les Transformations Chimiques', href: 'fiche_transformations_chimiques_troisieme.html' },
+        { name: 'Les Signaux Lumineux et Sonores', href: 'fiche_signaux_lumineux_sonores_troisieme.html' },
+        { name: 'La Structure de l\'Atome', href: 'fiche_structure_atome_troisieme.html' },
+        { name: 'Acides, bases et transformation chimique', href: 'fiche_acides_bases_transformation_chimique_troisieme.html' },
+      ],
+      qcms: [
+        { name: 'Ions et Tests Caractéristiques', href: 'qcm_ions_tests_caracteristiques_troisieme.html', nbQuestions: 13 },
+        { name: 'Énergie Cinétique et Énergie Potentielle', href: 'qcm_energie_cinetique_potentielle_troisieme.html', nbQuestions: 14 },
+        { name: 'Mouvement et Vitesse', href: 'qcm_mouvement_vitesse_troisieme.html', nbQuestions: 14 },
+        { name: 'Puissance et Résistance Électrique', href: 'qcm_puissance_resistance_electrique_troisieme.html', nbQuestions: 14 },
+        { name: 'La Masse Volumique', href: 'qcm_masse_volumique_troisieme.html', nbQuestions: 14 },
+        { name: 'Les Transformations Chimiques', href: 'qcm_transformations_chimiques_troisieme.html', nbQuestions: 13 },
+        { name: 'Circuits Électriques en Série et en Dérivation', href: 'qcm_circuits_electriques_troisieme.html', nbQuestions: 19 },
+        { name: 'Poids et Masse', href: 'qcm_poids_masse_troisieme.html', nbQuestions: 14 },
+        { name: 'Les Signaux Lumineux et Sonores', href: 'qcm_signaux_lumineux_sonores_troisieme.html', nbQuestions: 14 },
+        { name: 'La Structure de l\'Atome', href: 'qcm_structure_atome_troisieme.html', nbQuestions: 16 },
+        { name: 'Acides, bases et transformation chimique', href: 'qcm_acides_bases_transformation_chimique_troisieme.html', nbQuestions: 15 },
+      ] },
+      { id: 'ang-3e', label: 'Anglais', ico: '🇬🇧', cls: 'ico-anglais', fiches: [
+        { name: 'Present Perfect vs Preterit (Essentiel Brevet)', href: 'fiche_present_perfect_preterit_troisieme.html' },
+        { name: 'Le Discours Indirect (Reported Speech)', href: 'fiche_discours_indirect_troisieme.html' },
+        { name: 'La Voix Passive (Passive Voice)', href: 'fiche_voix_passive_troisieme.html' },
+        { name: 'Les Futurs et le Conditionnel (If Clauses)', href: 'fiche_futurs_conditionnel_troisieme.html' },
+        { name: 'Les Comparatifs et Superlatifs', href: 'fiche_comparatifs_superlatifs_troisieme.html' },
+        { name: 'Les Modaux (Can, Could, Must, Should, May, Might)', href: 'fiche_modaux_anglais_troisieme.html' },
+        { name: 'Prétérit simple vs prétérit en BE + ING', href: 'fiche_preterit_simple_be_ing_troisieme.html' },
+      ],
+      qcms: [
+        { name: 'Present Perfect vs Preterit', href: 'qcm_present_perfect_preterit_troisieme.html', nbQuestions: 12 },
+        { name: 'Reported Speech (Le Discours Indirect)', href: 'qcm_reported_speech_troisieme.html', nbQuestions: 12 },
+        { name: 'Les Futurs et le Conditionnel (If Clauses)', href: 'qcm_futurs_conditionnel_troisieme.html', nbQuestions: 12 },
+        { name: 'La Voix Passive (Passive Voice)', href: 'qcm_voix_passive_troisieme.html', nbQuestions: 12 },
+        { name: 'Les Comparatifs et Superlatifs', href: 'qcm_comparatifs_superlatifs_troisieme.html', nbQuestions: 12 },
+        { name: 'Prétérit simple et prétérit en BE + ING', href: 'qcm_preterit_simple_be_ing_troisieme.html', nbQuestions: 15 },
+      ] },
+      { id: 'fr-3e', label: 'Français', ico: '📖', cls: 'ico-francais', fiches: [
+        { name: 'L\'Accord du Participe Passé (Essentiel Brevet)', href: 'fiche_accord_participe_passe_troisieme.html' },
+        { name: 'La Phrase complexe et les Subordonnées (Essentiel Brevet)', href: 'fiche_phrase_complexe_subordonnees_troisieme.html' },
+        { name: 'Le Discours Rapporté (Essentiel Brevet)', href: 'fiche_discours_rapporte_troisieme.html' },
+        { name: 'Les Classes Grammaticales (Nature des Mots)', href: 'fiche_classes_grammaticales_troisieme.html' },
+        { name: 'Les Figures de Style', href: 'fiche_figures_de_style_troisieme.html' },
+        { name: 'L\'Argumentation et les Connecteurs Logiques', href: 'fiche_argumentation_connecteurs_logiques_troisieme.html' },
+        { name: 'Le Théâtre (Essentiel Brevet)', href: 'fiche_theatre_brevet_troisieme.html' },
+        { name: 'L\'Autobiographie : se raconter, se représenter (Essentiel Brevet)', href: 'fiche_autobiographie_brevet_troisieme.html' },
+      ],
+      qcms: [
+        { name: 'Le Discours Rapporté (Direct et Indirect)', href: 'qcm_discours_rapporte_troisieme.html', nbQuestions: 12 },
+        { name: 'Les Figures de Style', href: 'qcm_figures_de_style_troisieme.html', nbQuestions: 13 },
+        { name: 'Les Classes Grammaticales (Nature des Mots)', href: 'qcm_classes_grammaticales_troisieme.html', nbQuestions: 12 },
+        { name: 'L\'Argumentation et les Connecteurs Logiques', href: 'qcm_argumentation_connecteurs_logiques_troisieme.html', nbQuestions: 12 },
+        { name: 'La Phrase Complexe et les Subordonnées', href: 'qcm_phrase_complexe_subordonnees_troisieme.html', nbQuestions: 12 },
+        { name: 'L\'Accord du Participe Passé', href: 'qcm_accord_participe_passe_troisieme.html', nbQuestions: 15 },
+        { name: 'Le Théâtre (Brevet)', href: 'qcm_theatre_brevet_troisieme.html', nbQuestions: 15 },
+        { name: 'L\'Autobiographie (Brevet)', href: 'qcm_autobiographie_brevet_troisieme.html', nbQuestions: 15 },
+      ] },
+      { id: 'hist-geo-3e', label: 'Histoire-Géographie', ico: '🏛️', cls: 'ico-histoire', fiches: [
+        { name: 'Civils et Militaires dans la Première Guerre Mondiale', href: 'fiche_civils_militaires_premiere_guerre_mondiale_troisieme.html' },
+        { name: 'Démocraties Fragilisées et Expériences Totalitaires', href: 'fiche_democraties_fragilisees_experiences_totalitaires_troisieme.html' },
+        { name: 'La Seconde Guerre Mondiale, une Guerre d\'Anéantissement', href: 'fiche_seconde_guerre_mondiale_aneantissement_troisieme.html' },
+        { name: 'La France Défaite et Occupée', href: 'fiche_france_defaite_occupee_vichy_resistance_troisieme.html' },
+        { name: 'Indépendances et Construction de Nouveaux États', href: 'fiche_independances_construction_nouveaux_etats_troisieme.html' },
+        { name: 'Un Monde Bipolaire au Temps de la Guerre Froide', href: 'fiche_monde_bipolaire_guerre_froide_troisieme.html' },
+        { name: 'Affirmation et Mise en Œuvre du Projet Européen', href: 'fiche_affirmation_projet_europeen_troisieme.html' },
+        { name: 'Enjeux et Conflits dans le Monde après 1989', href: 'fiche_enjeux_conflits_monde_apres_1989_troisieme.html' },
+        { name: '1944-1947 : Refonder la République, Redéfinir la Démocratie', href: 'fiche_refonder_republique_1944_1947_troisieme.html' },
+        { name: 'La Ve République, de la République Gaullienne à l\'Alternance', href: 'fiche_ve_republique_gaullienne_alternance_troisieme.html' },
+        { name: 'Femmes et Hommes dans la Société des Années 1950 aux Années 1980', href: 'fiche_femmes_hommes_societe_1950_1980_troisieme.html' },
+        { name: 'Les Aires Urbaines, une Nouvelle Géographie de la France Mondialisée', href: 'fiche_aires_urbaines_france_mondialisee_troisieme.html' },
+        { name: 'Le Paragraphe Argumenté en Histoire-Géographie', href: 'fiche_paragraphe_argumente_troisieme.html' },
+        { name: 'Les Espaces Productifs et leurs Évolutions', href: 'fiche_espaces_productifs_evolutions_troisieme.html' },
+        { name: 'Les Espaces de Faible Densité et leurs Atouts', href: 'fiche_espaces_faible_densite_atouts_troisieme.html' },
+        { name: 'Aménager le Territoire pour Réduire les Inégalités', href: 'fiche_amenager_territoire_inegalites_ultramarins_troisieme.html' },
+        { name: 'La France et l\'Union Européenne dans le Monde', href: 'fiche_france_union_europeenne_monde_troisieme.html' },
+      ],
+      qcms: [
+        { name: 'La Seconde Guerre mondiale, une guerre d\'anéantissement', href: 'qcm_seconde_guerre_mondiale_troisieme.html', nbQuestions: 15 },
+        { name: 'Un Monde Bipolaire au Temps de la Guerre Froide', href: 'qcm_monde_bipolaire_guerre_froide_troisieme.html', nbQuestions: 15 },
+        { name: 'Affirmation et Mise en Œuvre du Projet Européen', href: 'qcm_affirmation_projet_europeen_troisieme.html', nbQuestions: 15 },
+        { name: 'Civils et Militaires dans la Première Guerre Mondiale', href: 'qcm_civils_militaires_premiere_guerre_mondiale_troisieme.html', nbQuestions: 15 },
+        { name: 'Démocraties Fragilisées et Expériences Totalitaires', href: 'qcm_democraties_fragilisees_experiences_totalitaires_troisieme.html', nbQuestions: 15 },
+        { name: 'Enjeux et Conflits dans le Monde après 1989', href: 'qcm_enjeux_conflits_monde_apres_1989_troisieme.html', nbQuestions: 15 },
+        { name: 'La France Défaite et Occupée (Régime de Vichy, Collaboration, Résistance)', href: 'qcm_france_defaite_occupee_vichy_resistance_troisieme.html', nbQuestions: 15 },
+        { name: 'Indépendances et Construction de Nouveaux États', href: 'qcm_independances_construction_nouveaux_etats_troisieme.html', nbQuestions: 15 },
+        { name: 'Les Aires Urbaines, une Nouvelle Géographie de la France Mondialisée', href: 'qcm_aires_urbaines_france_mondialisee_troisieme.html', nbQuestions: 15 },
+        { name: 'Aires Urbaines : Définitions, Repères et Paragraphe', href: 'qcm_aires_urbaines_revision_troisieme.html', nbQuestions: 15 },
+        { name: 'Aménager le Territoire pour Réduire les Inégalités', href: 'qcm_amenager_territoire_inegalites_ultramarins_troisieme.html', nbQuestions: 15 },
+        { name: 'Les Espaces de Faible Densité et leurs Atouts', href: 'qcm_espaces_faible_densite_atouts_troisieme.html', nbQuestions: 15 },
+        { name: 'Les Espaces Productifs et leurs Évolutions', href: 'qcm_espaces_productifs_evolutions_troisieme.html', nbQuestions: 15 },
+        { name: 'Femmes et Hommes dans la Société des Années 1950 aux Années 1980', href: 'qcm_femmes_hommes_societe_1950_1980_troisieme.html', nbQuestions: 15 },
+        { name: 'La France et l\'Union Européenne dans le Monde', href: 'qcm_france_union_europeenne_monde_troisieme.html', nbQuestions: 15 },
+        { name: '1944-1947 : Refonder la République, Redéfinir la Démocratie', href: 'qcm_refonder_republique_1944_1947_troisieme.html', nbQuestions: 15 },
+        { name: 'La Ve République, de la République Gaullienne à l\'Alternance', href: 'qcm_ve_republique_gaullienne_alternance_troisieme.html', nbQuestions: 15 },
+      ]},
+    ]
+  },
+  '2nd': {
+    label: 'Classe de Seconde', color: '#E0A85F',
+    matieres: [
+      { id: 'pc-2nd', label: 'Physique-Chimie', ico: '⚗️', cls: 'ico-physique', fiches: [
+        { name: 'Le Modèle de l\'Atome', href: 'fiche_modele_atome_seconde.html' },
+        { name: 'Corps Purs et Mélanges', href: 'fiche_corps_purs_melanges_seconde.html' },
+        { name: 'Le Tableau Périodique', href: 'fiche_tableau_periodique_seconde.html' },
+        { name: 'La Stabilité Chimique', href: 'fiche_stabilite_chimique_seconde.html' },
+        { name: 'La Mole', href: 'fiche_la_mole_seconde.html' },
+        { name: 'Les Solutions Aqueuses', href: 'fiche_solutions_aqueuses_seconde.html' },
+        { name: 'Décrire un Mouvement', href: 'fiche_decrire_mouvement_seconde.html' },
+        { name: 'Les Forces', href: 'fiche_les_forces_seconde.html' },
+        { name: 'Le Principe d\'Inertie', href: 'fiche_principe_inertie_seconde.html' },
+        { name: 'Les Transformations Chimiques (Seconde)', href: 'fiche_transformations_chimiques_seconde.html' },
+        { name: 'Ondes Sonores et Lumineuses', href: 'fiche_ondes_sonores_lumineuses_seconde.html' },
+        { name: 'Émission et Perception d\'un Son', href: 'fiche_emission_perception_son_seconde.html' },
+      ],
+      qcms: [
+        { name: 'La Constitution et les Transformations de la Matière', href: 'qcm_constitution_transformations_matiere_seconde.html', nbQuestions: 13 },
+        { name: 'L\'Énergie : Formes, Conversions et Transferts', href: 'qcm_energie_formes_transferts_seconde.html', nbQuestions: 13 },
+        { name: 'L\'Optique : Propagation et Décomposition de la Lumière', href: 'qcm_optique_lumiere_seconde.html', nbQuestions: 12 },
+        { name: 'Le Principe d\'Inertie', href: 'qcm_principe_inertie_seconde.html', nbQuestions: 13 },
+        { name: 'Signaux et Ondes : Émission et Perception d\'un Son', href: 'qcm_signaux_ondes_son_seconde.html', nbQuestions: 13 },
+        { name: 'Les Solutions Aqueuses et la Mole', href: 'qcm_solutions_aqueuses_seconde.html', nbQuestions: 12 },
+        { name: 'Les Transformations Physiques et la Masse Volumique', href: 'qcm_transformations_physiques_seconde.html', nbQuestions: 12 },
+        { name: 'La Description du Mouvement : le Vecteur Vitesse', href: 'qcm_vecteur_vitesse_mouvement_seconde.html', nbQuestions: 13 },
+        { name: 'L\'Équation d\'une Réaction Chimique', href: 'qcm_equation_reaction_chimique_seconde.html', nbQuestions: 14 },
+        { name: 'Les Transformations Nucléaires : la Radioactivité', href: 'qcm_radioactivite_transformations_nucleaires_seconde.html', nbQuestions: 13 },
+        { name: 'Les Conducteurs Ohmiques et les Capteurs Électriques', href: 'qcm_conducteurs_ohmiques_capteurs_seconde.html', nbQuestions: 14 },
+        { name: 'Modéliser une Action par une Force : Interactions et Gravitation', href: 'qcm_forces_gravitation_seconde.html', nbQuestions: 13 },
+        { name: 'Les Lentilles Convergentes et la Construction de l\'Image', href: 'qcm_lentilles_convergentes_seconde.html', nbQuestions: 13 },
+      ]},
+      { id: 'maths-2nd', label: 'Maths', ico: '📐', cls: 'ico-maths', fiches: [
+        { name: 'Nombres et Calculs', href: 'fiche_nombres_et_calculs_seconde.html' },
+        { name: 'Calcul Littéral et Équations', href: 'fiche_calcul_litteral_equations_seconde.html' },
+        { name: 'Équations et Inéquations du Second Degré', href: 'fiche_second_degre_seconde.html' },
+        { name: 'Fonctions : Généralités', href: 'fiche_fonctions_generalites_seconde.html' },
+        { name: 'Fonctions Affines', href: 'fiche_fonctions_affines_seconde.html' },
+        { name: 'Fonction Carré et Fonction Inverse', href: 'fiche_fonction_carre_inverse_seconde.html' },
+        { name: 'Fonction Racine Carrée', href: 'fiche_fonction_racine_carree_seconde.html' },
+        { name: 'Statistiques Descriptives', href: 'fiche_statistiques_descriptives_seconde.html' },
+        { name: 'Probabilités (Seconde)', href: 'fiche_probabilites_seconde.html' },
+        { name: 'Échantillonnage et Fluctuation', href: 'fiche_echantillonnage_seconde.html' },
+        { name: 'Vecteurs du Plan', href: 'fiche_vecteurs_du_plan_seconde.html' },
+        { name: 'Géométrie Repérée', href: 'fiche_geometrie_reperee_seconde.html' },
+        { name: 'Les Droites du Plan', href: 'fiche_droites_du_plan_seconde.html' },
+        { name: 'Géométrie dans l\'Espace (Seconde)', href: 'fiche_geometrie_espace_seconde.html' },
+        { name: 'Le Cercle Trigonométrique', href: 'fiche_cercle_trigonometrique_seconde.html' },
+        { name: 'Algorithmique et Python', href: 'fiche_algorithmique_python_seconde.html' },
+      ],
+      qcms: [
+        { name: 'Les Fonctions Affines et la Fonction Carré', href: 'qcm_fonctions_affines_carre_seconde.html', nbQuestions: 13 },
+        { name: 'Introduction aux Suites Numériques', href: 'qcm_introduction_suites_numeriques_seconde.html', nbQuestions: 13 },
+        { name: 'Probabilités et Échantillonnage', href: 'qcm_probabilites_echantillonnage_seconde.html', nbQuestions: 13 },
+        { name: 'Le Second Degré', href: 'qcm_second_degre_seconde.html', nbQuestions: 14 },
+        { name: 'Statistiques Descriptives', href: 'qcm_statistiques_descriptives_seconde.html', nbQuestions: 12 },
+        { name: 'Trigonométrie : le Cercle Trigonométrique', href: 'qcm_trigonometrie_cercle_seconde.html', nbQuestions: 14 },
+        { name: 'Variations de Fonctions et Extremums', href: 'qcm_variations_fonctions_extremums_seconde.html', nbQuestions: 12 },
+        { name: 'Vecteurs et Géométrie Repérée', href: 'qcm_vecteurs_geometrie_reperee_seconde.html', nbQuestions: 13 },
+        { name: 'La Géométrie dans l\'Espace : Positions Relatives et Repérage', href: 'qcm_geometrie_espace_reperage_seconde.html', nbQuestions: 13 },
+        { name: 'Les Racines Carrées : Définition et Règles de Calcul', href: 'qcm_racines_carrees_seconde.html', nbQuestions: 13 },
+        { name: 'Algorithmique et Python : Variables, Instructions et Boucles', href: 'qcm_algorithmique_python_seconde.html', nbQuestions: 13 },
+        { name: 'Calcul Littéral et Équations', href: 'qcm_calcul_litteral_equations_seconde.html', nbQuestions: 12 },
+        { name: 'Les Droites du Plan : Équations et Positions Relatives', href: 'qcm_droites_plan_equations_seconde.html', nbQuestions: 13 },
+        { name: 'La Fonction Inverse', href: 'qcm_fonction_inverse_seconde.html', nbQuestions: 13 },
+        { name: 'La Fonction Racine Carrée', href: 'qcm_fonction_racine_carree_seconde.html', nbQuestions: 13 },
+      ]},
+      { id: 'svt-2nd', label: 'SVT', ico: '🧬', cls: 'ico-svt', fiches: [
+        { name: 'Agents Pathogènes et Maladies Infectieuses', href: 'fiche_agents_pathogenes_maladies_infectieuses_seconde.html' },
+        { name: 'Le Microbiote Humain et la Santé', href: 'fiche_microbiote_humain_sante_seconde.html' },
+        { name: 'De la Fécondation à la Puberté', href: 'fiche_fecondation_puberte_seconde.html' },
+        { name: 'Hormones et Procréation Humaine', href: 'fiche_hormones_procreation_humaine_seconde.html' },
+        { name: 'L\'Organisme Pluricellulaire', href: 'fiche_organisme_pluricellulaire_seconde.html' },
+        { name: 'Le Métabolisme des Cellules', href: 'fiche_metabolisme_cellules_seconde.html' },
+        { name: 'Biodiversité et Mécanismes Évolutifs', href: 'fiche_biodiversite_mecanismes_evolutifs_seconde.html' },
+        { name: 'La Dynamique des Paysages', href: 'fiche_dynamique_paysages_seconde.html' },
+        { name: 'La Préservation de la Biodiversité', href: 'fiche_preservation_biodiversite_seconde.html' },
+        { name: 'Les Agrosystèmes et leur Gestion Durable', href: 'fiche_agrosystemes_gestion_durable_seconde.html' },
+      ],
+      qcms: [
+        { name: 'Agents Pathogènes et Maladies Infectieuses', href: 'qcm_agents_pathogenes_maladies_infectieuses_seconde.html', nbQuestions: 13 },
+        { name: 'Les Agrosystèmes : Structure, Fonctionnement et Enjeux', href: 'qcm_agrosystemes_developpement_durable_seconde.html', nbQuestions: 13 },
+        { name: 'Biodiversité et Mécanismes Évolutifs', href: 'qcm_biodiversite_mecanismes_evolutifs_seconde.html', nbQuestions: 14 },
+        { name: 'De la Fécondation à la Puberté', href: 'qcm_fecondation_puberte_seconde.html', nbQuestions: 13 },
+        { name: 'Le Métabolisme Énergétique Cellulaire', href: 'qcm_metabolisme_energetique_cellulaire_seconde.html', nbQuestions: 13 },
+        { name: 'Le Microbiote Humain et la Santé', href: 'qcm_microbiote_humain_sante_seconde.html', nbQuestions: 13 },
+        { name: 'L\'Organisme Pluricellulaire : un Ensemble de Cellules Spécialisées', href: 'qcm_organisme_pluricellulaire_cellules_specialisees_seconde.html', nbQuestions: 14 },
+        { name: 'Les Roches Sédimentaires : Formation et Exploitation des Ressources', href: 'qcm_roches_sedimentaires_ressources_seconde.html', nbQuestions: 13 },
+        { name: 'L\'Évolution de la Biodiversité au Cours du Temps : les Crises Biologiques', href: 'qcm_biodiversite_crises_biologiques_seconde.html', nbQuestions: 13 },
+        { name: 'Les Sols : une Ressource Fragile et Précieuse', href: 'qcm_sols_ressource_fragile_seconde.html', nbQuestions: 13 },
+        { name: 'Communication Intra-spécifique et Sélection Sexuelle', href: 'qcm_communication_intraspecifique_selection_sexuelle_seconde.html', nbQuestions: 13 },
+        { name: 'Procréation, Plaisir et Sexualité : le Contrôle Hormonal', href: 'qcm_procreation_plaisir_sexualite_seconde.html', nbQuestions: 13 },
+      ]},
+      { id: 'fr-2nd', label: 'Français', ico: '📖', cls: 'ico-francais', fiches: [
+        { name: 'La Poésie du Moyen Âge au XVIIIe Siècle', href: 'fiche_poesie_moyen_age_xviiie_seconde.html' },
+        { name: 'La Littérature d\'Idées et la Presse (XIXe-XXIe siècle)', href: 'fiche_litterature_idees_presse_seconde.html' },
+        { name: 'Le Roman et le Récit (XVIIIe-XXIe siècle)', href: 'fiche_roman_recit_seconde.html' },
+        { name: 'Le Théâtre (XVIIe-XXIe siècle)', href: 'fiche_theatre_seconde.html' },
+        { name: 'L\'Expression de la Cause, de la Conséquence et du But', href: 'fiche_expression_cause_consequence_but_seconde.html' },
+        { name: 'L\'Expression de la Comparaison, de la Condition, de l\'Opposition et de la Concession', href: 'fiche_expression_comparaison_condition_opposition_seconde.html' },
+      ],
+      qcms: [
+        { name: 'Les Connecteurs Logiques dans le Texte Argumentatif', href: 'qcm_connecteurs_logiques_seconde.html', nbQuestions: 13 },
+        { name: 'Les Figures de Style', href: 'qcm_figures_de_style_seconde.html', nbQuestions: 12 },
+        { name: 'La Littérature d\'Idées : Argumentation Directe et Indirecte', href: 'qcm_litterature_idees_argumentation_seconde.html', nbQuestions: 14 },
+        { name: 'La Poésie : Versification et Formes Fixes', href: 'qcm_poesie_versification_formes_fixes_seconde.html', nbQuestions: 13 },
+        { name: 'Le Registre Comique au Théâtre', href: 'qcm_registre_comique_theatre_seconde.html', nbQuestions: 13 },
+        { name: 'La Rhétorique : Convaincre, Persuader, Délibérer', href: 'qcm_rhetorique_convaincre_persuader_seconde.html', nbQuestions: 13 },
+        { name: 'Le Roman et le Récit : Narrateur et Point de Vue', href: 'qcm_roman_recit_narrateur_seconde.html', nbQuestions: 14 },
+        { name: 'Le Théâtre : Double Énonciation et Formes du Dialogue', href: 'qcm_theatre_double_enonciation_seconde.html', nbQuestions: 14 },
+        { name: 'Méthodologie du Commentaire de Texte', href: 'qcm_methodologie_commentaire_texte_seconde.html', nbQuestions: 13 },
+        { name: 'Les Registres Littéraires : Pathétique, Tragique et Dramatique', href: 'qcm_registre_pathetique_tragique_seconde.html', nbQuestions: 13 },
+        { name: 'L\'Incipit et l\'Excipit du Roman', href: 'qcm_incipit_excipit_roman_seconde.html', nbQuestions: 13 },
+        { name: 'Le Monologue au Théâtre : Formes et Fonctions', href: 'qcm_monologue_theatre_seconde.html', nbQuestions: 13 },
+      ]},
+      { id: 'ang-2nd', label: 'Anglais', ico: '🇬🇧', cls: 'ico-anglais', fiches: [
+        { name: 'Identities and Exchanges — Identités et Échanges', href: 'fiche_identities_exchanges_seconde.html' },
+        { name: 'Private and Public Spaces — Espace Privé et Espace Public', href: 'fiche_private_public_spaces_seconde.html' },
+        { name: 'Art and Power — Art et Pouvoir', href: 'fiche_art_and_power_seconde.html' },
+        { name: 'Citizenship and Virtual Worlds — Citoyenneté et Mondes Virtuels', href: 'fiche_citizenship_virtual_worlds_seconde.html' },
+        { name: 'Fictions and Realities — Fictions et Réalités', href: 'fiche_fictions_realities_seconde.html' },
+        { name: 'Scientific Innovations and Responsibility — Innovations Scientifiques et Responsabilité', href: 'fiche_scientific_innovations_responsibility_seconde.html' },
+        { name: 'Diversity and Inclusion — Diversité et Inclusion', href: 'fiche_diversity_inclusion_seconde.html' },
+        { name: 'Territory and Memory — Territoire et Mémoire', href: 'fiche_territory_memory_seconde.html' },
+      ],
+      qcms: [
+        { name: 'Comparatives and Superlatives', href: 'qcm_comparatifs_superlatifs_seconde.html', nbQuestions: 12 },
+        { name: 'Conditional Sentences: If Clauses (Types 0, 1, 2)', href: 'qcm_conditionnels_if_clauses_seconde.html', nbQuestions: 14 },
+        { name: 'Modal Verbs: Must, Have To, Should, Can', href: 'qcm_modaux_must_should_can_seconde.html', nbQuestions: 12 },
+        { name: 'The Passive Voice', href: 'qcm_passive_voice_seconde.html', nbQuestions: 13 },
+        { name: 'Present Simple vs Present Continuous', href: 'qcm_present_simple_continuous_seconde.html', nbQuestions: 12 },
+        { name: 'Preterit and Present Perfect', href: 'qcm_preterit_present_perfect_seconde.html', nbQuestions: 13 },
+        { name: 'Reported Speech', href: 'qcm_reported_speech_seconde.html', nbQuestions: 13 },
+        { name: 'Expressing the Future: Will vs Going To', href: 'qcm_will_going_to_futur_seconde.html', nbQuestions: 14 },
+        { name: 'The Past Perfect: Expressing Anteriority in the Past', href: 'qcm_past_perfect_seconde.html', nbQuestions: 13 },
+        { name: 'Relative Pronouns: Who, Which, That, Whose', href: 'qcm_pronoms_relatifs_seconde.html', nbQuestions: 12 },
+        { name: 'Les Quantifieurs : Some, Any, Much, Many et leurs Composés', href: 'qcm_quantifieurs_seconde.html', nbQuestions: 13 },
+        { name: 'Question Tags and the Auxiliary DO', href: 'qcm_question_tags_auxiliaire_do_seconde.html', nbQuestions: 13 },
+      ]},
+      { id: 'hist-geo-2nd', label: 'Histoire-Géographie', ico: '🏛️', cls: 'ico-histoire', fiches: [
+        { name: 'Athènes, la Démocratie et l\'Empire Maritime', href: 'fiche_athenes_democratie_empire_maritime_seconde.html' },
+        { name: 'Rome, de la République à l\'Empire', href: 'fiche_rome_republique_empire_seconde.html' },
+        { name: 'La Méditerranée Médiévale — Trois Civilisations en Contact', href: 'fiche_mediterranee_medievale_seconde.html' },
+        { name: 'Les Échanges en Méditerranée Médiévale', href: 'fiche_echanges_mediterranee_medievale_seconde.html' },
+        { name: 'L\'Ouverture Atlantique et les Grandes Découvertes', href: 'fiche_ouverture_atlantique_seconde.html' },
+        { name: 'Renaissance, Humanisme et Réformes Religieuses', href: 'fiche_renaissance_humanisme_reformes_seconde.html' },
+        { name: 'L\'Affirmation de l\'État en France — Vers l\'Absolutisme', href: 'fiche_affirmation_etat_france_absolutisme_seconde.html' },
+        { name: 'L\'Angleterre — la Monarchie Parlementaire', href: 'fiche_angleterre_monarchie_parlementaire_seconde.html' },
+        { name: 'Les Sociétés Face aux Risques', href: 'fiche_societes_face_aux_risques_seconde.html' },
+        { name: 'Gérer Durablement l\'Eau et les Ressources Énergétiques', href: 'fiche_gestion_eau_ressources_energetiques_seconde.html' },
+        { name: 'La Population Mondiale — Nombre et Vieillissement', href: 'fiche_population_mondiale_nombre_vieillissement_seconde.html' },
+        { name: 'Développement et Inégalités dans le Monde', href: 'fiche_developpement_inegalites_monde_seconde.html' },
+        { name: 'Les Migrations Internationales', href: 'fiche_migrations_internationales_seconde.html' },
+        { name: 'Le Tourisme International', href: 'fiche_tourisme_international_seconde.html' },
+        { name: 'La France — Mobilités, Transports et Enjeux d\'Aménagement', href: 'fiche_france_mobilites_transports_amenagement_seconde.html' },
+        { name: 'L\'Afrique du Sud, Puissance Régionale Marquée par son Histoire', href: 'fiche_afrique_du_sud_puissance_regionale_seconde.html' },
+        { name: 'La SADC et les Mobilités en Afrique Australe', href: 'fiche_sadc_mobilites_afrique_australe_seconde.html' },
+      ],
+      qcms: [
+        { name: 'L\'Affirmation de l\'État dans le Royaume de France', href: 'qcm_affirmation_etat_royaume_france_seconde.html', nbQuestions: 13 },
+        { name: 'L\'Eau, une Ressource Majeure sous Pression', href: 'qcm_eau_ressource_pression_seconde.html', nbQuestions: 12 },
+        { name: 'La Méditerranée Antique : les Empreintes Grecques et Romaines', href: 'qcm_mediterranee_antique_seconde.html', nbQuestions: 14 },
+        { name: 'Les Migrations Internationales', href: 'qcm_migrations_internationales_seconde.html', nbQuestions: 13 },
+        { name: 'Les Mobilités Touristiques Internationales', href: 'qcm_mobilites_touristiques_internationales_seconde.html', nbQuestions: 13 },
+        { name: 'L\'Ouverture Atlantique : les Conséquences de la Découverte du Nouveau Monde', href: 'qcm_ouverture_atlantique_seconde.html', nbQuestions: 13 },
+        { name: 'Renaissance, Humanisme et Réformes Religieuses : les Mutations de l\'Europe', href: 'qcm_renaissance_humanisme_reformes_seconde.html', nbQuestions: 13 },
+        { name: 'Les Sociétés Face aux Risques', href: 'qcm_societes_face_risques_seconde.html', nbQuestions: 14 },
+        { name: 'Les Littoraux, Espaces Convoités', href: 'qcm_littoraux_espaces_convoites_seconde.html', nbQuestions: 13 },
+        { name: 'Des Trajectoires Démographiques Différenciées', href: 'qcm_trajectoires_demographiques_seconde.html', nbQuestions: 12 },
+        { name: 'La Méditerranée Médiévale : Trois Civilisations en Contact', href: 'qcm_mediterranee_medievale_seconde.html', nbQuestions: 13 },
+        { name: 'Le Modèle Britannique et son Influence', href: 'qcm_modele_britannique_seconde.html', nbQuestions: 13 },
+      ]},
+    ]
+  },
+  '1re': {
+    label: 'Classe de Première', color: '#D97F8D',
+    matieres: [
+      { id: 'maths-1re', label: 'Maths', ico: '📐', cls: 'ico-maths', fiches: [
+        { name: 'Probabilités', href: 'fiche_probabilites_premiere.html' },
+        { name: 'Suites Numériques', href: 'fiche_SuiteNumérique_premiere.html' },
+        { name: 'Variable Aléatoire', href: 'fiche_VariableAleatoire_premiere.html' },
+        { name: 'Trigonométrie', href: 'fiche_Trigonometrie_premiere.html' },
+        { name: 'Fonction Exponentielle', href: 'fiche_Fonction_exponentielle_premiere.html' },
+        { name: 'Equation cartesienne droite et cercle', href: 'fiche_Equation_cartesienne_droite_et_cercle_premiere.html' },
+      ]},
+    ]
+  },
+  'term': {
+    label: 'Classe de Terminale', color: '#1e3a8a',
+    matieres: [
+      { id: 'philo-terminale', label: 'Philosophie', ico: '💭', cls: 'ico-philo', fiches: [],
+      qcms: [
+        { name: 'La Justice', href: 'qcm_la_justice_terminale.html', nbQuestions: 13 },
+        { name: 'La Liberté', href: 'qcm_la_liberte_terminale.html', nbQuestions: 13 },
+        { name: 'La Technique', href: 'qcm_la_technique_terminale.html', nbQuestions: 12 },
+        { name: 'L\'Art', href: 'qcm_lart_terminale.html', nbQuestions: 12 },
+        { name: 'Le Bonheur', href: 'qcm_le_bonheur_terminale.html', nbQuestions: 12 },
+        { name: 'Le Devoir', href: 'qcm_le_devoir_terminale.html', nbQuestions: 13 },
+        { name: 'Autrui', href: 'qcm_autrui_terminale.html', nbQuestions: 13 },
+        { name: 'La Conscience', href: 'qcm_la_conscience_terminale.html', nbQuestions: 13 },
+        { name: 'La Religion', href: 'qcm_la_religion_terminale.html', nbQuestions: 13 },
+        { name: 'La Vérité', href: 'qcm_la_verite_terminale.html', nbQuestions: 13 },
+        { name: 'Le Langage', href: 'qcm_le_langage_terminale.html', nbQuestions: 13 },
+        { name: 'L\'État', href: 'qcm_letat_terminale.html', nbQuestions: 13 },
+        { name: 'L\'Inconscient', href: 'qcm_linconscient_terminale.html', nbQuestions: 13 },
+        { name: 'La Nature', href: 'qcm_la_nature_terminale.html', nbQuestions: 13 },
+        { name: 'La Raison', href: 'qcm_la_raison_terminale.html', nbQuestions: 14 },
+        { name: 'La Science', href: 'qcm_la_science_terminale.html', nbQuestions: 13 },
+        { name: 'Le Temps', href: 'qcm_le_temps_terminale.html', nbQuestions: 13 },
+      ]},
+      { id: 'ses-terminale', label: 'SES', ico: '📊', cls: 'ico-ses', fiches: [],
+      qcms: [
+        { name: 'Quelle Action Publique pour l\'Environnement ?', href: 'qcm_action_publique_environnement_terminale.html', nbQuestions: 14 },
+        { name: 'Quels Sont les Fondements du Commerce International et de l\'Internationalisation de la Production ?', href: 'qcm_commerce_international_terminale.html', nbQuestions: 13 },
+        { name: 'Comment Expliquer les Crises Financières et Réguler le Système Financier ?', href: 'qcm_crises_financieres_regulation_terminale.html', nbQuestions: 13 },
+        { name: 'La Lutte Contre le Chômage', href: 'qcm_lutte_contre_chomage_terminale.html', nbQuestions: 13 },
+        { name: 'Quels Sont les Sources et les Défis de la Croissance Économique ?', href: 'qcm_sources_defis_croissance_economique_terminale.html', nbQuestions: 14 },
+        { name: 'Comment Est Structurée la Société Française Actuelle ?', href: 'qcm_structure_societe_francaise_terminale.html', nbQuestions: 13 },
+        { name: 'Comment se Réalise la Coordination par le Marché ?', href: 'qcm_coordination_marche_terminale.html', nbQuestions: 14 },
+        { name: 'Quelle Est l\'Action de l\'École sur les Destins Individuels et sur l\'Évolution de la Société ?', href: 'qcm_ecole_mobilite_sociale_terminale.html', nbQuestions: 13 },
+        { name: 'Comment la Firme, Autre Forme d\'Organisation Économique, Coordonne-t-elle les Décisions Économiques ?', href: 'qcm_firme_mode_coordination_terminale.html', nbQuestions: 12 },
+        { name: 'Comment la Monnaie et le Financement de l\'Économie Contribuent-ils à l\'Activité Économique ?', href: 'qcm_monnaie_financement_economie_terminale.html', nbQuestions: 12 },
+        { name: 'Quelles Sont les Mutations du Travail et de l\'Emploi ?', href: 'qcm_mutations_travail_emploi_terminale.html', nbQuestions: 12 },
+        { name: 'Quels Sont les Fondements du Pouvoir Politique et sa Légitimation Démocratique ?', href: 'qcm_pouvoir_politique_democratie_terminale.html', nbQuestions: 13 },
+        { name: 'Comment Expliquer la Spécialisation Internationale des Pays ?', href: 'qcm_specialisation_internationale_hos_terminale.html', nbQuestions: 14 },
+      ]},
+      { id: 'hggsp-terminale', label: 'HGGSP', ico: '🌍', cls: 'ico-hggsp', fiches: [],
+      qcms: [
+        { name: 'L\'Environnement, entre Exploitation et Protection : un Enjeu Planétaire', href: 'qcm_environnement_exploitation_protection_terminale.html', nbQuestions: 13 },
+        { name: 'Faire la Guerre, Faire la Paix : Formes de Conflits et Modes de Résolution', href: 'qcm_faire_guerre_faire_paix_terminale.html', nbQuestions: 12 },
+        { name: 'Histoire et Mémoires', href: 'qcm_histoire_memoires_terminale.html', nbQuestions: 13 },
+        { name: 'De Nouveaux Espaces de Conquête : Mers, Océans, Espace Extra-Atmosphérique', href: 'qcm_nouveaux_espaces_conquete_terminale.html', nbQuestions: 13 },
+        { name: 'L\'ONU et le Défi de la Construction de la Paix', href: 'qcm_onu_construction_paix_terminale.html', nbQuestions: 13 },
+        { name: 'Identifier, Protéger et Valoriser le Patrimoine : Enjeux Géopolitiques', href: 'qcm_patrimoine_enjeux_geopolitiques_terminale.html', nbQuestions: 13 },
+        { name: 'Des Cartes pour Comprendre le Monde : Représentations et Enjeux Géopolitiques', href: 'qcm_cartes_representer_monde_projections_terminale.html', nbQuestions: 14 },
+        { name: 'Le Cyberespace : Conflictualité et Coopération entre les Acteurs', href: 'qcm_cyberespace_connaissance_pouvoir_terminale.html', nbQuestions: 12 },
+        { name: 'Les Fonds Marins : Nouvel Espace d\'Exploitation et de Rivalités', href: 'qcm_fonds_marins_exploitation_enjeux_terminale.html', nbQuestions: 13 },
+        { name: 'La France, un Acteur de la Diplomatie Climatique Mondiale', href: 'qcm_france_acteur_environnement_mondial_terminale.html', nbQuestions: 13 },
+        { name: 'La Guerre Froide : un Conflit Idéologique et Mondial', href: 'qcm_guerre_froide_conflit_ideologique_terminale.html', nbQuestions: 13 },
+        { name: 'La Justice Pénale Internationale : de Nuremberg à la CPI', href: 'qcm_justice_penale_internationale_cpi_terminale.html', nbQuestions: 13 },
+        { name: 'Le Patrimoine, entre Conflits Mémoriels et Enjeux de Restitution', href: 'qcm_patrimoine_conflits_restitutions_terminale.html', nbQuestions: 13 },
+      ]},
+      { id: 'maths-terminale', label: 'Maths', ico: '📐', cls: 'ico-maths', fiches: [
+        { name: 'Limites de suites et de fonctions', href: 'fiche_limites_de_suites_et_de_fonctions_terminale.html' },
+      ],
+      qcms: [
+        { name: 'Limites de suites et de fonctions', href: 'qcm_limites_de_suites_et_de_fonctions_terminale.html', nbQuestions: 15 },
+      ]},
+    
+    ]
+  },
+};
+
+const niveauxMeta = {
+  '5e':  { emoji: '🌿', tileClass: 'tile-5e',  court: '5ème',  nom: 'Cinquième' },
+  '4e':  { emoji: '📐', tileClass: 'tile-4e',  court: '4ème',  nom: 'Quatrième' },
+  '3e':  { emoji: '🔬', tileClass: 'tile-3e',  court: '3ème',  nom: 'Troisième' },
+  '2nd': { emoji: '⚗️', tileClass: 'tile-2nd', court: '2nde',  nom: 'Seconde' },
+  '1re': { emoji: '📊', tileClass: 'tile-1re', court: '1ère',  nom: 'Première' },
+  'term': { emoji: '🎓', tileClass: 'tile-term', court: 'Terminale', nom: 'Terminale' },
+};
+
+const ordreNiveaux = ['3e', '5e', '4e', '2nd', '1re', 'term'];
+
+function renderTiles() {
+  const grid = document.getElementById('tiles-grid');
+  if (!grid) return;
+
+  const html = ordreNiveaux.map(id => {
+    const niveau = data[id];
+    const meta = niveauxMeta[id];
+    if (!niveau || !meta) return '';
+
+    const totalFiches = niveau.matieres.reduce((somme, mat) => somme + mat.fiches.length, 0);
+    const totalQcms = niveau.matieres.reduce((somme, mat) => somme + (mat.qcms || []).length, 0);
+    const badge = (totalFiches === 0 && totalQcms === 0)
+      ? 'À venir'
+      : totalQcms > 0
+        ? `${totalFiches} fiche${totalFiches !== 1 ? 's' : ''} · ${totalQcms} QCM`
+        : `${totalFiches} fiche${totalFiches !== 1 ? 's' : ''}`;
+
+    const pillsHtml = niveau.matieres
+      .map(mat => `<span class="tile-pill">${mat.label}</span>`)
+      .join('');
+
+    return `
+    <div class="tile ${meta.tileClass}" onclick="openPanel('${id}')" id="tile-${id}">
+      <div class="tile-badge">${badge}</div>
+      <div class="tile-emoji">${meta.emoji}</div>
+      <div class="tile-level">${meta.court}</div>
+      <div class="tile-name">${meta.nom}</div>
+      <div class="tile-pills">${pillsHtml}</div>
+    </div>`;
+  }).join('');
+
+  grid.innerHTML = html;
+}
+
+renderTiles();
+
+// ── Contrôles : classe puis matière ──
+const controles = {
+  '3e': { 'Physique-Chimie': [
+    { name: 'Chapitre 3 — Acides et bases (contrôle 1)', href: 'controle_acides_bases_troisieme.html' },
+    { name: 'Chapitre 3 — Acides et bases (contrôle 2)', href: 'controle_acides_bases_2_troisieme.html' },
+  ], 'Maths': [
+    { name: 'Équations et inéquations du premier degré', href: 'controle_equations_inequations_premier_degre_troisieme.html' },
+  ], 'Français': [
+    { name: 'Le théâtre : Les Fourberies de Scapin (sujet type brevet)', href: 'controle_theatre_francais_troisieme.html' },
+    { name: 'L\'autobiographie : Rousseau, Les Confessions (sujet type brevet)', href: 'controle_autobiographie_francais_troisieme.html' },
+  ], 'Histoire-Géographie': [
+    { name: 'La France et l\'Union européenne dans le monde (sujet type brevet)', href: 'controle_france_union_europeenne_monde_geographie_troisieme.html' },
+    { name: 'Aménager le territoire, les territoires ultramarins (sujet type brevet)', href: 'controle_amenager_territoire_inegalites_ultramarins_geographie_troisieme.html' },
+    { name: 'Les espaces de faible densité et leurs atouts (sujet type brevet)', href: 'controle_espaces_faible_densite_atouts_geographie_troisieme.html' },
+    { name: 'Les espaces productifs et leurs évolutions (sujet type brevet)', href: 'controle_espaces_productifs_evolutions_geographie_troisieme.html' },
+    { name: 'Les aires urbaines (sujet type brevet)', href: 'controle_aires_urbaines_france_mondialisee_geographie_troisieme.html' },
+    { name: 'Femmes et hommes dans la société (1950-1980) (sujet type brevet)', href: 'controle_femmes_hommes_societe_1950_1980_histoire_troisieme.html' },
+    { name: 'La Ve République, de De Gaulle à la cohabitation (sujet type brevet)', href: 'controle_ve_republique_gaullienne_alternance_histoire_troisieme.html' },
+    { name: '1944-1947, refonder la République (sujet type brevet)', href: 'controle_refonder_republique_1944_1947_histoire_troisieme.html' },
+    { name: 'Enjeux et conflits dans le monde après 1989 (sujet type brevet)', href: 'controle_enjeux_conflits_monde_apres_1989_histoire_troisieme.html' },
+    { name: 'Affirmation et mise en œuvre du projet européen (sujet type brevet)', href: 'controle_affirmation_projet_europeen_histoire_troisieme.html' },
+    { name: 'Démocraties fragilisées et expériences totalitaires (sujet type brevet)', href: 'controle_democraties_fragilisees_experiences_totalitaires_histoire_troisieme.html' },
+    { name: 'La France défaite et occupée, Vichy, la Résistance (sujet type brevet)', href: 'controle_france_defaite_occupee_vichy_resistance_histoire_troisieme.html' },
+    { name: 'Un monde bipolaire au temps de la guerre froide (sujet type brevet)', href: 'controle_monde_bipolaire_guerre_froide_histoire_troisieme.html' },
+    { name: 'Indépendances et construction de nouveaux États (sujet type brevet)', href: 'controle_independances_construction_nouveaux_etats_histoire_troisieme.html' },
+    { name: 'Civils et militaires dans la Première Guerre mondiale (sujet type brevet)', href: 'controle_premiere_guerre_mondiale_histoire_troisieme.html' },
+    { name: 'La Seconde Guerre mondiale, une guerre d\'anéantissement (sujet type brevet)', href: 'controle_seconde_guerre_mondiale_histoire_troisieme.html' },
+  ] },
+};
+const ctrlMatieres = ['Physique-Chimie', 'Maths', 'SVT', 'Français', 'Histoire-Géographie', 'Anglais'];
+let ctrlClasse = '3e', ctrlMat = 'Physique-Chimie';
+function ctrlRender() {
+  const cl = document.getElementById('ctrl-classes');
+  if (!cl) return;
+  cl.innerHTML = ordreNiveaux.map(id => {
+    const n = Object.values(controles[id] || {}).reduce((a, l) => a + l.length, 0);
+    return `<button class="ctrl-pill ${id === ctrlClasse ? 'on' : ''} ${n ? '' : 'off'}" onclick="ctrlClasse='${id}';ctrlMat=Object.keys(controles['${id}']||{})[0]||ctrlMat;ctrlRender()">${niveauxMeta[id].court}${n ? ' · ' + n : ''}</button>`;
+  }).join('');
+  const dispo = controles[ctrlClasse] || {};
+  const mats = ctrlMatieres.concat(Object.keys(dispo).filter(m => !ctrlMatieres.includes(m)));
+  document.getElementById('ctrl-matieres').innerHTML = mats.map(m => {
+    const n = (dispo[m] || []).length;
+    return `<button class="ctrl-pill ${m === ctrlMat ? 'on' : ''} ${n ? '' : 'off'}" onclick="ctrlMat='${m}';ctrlRender()">${m}${n ? ' · ' + n : ''}</button>`;
+  }).join('');
+  const items = dispo[ctrlMat] || [];
+  document.getElementById('ctrl-liste').innerHTML = items.length
+    ? items.map(c => `<a class="fiche-link" href="${c.href}"><div class="fiche-ico">📝</div><div class="fiche-text">${c.name}</div></a>`).join('')
+    : `<div class="empty-msg">Pas encore de contrôle disponible pour ${niveauxMeta[ctrlClasse].nom} en ${ctrlMat}.</div>`;
+}
+ctrlRender();
+
+let current = null;
+
+function openPanel(id) {
+  const panel = document.getElementById('reveal-panel');
+  document.querySelectorAll('.tile').forEach(t => t.classList.remove('active'));
+
+  if (current === id) {
+    current = null;
+    panel.innerHTML = '';
+    return;
+  }
+
+  current = id;
+  document.getElementById('tile-' + id).classList.add('active');
+  const d = data[id];
+
+  const matsHtml = d.matieres.map(mat => {
+    const fiches = mat.fiches || [];
+    const qcms = mat.qcms || [];
+    const totalItems = fiches.length + qcms.length;
+
+    const fichesHtml = fiches.length === 0
+      ? `<div class="empty-msg">Pas encore de fiches disponibles.</div>`
+      : fiches.map(f =>
+          `<a class="fiche-link" href="${f.href}"><div class="fiche-ico">📄</div><div class="fiche-text">${f.name}</div></a>`
+        ).join('');
+
+    const qcmsHtml = qcms.length === 0
+      ? `<div class="empty-msg">Pas encore de QCM disponible.</div>`
+      : qcms.map(q =>
+          `<a class="fiche-link" href="${q.href}"><div class="fiche-ico">📝</div><div class="fiche-text">${q.name}${q.nbQuestions ? `<span class="qcm-nb-badge">${q.nbQuestions} questions</span>` : ''}</div></a>`
+        ).join('');
+
+    const contenuHtml = `
+      <div class="mat-columns">
+        <div class="mat-col-fiches">
+          <div class="mat-col-label">📚 Fiches de cours</div>
+          ${fichesHtml}
+        </div>
+        <div class="mat-col-qcms">
+          <div class="mat-col-label">📝 QCM d'évaluation</div>
+          ${qcmsHtml}
+        </div>
+      </div>`;
+
+    const badgeFiches = `${fiches.length} fiche${fiches.length !== 1 ? 's' : ''}`;
+    const badgeQcms = `${qcms.length} QCM`;
+
+    return `
+      <div class="mat-block" id="mb-${mat.id}">
+        <div class="mat-block-header" onclick="toggleMat('mb-${mat.id}')">
+          <div class="mat-ico ${mat.cls}">${mat.ico}</div>
+          <span class="mat-block-title">${mat.label}</span>
+          <div class="mat-block-counts">
+            <span class="mat-block-count">${badgeFiches}</span>
+            <span class="mat-block-count">${badgeQcms}</span>
+          </div>
+          <span class="mat-block-arrow">▶</span>
+        </div>
+        <div class="mat-block-content">${contenuHtml}</div>
+      </div>`;
+  }).join('');
+
+  panel.innerHTML = `
+    <div class="panel-inner">
+      <div class="panel-header">
+        <div class="panel-header-left">
+          <div class="panel-dot" style="background:${d.color}"></div>
+          <h3>${d.label}</h3>
+        </div>
+        <button class="panel-close" onclick="closePanel()">✕</button>
+      </div>
+      <div class="panel-matieres">${matsHtml}</div>
+    </div>`;
+
+  setTimeout(() => panel.scrollIntoView({ behavior: 'smooth', block: 'start' }), 60);
+}
+
+function closePanel() {
+  document.getElementById('reveal-panel').innerHTML = '';
+  document.querySelectorAll('.tile').forEach(t => t.classList.remove('active'));
+  current = null;
+}
+
+function toggleMat(id) {
+  document.getElementById(id).classList.toggle('open');
+}
+
+const themeToggle = document.getElementById('theme-toggle');
+const htmlEl = document.documentElement;
+
+function appliquerTheme(theme) {
+  htmlEl.setAttribute('data-theme', theme);
+  themeToggle.textContent = theme === 'dark' ? '☀️' : '🌙';
+  try { localStorage.setItem('tcs-theme', theme); } catch (e) {}
+}
+
+let themeInitial = 'light';
+try {
+  const sauvegarde = localStorage.getItem('tcs-theme');
+  if (sauvegarde === 'dark' || sauvegarde === 'light') {
+    themeInitial = sauvegarde;
+  } else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+    themeInitial = 'dark';
+  }
+} catch (e) {}
+appliquerTheme(themeInitial);
+
+themeToggle.addEventListener('click', () => {
+  const actuel = htmlEl.getAttribute('data-theme');
+  appliquerTheme(actuel === 'dark' ? 'light' : 'dark');
+});
+</script>
+
+<a href="mailto:contact@toncoachscolaire.fr?subject=Demande%20de%20fiche%20-%20Ton%20Coach%20Scolaire&body=Bonjour%2C%0D%0A%0D%0AVoici%20ma%20demande%20de%20fiche%20%28merci%20de%20remplacer%20le%20texte%20en%20MAJUSCULES%20par%20ta%20reponse%29%20%3A%0D%0A%0D%0ANiveau%20%3A%20ECRIS%20TON%20NIVEAU%20ICI%20%28exemple%20%3A%204eme%29%0D%0AMatiere%20%3A%20ECRIS%20TA%20MATIERE%20ICI%20%28exemple%20%3A%20Maths%29%0D%0AChapitre%20precis%20%3A%20ECRIS%20LE%20CHAPITRE%20ICI%20%28exemple%20%3A%20Theoreme%20de%20Pythagore%29%0D%0A%0D%0AAs-tu%20une%20precision%20ou%20une%20demande%20particuliere%20%3F%20%28facultatif%2C%20sinon%20laisse%20vide%29%0D%0A%0D%0AMerci%20%21" class="fab-request">
+  <span class="fab-request-icon">✉️</span>
+  <span class="fab-request-text">Demander une fiche</span>
+</a>
+
+</body>
+</html>

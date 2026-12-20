@@ -1,0 +1,974 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<!-- seo:debut -->
+<meta name="description" content="Bamidbar – Le recensement, les camps et les Lévites : texte hébreu et traduction française verset par verset, synthèse et QCM.">
+<link rel="canonical" href="https://toncoachscolaire.fr/tanakh/paracha_bamidbar-paracha.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Ton Coach Scolaire">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Bamidbar – Le recensement, les camps et les Lévites">
+<meta property="og:description" content="Bamidbar – Le recensement, les camps et les Lévites : texte hébreu et traduction française verset par verset, synthèse et QCM.">
+<meta property="og:url" content="https://toncoachscolaire.fr/tanakh/paracha_bamidbar-paracha.html">
+<meta property="og:image" content="https://toncoachscolaire.fr/og-etudes.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="../favicon.png">
+<meta name="theme-color" content="#58CC02">
+<!-- seo:fin -->
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bamidbar – Le recensement, les camps et les Lévites — Ton Coach Scolaire</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Frank+Ruhl+Libre:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+
+:root{
+  --primaire:#7c3aed; --primaire-clair:#f5f3ff; --texte-primaire:#4c1d95;
+  --secondaire:#b45309; --secondaire-clair:#fff7ed;
+  --ink:#0f172a; --ink2:#475569; --card:#fff; --surface2:#f8fafc;
+  --shadow-card:0 1px 3px rgba(0,0,0,.08);
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:'Plus Jakarta Sans',sans-serif;background:#f8fafc;color:var(--ink)}
+header{background:linear-gradient(135deg,#1e1b3a 0%,#312e81 50%,#7c3aed 100%);padding:28px 16px;color:#fff}
+.hi{max-width:980px;margin:auto}
+.hi img{height:40px;margin-bottom:10px}
+.hbdg{display:inline-block;background:rgba(255,255,255,.15);padding:4px 12px;border-radius:20px;font-size:.72rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;margin-bottom:10px}
+.hi h1{margin:6px 0;font-size:1.6rem;font-weight:800}
+.hi p{margin:0;opacity:.85;font-size:.95rem}
+.ref-heb{font-family:'Frank Ruhl Libre','Times New Roman',serif;direction:rtl;font-size:1.1rem;opacity:.9;margin-top:6px}
+
+.tw{background:#fff;border-bottom:1px solid #e2e8f0;position:sticky;top:0;z-index:10}
+.tabs{max-width:980px;margin:auto;display:flex;gap:4px;padding:8px 16px;overflow-x:auto}
+.tab{border:none;background:transparent;padding:10px 16px;border-radius:10px;font-weight:700;font-size:.88rem;cursor:pointer;color:var(--ink2);white-space:nowrap}
+.tab.active{background:var(--primaire-clair);color:var(--texte-primaire)}
+
+main{max-width:980px;margin:auto;padding:20px 16px 40px}
+.sec{display:none}
+.sec.active{display:block}
+
+.bloc-texte{background:var(--card);border-radius:16px;box-shadow:var(--shadow-card);overflow:hidden;margin-bottom:16px}
+.bloc-hd{padding:14px 18px;background:var(--primaire-clair);color:var(--texte-primaire);font-weight:800;font-size:.9rem;display:flex;justify-content:space-between;align-items:center}
+.toggle-btn{background:#fff;border:1px solid var(--primaire);color:var(--primaire);border-radius:20px;padding:5px 14px;font-size:.75rem;font-weight:700;cursor:pointer}
+.bloc-corps{padding:18px}
+.texte-heb{font-family:'Frank Ruhl Libre','Times New Roman',serif;direction:rtl;text-align:right;font-size:1.25rem;line-height:1.9;color:var(--ink)}
+.texte-heb p, .texte-fr p{margin:0 0 14px}
+.texte-heb p:last-child, .texte-fr p:last-child{margin-bottom:0}
+.texte-fr{font-size:1rem;line-height:1.75;color:var(--ink);margin-top:14px;padding-top:14px;border-top:1px dashed #e2e8f0}
+.texte-fr.masque, .texte-heb.masque{display:none}
+.langue-note{font-size:.72rem;color:var(--ink2);font-style:italic;margin-top:8px}
+.note-appel{color:var(--primaire);font-weight:700;cursor:default;font-size:.7em}
+.notes-bloc{margin-top:18px;padding-top:14px;border-top:1px solid #e2e8f0}
+.notes-titre{font-size:.72rem;font-weight:800;text-transform:uppercase;letter-spacing:.05em;color:var(--ink2);margin-bottom:8px}
+.notes-liste{margin:0;padding-left:20px;font-size:.85rem;color:var(--ink2);line-height:1.6}
+.notes-liste li{margin-bottom:6px}
+.note-num{font-weight:700;color:var(--primaire)}
+.verset-num{display:inline-block;min-width:1.6em;font-size:.7em;font-weight:800;color:var(--primaire);vertical-align:super;margin-right:2px}
+
+.commentaire{background:var(--card);border-radius:14px;box-shadow:var(--shadow-card);padding:16px 18px;margin-bottom:14px;border-left:4px solid var(--secondaire)}
+.commentaire-auteur{font-weight:800;color:var(--secondaire);font-size:.85rem;margin-bottom:8px}
+
+.synthese-bloc{background:var(--card);border-radius:16px;box-shadow:var(--shadow-card);padding:20px}
+.synthese-bloc p{margin:0 0 14px;line-height:1.75;font-size:.98rem}
+.synthese-bloc p:last-child{margin-bottom:0}
+.synthese-bloc ul{margin:0 0 14px;padding-left:22px;line-height:1.7}
+.synthese-bloc b{color:var(--texte-primaire)}
+.synthese-bloc h4{font-size:.92rem;font-weight:800;color:var(--secondaire);margin:20px 0 10px;padding-top:14px;border-top:1px solid #e2e8f0}
+.synthese-bloc h4:first-child{margin-top:0;padding-top:0;border-top:none}
+.synthese-bloc table{font-family:'Plus Jakarta Sans',sans-serif;width:100%;border-collapse:collapse;margin:12px 0}
+.synthese-bloc table th,.synthese-bloc table td{padding:8px;text-align:left;border:1px solid #e2e8f0}
+.synthese-bloc table th{background:var(--surface2)}
+.synthese-bloc svg{max-width:100%;height:auto;display:block;margin:12px auto}
+.synthese-bloc h4{clear:both}
+.synthese-bloc .fig-syn{margin:4px 0 12px;border-radius:14px;overflow:hidden;box-shadow:var(--shadow-card);background:var(--surface2)}
+.synthese-bloc .fig-syn img{display:block;width:100%;height:auto}
+.synthese-bloc .fig-syn.flot{float:right;width:min(40%,330px);margin:4px 0 12px 20px}
+.synthese-bloc .fig-syn.haut{max-width:520px;margin:12px auto}
+.synthese-bloc .fig-syn figcaption{font-size:.72rem;color:var(--ink2);font-style:italic;padding:6px 10px;text-align:center}
+@media (max-width:640px){.synthese-bloc .fig-syn.flot{float:none;width:100%;max-width:420px;margin:10px auto}}
+.commentaires-sources{margin-top:16px;padding-top:12px;border-top:1px dashed #e2e8f0;font-size:.75rem;color:var(--ink2);font-style:italic}
+
+.vide{color:var(--ink2);font-style:italic;font-size:.9rem;padding:20px;text-align:center}
+
+footer{text-align:center;padding:24px 16px;font-size:.82rem;color:var(--ink2)}
+footer a{color:var(--primaire)}
+.fc{margin-top:10px;font-size:.75rem}
+
+@media(max-width:600px){.hi h1{font-size:1.3rem}.texte-heb{font-size:1.1rem}}
+
+.ad-banner { display: block; max-width: 900px; margin: 18px auto 0; padding: 0 16px; text-decoration: none; }
+.ad-banner-inner {
+  display: flex; align-items: center; gap: 14px;
+  background: var(--card); border-radius: 18px;
+  padding: 14px 18px; transition: transform .15s;
+  box-shadow: var(--shadow-card);
+}
+.ad-banner:hover .ad-banner-inner { transform: translateY(-2px); box-shadow: 0 6px 18px rgba(0,0,0,.12); }
+.ad-banner-tag {
+  flex-shrink: 0; font-size: .62rem; font-weight: 700; letter-spacing: .06em;
+  text-transform: uppercase; color: var(--ink2); background: var(--surface2);
+  border-radius: 20px; padding: 3px 10px;
+}
+.ad-banner-icon {
+  flex-shrink: 0; width: 46px; height: 46px; object-fit: contain;
+  background: var(--surface2); border-radius: 12px; padding: 4px;
+}
+.ad-banner-text { flex: 1; min-width: 0; }
+.ad-banner-title { font-size: .96rem; font-weight: 800; color: var(--ink); margin-bottom: 2px; }
+.ad-banner-sub { font-size: .83rem; color: var(--ink2); font-weight: 500; }
+.ad-banner-cta {
+  flex-shrink: 0; font-size: .8rem; font-weight: 800; color: var(--ink);
+  background: var(--secondaire); padding: 8px 16px; border-radius: 12px;
+  white-space: nowrap;
+}
+@media (max-width: 560px) { .ad-banner-sub { display: none; } .ad-banner-tag { display: none; } }
+
+
+/* --- nouvelle presentation (texte bilingue, navigation) --- */
+.hnav{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.hbtn{display:inline-block;background:rgba(255,255,255,.16);color:#fff;text-decoration:none;font-weight:700;font-size:.82rem;padding:8px 14px;border-radius:12px;border:1px solid rgba(255,255,255,.25)}
+.hbtn:hover{background:rgba(255,255,255,.28)}
+.hbtn.qcm{background:#fff;color:var(--texte-primaire);border-color:#fff}
+.nav-bas{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin:24px 0 0}
+.nav-bas .hbtn{background:#fff;color:var(--texte-primaire);border:1px solid #e2e8f0;box-shadow:var(--shadow-card)}
+.nav-bas .hbtn.qcm{background:var(--primaire);color:#fff;border-color:var(--primaire)}
+.modes{display:flex;gap:6px;flex-wrap:wrap}
+.mode-btn{background:#fff;border:1px solid var(--primaire);color:var(--primaire);border-radius:20px;padding:5px 14px;font-size:.75rem;font-weight:700;cursor:pointer}
+.mode-btn.on{background:var(--primaire);color:#fff}
+.seif-nav{display:flex;gap:6px;flex-wrap:wrap;padding:12px 18px;border-bottom:1px solid #eef2f7;background:#fff}
+.seif-nav a{min-width:30px;text-align:center;text-decoration:none;font-size:.75rem;font-weight:700;color:var(--ink2);background:var(--surface2);border-radius:8px;padding:4px 6px}
+.seif-nav a:hover{background:var(--primaire-clair);color:var(--texte-primaire)}
+.seif{padding:18px;border-bottom:1px solid #eef2f7;scroll-margin-top:64px}
+.seif:last-child{border-bottom:none}
+.seif-num{display:inline-block;background:var(--primaire);color:#fff;font-weight:800;font-size:.72rem;border-radius:8px;padding:3px 10px;margin-bottom:10px;letter-spacing:.03em}
+.seif .texte-fr{margin-top:12px;padding-top:12px}
+.seif .texte-heb p,.seif .texte-fr p{margin:0}
+.notes-vers{margin-top:8px;font-size:.78rem;color:var(--ink2);line-height:1.5}
+.bil[data-mode="fr"] .seif>.texte-heb{display:none}
+.bil[data-mode="fr"] .seif>.texte-fr{margin-top:0;padding-top:0;border-top:none}
+.bil[data-mode="heb"] .seif>.texte-fr{display:none}
+.bil .heb-s{display:none}
+.bil.sans-nikud .heb-n{display:none}
+.bil.sans-nikud .heb-s{display:block}
+.trad-redigee{margin-top:16px;border:1px solid #e2e8f0;border-radius:12px;background:var(--surface2)}
+.trad-redigee>summary{cursor:pointer;padding:10px 14px;font-weight:700;font-size:.85rem;color:var(--secondaire)}
+.trad-redigee .bloc-texte{margin:0;box-shadow:none}
+</style>
+<script>
+
+function showTab(id){
+  document.querySelectorAll('.sec').forEach(s=>s.classList.remove('active'));
+  document.querySelectorAll('.tab').forEach(t=>t.classList.remove('active'));
+  document.getElementById('s-'+id).classList.add('active');
+  document.getElementById('tab-'+id).classList.add('active');
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+function toggleLangue(blocId, langueAffichee){
+  const heb = document.getElementById(blocId+'-heb');
+  const fr = document.getElementById(blocId+'-fr');
+  const src = document.getElementById(blocId+'-src');
+  [heb, fr, src].forEach(el => { if(el) el.classList.add('masque'); });
+  if(langueAffichee==='heb'){ heb.classList.remove('masque'); }
+  else if(langueAffichee==='fr'){ fr.classList.remove('masque'); }
+  else if(langueAffichee==='src' && src){ src.classList.remove('masque'); }
+}
+
+function setMode(m,btn){
+  var b=document.getElementById('sa-bil'); if(!b) return;
+  b.setAttribute('data-mode',m);
+  document.querySelectorAll('.mode-btn[data-m]').forEach(function(x){x.classList.toggle('on',x===btn)});
+}
+function toggleNikud(btn){
+  var b=document.getElementById('sa-bil'); if(!b) return;
+  btn.classList.toggle('on',b.classList.toggle('sans-nikud'));
+}
+window.onload=()=>showTab('t1');
+
+</script>
+</head>
+<body>
+
+<header>
+  <div class="hi">
+    <a href="index.html" style="display:inline-flex;" title="Retour a l'accueil Tanakh">
+      <img src="../TonCoachScolaire.png" alt="Ton Coach Scolaire" onerror="this.style.display='none'">
+    </a>
+    <div class="hbdg">Bamidbar · Paracha</div>
+    <h1>Bamidbar – Le recensement, les camps et les Lévites</h1>
+    <p>Torah, Bamidbar (Numbers 1:1-4:20)</p>
+    <div class="hnav"><a class="hbtn" href="paracha_bechukotai.html">← Bechukotai</a><a class="hbtn qcm" href="qcm_paracha_bamidbar-paracha.html">📝 Faire le QCM</a><a class="hbtn" href="index.html">☰ Toutes les parachiot</a><a class="hbtn" href="paracha_nasso.html">Nasso →</a></div>
+  </div>
+</header>
+
+<div id="pub-zone" style="min-height:0;"></div>
+<script>
+fetch('../pub.html').then(r => r.ok ? r.text() : '').then(html => {
+  document.getElementById('pub-zone').innerHTML = html;
+}).catch(() => {});
+</script>
+
+<div class="tw">
+  <div class="tabs">
+    <button class="tab active" id="tab-t1" onclick="showTab('t1')">📜 Texte</button><button class="tab" id="tab-t2" onclick="showTab('t2')">🧭 Synthese</button><button class="tab" id="tab-t4" onclick="showTab('t4')">✡️ Midrash</button><button class="tab" id="tab-t3" onclick="showTab('t3')">💬 Commentaires</button><button class="tab" id="tab-t5" onclick="showTab('t5')">⚖️ Halakha</button>
+  </div>
+</div>
+
+<main>
+
+<div class="sec active" id="s-t1">
+  <div class="bloc-texte bil" id="sa-bil" data-mode="bi">
+  <div class="bloc-hd"><span>📜 Texte hébreu et français</span>
+    <span class="modes">
+      <button class="mode-btn on" data-m="bi" onclick="setMode('bi',this)">Hébreu + français</button>
+      <button class="mode-btn" data-m="fr" onclick="setMode('fr',this)">Français</button>
+      <button class="mode-btn" data-m="heb" onclick="setMode('heb',this)">עברית</button>
+      <button class="mode-btn" onclick="toggleNikud(this)">Sans voyelles</button>
+    </span></div>
+  <div class="seif-nav"><a href="#v-1-1">Chap. 1</a><a href="#v-2-1">Chap. 2</a><a href="#v-3-1">Chap. 3</a><a href="#v-4-1">Chap. 4</a></div>
+  <div class="seif" id="v-1-1">
+      <span class="seif-num">1:1</span>
+      <div class="texte-heb"><div class="heb-n"><p>וַיְדַבֵּ֨ר יְהֹוָ֧ה אֶל־מֹשֶׁ֛ה בְּמִדְבַּ֥ר סִינַ֖י בְּאֹ֣הֶל מוֹעֵ֑ד בְּאֶחָד֩ לַחֹ֨דֶשׁ הַשֵּׁנִ֜י בַּשָּׁנָ֣ה הַשֵּׁנִ֗ית לְצֵאתָ֛ם מֵאֶ֥רֶץ מִצְרַ֖יִם לֵאמֹֽר׃</p></div><div class="heb-s"><p>וידבר יהוה אל־משה במדבר סיני באהל מועד באחד לחדש השני בשנה השנית לצאתם מארץ מצרים לאמר׃</p></div></div>
+      <div class="texte-fr"><p>L’Éternel parla en ces termes à Moïse, dans le désert de Sinaï, dans la tente d’assignation, le premier jour du second mois de la deuxième année après leur sortie du pays d’Égypte:</p></div>
+    </div><div class="seif" id="v-1-2">
+      <span class="seif-num">1:2</span>
+      <div class="texte-heb"><div class="heb-n"><p>שְׂא֗וּ אֶת־רֹאשׁ֙ כׇּל־עֲדַ֣ת בְּנֵֽי־יִשְׂרָאֵ֔ל לְמִשְׁפְּחֹתָ֖ם לְבֵ֣ית אֲבֹתָ֑ם בְּמִסְפַּ֣ר שֵׁמ֔וֹת כׇּל־זָכָ֖ר לְגֻלְגְּלֹתָֽם׃</p></div><div class="heb-s"><p>שאו את־ראש כל־עדת בני־ישראל למשפחתם לבית אבתם במספר שמות כל־זכר לגלגלתם׃</p></div></div>
+      <div class="texte-fr"><p>"Faites le relevé de toute la communauté des enfants d’Israël, selon leurs familles et leurs maisons paternelles, au moyen d’un recensement nominal de tous les mâles, comptés par tête.</p></div>
+    </div><div class="seif" id="v-1-3">
+      <span class="seif-num">1:3</span>
+      <div class="texte-heb"><div class="heb-n"><p>מִבֶּ֨ן עֶשְׂרִ֤ים שָׁנָה֙ וָמַ֔עְלָה כׇּל־יֹצֵ֥א צָבָ֖א בְּיִשְׂרָאֵ֑ל תִּפְקְד֥וּ אֹתָ֛ם לְצִבְאֹתָ֖ם אַתָּ֥ה וְאַהֲרֹֽן׃</p></div><div class="heb-s"><p>מבן עשרים שנה ומעלה כל־יצא צבא בישראל תפקדו אתם לצבאתם אתה ואהרן׃</p></div></div>
+      <div class="texte-fr"><p>Depuis l’âge de vingt ans et au-delà, tous les Israélites aptes au service, vous les classerez selon leurs légions, toi et Aaron.</p></div>
+    </div><div class="seif" id="v-1-4">
+      <span class="seif-num">1:4</span>
+      <div class="texte-heb"><div class="heb-n"><p>וְאִתְּכֶ֣ם יִהְי֔וּ אִ֥ישׁ אִ֖ישׁ לַמַּטֶּ֑ה אִ֛ישׁ רֹ֥אשׁ לְבֵית־אֲבֹתָ֖יו הֽוּא׃</p></div><div class="heb-s"><p>ואתכם יהיו איש איש למטה איש ראש לבית־אבתיו הוא׃</p></div></div>
+      <div class="texte-fr"><p>Vous vous adjoindrez un homme par tribu, un homme qui soit chef de sa famille paternelle.</p></div>
+    </div><div class="seif" id="v-1-5">
+      <span class="seif-num">1:5</span>
+      <div class="texte-heb"><div class="heb-n"><p>וְאֵ֙לֶּה֙ שְׁמ֣וֹת הָֽאֲנָשִׁ֔ים אֲשֶׁ֥ר יַֽעַמְד֖וּ אִתְּכֶ֑ם לִרְאוּבֵ֕ן אֱלִיצ֖וּר בֶּן־שְׁדֵיאֽוּר׃</p></div><div class="heb-s"><p>ואלה שמות האנשים אשר יעמדו אתכם לראובן אליצור בן־שדיאור׃</p></div></div>
+      <div class="texte-fr"><p>Or, voici les noms des hommes qui vous assisteront: pour la tribu de Ruben, Eliçour, fils de Chedéour;</p></div>
+    </div><div class="seif" id="v-1-6">
+      <span class="seif-num">1:6</span>
+      <div class="texte-heb"><div class="heb-n"><p>לְשִׁמְע֕וֹן שְׁלֻמִיאֵ֖ל בֶּן־צוּרִֽישַׁדָּֽי׃</p></div><div class="heb-s"><p>לשמעון שלמיאל בן־צורישדי׃</p></div></div>
+      <div class="texte-fr"><p>pour Siméon, Cheloumïel, fils de Çourichaddaï;</p></div>
+    </div><div class="seif" id="v-1-7">
+      <span class="seif-num">1:7</span>
+      <div class="texte-heb"><div class="heb-n"><p>לִֽיהוּדָ֕ה נַחְשׁ֖וֹן בֶּן־עַמִּינָדָֽב׃</p></div><div class="heb-s"><p>ליהודה נחשון בן־עמינדב׃</p></div></div>
+      <div class="texte-fr"><p>pour Juda, Nahchôn, fils d’Amminadab;</p></div>
+    </div><div class="seif" id="v-1-8">
+      <span class="seif-num">1:8</span>
+      <div class="texte-heb"><div class="heb-n"><p>לְיִ֨שָּׂשכָ֔ר נְתַנְאֵ֖ל בֶּן־צוּעָֽר׃</p></div><div class="heb-s"><p>ליששכר נתנאל בן־צוער׃</p></div></div>
+      <div class="texte-fr"><p>pour Issachar, Nethanel, fils de Çouar;</p></div>
+    </div><div class="seif" id="v-1-9">
+      <span class="seif-num">1:9</span>
+      <div class="texte-heb"><div class="heb-n"><p>לִזְבוּלֻ֕ן אֱלִיאָ֖ב בֶּן־חֵלֹֽן׃</p></div><div class="heb-s"><p>לזבולן אליאב בן־חלן׃</p></div></div>
+      <div class="texte-fr"><p>pour Zabulon, Elïab, fils de Hêlôn;</p></div>
+    </div><div class="seif" id="v-1-10">
+      <span class="seif-num">1:10</span>
+      <div class="texte-heb"><div class="heb-n"><p>לִבְנֵ֣י יוֹסֵ֔ף לְאֶפְרַ֕יִם אֱלִישָׁמָ֖ע בֶּן־עַמִּיה֑וּד לִמְנַשֶּׁ֕ה גַּמְלִיאֵ֖ל בֶּן־פְּדָהצֽוּר׃</p></div><div class="heb-s"><p>לבני יוסף לאפרים אלישמע בן־עמיהוד למנשה גמליאל בן־פדהצור׃</p></div></div>
+      <div class="texte-fr"><p>pour les fils de Joseph: pour Ephraïm, Elichama, fils d’Ammihoud; pour Manassé, Gamliel, fils de Pedahçour;</p></div>
+    </div><div class="seif" id="v-1-11">
+      <span class="seif-num">1:11</span>
+      <div class="texte-heb"><div class="heb-n"><p>לְבִ֨נְיָמִ֔ן אֲבִידָ֖ן בֶּן־גִּדְעֹנִֽי׃</p></div><div class="heb-s"><p>לבנימן אבידן בן־גדעני׃</p></div></div>
+      <div class="texte-fr"><p>pour Benjamin, Abidân, fils de Ghidoni;</p></div>
+    </div><div class="seif" id="v-1-12">
+      <span class="seif-num">1:12</span>
+      <div class="texte-heb"><div class="heb-n"><p>לְדָ֕ן אֲחִיעֶ֖זֶר בֶּן־עַמִּֽישַׁדָּֽי׃</p></div><div class="heb-s"><p>לדן אחיעזר בן־עמישדי׃</p></div></div>
+      <div class="texte-fr"><p>pour Dan, Ahïézer, fils d’Ammichaddaï;</p></div>
+    </div><div class="seif" id="v-1-13">
+      <span class="seif-num">1:13</span>
+      <div class="texte-heb"><div class="heb-n"><p>לְאָשֵׁ֕ר פַּגְעִיאֵ֖ל בֶּן־עׇכְרָֽן׃</p></div><div class="heb-s"><p>לאשר פגעיאל בן־עכרן׃</p></div></div>
+      <div class="texte-fr"><p>pour Aser, Paghïel, fils d’Okrân;</p></div>
+    </div><div class="seif" id="v-1-14">
+      <span class="seif-num">1:14</span>
+      <div class="texte-heb"><div class="heb-n"><p>לְגָ֕ד אֶלְיָסָ֖ף בֶּן־דְּעוּאֵֽל׃</p></div><div class="heb-s"><p>לגד אליסף בן־דעואל׃</p></div></div>
+      <div class="texte-fr"><p>pour Gad, Elyaçaf, fils de Deouêl;</p></div>
+    </div><div class="seif" id="v-1-15">
+      <span class="seif-num">1:15</span>
+      <div class="texte-heb"><div class="heb-n"><p>לְנַ֨פְתָּלִ֔י אֲחִירַ֖ע בֶּן־עֵינָֽן׃</p></div><div class="heb-s"><p>לנפתלי אחירע בן־עינן׃</p></div></div>
+      <div class="texte-fr"><p>pour Nephtali, Ahira, fils d’Enân.</p></div>
+    </div><div class="seif" id="v-1-16">
+      <span class="seif-num">1:16</span>
+      <div class="texte-heb"><div class="heb-n"><p>אֵ֚לֶּה <span class="mam-kq"><span class="mam-kq-k">(קריאי)</span> <span class="mam-kq-q">[קְרוּאֵ֣י]</span></span> הָעֵדָ֔ה נְשִׂיאֵ֖י מַטּ֣וֹת אֲבוֹתָ֑ם רָאשֵׁ֛י אַלְפֵ֥י יִשְׂרָאֵ֖ל הֵֽם׃</p></div><div class="heb-s"><p>אלה <span class="mam-kq"><span class="mam-kq-k">(קריאי)</span> <span class="mam-kq-q">[קרואי]</span></span> העדה נשיאי מטות אבותם ראשי אלפי ישראל הם׃</p></div></div>
+      <div class="texte-fr"><p>Ceux-là sont les élus de la communauté, princes de leurs tribus paternelles; ce sont les chefs des familles d’Israël."</p></div>
+    </div><div class="seif" id="v-1-17">
+      <span class="seif-num">1:17</span>
+      <div class="texte-heb"><div class="heb-n"><p>וַיִּקַּ֥ח מֹשֶׁ֖ה וְאַהֲרֹ֑ן אֵ֚ת הָאֲנָשִׁ֣ים הָאֵ֔לֶּה אֲשֶׁ֥ר נִקְּב֖וּ בְּשֵׁמֹֽת<sup class="footnote-marker">*</sup><i class="footnote">(בספרי ספרד ואשכנז בְּשֵׁמֽוֹת)</i>׃</p></div><div class="heb-s"><p>ויקח משה ואהרן את האנשים האלה אשר נקבו בשמת<sup class="footnote-marker">*</sup><i class="footnote">(בספרי ספרד ואשכנז בשמות)</i>׃</p></div></div>
+      <div class="texte-fr"><p>Moïse et Aaron s’adjoignirent ces hommes, désignés par leurs noms.</p></div>
+    </div><div class="seif" id="v-1-18">
+      <span class="seif-num">1:18</span>
+      <div class="texte-heb"><div class="heb-n"><p>וְאֵ֨ת כׇּל־הָעֵדָ֜ה הִקְהִ֗ילוּ בְּאֶחָד֙ לַחֹ֣דֶשׁ הַשֵּׁנִ֔י וַיִּתְיַֽלְד֥וּ עַל־מִשְׁפְּחֹתָ֖ם לְבֵ֣ית אֲבֹתָ֑ם בְּמִסְפַּ֣ר שֵׁמ֗וֹת מִבֶּ֨ן עֶשְׂרִ֥ים שָׁנָ֛ה וָמַ֖עְלָה לְגֻלְגְּלֹתָֽם׃</p></div><div class="heb-s"><p>ואת כל־העדה הקהילו באחד לחדש השני ויתילדו על־משפחתם לבית אבתם במספר שמות מבן עשרים שנה ומעלה לגלגלתם׃</p></div></div>
+      <div class="texte-fr"><p>Puis ils convoquèrent toute la communauté, le premier jour du second mois; et on les enregistra selon leurs familles et leurs maisons paternelles, en comptant par noms ceux qui avaient vingt ans et plus, chacun individuellement,</p></div>
+    </div><div class="seif" id="v-1-19">
+      <span class="seif-num">1:19</span>
+      <div class="texte-heb"><div class="heb-n"><p>כַּאֲשֶׁ֛ר צִוָּ֥ה יְהֹוָ֖ה אֶת־מֹשֶׁ֑ה וַֽיִּפְקְדֵ֖ם בְּמִדְבַּ֥ר סִינָֽי׃&nbsp;<span class="mam-spi-samekh">{ס}</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p></div><div class="heb-s"><p>כאשר צוה יהוה את־משה ויפקדם במדבר סיני׃&nbsp;<span class="mam-spi-samekh">{ס}</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p></div></div>
+      <div class="texte-fr"><p>ainsi que l’Éternel l’avait prescrit à Moïse. Leur dénombrement eut lieu dans le désert de Sinaï.</p></div>
+    </div><div class="seif" id="v-1-20">
+      <span class="seif-num">1:20</span>
+      <div class="texte-heb"><div class="heb-n"><p>וַיִּהְי֤וּ בְנֵֽי־רְאוּבֵן֙ בְּכֹ֣ר יִשְׂרָאֵ֔ל תּוֹלְדֹתָ֥ם לְמִשְׁפְּחֹתָ֖ם לְבֵ֣ית אֲבֹתָ֑ם בְּמִסְפַּ֤ר שֵׁמוֹת֙ לְגֻלְגְּלֹתָ֔ם כׇּל־זָכָ֗ר מִבֶּ֨ן עֶשְׂרִ֤ים שָׁנָה֙ וָמַ֔עְלָה כֹּ֖ל יֹצֵ֥א צָבָֽא׃</p></div><div class="heb-s"><p>ויהיו בני־ראובן בכר ישראל תולדתם למשפחתם לבית אבתם במספר שמות לגלגלתם כל־זכר מבן עשרים שנה ומעלה כל יצא צבא׃</p></div></div>
+      <div class="texte-fr"><p>Les descendants de Ruben, premier-né d’Israël, étant classés selon leur origine, leurs familles, leurs maisons paternelles: d’après le compte nominal et par tête, pour tout mâle âgé de vingt ans et plus, apte au service,</p></div>
+    </div><div class="seif" id="v-1-21">
+      <span class="seif-num">1:21</span>
+      <div class="texte-heb"><div class="heb-n"><p>פְּקֻדֵיהֶ֖ם לְמַטֵּ֣ה רְאוּבֵ֑ן שִׁשָּׁ֧ה וְאַרְבָּעִ֛ים אֶ֖לֶף וַחֲמֵ֥שׁ מֵאֽוֹת׃&nbsp;<span class="mam-spi-pe">{פ}</span><br></p></div><div class="heb-s"><p>פקדיהם למטה ראובן ששה וארבעים אלף וחמש מאות׃&nbsp;<span class="mam-spi-pe">{פ}</span><br></p></div></div>
+      <div class="texte-fr"><p>les recensés, dans la tribu de Ruben, se montèrent à quarante-six mille cinq cents.</p></div>
+    </div><div class="seif" id="v-1-22">
+      <span class="seif-num">1:22</span>
+      <div class="texte-heb"><div class="heb-n"><p>לִבְנֵ֣י שִׁמְע֔וֹן תּוֹלְדֹתָ֥ם לְמִשְׁפְּחֹתָ֖ם לְבֵ֣ית אֲבֹתָ֑ם פְּקֻדָ֗יו בְּמִסְפַּ֤ר שֵׁמוֹת֙ לְגֻלְגְּלֹתָ֔ם כׇּל־זָכָ֗ר מִבֶּ֨ן עֶשְׂרִ֤ים שָׁנָה֙ וָמַ֔עְלָה כֹּ֖ל יֹצֵ֥א צָבָֽא׃</p></div><div class="heb-s"><p>לבני שמעון תולדתם למשפחתם לבית אבתם פקדיו במספר שמות לגלגלתם כל־זכר מבן עשרים שנה ומעלה כל יצא צבא׃</p></div></div>
+      <div class="texte-fr"><p>Pour les descendants de Siméon, classés selon leur origine, leurs familles, leurs maisons paternelles, recensés d’après le compte nominal et par tête de tout mâle âgé de vingt ans et plus, aptes au service,</p></div>
+    </div><div class="seif" id="v-1-23">
+      <span class="seif-num">1:23</span>
+      <div class="texte-heb"><div class="heb-n"><p>פְּקֻדֵיהֶ֖ם לְמַטֵּ֣ה שִׁמְע֑וֹן תִּשְׁעָ֧ה וַחֲמִשִּׁ֛ים אֶ֖לֶף וּשְׁלֹ֥שׁ מֵאֽוֹת׃&nbsp;<span class="mam-spi-pe">{פ}</span><br></p></div><div class="heb-s"><p>פקדיהם למטה שמעון תשעה וחמשים אלף ושלש מאות׃&nbsp;<span class="mam-spi-pe">{פ}</span><br></p></div></div>
+      <div class="texte-fr"><p>les recensés, dans la tribu de Siméon, se montèrent à cinquante-neuf mille trois cents.</p></div>
+    </div><div class="seif" id="v-1-24">
+      <span class="seif-num">1:24</span>
+      <div class="texte-heb"><div class="heb-n"><p>לִבְנֵ֣י גָ֔ד תּוֹלְדֹתָ֥ם לְמִשְׁפְּחֹתָ֖ם לְבֵ֣ית אֲבֹתָ֑ם בְּמִסְפַּ֣ר שֵׁמ֗וֹת מִבֶּ֨ן עֶשְׂרִ֤ים שָׁנָה֙ וָמַ֔עְלָה כֹּ֖ל יֹצֵ֥א צָבָֽא׃</p></div><div class="heb-s"><p>לבני גד תולדתם למשפחתם לבית אבתם במספר שמות מבן עשרים שנה ומעלה כל יצא צבא׃</p></div></div>
+      <div class="texte-fr"><p>Pour les descendants de Gad, classés selon leur origine, leurs familles, leurs maisons paternelles: d’après le compte nominal de tous les hommes âgés de vingt ans et plus, aptes au service,</p></div>
+    </div><div class="seif" id="v-1-25">
+      <span class="seif-num">1:25</span>
+      <div class="texte-heb"><div class="heb-n"><p>פְּקֻדֵיהֶ֖ם לְמַטֵּ֣ה גָ֑ד חֲמִשָּׁ֤ה וְאַרְבָּעִים֙ אֶ֔לֶף וְשֵׁ֥שׁ מֵא֖וֹת וַחֲמִשִּֽׁים׃&nbsp;<span class="mam-spi-pe">{פ}</span><br></p></div><div class="heb-s"><p>פקדיהם למטה גד חמשה וארבעים אלף ושש מאות וחמשים׃&nbsp;<span class="mam-spi-pe">{פ}</span><br></p></div></div>
+      <div class="texte-fr"><p>les recensés, dans la tribu de Gad, se montèrent à quarante-cinq mille six cent cinquante.</p></div>
+    </div><div class="seif" id="v-1-26">
+      <span class="seif-num">1:26</span>
+      <div class="texte-heb"><div class="heb-n"><p>לִבְנֵ֣י יְהוּדָ֔ה תּוֹלְדֹתָ֥ם לְמִשְׁפְּחֹתָ֖ם לְבֵ֣ית אֲבֹתָ֑ם בְּמִסְפַּ֣ר שֵׁמֹ֗ת מִבֶּ֨ן עֶשְׂרִ֤ים שָׁנָה֙ וָמַ֔עְלָה כֹּ֖ל יֹצֵ֥א צָבָֽא׃</p></div><div class="heb-s"><p>לבני יהודה תולדתם למשפחתם לבית אבתם במספר שמת מבן עשרים שנה ומעלה כל יצא צבא׃</p></div></div>
+      <div class="texte-fr"><p>Pour les descendants de Juda, classés selon leur origine, leurs familles, leurs maisons paternelles: d’après le compte nominal de tous les hommes âgés de vingt ans et plus, aptes au service,</p></div>
+    </div><div class="seif" id="v-1-27">
+      <span class="seif-num">1:27</span>
+      <div class="texte-heb"><div class="heb-n"><p>פְּקֻדֵיהֶ֖ם לְמַטֵּ֣ה יְהוּדָ֑ה אַרְבָּעָ֧ה וְשִׁבְעִ֛ים אֶ֖לֶף וְשֵׁ֥שׁ מֵאֽוֹת׃&nbsp;<span class="mam-spi-pe">{פ}</span><br></p></div><div class="heb-s"><p>פקדיהם למטה יהודה ארבעה ושבעים אלף ושש מאות׃&nbsp;<span class="mam-spi-pe">{פ}</span><br></p></div></div>
+      <div class="texte-fr"><p>les recensés, dans la tribu de Juda, se montèrent à soixante-quatorze mille six cents.</p></div>
+    </div><div class="seif" id="v-1-28">
+      <span class="seif-num">1:28</span>
+      <div class="texte-heb"><div class="heb-n"><p>לִבְנֵ֣י יִשָּׂשכָ֔ר תּוֹלְדֹתָ֥ם לְמִשְׁפְּחֹתָ֖ם לְבֵ֣ית אֲבֹתָ֑ם בְּמִסְפַּ֣ר שֵׁמֹ֗ת מִבֶּ֨ן עֶשְׂרִ֤ים שָׁנָה֙ וָמַ֔עְלָה כֹּ֖ל יֹצֵ֥א צָבָֽא׃</p></div><div class="heb-s"><p>לבני יששכר תולדתם למשפחתם לבית אבתם במספר שמת מבן עשרים שנה ומעלה כל יצא צבא׃</p></div></div>
+      <div class="texte-fr"><p>Pour les descendants d’Issachar, classés par origine, familles, maisons paternelles: d’après le compte nominal de tous les hommes âgés de vingt ans et plus, aptes au service,</p></div>
+    </div><div class="seif" id="v-1-29">
+      <span class="seif-num">1:29</span>
+      <div class="texte-heb"><div class="heb-n"><p>פְּקֻדֵיהֶ֖ם לְמַטֵּ֣ה יִשָּׂשכָ֑ר אַרְבָּעָ֧ה וַחֲמִשִּׁ֛ים אֶ֖לֶף וְאַרְבַּ֥ע מֵאֽוֹת׃&nbsp;<span class="mam-spi-pe">{פ}</span><br></p></div><div class="heb-s"><p>פקדיהם למטה יששכר ארבעה וחמשים אלף וארבע מאות׃&nbsp;<span class="mam-spi-pe">{פ}</span><br></p></div></div>
+      <div class="texte-fr"><p>les recensés, dans la tribu d’lssachar, se montèrent à cinquante-quatre mille quatre cents.</p></div>
+    </div><div class="seif" id="v-1-30">
+      <span class="seif-num">1:30</span>
+      <div class="texte-heb"><div class="heb-n"><p>לִבְנֵ֣י זְבוּלֻ֔ן תּוֹלְדֹתָ֥ם לְמִשְׁפְּחֹתָ֖ם לְבֵ֣ית אֲבֹתָ֑ם בְּמִסְפַּ֣ר שֵׁמֹ֗ת מִבֶּ֨ן עֶשְׂרִ֤ים שָׁנָה֙ וָמַ֔עְלָה כֹּ֖ל יֹצֵ֥א צָבָֽא׃</p></div><div class="heb-s"><p>לבני זבולן תולדתם למשפחתם לבית אבתם במספר שמת מבן עשרים שנה ומעלה כל יצא צבא׃</p></div></div>
+      <div class="texte-fr"><p>Pour les descendants de Zabulon, classés par origine, familles, maisons paternelles: suivant le compte nominal de tous les hommes âgés de vingt ans et plus, aptes au service,</p></div>
+    </div><div class="seif" id="v-1-31">
+      <span class="seif-num">1:31</span>
+      <div class="texte-heb"><div class="heb-n"><p>פְּקֻדֵיהֶ֖ם לְמַטֵּ֣ה זְבוּלֻ֑ן שִׁבְעָ֧ה וַחֲמִשִּׁ֛ים אֶ֖לֶף וְאַרְבַּ֥ע מֵאֽוֹת׃&nbsp;<span class="mam-spi-pe">{פ}</span><br></p></div><div class="heb-s"><p>פקדיהם למטה זבולן שבעה וחמשים אלף וארבע מאות׃&nbsp;<span class="mam-spi-pe">{פ}</span><br></p></div></div>
+      <div class="texte-fr"><p>les recensés, dans la tribu de Zabulon, se montèrent à cinquante-sept mille quatre cents.</p></div>
+    </div><div class="seif" id="v-1-32">
+      <span class="seif-num">1:32</span>
+      <div class="texte-heb"><div class="heb-n"><p>לִבְנֵ֤י יוֹסֵף֙ לִבְנֵ֣י אֶפְרַ֔יִם תּוֹלְדֹתָ֥ם לְמִשְׁפְּחֹתָ֖ם לְבֵ֣ית אֲבֹתָ֑ם בְּמִסְפַּ֣ר שֵׁמֹ֗ת מִבֶּ֨ן עֶשְׂרִ֤ים שָׁנָה֙ וָמַ֔עְלָה כֹּ֖ל יֹצֵ֥א צָבָֽא׃</p></div><div class="heb-s"><p>לבני יוסף לבני אפרים תולדתם למשפחתם לבית אבתם במספר שמת מבן עשרים שנה ומעלה כל יצא צבא׃</p></div></div>
+      <div class="texte-fr"><p>Quant aux tribus issues de Joseph: pour les descendants d’Ephraïm, classés selon leur origine, leurs familles, leurs maisons paternelles: suivant le compte nominal de tous les hommes âgés de vingt ans et plus, aptes au service,</p></div>
+    </div><div class="seif" id="v-1-33">
+      <span class="seif-num">1:33</span>
+      <div class="texte-heb"><div class="heb-n"><p>פְּקֻדֵיהֶ֖ם לְמַטֵּ֣ה אֶפְרָ֑יִם אַרְבָּעִ֥ים אֶ֖לֶף וַחֲמֵ֥שׁ מֵאֽוֹת׃&nbsp;<span class="mam-spi-pe">{פ}</span><br></p></div><div class="heb-s"><p>פקדיהם למטה אפרים ארבעים אלף וחמש מאות׃&nbsp;<span class="mam-spi-pe">{פ}</span><br></p></div></div>
+      <div class="texte-fr"><p>les recensés, dans la tribu d’Ephraïm, se montèrent à quarante mille cinq cents.</p></div>
+    </div><div class="seif" id="v-1-34">
+      <span class="seif-num">1:34</span>
+      <div class="texte-heb"><div class="heb-n"><p>לִבְנֵ֣י מְנַשֶּׁ֔ה תּוֹלְדֹתָ֥ם לְמִשְׁפְּחֹתָ֖ם לְבֵ֣ית אֲבֹתָ֑ם בְּמִסְפַּ֣ר שֵׁמ֗וֹת מִבֶּ֨ן עֶשְׂרִ֤ים שָׁנָה֙ וָמַ֔עְלָה כֹּ֖ל יֹצֵ֥א צָבָֽא׃</p></div><div class="heb-s"><p>לבני מנשה תולדתם למשפחתם לבית אבתם במספר שמות מבן עשרים שנה ומעלה כל יצא צבא׃</p></div></div>
+      <div class="texte-fr"><p>Pour les descendants de Manassé, classés selon leur origine, leurs familles, leurs maisons paternelles: d’après le compte nominal de tous les hommes âgés de vingt ans et plus, aptes au service,</p></div>
+    </div><div class="seif" id="v-1-35">
+      <span class="seif-num">1:35</span>
+      <div class="texte-heb"><div class="heb-n"><p>פְּקֻדֵיהֶ֖ם לְמַטֵּ֣ה מְנַשֶּׁ֑ה שְׁנַ֧יִם וּשְׁלֹשִׁ֛ים אֶ֖לֶף וּמָאתָֽיִם׃&nbsp;<span class="mam-spi-pe">{פ}</span><br></p></div><div class="heb-s"><p>פקדיהם למטה מנשה שנים ושלשים אלף ומאתים׃&nbsp;<span class="mam-spi-pe">{פ}</span><br></p></div></div>
+      <div class="texte-fr"><p>les recensés, dans la tribu de Manassé, se montèrent à trente-deux mille deux cents.</p></div>
+    </div><div class="seif" id="v-1-36">
+      <span class="seif-num">1:36</span>
+      <div class="texte-heb"><div class="heb-n"><p>לִבְנֵ֣י בִנְיָמִ֔ן תּוֹלְדֹתָ֥ם לְמִשְׁפְּחֹתָ֖ם לְבֵ֣ית אֲבֹתָ֑ם בְּמִסְפַּ֣ר שֵׁמֹ֗ת מִבֶּ֨ן עֶשְׂרִ֤ים שָׁנָה֙ וָמַ֔עְלָה כֹּ֖ל יֹצֵ֥א צָבָֽא׃</p></div><div class="heb-s"><p>לבני בנימן תולדתם למשפחתם לבית אבתם במספר שמת מבן עשרים שנה ומעלה כל יצא צבא׃</p></div></div>
+      <div class="texte-fr"><p>Pour les descendants de Benjamin, classés par origine, familles, maisons paternelles: suivant le compte nominal de tous les hommes âgés de vingt ans et plus, aptes au service,</p></div>
+    </div><div class="seif" id="v-1-37">
+      <span class="seif-num">1:37</span>
+      <div class="texte-heb"><div class="heb-n"><p>פְּקֻדֵיהֶ֖ם לְמַטֵּ֣ה בִנְיָמִ֑ן חֲמִשָּׁ֧ה וּשְׁלֹשִׁ֛ים אֶ֖לֶף וְאַרְבַּ֥ע מֵאֽוֹת׃&nbsp;<span class="mam-spi-pe">{פ}</span><br></p></div><div class="heb-s"><p>פקדיהם למטה בנימן חמשה ושלשים אלף וארבע מאות׃&nbsp;<span class="mam-spi-pe">{פ}</span><br></p></div></div>
+      <div class="texte-fr"><p>les recensés, dans la tribu de Benjamin, se montèrent à trente-cinq mille quatre cents.</p></div>
+    </div><div class="seif" id="v-1-38">
+      <span class="seif-num">1:38</span>
+      <div class="texte-heb"><div class="heb-n"><p>לִבְנֵ֣י דָ֔ן תּוֹלְדֹתָ֥ם לְמִשְׁפְּחֹתָ֖ם לְבֵ֣ית אֲבֹתָ֑ם בְּמִסְפַּ֣ר שֵׁמֹ֗ת מִבֶּ֨ן עֶשְׂרִ֤ים שָׁנָה֙ וָמַ֔עְלָה כֹּ֖ל יֹצֵ֥א צָבָֽא׃</p></div><div class="heb-s"><p>לבני דן תולדתם למשפחתם לבית אבתם במספר שמת מבן עשרים שנה ומעלה כל יצא צבא׃</p></div></div>
+      <div class="texte-fr"><p>Pour les descendants de Dan, classés par origine, familles, maisons paternelles: suivant le compte nominal de tous les hommes âgés de vingt ans et plus, aptes au service,</p></div>
+    </div><div class="seif" id="v-1-39">
+      <span class="seif-num">1:39</span>
+      <div class="texte-heb"><div class="heb-n"><p>פְּקֻדֵיהֶ֖ם לְמַטֵּ֣ה דָ֑ן שְׁנַ֧יִם וְשִׁשִּׁ֛ים אֶ֖לֶף וּשְׁבַ֥ע מֵאֽוֹת׃&nbsp;<span class="mam-spi-pe">{פ}</span><br></p></div><div class="heb-s"><p>פקדיהם למטה דן שנים וששים אלף ושבע מאות׃&nbsp;<span class="mam-spi-pe">{פ}</span><br></p></div></div>
+      <div class="texte-fr"><p>les recensés, dans la tribu de Dan, se montèrent à soixante-deux mille sept cents.</p></div>
+    </div><div class="seif" id="v-1-40">
+      <span class="seif-num">1:40</span>
+      <div class="texte-heb"><div class="heb-n"><p>לִבְנֵ֣י אָשֵׁ֔ר תּוֹלְדֹתָ֥ם לְמִשְׁפְּחֹתָ֖ם לְבֵ֣ית אֲבֹתָ֑ם בְּמִסְפַּ֣ר שֵׁמֹ֗ת מִבֶּ֨ן עֶשְׂרִ֤ים שָׁנָה֙ וָמַ֔עְלָה כֹּ֖ל יֹצֵ֥א צָבָֽא׃</p></div><div class="heb-s"><p>לבני אשר תולדתם למשפחתם לבית אבתם במספר שמת מבן עשרים שנה ומעלה כל יצא צבא׃</p></div></div>
+      <div class="texte-fr"><p>Pour les descendants d’Asher, classés par origine, familles, maisons paternelles: suivant le compte nominal de tous les hommes âgés de vingt ans et plus, aptes au service,</p></div>
+    </div><div class="seif" id="v-1-41">
+      <span class="seif-num">1:41</span>
+      <div class="texte-heb"><div class="heb-n"><p>פְּקֻדֵיהֶ֖ם לְמַטֵּ֣ה אָשֵׁ֑ר אֶחָ֧ד וְאַרְבָּעִ֛ים אֶ֖לֶף וַחֲמֵ֥שׁ מֵאֽוֹת׃&nbsp;<span class="mam-spi-pe">{פ}</span><br></p></div><div class="heb-s"><p>פקדיהם למטה אשר אחד וארבעים אלף וחמש מאות׃&nbsp;<span class="mam-spi-pe">{פ}</span><br></p></div></div>
+      <div class="texte-fr"><p>les recensés, dans la tribu d’Asher, se montèrent à quarante et un mille cinq cents.</p></div>
+    </div><div class="seif" id="v-1-42">
+      <span class="seif-num">1:42</span>
+      <div class="texte-heb"><div class="heb-n"><p>בְּנֵ֣י נַפְתָּלִ֔י תּוֹלְדֹתָ֥ם לְמִשְׁפְּחֹתָ֖ם לְבֵ֣ית אֲבֹתָ֑ם בְּמִסְפַּ֣ר שֵׁמֹ֗ת מִבֶּ֨ן עֶשְׂרִ֤ים שָׁנָה֙ וָמַ֔עְלָה כֹּ֖ל יֹצֵ֥א צָבָֽא׃</p></div><div class="heb-s"><p>בני נפתלי תולדתם למשפחתם לבית אבתם במספר שמת מבן עשרים שנה ומעלה כל יצא צבא׃</p></div></div>
+      <div class="texte-fr"><p>Les descendants de Nephtali étant classés selon leur origine, leurs familles, leurs maisons paternelles: d’après le compte nominal de tous les hommes âgés de vingt ans et plus, aptes au service,</p></div>
+    </div><div class="seif" id="v-1-43">
+      <span class="seif-num">1:43</span>
+      <div class="texte-heb"><div class="heb-n"><p>פְּקֻדֵיהֶ֖ם לְמַטֵּ֣ה נַפְתָּלִ֑י שְׁלֹשָׁ֧ה וַחֲמִשִּׁ֛ים אֶ֖לֶף וְאַרְבַּ֥ע מֵאֽוֹת׃&nbsp;<span class="mam-spi-pe">{פ}</span><br></p></div><div class="heb-s"><p>פקדיהם למטה נפתלי שלשה וחמשים אלף וארבע מאות׃&nbsp;<span class="mam-spi-pe">{פ}</span><br></p></div></div>
+      <div class="texte-fr"><p>les recensés, dans la tribu de Nephtali, se montèrent à cinquante-trois mille quatre cents.</p></div>
+    </div><div class="seif" id="v-1-44">
+      <span class="seif-num">1:44</span>
+      <div class="texte-heb"><div class="heb-n"><p>אֵ֣לֶּה הַפְּקֻדִ֡ים אֲשֶׁר֩ פָּקַ֨ד מֹשֶׁ֤ה וְאַהֲרֹן֙ וּנְשִׂיאֵ֣י יִשְׂרָאֵ֔ל שְׁנֵ֥ים עָשָׂ֖ר אִ֑ישׁ אִישׁ־אֶחָ֥ד לְבֵית־אֲבֹתָ֖יו הָיֽוּ׃</p></div><div class="heb-s"><p>אלה הפקדים אשר פקד משה ואהרן ונשיאי ישראל שנים עשר איש איש־אחד לבית־אבתיו היו׃</p></div></div>
+      <div class="texte-fr"><p>Tel fut le dénombrement opéré par Moïse et Aaron conjointement avec les phylarques d’Israël, lesquels étaient douze, un homme par famille paternelle.</p></div>
+    </div><div class="seif" id="v-1-45">
+      <span class="seif-num">1:45</span>
+      <div class="texte-heb"><div class="heb-n"><p>וַיִּֽהְי֛וּ כׇּל־פְּקוּדֵ֥י בְנֵֽי־יִשְׂרָאֵ֖ל לְבֵ֣ית אֲבֹתָ֑ם מִבֶּ֨ן עֶשְׂרִ֤ים שָׁנָה֙ וָמַ֔עְלָה כׇּל־יֹצֵ֥א צָבָ֖א בְּיִשְׂרָאֵֽל׃</p></div><div class="heb-s"><p>ויהיו כל־פקודי בני־ישראל לבית אבתם מבן עשרים שנה ומעלה כל־יצא צבא בישראל׃</p></div></div>
+      <div class="texte-fr"><p>Le total des Israélites recensés selon leurs maisons paternelles, de tous ceux qui, âgés de vingt ans et au-delà, étaient propres au service en Israël,</p></div>
+    </div><div class="seif" id="v-1-46">
+      <span class="seif-num">1:46</span>
+      <div class="texte-heb"><div class="heb-n"><p>וַיִּֽהְיוּ֙ כׇּל־הַפְּקֻדִ֔ים שֵׁשׁ־מֵא֥וֹת אֶ֖לֶף וּשְׁלֹ֣שֶׁת אֲלָפִ֑ים וַחֲמֵ֥שׁ מֵא֖וֹת וַחֲמִשִּֽׁים׃</p></div><div class="heb-s"><p>ויהיו כל־הפקדים שש־מאות אלף ושלשת אלפים וחמש מאות וחמשים׃</p></div></div>
+      <div class="texte-fr"><p>le total de ces recensés fut de six cent trois mille cinq cent cinquante.</p></div>
+    </div><div class="seif" id="v-1-47">
+      <span class="seif-num">1:47</span>
+      <div class="texte-heb"><div class="heb-n"><p>וְהַלְוִיִּ֖ם לְמַטֵּ֣ה אֲבֹתָ֑ם לֹ֥א הׇתְפָּקְד֖וּ בְּתוֹכָֽם׃&nbsp;<span class="mam-spi-pe">{פ}</span><br></p></div><div class="heb-s"><p>והלוים למטה אבתם לא התפקדו בתוכם׃&nbsp;<span class="mam-spi-pe">{פ}</span><br></p></div></div>
+      <div class="texte-fr"><p>Quant aux Lévites, eu égard à leur tribu paternelle, ils ne figurèrent point dans ce dénombrement.</p></div>
+    </div><div class="seif" id="v-1-48">
+      <span class="seif-num">1:48</span>
+      <div class="texte-heb"><div class="heb-n"><p>וַיְדַבֵּ֥ר יְהֹוָ֖ה אֶל־מֹשֶׁ֥ה לֵּאמֹֽר׃</p></div><div class="heb-s"><p>וידבר יהוה אל־משה לאמר׃</p></div></div>
+      <div class="texte-fr"><p>Et l’Éternel parla ainsi à Moïse:</p></div>
+    </div><div class="seif" id="v-1-49">
+      <span class="seif-num">1:49</span>
+      <div class="texte-heb"><div class="heb-n"><p>אַ֣ךְ אֶת־מַטֵּ֤ה לֵוִי֙ לֹ֣א תִפְקֹ֔ד וְאֶת־רֹאשָׁ֖ם לֹ֣א תִשָּׂ֑א בְּת֖וֹךְ בְּנֵ֥י יִשְׂרָאֵֽל׃</p></div><div class="heb-s"><p>אך את־מטה לוי לא תפקד ואת־ראשם לא תשא בתוך בני ישראל׃</p></div></div>
+      <div class="texte-fr"><p>"Pour ce qui est de la tribu de Lévi, tu ne la recenseras ni n’en feras le relevé en la comptant avec les autres enfants d’Israël.</p></div>
+    </div><div class="seif" id="v-1-50">
+      <span class="seif-num">1:50</span>
+      <div class="texte-heb"><div class="heb-n"><p>וְאַתָּ֡ה הַפְקֵ֣ד אֶת־הַלְוִיִּם֩ עַל־מִשְׁכַּ֨ן הָעֵדֻ֜ת וְעַ֣ל כׇּל־כֵּלָיו֮ וְעַ֣ל כׇּל־אֲשֶׁר־לוֹ֒ הֵ֜מָּה יִשְׂא֤וּ אֶת־הַמִּשְׁכָּן֙ וְאֶת־כׇּל־כֵּלָ֔יו וְהֵ֖ם יְשָׁרְתֻ֑הוּ וְסָבִ֥יב לַמִּשְׁכָּ֖ן יַחֲנֽוּ׃</p></div><div class="heb-s"><p>ואתה הפקד את־הלוים על־משכן העדת ועל כל־כליו ועל כל־אשר־לו המה ישאו את־המשכן ואת־כל־כליו והם ישרתהו וסביב למשכן יחנו׃</p></div></div>
+      <div class="texte-fr"><p>Mais tu préposeras les Lévites au tabernacle du statut, à tout son attirail et à tout ce qui le concerne: ce sont eux qui porteront le tabernacle et tout son attirail, eux qui en feront le service, et qui doivent camper à l’entour.</p></div>
+    </div><div class="seif" id="v-1-51">
+      <span class="seif-num">1:51</span>
+      <div class="texte-heb"><div class="heb-n"><p>וּבִנְסֹ֣עַ הַמִּשְׁכָּ֗ן יוֹרִ֤ידוּ אֹתוֹ֙ הַלְוִיִּ֔ם וּבַחֲנֹת֙ הַמִּשְׁכָּ֔ן יָקִ֥ימוּ אֹת֖וֹ הַלְוִיִּ֑ם וְהַזָּ֥ר הַקָּרֵ֖ב יוּמָֽת׃</p></div><div class="heb-s"><p>ובנסע המשכן יורידו אתו הלוים ובחנת המשכן יקימו אתו הלוים והזר הקרב יומת׃</p></div></div>
+      <div class="texte-fr"><p>Quand le tabernacle devra partir, ce sont les Lévites qui le démonteront, et quand il devra s’arrêter, ce sont eux qui le dresseront; le profane qui en approcherait serait frappé de mort.</p></div>
+    </div><div class="seif" id="v-1-52">
+      <span class="seif-num">1:52</span>
+      <div class="texte-heb"><div class="heb-n"><p>וְחָנ֖וּ בְּנֵ֣י יִשְׂרָאֵ֑ל אִ֧ישׁ עַֽל־מַחֲנֵ֛הוּ וְאִ֥ישׁ עַל־דִּגְל֖וֹ לְצִבְאֹתָֽם׃</p></div><div class="heb-s"><p>וחנו בני ישראל איש על־מחנהו ואיש על־דגלו לצבאתם׃</p></div></div>
+      <div class="texte-fr"><p>Les enfants d’Israël se fixeront chacun dans son camp et chacun sous sa bannière, selon leurs légions;</p></div>
+    </div><div class="seif" id="v-1-53">
+      <span class="seif-num">1:53</span>
+      <div class="texte-heb"><div class="heb-n"><p>וְהַלְוִיִּ֞ם יַחֲנ֤וּ סָבִיב֙ לְמִשְׁכַּ֣ן הָעֵדֻ֔ת וְלֹֽא־יִהְיֶ֣ה קֶ֔צֶף עַל־עֲדַ֖ת בְּנֵ֣י יִשְׂרָאֵ֑ל וְשָׁמְרוּ֙ הַלְוִיִּ֔ם אֶת־מִשְׁמֶ֖רֶת מִשְׁכַּ֥ן הָעֵדֽוּת׃</p></div><div class="heb-s"><p>והלוים יחנו סביב למשכן העדת ולא־יהיה קצף על־עדת בני ישראל ושמרו הלוים את־משמרת משכן העדות׃</p></div></div>
+      <div class="texte-fr"><p>et les Lévites camperont autour du tabernacle du statut, afin que la colère divine ne sévisse point sur la communauté des enfants d’Israël; et les Lévites auront sous leur garde le tabernacle du statut."</p></div>
+    </div><div class="seif" id="v-1-54">
+      <span class="seif-num">1:54</span>
+      <div class="texte-heb"><div class="heb-n"><p>וַֽיַּעֲשׂ֖וּ בְּנֵ֣י יִשְׂרָאֵ֑ל כְּ֠כֹ֠ל אֲשֶׁ֨ר צִוָּ֧ה יְהֹוָ֛ה אֶת־מֹשֶׁ֖ה כֵּ֥ן עָשֽׂוּ׃&nbsp;<span class="mam-spi-pe">{פ}</span><br></p></div><div class="heb-s"><p>ויעשו בני ישראל ככל אשר צוה יהוה את־משה כן עשו׃&nbsp;<span class="mam-spi-pe">{פ}</span><br></p></div></div>
+      <div class="texte-fr"><p>Les Israélites obéirent: tout ce que l’Éternel avait ordonné à Moïse, ils s’y conformèrent.</p></div>
+    </div><div class="seif" id="v-2-1">
+      <span class="seif-num">2:1</span>
+      <div class="texte-heb"><div class="heb-n"><p>וַיְדַבֵּ֣ר יְהֹוָ֔ה אֶל־מֹשֶׁ֥ה וְאֶֽל־אַהֲרֹ֖ן לֵאמֹֽר׃</p></div><div class="heb-s"><p>וידבר יהוה אל־משה ואל־אהרן לאמר׃</p></div></div>
+      <div class="texte-fr"><p>L’Éternel parla à Moïse et à Aaron en ces termes:</p></div>
+    </div><div class="seif" id="v-2-2">
+      <span class="seif-num">2:2</span>
+      <div class="texte-heb"><div class="heb-n"><p>אִ֣ישׁ עַל־דִּגְל֤וֹ בְאֹתֹת֙ לְבֵ֣ית אֲבֹתָ֔ם יַחֲנ֖וּ בְּנֵ֣י יִשְׂרָאֵ֑ל מִנֶּ֕גֶד סָבִ֥יב לְאֹֽהֶל־מוֹעֵ֖ד יַחֲנֽוּ׃</p></div><div class="heb-s"><p>איש על־דגלו באתת לבית אבתם יחנו בני ישראל מנגד סביב לאהל־מועד יחנו׃</p></div></div>
+      <div class="texte-fr"><p>"Rangés chacun sous une bannière distincte, d’après leurs tribus paternelles, ainsi camperont les enfants d’Israël; c’est en face et autour de la tente d’assignation qu’ils seront campés.</p></div>
+    </div><div class="seif" id="v-2-3">
+      <span class="seif-num">2:3</span>
+      <div class="texte-heb"><div class="heb-n"><p>וְהַחֹנִים֙ קֵ֣דְמָה מִזְרָ֔חָה דֶּ֛גֶל מַחֲנֵ֥ה יְהוּדָ֖ה לְצִבְאֹתָ֑ם וְנָשִׂיא֙ לִבְנֵ֣י יְהוּדָ֔ה נַחְשׁ֖וֹן בֶּן־עַמִּינָדָֽב׃</p></div><div class="heb-s"><p>והחנים קדמה מזרחה דגל מחנה יהודה לצבאתם ונשיא לבני יהודה נחשון בן־עמינדב׃</p></div></div>
+      <div class="texte-fr"><p>Ceux qui campent en avant, à l’orient, seront sous la bannière du camp de Juda, selon leurs légions, le phylarque des enfants de Juda étant Nahchôn, fils d’Amminadab,</p></div>
+    </div><div class="seif" id="v-2-4">
+      <span class="seif-num">2:4</span>
+      <div class="texte-heb"><div class="heb-n"><p>וּצְבָא֖וֹ וּפְקֻדֵיהֶ֑ם אַרְבָּעָ֧ה וְשִׁבְעִ֛ים אֶ֖לֶף וְשֵׁ֥שׁ מֵאֽוֹת׃</p></div><div class="heb-s"><p>וצבאו ופקדיהם ארבעה ושבעים אלף ושש מאות׃</p></div></div>
+      <div class="texte-fr"><p>et sa légion, d’après son recensement, comptant soixante-quatorze mille six cents hommes.</p></div>
+    </div><div class="seif" id="v-2-5">
+      <span class="seif-num">2:5</span>
+      <div class="texte-heb"><div class="heb-n"><p>וְהַחֹנִ֥ים עָלָ֖יו מַטֵּ֣ה יִשָּׂשכָ֑ר וְנָשִׂיא֙ לִבְנֵ֣י יִשָּׂשכָ֔ר נְתַנְאֵ֖ל בֶּן־צוּעָֽר׃</p></div><div class="heb-s"><p>והחנים עליו מטה יששכר ונשיא לבני יששכר נתנאל בן־צוער׃</p></div></div>
+      <div class="texte-fr"><p>Près de lui campera la tribu d’Issachar, le phylarque des enfants d’lssachar étant Nethanel, fils de Çouar,</p></div>
+    </div><div class="seif" id="v-2-6">
+      <span class="seif-num">2:6</span>
+      <div class="texte-heb"><div class="heb-n"><p>וּצְבָא֖וֹ וּפְקֻדָ֑יו אַרְבָּעָ֧ה וַחֲמִשִּׁ֛ים אֶ֖לֶף וְאַרְבַּ֥ע מֵאֽוֹת׃</p></div><div class="heb-s"><p>וצבאו ופקדיו ארבעה וחמשים אלף וארבע מאות׃</p></div></div>
+      <div class="texte-fr"><p>et sa légion, d’après son recensement, comptant cinquante-quatre mille quatre cents hommes.</p></div>
+    </div><div class="seif" id="v-2-7">
+      <span class="seif-num">2:7</span>
+      <div class="texte-heb"><div class="heb-n"><p>מַטֵּ֖ה זְבוּלֻ֑ן וְנָשִׂיא֙ לִבְנֵ֣י זְבוּלֻ֔ן אֱלִיאָ֖ב בֶּן־חֵלֹֽן׃</p></div><div class="heb-s"><p>מטה זבולן ונשיא לבני זבולן אליאב בן־חלן׃</p></div></div>
+      <div class="texte-fr"><p>Puis la tribu de Zabulon, le phylarque des enfants de Zabulon étant Elïab, fils de Hêlôn,</p></div>
+    </div><div class="seif" id="v-2-8">
+      <span class="seif-num">2:8</span>
+      <div class="texte-heb"><div class="heb-n"><p>וּצְבָא֖וֹ וּפְקֻדָ֑יו שִׁבְעָ֧ה וַחֲמִשִּׁ֛ים אֶ֖לֶף וְאַרְבַּ֥ע מֵאֽוֹת׃</p></div><div class="heb-s"><p>וצבאו ופקדיו שבעה וחמשים אלף וארבע מאות׃</p></div></div>
+      <div class="texte-fr"><p>et sa légion, d’après son recensement, comptant cinquante-sept mille quatre cents hommes.</p></div>
+    </div><div class="seif" id="v-2-9">
+      <span class="seif-num">2:9</span>
+      <div class="texte-heb"><div class="heb-n"><p>כׇּֽל־הַפְּקֻדִ֞ים לְמַחֲנֵ֣ה יְהוּדָ֗ה מְאַ֨ת אֶ֜לֶף וּשְׁמֹנִ֥ים אֶ֛לֶף וְשֵֽׁשֶׁת־אֲלָפִ֥ים וְאַרְבַּע־מֵא֖וֹת לְצִבְאֹתָ֑ם רִאשֹׁנָ֖ה יִסָּֽעוּ׃&nbsp;<span class="mam-spi-samekh">{ס}</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p></div><div class="heb-s"><p>כל־הפקדים למחנה יהודה מאת אלף ושמנים אלף וששת־אלפים וארבע־מאות לצבאתם ראשנה יסעו׃&nbsp;<span class="mam-spi-samekh">{ס}</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p></div></div>
+      <div class="texte-fr"><p>Total des recensés formant le camp de Juda: cent quatre-vingt-six mille quatre cents, répartis selon leurs légions. Ceux-là ouvriront la marche.</p></div>
+    </div><div class="seif" id="v-2-10">
+      <span class="seif-num">2:10</span>
+      <div class="texte-heb"><div class="heb-n"><p>דֶּ֣גֶל מַחֲנֵ֧ה רְאוּבֵ֛ן תֵּימָ֖נָה לְצִבְאֹתָ֑ם וְנָשִׂיא֙ לִבְנֵ֣י רְאוּבֵ֔ן אֱלִיצ֖וּר בֶּן־שְׁדֵיאֽוּר׃</p></div><div class="heb-s"><p>דגל מחנה ראובן תימנה לצבאתם ונשיא לבני ראובן אליצור בן־שדיאור׃</p></div></div>
+      <div class="texte-fr"><p>La bannière du camp de Ruben occupera le midi, avec ses légions, le phylarque des enfants de Ruben étant Eliçour, fils de Chedéour,</p></div>
+    </div><div class="seif" id="v-2-11">
+      <span class="seif-num">2:11</span>
+      <div class="texte-heb"><div class="heb-n"><p>וּצְבָא֖וֹ וּפְקֻדָ֑יו שִׁשָּׁ֧ה וְאַרְבָּעִ֛ים אֶ֖לֶף וַחֲמֵ֥שׁ מֵאֽוֹת׃</p></div><div class="heb-s"><p>וצבאו ופקדיו ששה וארבעים אלף וחמש מאות׃</p></div></div>
+      <div class="texte-fr"><p>et sa légion, d’après son recensement, comptant quarante-six mille cinq cents hommes.</p></div>
+    </div><div class="seif" id="v-2-12">
+      <span class="seif-num">2:12</span>
+      <div class="texte-heb"><div class="heb-n"><p>וְהַחוֹנִ֥ם עָלָ֖יו מַטֵּ֣ה שִׁמְע֑וֹן וְנָשִׂיא֙ לִבְנֵ֣י שִׁמְע֔וֹן שְׁלֻמִיאֵ֖ל בֶּן־צוּרִֽישַׁדָּֽי׃</p></div><div class="heb-s"><p>והחונם עליו מטה שמעון ונשיא לבני שמעון שלמיאל בן־צורישדי׃</p></div></div>
+      <div class="texte-fr"><p>Près de lui campera la tribu de Siméon, le phylarque des enfants de Siméon étant Cheloumïel, fils de Çourichaddaï,</p></div>
+    </div><div class="seif" id="v-2-13">
+      <span class="seif-num">2:13</span>
+      <div class="texte-heb"><div class="heb-n"><p>וּצְבָא֖וֹ וּפְקֻדֵיהֶ֑ם תִּשְׁעָ֧ה וַחֲמִשִּׁ֛ים אֶ֖לֶף וּשְׁלֹ֥שׁ מֵאֽוֹת׃</p></div><div class="heb-s"><p>וצבאו ופקדיהם תשעה וחמשים אלף ושלש מאות׃</p></div></div>
+      <div class="texte-fr"><p>et sa légion, d’après son recensement, comptant cinquante-neuf mille trois cents hommes.</p></div>
+    </div><div class="seif" id="v-2-14">
+      <span class="seif-num">2:14</span>
+      <div class="texte-heb"><div class="heb-n"><p>וּמַטֵּ֖ה גָּ֑ד וְנָשִׂיא֙ לִבְנֵ֣י גָ֔ד אֶלְיָסָ֖ף בֶּן־רְעוּאֵֽל׃</p></div><div class="heb-s"><p>ומטה גד ונשיא לבני גד אליסף בן־רעואל׃</p></div></div>
+      <div class="texte-fr"><p>Puis la tribu de Gad, le phylarque des enfants de Gad étant Elyaçaf, fils de Reouêl,</p></div>
+    </div><div class="seif" id="v-2-15">
+      <span class="seif-num">2:15</span>
+      <div class="texte-heb"><div class="heb-n"><p>וּצְבָא֖וֹ וּפְקֻדֵיהֶ֑ם חֲמִשָּׁ֤ה וְאַרְבָּעִים֙ אֶ֔לֶף וְשֵׁ֥שׁ מֵא֖וֹת וַחֲמִשִּֽׁים׃</p></div><div class="heb-s"><p>וצבאו ופקדיהם חמשה וארבעים אלף ושש מאות וחמשים׃</p></div></div>
+      <div class="texte-fr"><p>et sa légion, d’après son recensement, comptant quarante-cinq mille six cent cinquante hommes.</p></div>
+    </div><div class="seif" id="v-2-16">
+      <span class="seif-num">2:16</span>
+      <div class="texte-heb"><div class="heb-n"><p>כׇּֽל־הַפְּקֻדִ֞ים לְמַחֲנֵ֣ה רְאוּבֵ֗ן מְאַ֨ת אֶ֜לֶף וְאֶחָ֨ד וַחֲמִשִּׁ֥ים אֶ֛לֶף וְאַרְבַּע־מֵא֥וֹת וַחֲמִשִּׁ֖ים לְצִבְאֹתָ֑ם וּשְׁנִיִּ֖ם יִסָּֽעוּ׃&nbsp;<span class="mam-spi-samekh">{ס}</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p></div><div class="heb-s"><p>כל־הפקדים למחנה ראובן מאת אלף ואחד וחמשים אלף וארבע־מאות וחמשים לצבאתם ושנים יסעו׃&nbsp;<span class="mam-spi-samekh">{ס}</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p></div></div>
+      <div class="texte-fr"><p>Total des recensés formant le camp de Ruben: cent cinquante et un mille quatre cent cinquante, répartis selon leurs légions. Ils marcheront en seconde ligne.</p></div>
+    </div><div class="seif" id="v-2-17">
+      <span class="seif-num">2:17</span>
+      <div class="texte-heb"><div class="heb-n"><p>וְנָסַ֧ע אֹֽהֶל־מוֹעֵ֛ד מַחֲנֵ֥ה הַלְוִיִּ֖ם בְּת֣וֹךְ הַֽמַּחֲנֹ֑ת כַּאֲשֶׁ֤ר יַחֲנוּ֙ כֵּ֣ן יִסָּ֔עוּ אִ֥ישׁ עַל־יָד֖וֹ לְדִגְלֵיהֶֽם׃&nbsp;<span class="mam-spi-samekh">{ס}</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p></div><div class="heb-s"><p>ונסע אהל־מועד מחנה הלוים בתוך המחנת כאשר יחנו כן יסעו איש על־ידו לדגליהם׃&nbsp;<span class="mam-spi-samekh">{ס}</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p></div></div>
+      <div class="texte-fr"><p>Alors s’avancera la tente d’assignation, le camp des Lévites, au centre des camps. Comme on procédera pour le campement, ainsi pour la marche: chacun à son poste, suivant sa bannière.</p></div>
+    </div><div class="seif" id="v-2-18">
+      <span class="seif-num">2:18</span>
+      <div class="texte-heb"><div class="heb-n"><p>דֶּ֣גֶל מַחֲנֵ֥ה אֶפְרַ֛יִם לְצִבְאֹתָ֖ם יָ֑מָּה וְנָשִׂיא֙ לִבְנֵ֣י אֶפְרַ֔יִם אֱלִישָׁמָ֖ע בֶּן־עַמִּיהֽוּד׃</p></div><div class="heb-s"><p>דגל מחנה אפרים לצבאתם ימה ונשיא לבני אפרים אלישמע בן־עמיהוד׃</p></div></div>
+      <div class="texte-fr"><p>La bannière du camp d’Ephraïm, avec ses légions, occupera le couchant, le phylarque des enfants d’Ephraïm étant Elichama, fils d’Ammihoud,</p></div>
+    </div><div class="seif" id="v-2-19">
+      <span class="seif-num">2:19</span>
+      <div class="texte-heb"><div class="heb-n"><p>וּצְבָא֖וֹ וּפְקֻדֵיהֶ֑ם אַרְבָּעִ֥ים אֶ֖לֶף וַחֲמֵ֥שׁ מֵאֽוֹת׃</p></div><div class="heb-s"><p>וצבאו ופקדיהם ארבעים אלף וחמש מאות׃</p></div></div>
+      <div class="texte-fr"><p>et sa légion, d’après son recensement, comptant quarante mille cinq cents hommes.</p></div>
+    </div><div class="seif" id="v-2-20">
+      <span class="seif-num">2:20</span>
+      <div class="texte-heb"><div class="heb-n"><p>וְעָלָ֖יו מַטֵּ֣ה מְנַשֶּׁ֑ה וְנָשִׂיא֙ לִבְנֵ֣י מְנַשֶּׁ֔ה גַּמְלִיאֵ֖ל בֶּן־פְּדָהצֽוּר׃</p></div><div class="heb-s"><p>ועליו מטה מנשה ונשיא לבני מנשה גמליאל בן־פדהצור׃</p></div></div>
+      <div class="texte-fr"><p>Près de lui, la tribu de Manassé, le phylarque des enfants de Manassé étant Gamliel, fils de Pedahçour,</p></div>
+    </div><div class="seif" id="v-2-21">
+      <span class="seif-num">2:21</span>
+      <div class="texte-heb"><div class="heb-n"><p>וּצְבָא֖וֹ וּפְקֻדֵיהֶ֑ם שְׁנַ֧יִם וּשְׁלֹשִׁ֛ים אֶ֖לֶף וּמָאתָֽיִם׃</p></div><div class="heb-s"><p>וצבאו ופקדיהם שנים ושלשים אלף ומאתים׃</p></div></div>
+      <div class="texte-fr"><p>et sa légion, d’après son recensement, comptant trente-deux mille deux cents hommes.</p></div>
+    </div><div class="seif" id="v-2-22">
+      <span class="seif-num">2:22</span>
+      <div class="texte-heb"><div class="heb-n"><p>וּמַטֵּ֖ה בִּנְיָמִ֑ן וְנָשִׂיא֙ לִבְנֵ֣י בִנְיָמִ֔ן אֲבִידָ֖ן בֶּן־גִּדְעֹנִֽי׃</p></div><div class="heb-s"><p>ומטה בנימן ונשיא לבני בנימן אבידן בן־גדעני׃</p></div></div>
+      <div class="texte-fr"><p>Puis la tribu de Benjamin, le phylarque des enfants de Benjamin étant Abidân, fils de Ghidoni,</p></div>
+    </div><div class="seif" id="v-2-23">
+      <span class="seif-num">2:23</span>
+      <div class="texte-heb"><div class="heb-n"><p>וּצְבָא֖וֹ וּפְקֻדֵיהֶ֑ם חֲמִשָּׁ֧ה וּשְׁלֹשִׁ֛ים אֶ֖לֶף וְאַרְבַּ֥ע מֵאֽוֹת׃</p></div><div class="heb-s"><p>וצבאו ופקדיהם חמשה ושלשים אלף וארבע מאות׃</p></div></div>
+      <div class="texte-fr"><p>et sa légion, d’après son recensement, comptant trente-cinq mille quatre cents hommes.</p></div>
+    </div><div class="seif" id="v-2-24">
+      <span class="seif-num">2:24</span>
+      <div class="texte-heb"><div class="heb-n"><p>כׇּֽל־הַפְּקֻדִ֞ים לְמַחֲנֵ֣ה אֶפְרַ֗יִם מְאַ֥ת אֶ֛לֶף וּשְׁמֹֽנַת־אֲלָפִ֥ים וּמֵאָ֖ה לְצִבְאֹתָ֑ם וּשְׁלִשִׁ֖ים יִסָּֽעוּ׃&nbsp;<span class="mam-spi-samekh">{ס}</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p></div><div class="heb-s"><p>כל־הפקדים למחנה אפרים מאת אלף ושמנת־אלפים ומאה לצבאתם ושלשים יסעו׃&nbsp;<span class="mam-spi-samekh">{ס}</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p></div></div>
+      <div class="texte-fr"><p>Total des recensés formant le camp d’Ephraïm: cent huit mille cent, répartis selon leurs légions. Ils marcheront en troisième ligne.</p></div>
+    </div><div class="seif" id="v-2-25">
+      <span class="seif-num">2:25</span>
+      <div class="texte-heb"><div class="heb-n"><p>דֶּ֣גֶל מַחֲנֵ֥ה דָ֛ן צָפֹ֖נָה לְצִבְאֹתָ֑ם וְנָשִׂיא֙ לִבְנֵ֣י דָ֔ן אֲחִיעֶ֖זֶר בֶּן־עַמִּֽישַׁדָּֽי׃</p></div><div class="heb-s"><p>דגל מחנה דן צפנה לצבאתם ונשיא לבני דן אחיעזר בן־עמישדי׃</p></div></div>
+      <div class="texte-fr"><p>La bannière du camp de Dan occupera le nord, avec ses légions, le phylarque des enfants de Dan étant Ahïézer, fils d’Ammichaddaï,</p></div>
+    </div><div class="seif" id="v-2-26">
+      <span class="seif-num">2:26</span>
+      <div class="texte-heb"><div class="heb-n"><p>וּצְבָא֖וֹ וּפְקֻדֵיהֶ֑ם שְׁנַ֧יִם וְשִׁשִּׁ֛ים אֶ֖לֶף וּשְׁבַ֥ע מֵאֽוֹת׃</p></div><div class="heb-s"><p>וצבאו ופקדיהם שנים וששים אלף ושבע מאות׃</p></div></div>
+      <div class="texte-fr"><p>et sa légion, d’après son recensement, comptant soixante-deux mille sept cents hommes.</p></div>
+    </div><div class="seif" id="v-2-27">
+      <span class="seif-num">2:27</span>
+      <div class="texte-heb"><div class="heb-n"><p>וְהַחֹנִ֥ים עָלָ֖יו מַטֵּ֣ה אָשֵׁ֑ר וְנָשִׂיא֙ לִבְנֵ֣י אָשֵׁ֔ר פַּגְעִיאֵ֖ל בֶּן־עׇכְרָֽן׃</p></div><div class="heb-s"><p>והחנים עליו מטה אשר ונשיא לבני אשר פגעיאל בן־עכרן׃</p></div></div>
+      <div class="texte-fr"><p>Près de lui campera la tribu d’Asher, le phylarque des enfants d’Asher étant Paghïel, fils d’Okrân,</p></div>
+    </div><div class="seif" id="v-2-28">
+      <span class="seif-num">2:28</span>
+      <div class="texte-heb"><div class="heb-n"><p>וּצְבָא֖וֹ וּפְקֻדֵיהֶ֑ם אֶחָ֧ד וְאַרְבָּעִ֛ים אֶ֖לֶף וַחֲמֵ֥שׁ מֵאֽוֹת׃</p></div><div class="heb-s"><p>וצבאו ופקדיהם אחד וארבעים אלף וחמש מאות׃</p></div></div>
+      <div class="texte-fr"><p>et sa légion, d’après son recensement, comptant quarante et un mille cinq cents hommes.</p></div>
+    </div><div class="seif" id="v-2-29">
+      <span class="seif-num">2:29</span>
+      <div class="texte-heb"><div class="heb-n"><p>וּמַטֵּ֖ה נַפְתָּלִ֑י וְנָשִׂיא֙ לִבְנֵ֣י נַפְתָּלִ֔י אֲחִירַ֖ע בֶּן־עֵינָֽן׃</p></div><div class="heb-s"><p>ומטה נפתלי ונשיא לבני נפתלי אחירע בן־עינן׃</p></div></div>
+      <div class="texte-fr"><p>Puis la tribu de Nephtali, le phylarque des enfants de Nephtali étant Ahira, fils d’Enân,</p></div>
+    </div><div class="seif" id="v-2-30">
+      <span class="seif-num">2:30</span>
+      <div class="texte-heb"><div class="heb-n"><p>וּצְבָא֖וֹ וּפְקֻדֵיהֶ֑ם שְׁלֹשָׁ֧ה וַחֲמִשִּׁ֛ים אֶ֖לֶף וְאַרְבַּ֥ע מֵאֽוֹת׃</p></div><div class="heb-s"><p>וצבאו ופקדיהם שלשה וחמשים אלף וארבע מאות׃</p></div></div>
+      <div class="texte-fr"><p>et sa légion, d’après son recensement, comptant cinquante-trois mille quatre cents hommes.</p></div>
+    </div><div class="seif" id="v-2-31">
+      <span class="seif-num">2:31</span>
+      <div class="texte-heb"><div class="heb-n"><p>כׇּל־הַפְּקֻדִים֙ לְמַ֣חֲנֵה דָ֔ן מְאַ֣ת אֶ֗לֶף וְשִׁבְעָ֧ה וַחֲמִשִּׁ֛ים אֶ֖לֶף וְשֵׁ֣שׁ מֵא֑וֹת לָאַחֲרֹנָ֥ה יִסְע֖וּ לְדִגְלֵיהֶֽם׃&nbsp;<span class="mam-spi-pe">{פ}</span><br></p></div><div class="heb-s"><p>כל־הפקדים למחנה דן מאת אלף ושבעה וחמשים אלף ושש מאות לאחרנה יסעו לדגליהם׃&nbsp;<span class="mam-spi-pe">{פ}</span><br></p></div></div>
+      <div class="texte-fr"><p>Total des recensés pour le camp de Dan: cent cinquante-sept mille six cents hommes, qui marcheront en dernier, après les autres bannières."</p></div>
+    </div><div class="seif" id="v-2-32">
+      <span class="seif-num">2:32</span>
+      <div class="texte-heb"><div class="heb-n"><p>אֵ֛לֶּה פְּקוּדֵ֥י בְנֵֽי־יִשְׂרָאֵ֖ל לְבֵ֣ית אֲבֹתָ֑ם כׇּל־פְּקוּדֵ֤י הַֽמַּחֲנֹת֙ לְצִבְאֹתָ֔ם שֵׁשׁ־מֵא֥וֹת אֶ֙לֶף֙ וּשְׁלֹ֣שֶׁת אֲלָפִ֔ים וַחֲמֵ֥שׁ מֵא֖וֹת וַחֲמִשִּֽׁים׃</p></div><div class="heb-s"><p>אלה פקודי בני־ישראל לבית אבתם כל־פקודי המחנת לצבאתם שש־מאות אלף ושלשת אלפים וחמש מאות וחמשים׃</p></div></div>
+      <div class="texte-fr"><p>Tel fut le classement des enfants d’Israël, selon leurs familles paternelles; répartis dans les camps par légions, leur total fut de six cent trois mille cinq cent cinquante.</p></div>
+    </div><div class="seif" id="v-2-33">
+      <span class="seif-num">2:33</span>
+      <div class="texte-heb"><div class="heb-n"><p>וְהַ֨לְוִיִּ֔ם לֹ֣א הׇתְפָּקְד֔וּ בְּת֖וֹךְ בְּנֵ֣י יִשְׂרָאֵ֑ל כַּאֲשֶׁ֛ר צִוָּ֥ה יְהֹוָ֖ה אֶת־מֹשֶֽׁה׃</p></div><div class="heb-s"><p>והלוים לא התפקדו בתוך בני ישראל כאשר צוה יהוה את־משה׃</p></div></div>
+      <div class="texte-fr"><p>Pour les Lévites, ils ne furent point incorporés parmi les enfants d’Israël, ainsi que l’Éternel l’avait prescrit à Moïse.</p></div>
+    </div><div class="seif" id="v-2-34">
+      <span class="seif-num">2:34</span>
+      <div class="texte-heb"><div class="heb-n"><p>וַֽיַּעֲשׂ֖וּ בְּנֵ֣י יִשְׂרָאֵ֑ל כְּ֠כֹ֠ל אֲשֶׁר־צִוָּ֨ה יְהֹוָ֜ה אֶת־מֹשֶׁ֗ה כֵּֽן־חָנ֤וּ לְדִגְלֵיהֶם֙ וְכֵ֣ן נָסָ֔עוּ אִ֥ישׁ לְמִשְׁפְּחֹתָ֖יו עַל־בֵּ֥ית אֲבֹתָֽיו׃&nbsp;<span class="mam-spi-pe">{פ}</span><br></p></div><div class="heb-s"><p>ויעשו בני ישראל ככל אשר־צוה יהוה את־משה כן־חנו לדגליהם וכן נסעו איש למשפחתיו על־בית אבתיו׃&nbsp;<span class="mam-spi-pe">{פ}</span><br></p></div></div>
+      <div class="texte-fr"><p>Les enfants d’Israël exécutèrent tout ce que l’Éternel avait ordonné à Moïse: ils campaient ainsi par bannières et ils marchaient dans cet ordre, chacun selon sa famille, près de sa maison paternelle.</p></div>
+    </div><div class="seif" id="v-3-1">
+      <span class="seif-num">3:1</span>
+      <div class="texte-heb"><div class="heb-n"><p>וְאֵ֛לֶּה תּוֹלְדֹ֥ת אַהֲרֹ֖ן וּמֹשֶׁ֑ה בְּי֗וֹם דִּבֶּ֧ר יְהֹוָ֛ה אֶת־מֹשֶׁ֖ה בְּהַ֥ר סִינָֽי׃</p></div><div class="heb-s"><p>ואלה תולדת אהרן ומשה ביום דבר יהוה את־משה בהר סיני׃</p></div></div>
+      <div class="texte-fr"><p>Suivent les générations d’Aaron et de Moïse, à l’époque où l’Éternel parlait à Moïse sur le mont Sinaï.</p></div>
+    </div><div class="seif" id="v-3-2">
+      <span class="seif-num">3:2</span>
+      <div class="texte-heb"><div class="heb-n"><p>וְאֵ֛לֶּה שְׁמ֥וֹת בְּֽנֵי־אַהֲרֹ֖ן הַבְּכֹ֣ר&thinsp;<small>׀</small>&thinsp;נָדָ֑ב וַאֲבִיה֕וּא אֶלְעָזָ֖ר וְאִיתָמָֽר׃</p></div><div class="heb-s"><p>ואלה שמות בני־אהרן הבכר&thinsp;<small>׀</small>&thinsp;נדב ואביהוא אלעזר ואיתמר׃</p></div></div>
+      <div class="texte-fr"><p>Voici les noms des fils d’Aaron: l’aîné, Nadab; puis Abihou, Eléazar et Ithamar.</p></div>
+    </div><div class="seif" id="v-3-3">
+      <span class="seif-num">3:3</span>
+      <div class="texte-heb"><div class="heb-n"><p>אֵ֗לֶּה שְׁמוֹת֙ בְּנֵ֣י אַהֲרֹ֔ן הַכֹּהֲנִ֖ים הַמְּשֻׁחִ֑ים אֲשֶׁר־מִלֵּ֥א יָדָ֖ם לְכַהֵֽן׃</p></div><div class="heb-s"><p>אלה שמות בני אהרן הכהנים המשחים אשר־מלא ידם לכהן׃</p></div></div>
+      <div class="texte-fr"><p>Ce sont là les noms des fils d’Aaron, oints en qualité de pontifes, auxquels on conféra le sacerdoce.</p></div>
+    </div><div class="seif" id="v-3-4">
+      <span class="seif-num">3:4</span>
+      <div class="texte-heb"><div class="heb-n"><p>וַיָּ֣מׇת נָדָ֣ב וַאֲבִיה֣וּא לִפְנֵ֣י יְהֹוָ֡ה בְּֽהַקְרִבָם֩ אֵ֨שׁ זָרָ֜ה לִפְנֵ֤י יְהֹוָה֙ בְּמִדְבַּ֣ר סִינַ֔י וּבָנִ֖ים לֹא־הָי֣וּ לָהֶ֑ם וַיְכַהֵ֤ן אֶלְעָזָר֙ וְאִ֣יתָמָ֔ר עַל־פְּנֵ֖י אַהֲרֹ֥ן אֲבִיהֶֽם׃&nbsp;<span class="mam-spi-pe">{פ}</span><br></p></div><div class="heb-s"><p>וימת נדב ואביהוא לפני יהוה בהקרבם אש זרה לפני יהוה במדבר סיני ובנים לא־היו להם ויכהן אלעזר ואיתמר על־פני אהרן אביהם׃&nbsp;<span class="mam-spi-pe">{פ}</span><br></p></div></div>
+      <div class="texte-fr"><p>Or, Nadab et Abihou moururent devant le Seigneur, pour avoir apporté devant lui un feu profane, dans le désert de Sinaï; ils n’avaient point eu d’enfants. Mais Eléazar et Ithamar fonctionnèrent sous les yeux d’Aaron, leur père.</p></div>
+    </div><div class="seif" id="v-3-5">
+      <span class="seif-num">3:5</span>
+      <div class="texte-heb"><div class="heb-n"><p>וַיְדַבֵּ֥ר יְהֹוָ֖ה אֶל־מֹשֶׁ֥ה לֵּאמֹֽר׃</p></div><div class="heb-s"><p>וידבר יהוה אל־משה לאמר׃</p></div></div>
+      <div class="texte-fr"><p>L’Éternel parla à Moïse en ces termes:</p></div>
+    </div><div class="seif" id="v-3-6">
+      <span class="seif-num">3:6</span>
+      <div class="texte-heb"><div class="heb-n"><p>הַקְרֵב֙ אֶת־מַטֵּ֣ה לֵוִ֔י וְהַעֲמַדְתָּ֣ אֹת֔וֹ לִפְנֵ֖י אַהֲרֹ֣ן הַכֹּהֵ֑ן וְשֵׁרְת֖וּ אֹתֽוֹ׃</p></div><div class="heb-s"><p>הקרב את־מטה לוי והעמדת אתו לפני אהרן הכהן ושרתו אתו׃</p></div></div>
+      <div class="texte-fr"><p>"Fais approcher la tribu de Lévi et mets-la en présence d’Aaron le pontife, pour qu’ils l’assistent.</p></div>
+    </div><div class="seif" id="v-3-7">
+      <span class="seif-num">3:7</span>
+      <div class="texte-heb"><div class="heb-n"><p>וְשָׁמְר֣וּ אֶת־מִשְׁמַרְתּ֗וֹ וְאֶת־מִשְׁמֶ֙רֶת֙ כׇּל־הָ֣עֵדָ֔ה לִפְנֵ֖י אֹ֣הֶל מוֹעֵ֑ד לַעֲבֹ֖ד אֶת־עֲבֹדַ֥ת הַמִּשְׁכָּֽן׃</p></div><div class="heb-s"><p>ושמרו את־משמרתו ואת־משמרת כל־העדה לפני אהל מועד לעבד את־עבדת המשכן׃</p></div></div>
+      <div class="texte-fr"><p>Ils rempliront sa tâche et celle de toute la communauté, devant la tente d’assignation, en faisant le service du tabernacle.</p></div>
+    </div><div class="seif" id="v-3-8">
+      <span class="seif-num">3:8</span>
+      <div class="texte-heb"><div class="heb-n"><p>וְשָׁמְר֗וּ אֶֽת־כׇּל־כְּלֵי֙ אֹ֣הֶל מוֹעֵ֔ד וְאֶת־מִשְׁמֶ֖רֶת בְּנֵ֣י יִשְׂרָאֵ֑ל לַעֲבֹ֖ד אֶת־עֲבֹדַ֥ת הַמִּשְׁכָּֽן׃</p></div><div class="heb-s"><p>ושמרו את־כל־כלי אהל מועד ואת־משמרת בני ישראל לעבד את־עבדת המשכן׃</p></div></div>
+      <div class="texte-fr"><p>Ils auront la garde de tous les ustensiles de la tente d’assignation, et feront l’office des enfants d’Israël, en s’occupant du service du tabernacle.</p></div>
+    </div><div class="seif" id="v-3-9">
+      <span class="seif-num">3:9</span>
+      <div class="texte-heb"><div class="heb-n"><p>וְנָתַתָּה֙ אֶת־הַלְוִיִּ֔ם לְאַהֲרֹ֖ן וּלְבָנָ֑יו נְתוּנִ֨ם נְתוּנִ֥ם הֵ֙מָּה֙ ל֔וֹ מֵאֵ֖ת בְּנֵ֥י יִשְׂרָאֵֽל׃</p></div><div class="heb-s"><p>ונתתה את־הלוים לאהרן ולבניו נתונם נתונם המה לו מאת בני ישראל׃</p></div></div>
+      <div class="texte-fr"><p>Tu adjoindras donc les Lévites à Aaron et à ses fils: ils lui seront donnés comme adjoints, entre les enfants d’Israël.</p></div>
+    </div><div class="seif" id="v-3-10">
+      <span class="seif-num">3:10</span>
+      <div class="texte-heb"><div class="heb-n"><p>וְאֶת־אַהֲרֹ֤ן וְאֶת־בָּנָיו֙ תִּפְקֹ֔ד וְשָׁמְר֖וּ אֶת־כְּהֻנָּתָ֑ם וְהַזָּ֥ר הַקָּרֵ֖ב יוּמָֽת׃&nbsp;<span class="mam-spi-pe">{פ}</span><br></p></div><div class="heb-s"><p>ואת־אהרן ואת־בניו תפקד ושמרו את־כהנתם והזר הקרב יומת׃&nbsp;<span class="mam-spi-pe">{פ}</span><br></p></div></div>
+      <div class="texte-fr"><p>Pour Aaron et ses fils, recommande-leur de veiller sur leur ministère; le profane qui y prendrait part serait frappé de mort."</p></div>
+    </div><div class="seif" id="v-3-11">
+      <span class="seif-num">3:11</span>
+      <div class="texte-heb"><div class="heb-n"><p>וַיְדַבֵּ֥ר יְהֹוָ֖ה אֶל־מֹשֶׁ֥ה לֵּאמֹֽר׃</p></div><div class="heb-s"><p>וידבר יהוה אל־משה לאמר׃</p></div></div>
+      <div class="texte-fr"><p>L’Éternel parla à Moïse en ces termes:</p></div>
+    </div><div class="seif" id="v-3-12">
+      <span class="seif-num">3:12</span>
+      <div class="texte-heb"><div class="heb-n"><p>וַאֲנִ֞י הִנֵּ֧ה לָקַ֣חְתִּי אֶת־הַלְוִיִּ֗ם מִתּוֹךְ֙ בְּנֵ֣י יִשְׂרָאֵ֔ל תַּ֧חַת כׇּל־בְּכ֛וֹר פֶּ֥טֶר רֶ֖חֶם מִבְּנֵ֣י יִשְׂרָאֵ֑ל וְהָ֥יוּ לִ֖י הַלְוִיִּֽם׃</p></div><div class="heb-s"><p>ואני הנה לקחתי את־הלוים מתוך בני ישראל תחת כל־בכור פטר רחם מבני ישראל והיו לי הלוים׃</p></div></div>
+      <div class="texte-fr"><p>"Moi-même, en effet, j’ai pris les Lévites entre les enfants d’Israël, en échange de tous les premiers-nés, prémices de la maternité, des enfants d’Israël; les Lévites sont donc à moi.</p></div>
+    </div><div class="seif" id="v-3-13">
+      <span class="seif-num">3:13</span>
+      <div class="texte-heb"><div class="heb-n"><p>כִּ֣י לִי֮ כׇּל־בְּכוֹר֒ בְּיוֹם֩ הַכֹּתִ֨י כׇל־בְּכ֜וֹר בְּאֶ֣רֶץ מִצְרַ֗יִם הִקְדַּ֨שְׁתִּי לִ֤י כׇל־בְּכוֹר֙ בְּיִשְׂרָאֵ֔ל מֵאָדָ֖ם עַד־בְּהֵמָ֑ה לִ֥י יִהְי֖וּ אֲנִ֥י יְהֹוָֽה׃&nbsp;<span class="mam-spi-pe">{פ}</span><br></p></div><div class="heb-s"><p>כי לי כל־בכור ביום הכתי כל־בכור בארץ מצרים הקדשתי לי כל־בכור בישראל מאדם עד־בהמה לי יהיו אני יהוה׃&nbsp;<span class="mam-spi-pe">{פ}</span><br></p></div></div>
+      <div class="texte-fr"><p>Car tout premier-né m’appartient: le jour où j’ai frappé tous les premiers-nés du pays d’Égypte, j’ai consacré à moi tout premier-né en Israël, depuis l’homme jusqu’au bétail, ils m’appartiennent, à moi l’Éternel."</p></div>
+    </div><div class="seif" id="v-3-14">
+      <span class="seif-num">3:14</span>
+      <div class="texte-heb"><div class="heb-n"><p>וַיְדַבֵּ֤ר יְהֹוָה֙ אֶל־מֹשֶׁ֔ה בְּמִדְבַּ֥ר סִינַ֖י לֵאמֹֽר׃</p></div><div class="heb-s"><p>וידבר יהוה אל־משה במדבר סיני לאמר׃</p></div></div>
+      <div class="texte-fr"><p>L’Éternel parla à Moïse, dans le désert de Sinaï, en ces termes:</p></div>
+    </div><div class="seif" id="v-3-15">
+      <span class="seif-num">3:15</span>
+      <div class="texte-heb"><div class="heb-n"><p>פְּקֹד֙ אֶת־בְּנֵ֣י לֵוִ֔י לְבֵ֥ית אֲבֹתָ֖ם לְמִשְׁפְּחֹתָ֑ם כׇּל־זָכָ֛ר מִבֶּן־חֹ֥דֶשׁ וָמַ֖עְלָה תִּפְקְדֵֽם׃</p></div><div class="heb-s"><p>פקד את־בני לוי לבית אבתם למשפחתם כל־זכר מבן־חדש ומעלה תפקדם׃</p></div></div>
+      <div class="texte-fr"><p>"Fais le dénombrement des enfants de Lévi, selon leur descendance paternelle, par familles; tous les mâles, depuis l’âge d’un mois et au-delà, tu les dénombreras."</p></div>
+    </div><div class="seif" id="v-3-16">
+      <span class="seif-num">3:16</span>
+      <div class="texte-heb"><div class="heb-n"><p>וַיִּפְקֹ֥ד אֹתָ֛ם מֹשֶׁ֖ה עַל־פִּ֣י יְהֹוָ֑ה כַּאֲשֶׁ֖ר צֻוָּֽה׃</p></div><div class="heb-s"><p>ויפקד אתם משה על־פי יהוה כאשר צוה׃</p></div></div>
+      <div class="texte-fr"><p>Moïse les dénombra sur l’ordre de l’Éternel, de la manière qui lui avait été prescrite.</p></div>
+    </div><div class="seif" id="v-3-17">
+      <span class="seif-num">3:17</span>
+      <div class="texte-heb"><div class="heb-n"><p>וַיִּֽהְיוּ־אֵ֥לֶּה בְנֵֽי־לֵוִ֖י בִּשְׁמֹתָ֑ם גֵּרְשׁ֕וֹן וּקְהָ֖ת וּמְרָרִֽי׃</p></div><div class="heb-s"><p>ויהיו־אלה בני־לוי בשמתם גרשון וקהת ומררי׃</p></div></div>
+      <div class="texte-fr"><p>Or, les fils de Lévi étaient les suivants, ainsi nommés: Gerson, Kehath et Merari.</p></div>
+    </div><div class="seif" id="v-3-18">
+      <span class="seif-num">3:18</span>
+      <div class="texte-heb"><div class="heb-n"><p>וְאֵ֛לֶּה שְׁמ֥וֹת בְּֽנֵי־גֵרְשׁ֖וֹן לְמִשְׁפְּחֹתָ֑ם לִבְנִ֖י וְשִׁמְעִֽי׃</p></div><div class="heb-s"><p>ואלה שמות בני־גרשון למשפחתם לבני ושמעי׃</p></div></div>
+      <div class="texte-fr"><p>Voici les noms des fils de Gerson avec leurs familles: Libni et Chimi;</p></div>
+    </div><div class="seif" id="v-3-19">
+      <span class="seif-num">3:19</span>
+      <div class="texte-heb"><div class="heb-n"><p>וּבְנֵ֥י קְהָ֖ת לְמִשְׁפְּחֹתָ֑ם עַמְרָ֣ם וְיִצְהָ֔ר חֶבְר֖וֹן וְעֻזִּיאֵֽל׃</p></div><div class="heb-s"><p>ובני קהת למשפחתם עמרם ויצהר חברון ועזיאל׃</p></div></div>
+      <div class="texte-fr"><p>les fils de Kehath avec leurs familles: Amram et Yiçhar, Hébrôn et Ouzziêl;</p></div>
+    </div><div class="seif" id="v-3-20">
+      <span class="seif-num">3:20</span>
+      <div class="texte-heb"><div class="heb-n"><p>וּבְנֵ֧י מְרָרִ֛י לְמִשְׁפְּחֹתָ֖ם מַחְלִ֣י וּמוּשִׁ֑י אֵ֥לֶּה הֵ֛ם מִשְׁפְּחֹ֥ת הַלֵּוִ֖י לְבֵ֥ית אֲבֹתָֽם׃</p></div><div class="heb-s"><p>ובני מררי למשפחתם מחלי ומושי אלה הם משפחת הלוי לבית אבתם׃</p></div></div>
+      <div class="texte-fr"><p>et les fils de Merari avec leurs familles: Mahli et Mouchi. Telles sont les familles des Lévites, selon leur descendance paternelle.</p></div>
+    </div><div class="seif" id="v-3-21">
+      <span class="seif-num">3:21</span>
+      <div class="texte-heb"><div class="heb-n"><p>לְגֵ֣רְשׁ֔וֹן מִשְׁפַּ֙חַת֙ הַלִּבְנִ֔י וּמִשְׁפַּ֖חַת הַשִּׁמְעִ֑י אֵ֣לֶּה הֵ֔ם מִשְׁפְּחֹ֖ת הַגֵּרְשֻׁנִּֽי׃</p></div><div class="heb-s"><p>לגרשון משפחת הלבני ומשפחת השמעי אלה הם משפחת הגרשני׃</p></div></div>
+      <div class="texte-fr"><p>Pour Gerson: la famille des Libnites et la famille des Chimites. Telles sont les familles issues de Gerson.</p></div>
+    </div><div class="seif" id="v-3-22">
+      <span class="seif-num">3:22</span>
+      <div class="texte-heb"><div class="heb-n"><p>פְּקֻדֵיהֶם֙ בְּמִסְפַּ֣ר כׇּל־זָכָ֔ר מִבֶּן־חֹ֖דֶשׁ וָמָ֑עְלָה פְּקֻ֣דֵיהֶ֔ם שִׁבְעַ֥ת אֲלָפִ֖ים וַחֲמֵ֥שׁ מֵאֽוֹת׃</p></div><div class="heb-s"><p>פקדיהם במספר כל־זכר מבן־חדש ומעלה פקדיהם שבעת אלפים וחמש מאות׃</p></div></div>
+      <div class="texte-fr"><p>Dénombrées par le chiffre total des mâles, de l’âge d’un mois et au-delà, elles se composaient de sept mille cinq cents hommes.</p></div>
+    </div><div class="seif" id="v-3-23">
+      <span class="seif-num">3:23</span>
+      <div class="texte-heb"><div class="heb-n"><p>מִשְׁפְּחֹ֖ת הַגֵּרְשֻׁנִּ֑י אַחֲרֵ֧י הַמִּשְׁכָּ֛ן יַחֲנ֖וּ יָֽמָּה׃</p></div><div class="heb-s"><p>משפחת הגרשני אחרי המשכן יחנו ימה׃</p></div></div>
+      <div class="texte-fr"><p>Les familles issues de Gerson devaient camper derrière le tabernacle, à l’occident.</p></div>
+    </div><div class="seif" id="v-3-24">
+      <span class="seif-num">3:24</span>
+      <div class="texte-heb"><div class="heb-n"><p>וּנְשִׂ֥יא בֵֽית־אָ֖ב לַגֵּרְשֻׁנִּ֑י אֶלְיָסָ֖ף בֶּן־לָאֵֽל׃</p></div><div class="heb-s"><p>ונשיא בית־אב לגרשני אליסף בן־לאל׃</p></div></div>
+      <div class="texte-fr"><p>Le chef de famille, pour les Gersonites, était Elyaçaf, fils de Laël.</p></div>
+    </div><div class="seif" id="v-3-25">
+      <span class="seif-num">3:25</span>
+      <div class="texte-heb"><div class="heb-n"><p>וּמִשְׁמֶ֤רֶת בְּנֵֽי־גֵרְשׁוֹן֙ בְּאֹ֣הֶל מוֹעֵ֔ד הַמִּשְׁכָּ֖ן וְהָאֹ֑הֶל מִכְסֵ֕הוּ וּמָסַ֕ךְ פֶּ֖תַח אֹ֥הֶל מוֹעֵֽד׃</p></div><div class="heb-s"><p>ומשמרת בני־גרשון באהל מועד המשכן והאהל מכסהו ומסך פתח אהל מועד׃</p></div></div>
+      <div class="texte-fr"><p>Et ce qu’avaient à garder les enfants de Gerson dans la tente d’assignation, c’était: le tabernacle et le pavillon, ses couvertures, et le rideau d’entrée de la tente d’assignation;</p></div>
+    </div><div class="seif" id="v-3-26">
+      <span class="seif-num">3:26</span>
+      <div class="texte-heb"><div class="heb-n"><p>וְקַלְעֵ֣י הֶֽחָצֵ֗ר וְאֶת־מָסַךְ֙ פֶּ֣תַח הֶֽחָצֵ֔ר אֲשֶׁ֧ר עַל־הַמִּשְׁכָּ֛ן וְעַל־הַמִּזְבֵּ֖חַ סָבִ֑יב וְאֵת֙ מֵֽיתָרָ֔יו לְכֹ֖ל עֲבֹדָתֽוֹ׃&nbsp;<span class="mam-spi-samekh">{ס}</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p></div><div class="heb-s"><p>וקלעי החצר ואת־מסך פתח החצר אשר על־המשכן ועל־המזבח סביב ואת מיתריו לכל עבדתו׃&nbsp;<span class="mam-spi-samekh">{ס}</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p></div></div>
+      <div class="texte-fr"><p>les toiles du parvis, le rideau d’entrée du parvis, qui s’étend autour du tabernacle et de l’autel, ainsi que les cordages nécessaires à son service.</p></div>
+    </div><div class="seif" id="v-3-27">
+      <span class="seif-num">3:27</span>
+      <div class="texte-heb"><div class="heb-n"><p>וְלִקְהָ֗ת מִשְׁפַּ֤חַת הַֽעַמְרָמִי֙ וּמִשְׁפַּ֣חַת הַיִּצְהָרִ֔י וּמִשְׁפַּ֙חַת֙ הַֽחֶבְרֹנִ֔י וּמִשְׁפַּ֖חַת הָעׇזִּֽיאֵלִ֑י אֵ֥לֶּה הֵ֖ם מִשְׁפְּחֹ֥ת הַקְּהָתִֽי׃</p></div><div class="heb-s"><p>ולקהת משפחת העמרמי ומשפחת היצהרי ומשפחת החברני ומשפחת העזיאלי אלה הם משפחת הקהתי׃</p></div></div>
+      <div class="texte-fr"><p>Pour Kehath: la famille des Amramites, la famille des Yiçharites, celle des Hébronites et celle des Ouzziêlites. Telles sont les familles issues de Kehath.</p></div>
+    </div><div class="seif" id="v-3-28">
+      <span class="seif-num">3:28</span>
+      <div class="texte-heb"><div class="heb-n"><p>בְּמִסְפַּר֙ כׇּל־זָכָ֔ר מִבֶּן־חֹ֖דֶשׁ וָמָ֑עְלָה שְׁמֹנַ֤ת אֲלָפִים֙ וְשֵׁ֣שׁ מֵא֔וֹת שֹׁמְרֵ֖י מִשְׁמֶ֥רֶת הַקֹּֽדֶשׁ׃</p></div><div class="heb-s"><p>במספר כל־זכר מבן־חדש ומעלה שמנת אלפים ושש מאות שמרי משמרת הקדש׃</p></div></div>
+      <div class="texte-fr"><p>Le chiffre total des mâles, depuis l’âge d’un mois et au-delà, fut de huit mille six cents, commis à la garde du sanctuaire.</p></div>
+    </div><div class="seif" id="v-3-29">
+      <span class="seif-num">3:29</span>
+      <div class="texte-heb"><div class="heb-n"><p>מִשְׁפְּחֹ֥ת בְּנֵי־קְהָ֖ת יַחֲנ֑וּ עַ֛ל יֶ֥רֶךְ הַמִּשְׁכָּ֖ן תֵּימָֽנָה׃</p></div><div class="heb-s"><p>משפחת בני־קהת יחנו על ירך המשכן תימנה׃</p></div></div>
+      <div class="texte-fr"><p>Les familles des enfants de Kehath devaient occuper le flanc méridional du tabernacle.</p></div>
+    </div><div class="seif" id="v-3-30">
+      <span class="seif-num">3:30</span>
+      <div class="texte-heb"><div class="heb-n"><p>וּנְשִׂ֥יא בֵֽית־אָ֖ב לְמִשְׁפְּחֹ֣ת הַקְּהָתִ֑י אֱלִיצָפָ֖ן בֶּן־עֻזִּיאֵֽל׃</p></div><div class="heb-s"><p>ונשיא בית־אב למשפחת הקהתי אליצפן בן־עזיאל׃</p></div></div>
+      <div class="texte-fr"><p>Le chef de famille, pour la descendance de Kehath, était Eliçafân, fils d’Ouzziêl.</p></div>
+    </div><div class="seif" id="v-3-31">
+      <span class="seif-num">3:31</span>
+      <div class="texte-heb"><div class="heb-n"><p>וּמִשְׁמַרְתָּ֗ם הָאָרֹ֤ן וְהַשֻּׁלְחָן֙ וְהַמְּנֹרָ֣ה וְהַֽמִּזְבְּחֹ֔ת וּכְלֵ֣י הַקֹּ֔דֶשׁ אֲשֶׁ֥ר יְשָׁרְת֖וּ בָּהֶ֑ם וְהַ֨מָּסָ֔ךְ וְכֹ֖ל עֲבֹדָתֽוֹ׃</p></div><div class="heb-s"><p>ומשמרתם הארן והשלחן והמנרה והמזבחת וכלי הקדש אשר ישרתו בהם והמסך וכל עבדתו׃</p></div></div>
+      <div class="texte-fr"><p>Et les objets confiés à leur garde: l’arche, la table, le candélabre, les autels, les ustensiles sacrés servant au ministère, et le voile avec tout son appareil.</p></div>
+    </div><div class="seif" id="v-3-32">
+      <span class="seif-num">3:32</span>
+      <div class="texte-heb"><div class="heb-n"><p>וּנְשִׂיא֙ נְשִׂיאֵ֣י הַלֵּוִ֔י אֶלְעָזָ֖ר בֶּן־אַהֲרֹ֣ן הַכֹּהֵ֑ן פְּקֻדַּ֕ת שֹׁמְרֵ֖י מִשְׁמֶ֥רֶת הַקֹּֽדֶשׁ׃</p></div><div class="heb-s"><p>ונשיא נשיאי הלוי אלעזר בן־אהרן הכהן פקדת שמרי משמרת הקדש׃</p></div></div>
+      <div class="texte-fr"><p>Le chef général des Lévites était Eléazar, fils d’Aaron le pontife, ayant l’inspection de ceux qui étaient chargés de la garde du sanctuaire.</p></div>
+    </div><div class="seif" id="v-3-33">
+      <span class="seif-num">3:33</span>
+      <div class="texte-heb"><div class="heb-n"><p>לִמְרָרִ֕י מִשְׁפַּ֙חַת֙ הַמַּחְלִ֔י וּמִשְׁפַּ֖חַת הַמּוּשִׁ֑י אֵ֥לֶּה הֵ֖ם מִשְׁפְּחֹ֥ת מְרָרִֽי׃</p></div><div class="heb-s"><p>למררי משפחת המחלי ומשפחת המושי אלה הם משפחת מררי׃</p></div></div>
+      <div class="texte-fr"><p>Pour Merari: la famille des Mahlites et la famille des Mouchites. Telles sont les familles de Merari.</p></div>
+    </div><div class="seif" id="v-3-34">
+      <span class="seif-num">3:34</span>
+      <div class="texte-heb"><div class="heb-n"><p>וּפְקֻדֵיהֶם֙ בְּמִסְפַּ֣ר כׇּל־זָכָ֔ר מִבֶּן־חֹ֖דֶשׁ וָמָ֑עְלָה שֵׁ֥שֶׁת אֲלָפִ֖ים וּמָאתָֽיִם׃</p></div><div class="heb-s"><p>ופקדיהם במספר כל־זכר מבן־חדש ומעלה ששת אלפים ומאתים׃</p></div></div>
+      <div class="texte-fr"><p>Leur contingent, d’après le relevé de tous les mâles âgés d’un mois et au-delà, fut de six mille deux cents hommes.</p></div>
+    </div><div class="seif" id="v-3-35">
+      <span class="seif-num">3:35</span>
+      <div class="texte-heb"><div class="heb-n"><p>וּנְשִׂ֤יא בֵֽית־אָב֙ לְמִשְׁפְּחֹ֣ת מְרָרִ֔י צוּרִיאֵ֖ל בֶּן־אֲבִיחָ֑יִל עַ֣ל יֶ֧רֶךְ הַמִּשְׁכָּ֛ן יַחֲנ֖וּ צָפֹֽנָה׃</p></div><div class="heb-s"><p>ונשיא בית־אב למשפחת מררי צוריאל בן־אביחיל על ירך המשכן יחנו צפנה׃</p></div></div>
+      <div class="texte-fr"><p>Le chef de famille, pour la descendance de Merari, était Courïel, fils d’Abihayil. C’est au flanc nord du tabernacle qu’ils devaient camper.</p></div>
+    </div><div class="seif" id="v-3-36">
+      <span class="seif-num">3:36</span>
+      <div class="texte-heb"><div class="heb-n"><p>וּפְקֻדַּ֣ת מִשְׁמֶ֘רֶת֮ בְּנֵ֣י מְרָרִי֒ קַרְשֵׁי֙ הַמִּשְׁכָּ֔ן וּבְרִיחָ֖יו וְעַמֻּדָ֣יו וַאֲדָנָ֑יו וְכׇ֨ל־כֵּלָ֔יו וְכֹ֖ל עֲבֹדָתֽוֹ׃</p></div><div class="heb-s"><p>ופקדת משמרת בני מררי קרשי המשכן ובריחיו ועמדיו ואדניו וכל־כליו וכל עבדתו׃</p></div></div>
+      <div class="texte-fr"><p>Dépôt confié à la garde des Merarites: les solives du tabernacle, ses traverses, ses piliers et ses socles, toutes ses pièces et toute sa dépendance;</p></div>
+    </div><div class="seif" id="v-3-37">
+      <span class="seif-num">3:37</span>
+      <div class="texte-heb"><div class="heb-n"><p>וְעַמֻּדֵ֧י הֶחָצֵ֛ר סָבִ֖יב וְאַדְנֵיהֶ֑ם וִיתֵדֹתָ֖ם וּמֵֽיתְרֵיהֶֽם׃</p></div><div class="heb-s"><p>ועמדי החצר סביב ואדניהם ויתדתם ומיתריהם׃</p></div></div>
+      <div class="texte-fr"><p>les piliers formant le pourtour du parvis, ainsi que leurs socles, leurs chevilles et leurs cordages.</p></div>
+    </div><div class="seif" id="v-3-38">
+      <span class="seif-num">3:38</span>
+      <div class="texte-heb"><div class="heb-n"><p>וְהַחֹנִ֣ים לִפְנֵ֣י הַמִּשְׁכָּ֡ן קֵ֣דְמָה לִפְנֵי֩ אֹֽהֶל־מוֹעֵ֨ד&thinsp;<small>׀</small>&thinsp;מִזְרָ֜חָה מֹשֶׁ֣ה&thinsp;<b>׀</b> וְאַהֲרֹ֣ן וּבָנָ֗יו שֹֽׁמְרִים֙ מִשְׁמֶ֣רֶת הַמִּקְדָּ֔שׁ לְמִשְׁמֶ֖רֶת בְּנֵ֣י יִשְׂרָאֵ֑ל וְהַזָּ֥ר הַקָּרֵ֖ב יוּמָֽת׃</p></div><div class="heb-s"><p>והחנים לפני המשכן קדמה לפני אהל־מועד&thinsp;<small>׀</small>&thinsp;מזרחה משה&thinsp;<b>׀</b> ואהרן ובניו שמרים משמרת המקדש למשמרת בני ישראל והזר הקרב יומת׃</p></div></div>
+      <div class="texte-fr"><p>Pour ceux qui stationnaient à la face orientale du tabernacle, devant la tente d’assignation, au levant, c’étaient Moïse, Aaron et ses fils, chargés de la garde du sanctuaire, pour le salut des enfants d’Israël: le profane qui en approchait encourait la mort.</p></div>
+    </div><div class="seif" id="v-3-39">
+      <span class="seif-num">3:39</span>
+      <div class="texte-heb"><div class="heb-n"><p>כׇּל־פְּקוּדֵ֨י הַלְוִיִּ֜ם אֲשֶׁר֩ פָּקַ֨ד מֹשֶׁ֧ה וְׄאַׄהֲׄרֹ֛ׄןׄ עַל־פִּ֥י יְהֹוָ֖ה לְמִשְׁפְּחֹתָ֑ם כׇּל־זָכָר֙ מִבֶּן־חֹ֣דֶשׁ וָמַ֔עְלָה שְׁנַ֥יִם וְעֶשְׂרִ֖ים אָֽלֶף׃&nbsp;<span class="mam-spi-samekh">{ס}</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p></div><div class="heb-s"><p>כל־פקודי הלוים אשר פקד משה ואהרן על־פי יהוה למשפחתם כל־זכר מבן־חדש ומעלה שנים ועשרים אלף׃&nbsp;<span class="mam-spi-samekh">{ס}</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p></div></div>
+      <div class="texte-fr"><p>Le nombre total des Lévites, recensés par Moïse et Aaron, sur l’ordre de l’Éternel, selon leurs familles, le total des mâles de l’âge d’un mois et au-delà, fut de vingt-deux mille.</p></div>
+    </div><div class="seif" id="v-3-40">
+      <span class="seif-num">3:40</span>
+      <div class="texte-heb"><div class="heb-n"><p>וַיֹּ֨אמֶר יְהֹוָ֜ה אֶל־מֹשֶׁ֗ה פְּקֹ֨ד כׇּל־בְּכֹ֤ר זָכָר֙ לִבְנֵ֣י יִשְׂרָאֵ֔ל מִבֶּן־חֹ֖דֶשׁ וָמָ֑עְלָה וְשָׂ֕א אֵ֖ת מִסְפַּ֥ר שְׁמֹתָֽם׃</p></div><div class="heb-s"><p>ויאמר יהוה אל־משה פקד כל־בכר זכר לבני ישראל מבן־חדש ומעלה ושא את מספר שמתם׃</p></div></div>
+      <div class="texte-fr"><p>L’Éternel dit à Moïse: "Dénombre tous les premiers-nés mâles des enfants d’Israël, depuis l’âge d’un mois et au-dessus, et fais-en le relevé nominal.</p></div>
+    </div><div class="seif" id="v-3-41">
+      <span class="seif-num">3:41</span>
+      <div class="texte-heb"><div class="heb-n"><p>וְלָקַחְתָּ֨ אֶת־הַלְוִיִּ֥ם לִי֙ אֲנִ֣י יְהֹוָ֔ה תַּ֥חַת כׇּל־בְּכֹ֖ר בִּבְנֵ֣י יִשְׂרָאֵ֑ל וְאֵת֙ בֶּהֱמַ֣ת הַלְוִיִּ֔ם תַּ֣חַת כׇּל־בְּכ֔וֹר בְּבֶהֱמַ֖ת בְּנֵ֥י יִשְׂרָאֵֽל׃</p></div><div class="heb-s"><p>ולקחת את־הלוים לי אני יהוה תחת כל־בכר בבני ישראל ואת בהמת הלוים תחת כל־בכור בבהמת בני ישראל׃</p></div></div>
+      <div class="texte-fr"><p>Tu m’attribueras les Lévites, à moi l’Éternel, à la place de tous les premiers-nés des enfants d’Israël, et le bétail des Lévites à la place des premiers-nés du bétail des enfants d’Israël."</p></div>
+    </div><div class="seif" id="v-3-42">
+      <span class="seif-num">3:42</span>
+      <div class="texte-heb"><div class="heb-n"><p>וַיִּפְקֹ֣ד מֹשֶׁ֔ה כַּאֲשֶׁ֛ר צִוָּ֥ה יְהֹוָ֖ה אֹת֑וֹ אֶֽת־כׇּל־בְּכ֖וֹר בִּבְנֵ֥י יִשְׂרָאֵֽל׃</p></div><div class="heb-s"><p>ויפקד משה כאשר צוה יהוה אתו את־כל־בכור בבני ישראל׃</p></div></div>
+      <div class="texte-fr"><p>Moïse dénombra, comme l’Éternel le lui avait ordonné, tous les premiers-nés parmi les enfants d’Israël.</p></div>
+    </div><div class="seif" id="v-3-43">
+      <span class="seif-num">3:43</span>
+      <div class="texte-heb"><div class="heb-n"><p>וַיְהִי֩ כׇל־בְּכ֨וֹר זָכָ֜ר בְּמִסְפַּ֥ר שֵׁמֹ֛ת מִבֶּן־חֹ֥דֶשׁ וָמַ֖עְלָה לִפְקֻדֵיהֶ֑ם שְׁנַ֤יִם וְעֶשְׂרִים֙ אֶ֔לֶף שְׁלֹשָׁ֥ה וְשִׁבְעִ֖ים וּמָאתָֽיִם׃&nbsp;<span class="mam-spi-pe">{פ}</span><br></p></div><div class="heb-s"><p>ויהי כל־בכור זכר במספר שמת מבן־חדש ומעלה לפקדיהם שנים ועשרים אלף שלשה ושבעים ומאתים׃&nbsp;<span class="mam-spi-pe">{פ}</span><br></p></div></div>
+      <div class="texte-fr"><p>Or, la somme des premiers-nés mâles, comptés par noms depuis l’âge d’un mois et au-delà, dans ce recensement, fut de vingt-deux mille deux cent soixante-treize.</p></div>
+    </div><div class="seif" id="v-3-44">
+      <span class="seif-num">3:44</span>
+      <div class="texte-heb"><div class="heb-n"><p>וַיְדַבֵּ֥ר יְהֹוָ֖ה אֶל־מֹשֶׁ֥ה לֵּאמֹֽר׃</p></div><div class="heb-s"><p>וידבר יהוה אל־משה לאמר׃</p></div></div>
+      <div class="texte-fr"><p>Et l’Éternel parla ainsi à Moïse:</p></div>
+    </div><div class="seif" id="v-3-45">
+      <span class="seif-num">3:45</span>
+      <div class="texte-heb"><div class="heb-n"><p>קַ֣ח אֶת־הַלְוִיִּ֗ם תַּ֤חַת כׇּל־בְּכוֹר֙ בִּבְנֵ֣י יִשְׂרָאֵ֔ל וְאֶת־בֶּהֱמַ֥ת הַלְוִיִּ֖ם תַּ֣חַת בְּהֶמְתָּ֑ם וְהָיוּ־לִ֥י הַלְוִיִּ֖ם אֲנִ֥י יְהֹוָֽה׃</p></div><div class="heb-s"><p>קח את־הלוים תחת כל־בכור בבני ישראל ואת־בהמת הלוים תחת בהמתם והיו־לי הלוים אני יהוה׃</p></div></div>
+      <div class="texte-fr"><p>"Prends les Lévites à la place de tous les premiers-nés des enfants d’Israël, et le bétail des Lévites à la place de leur bétail, les Lévites devant m’appartenir, à moi l’Éternel.</p></div>
+    </div><div class="seif" id="v-3-46">
+      <span class="seif-num">3:46</span>
+      <div class="texte-heb"><div class="heb-n"><p>וְאֵת֙ פְּדוּיֵ֣י הַשְּׁלֹשָׁ֔ה וְהַשִּׁבְעִ֖ים וְהַמָּאתָ֑יִם הָעֹֽדְפִים֙ עַל־הַלְוִיִּ֔ם מִבְּכ֖וֹר בְּנֵ֥י יִשְׂרָאֵֽל׃</p></div><div class="heb-s"><p>ואת פדויי השלשה והשבעים והמאתים העדפים על־הלוים מבכור בני ישראל׃</p></div></div>
+      <div class="texte-fr"><p>Pour la rançon des deux cent soixante-treize, excédent des premiers-nés israélites sur le nombre des Lévites,</p></div>
+    </div><div class="seif" id="v-3-47">
+      <span class="seif-num">3:47</span>
+      <div class="texte-heb"><div class="heb-n"><p>וְלָקַחְתָּ֗ חֲמֵ֧שֶׁת חֲמֵ֛שֶׁת שְׁקָלִ֖ים לַגֻּלְגֹּ֑לֶת בְּשֶׁ֤קֶל הַקֹּ֙דֶשׁ֙ תִּקָּ֔ח עֶשְׂרִ֥ים גֵּרָ֖ה הַשָּֽׁקֶל׃</p></div><div class="heb-s"><p>ולקחת חמשת חמשת שקלים לגלגלת בשקל הקדש תקח עשרים גרה השקל׃</p></div></div>
+      <div class="texte-fr"><p>tu prendras cinq sicles par chaque tête; tu les prendras selon le poids du sanctuaire, à vingt ghéra le sicle,</p></div>
+    </div><div class="seif" id="v-3-48">
+      <span class="seif-num">3:48</span>
+      <div class="texte-heb"><div class="heb-n"><p>וְנָתַתָּ֣ה הַכֶּ֔סֶף לְאַהֲרֹ֖ן וּלְבָנָ֑יו פְּדוּיֵ֕י הָעֹדְפִ֖ים בָּהֶֽם׃</p></div><div class="heb-s"><p>ונתתה הכסף לאהרן ולבניו פדויי העדפים בהם׃</p></div></div>
+      <div class="texte-fr"><p>et tu donneras cet argent à Aaron et à ses fils, comme rachat de la portion excédante."</p></div>
+    </div><div class="seif" id="v-3-49">
+      <span class="seif-num">3:49</span>
+      <div class="texte-heb"><div class="heb-n"><p>וַיִּקַּ֣ח מֹשֶׁ֔ה אֵ֖ת כֶּ֣סֶף הַפִּדְי֑וֹם מֵאֵת֙ הָעֹ֣דְפִ֔ים עַ֖ל פְּדוּיֵ֥י הַלְוִיִּֽם׃</p></div><div class="heb-s"><p>ויקח משה את כסף הפדיום מאת העדפים על פדויי הלוים׃</p></div></div>
+      <div class="texte-fr"><p>Moïse recueillit le montant de la rançon, donnée par ceux qui étaient en plus du nombre racheté par les Lévites.</p></div>
+    </div><div class="seif" id="v-3-50">
+      <span class="seif-num">3:50</span>
+      <div class="texte-heb"><div class="heb-n"><p>מֵאֵ֗ת בְּכ֛וֹר בְּנֵ֥י יִשְׂרָאֵ֖ל לָקַ֣ח אֶת־הַכָּ֑סֶף חֲמִשָּׁ֨ה וְשִׁשִּׁ֜ים וּשְׁלֹ֥שׁ מֵא֛וֹת וָאֶ֖לֶף בְּשֶׁ֥קֶל הַקֹּֽדֶשׁ׃</p></div><div class="heb-s"><p>מאת בכור בני ישראל לקח את־הכסף חמשה וששים ושלש מאות ואלף בשקל הקדש׃</p></div></div>
+      <div class="texte-fr"><p>C’est des premiers-nés des enfants d’Israël qu’il reçut cette somme, mille trois cent soixante-cinq sicles, au poids du sanctuaire.</p></div>
+    </div><div class="seif" id="v-3-51">
+      <span class="seif-num">3:51</span>
+      <div class="texte-heb"><div class="heb-n"><p>וַיִּתֵּ֨ן מֹשֶׁ֜ה אֶת־כֶּ֧סֶף הַפְּדֻיִ֛ם לְאַהֲרֹ֥ן וּלְבָנָ֖יו עַל־פִּ֣י יְהֹוָ֑ה כַּאֲשֶׁ֛ר צִוָּ֥ה יְהֹוָ֖ה אֶת־מֹשֶֽׁה׃&nbsp;<span class="mam-spi-pe">{פ}</span><br></p></div><div class="heb-s"><p>ויתן משה את־כסף הפדים לאהרן ולבניו על־פי יהוה כאשר צוה יהוה את־משה׃&nbsp;<span class="mam-spi-pe">{פ}</span><br></p></div></div>
+      <div class="texte-fr"><p>Et Moïse remit le montant du rachat à Aaron et à ses fils, sur l’ordre de l’Éternel, ainsi que l’Éternel l’avait prescrit à Moïse.</p></div>
+    </div><div class="seif" id="v-4-1">
+      <span class="seif-num">4:1</span>
+      <div class="texte-heb"><div class="heb-n"><p>וַיְדַבֵּ֣ר יְהֹוָ֔ה אֶל־מֹשֶׁ֥ה וְאֶֽל־אַהֲרֹ֖ן לֵאמֹֽר׃</p></div><div class="heb-s"><p>וידבר יהוה אל־משה ואל־אהרן לאמר׃</p></div></div>
+      <div class="texte-fr"><p>L’Éternel parla à Moïse et à Aaron en ces termes:</p></div>
+    </div><div class="seif" id="v-4-2">
+      <span class="seif-num">4:2</span>
+      <div class="texte-heb"><div class="heb-n"><p>נָשֹׂ֗א אֶת־רֹאשׁ֙ בְּנֵ֣י קְהָ֔ת מִתּ֖וֹךְ בְּנֵ֣י לֵוִ֑י לְמִשְׁפְּחֹתָ֖ם לְבֵ֥ית אֲבֹתָֽם׃</p></div><div class="heb-s"><p>נשא את־ראש בני קהת מתוך בני לוי למשפחתם לבית אבתם׃</p></div></div>
+      <div class="texte-fr"><p>"Qu’on fasse le relevé des enfants de Kehath entre les autres descendants de Lévi, selon leurs familles, par maisons paternelles,</p></div>
+    </div><div class="seif" id="v-4-3">
+      <span class="seif-num">4:3</span>
+      <div class="texte-heb"><div class="heb-n"><p>מִבֶּ֨ן שְׁלֹשִׁ֤ים שָׁנָה֙ וָמַ֔עְלָה וְעַ֖ד בֶּן־חֲמִשִּׁ֣ים שָׁנָ֑ה כׇּל־בָּא֙ לַצָּבָ֔א לַעֲשׂ֥וֹת מְלָאכָ֖ה בְּאֹ֥הֶל מוֹעֵֽד׃</p></div><div class="heb-s"><p>מבן שלשים שנה ומעלה ועד בן־חמשים שנה כל־בא לצבא לעשות מלאכה באהל מועד׃</p></div></div>
+      <div class="texte-fr"><p>depuis l’âge de trente ans et plus, jusqu’à l’âge de cinquante ans: quiconque est admissible au service, à l’exécution d’une tâche dans la tente d’assignation.</p></div>
+    </div><div class="seif" id="v-4-4">
+      <span class="seif-num">4:4</span>
+      <div class="texte-heb"><div class="heb-n"><p>זֹ֛את עֲבֹדַ֥ת בְּנֵי־קְהָ֖ת בְּאֹ֣הֶל מוֹעֵ֑ד קֹ֖דֶשׁ הַקֳּדָשִֽׁים׃</p></div><div class="heb-s"><p>זאת עבדת בני־קהת באהל מועד קדש הקדשים׃</p></div></div>
+      <div class="texte-fr"><p>Voici la tâche des enfants de Kehath, dans la tente d’assignation: elle concerne les choses très saintes.</p></div>
+    </div><div class="seif" id="v-4-5">
+      <span class="seif-num">4:5</span>
+      <div class="texte-heb"><div class="heb-n"><p>וּבָ֨א אַהֲרֹ֤ן וּבָנָיו֙ בִּנְסֹ֣עַ הַֽמַּחֲנֶ֔ה וְהוֹרִ֕דוּ אֵ֖ת פָּרֹ֣כֶת הַמָּסָ֑ךְ וְכִ֨סּוּ־בָ֔הּ אֵ֖ת אֲרֹ֥ן הָעֵדֻֽת׃</p></div><div class="heb-s"><p>ובא אהרן ובניו בנסע המחנה והורדו את פרכת המסך וכסו־בה את ארן העדת׃</p></div></div>
+      <div class="texte-fr"><p>Aaron entrera avec ses fils, lorsque le camp devra partir; ils détacheront le voile protecteur, et en couvriront l’arche du statut;</p></div>
+    </div><div class="seif" id="v-4-6">
+      <span class="seif-num">4:6</span>
+      <div class="texte-heb"><div class="heb-n"><p>וְנָתְנ֣וּ עָלָ֗יו כְּסוּי֙ ע֣וֹר תַּ֔חַשׁ וּפָרְשׂ֧וּ בֶֽגֶד־כְּלִ֛יל תְּכֵ֖לֶת מִלְמָ֑עְלָה וְשָׂמ֖וּ בַּדָּֽיו׃</p></div><div class="heb-s"><p>ונתנו עליו כסוי עור תחש ופרשו בגד־כליל תכלת מלמעלה ושמו בדיו׃</p></div></div>
+      <div class="texte-fr"><p>ils mettront encore dessus une housse de peau de tahach, étendront par-dessus une étoffe entièrement d’azur, puis ajusteront ses barres.</p></div>
+    </div><div class="seif" id="v-4-7">
+      <span class="seif-num">4:7</span>
+      <div class="texte-heb"><div class="heb-n"><p>וְעַ֣ל&thinsp;<b>׀</b> שֻׁלְחַ֣ן הַפָּנִ֗ים יִפְרְשׂוּ֮ בֶּ֣גֶד תְּכֵ֒לֶת֒ וְנָתְנ֣וּ עָ֠לָ֠יו אֶת־הַקְּעָרֹ֤ת וְאֶת־הַכַּפֹּת֙ וְאֶת־הַמְּנַקִּיֹּ֔ת וְאֵ֖ת קְשׂ֣וֹת הַנָּ֑סֶךְ וְלֶ֥חֶם הַתָּמִ֖יד עָלָ֥יו יִהְיֶֽה׃</p></div><div class="heb-s"><p>ועל&thinsp;<b>׀</b> שלחן הפנים יפרשו בגד תכלת ונתנו עליו את־הקערת ואת־הכפת ואת־המנקית ואת קשות הנסך ולחם התמיד עליו יהיה׃</p></div></div>
+      <div class="texte-fr"><p>Sur la table de proposition ils étendront une étoffe d’azur, sur laquelle ils placeront les sébiles, les cuillers, les demi-tubes et les montants qui garnissent la table; quant au pain perpétuel, il restera dessus.</p></div>
+    </div><div class="seif" id="v-4-8">
+      <span class="seif-num">4:8</span>
+      <div class="texte-heb"><div class="heb-n"><p>וּפָרְשׂ֣וּ עֲלֵיהֶ֗ם בֶּ֚גֶד תּוֹלַ֣עַת שָׁנִ֔י וְכִסּ֣וּ אֹת֔וֹ בְּמִכְסֵ֖ה ע֣וֹר תָּ֑חַשׁ וְשָׂמ֖וּ אֶת־בַּדָּֽיו׃</p></div><div class="heb-s"><p>ופרשו עליהם בגד תולעת שני וכסו אתו במכסה עור תחש ושמו את־בדיו׃</p></div></div>
+      <div class="texte-fr"><p>Ils étendront sur ces objets une étoffe d’écarlate, qu’ils couvriront d’une housse de peau de tahach; puis ils ajusteront ses barres.</p></div>
+    </div><div class="seif" id="v-4-9">
+      <span class="seif-num">4:9</span>
+      <div class="texte-heb"><div class="heb-n"><p>וְלָקְח֣וּ&thinsp;<b>׀</b> בֶּ֣גֶד תְּכֵ֗לֶת וְכִסּ֞וּ אֶת־מְנֹרַ֤ת הַמָּאוֹר֙ וְאֶת־נֵ֣רֹתֶ֔יהָ וְאֶת־מַלְקָחֶ֖יהָ וְאֶת־מַחְתֹּתֶ֑יהָ וְאֵת֙ כׇּל־כְּלֵ֣י שַׁמְנָ֔הּ אֲשֶׁ֥ר יְשָׁרְתוּ־לָ֖הּ בָּהֶֽם׃</p></div><div class="heb-s"><p>ולקחו&thinsp;<b>׀</b> בגד תכלת וכסו את־מנרת המאור ואת־נרתיה ואת־מלקחיה ואת־מחתתיה ואת כל־כלי שמנה אשר ישרתו־לה בהם׃</p></div></div>
+      <div class="texte-fr"><p>ils prendront une étoffe d’azur, y envelopperont le candélabre servant à l’éclairage, avec ses lampes, ses mouchettes, ses godets et tous les vaisseaux à huile employés pour son service.</p></div>
+    </div><div class="seif" id="v-4-10">
+      <span class="seif-num">4:10</span>
+      <div class="texte-heb"><div class="heb-n"><p>וְנָתְנ֤וּ אֹתָהּ֙ וְאֶת־כׇּל־כֵּלֶ֔יהָ אֶל־מִכְסֵ֖ה ע֣וֹר תָּ֑חַשׁ וְנָתְנ֖וּ עַל־הַמּֽוֹט׃</p></div><div class="heb-s"><p>ונתנו אתה ואת־כל־כליה אל־מכסה עור תחש ונתנו על־המוט׃</p></div></div>
+      <div class="texte-fr"><p>Et ils le mettront, avec tous ses ustensiles, dans une enveloppe de peau de tahach, et le poseront sur une civière.</p></div>
+    </div><div class="seif" id="v-4-11">
+      <span class="seif-num">4:11</span>
+      <div class="texte-heb"><div class="heb-n"><p>וְעַ֣ל&thinsp;<b>׀</b> מִזְבַּ֣ח הַזָּהָ֗ב יִפְרְשׂוּ֙ בֶּ֣גֶד תְּכֵ֔לֶת וְכִסּ֣וּ אֹת֔וֹ בְּמִכְסֵ֖ה ע֣וֹר תָּ֑חַשׁ וְשָׂמ֖וּ אֶת־בַּדָּֽיו׃</p></div><div class="heb-s"><p>ועל&thinsp;<b>׀</b> מזבח הזהב יפרשו בגד תכלת וכסו אתו במכסה עור תחש ושמו את־בדיו׃</p></div></div>
+      <div class="texte-fr"><p>Sur l’autel d’or ils étendront une étoffe d’azur, la couvriront d’une housse de peau de tahach, et ajusteront les barres;</p></div>
+    </div><div class="seif" id="v-4-12">
+      <span class="seif-num">4:12</span>
+      <div class="texte-heb"><div class="heb-n"><p>וְלָקְחוּ֩ אֶת־כׇּל־כְּלֵ֨י הַשָּׁרֵ֜ת אֲשֶׁ֧ר יְשָֽׁרְתוּ־בָ֣ם בַּקֹּ֗דֶשׁ וְנָֽתְנוּ֙ אֶל־בֶּ֣גֶד תְּכֵ֔לֶת וְכִסּ֣וּ אוֹתָ֔ם בְּמִכְסֵ֖ה ע֣וֹר תָּ֑חַשׁ וְנָתְנ֖וּ עַל־הַמּֽוֹט׃</p></div><div class="heb-s"><p>ולקחו את־כל־כלי השרת אשר ישרתו־בם בקדש ונתנו אל־בגד תכלת וכסו אותם במכסה עור תחש ונתנו על־המוט׃</p></div></div>
+      <div class="texte-fr"><p>ils prendront tous les ustensiles employés pour le service du sanctuaire, les mettront dans une étoffe d’azur, les couvriront d’une housse de peau de tahach, et les poseront sur une civière.</p></div>
+    </div><div class="seif" id="v-4-13">
+      <span class="seif-num">4:13</span>
+      <div class="texte-heb"><div class="heb-n"><p>וְדִשְּׁנ֖וּ אֶת־הַמִּזְבֵּ֑חַ וּפָרְשׂ֣וּ עָלָ֔יו בֶּ֖גֶד אַרְגָּמָֽן׃</p></div><div class="heb-s"><p>ודשנו את־המזבח ופרשו עליו בגד ארגמן׃</p></div></div>
+      <div class="texte-fr"><p>Ils enlèveront les cendres de l’autel, sur lequel ils étendront une étoffe de pourpre.</p></div>
+    </div><div class="seif" id="v-4-14">
+      <span class="seif-num">4:14</span>
+      <div class="texte-heb"><div class="heb-n"><p>וְנָתְנ֣וּ עָ֠לָ֠יו אֶֽת־כׇּל־כֵּלָ֞יו אֲשֶׁ֣ר יְֽשָׁרְת֧וּ עָלָ֣יו בָּהֶ֗ם אֶת־הַמַּחְתֹּ֤ת אֶת־הַמִּזְלָגֹת֙ וְאֶת־הַיָּעִ֣ים וְאֶת־הַמִּזְרָקֹ֔ת כֹּ֖ל כְּלֵ֣י הַמִּזְבֵּ֑חַ וּפָרְשׂ֣וּ עָלָ֗יו כְּס֛וּי ע֥וֹר תַּ֖חַשׁ וְשָׂמ֥וּ בַדָּֽיו׃</p></div><div class="heb-s"><p>ונתנו עליו את־כל־כליו אשר ישרתו עליו בהם את־המחתת את־המזלגת ואת־היעים ואת־המזרקת כל כלי המזבח ופרשו עליו כסוי עור תחש ושמו בדיו׃</p></div></div>
+      <div class="texte-fr"><p>Ils mettront là-dessus tous les ustensiles destinés à son service: brasiers, fourches, pelles, bassins, tous les ustensiles de cet autel; ils déploieront par-dessus une housse de peau de tahach, et ajusteront les barres.</p></div>
+    </div><div class="seif" id="v-4-15">
+      <span class="seif-num">4:15</span>
+      <div class="texte-heb"><div class="heb-n"><p>וְכִלָּ֣ה אַֽהֲרֹן־וּ֠בָנָ֠יו לְכַסֹּ֨ת אֶת־הַקֹּ֜דֶשׁ וְאֶת־כׇּל־כְּלֵ֣י הַקֹּ֘דֶשׁ֮ בִּנְסֹ֣עַ הַֽמַּחֲנֶה֒ וְאַחֲרֵי־כֵ֗ן יָבֹ֤אוּ בְנֵי־קְהָת֙ לָשֵׂ֔את וְלֹֽא־יִגְּע֥וּ אֶל־הַקֹּ֖דֶשׁ וָמֵ֑תוּ אֵ֛לֶּה מַשָּׂ֥א בְנֵֽי־קְהָ֖ת בְּאֹ֥הֶל מוֹעֵֽד׃</p></div><div class="heb-s"><p>וכלה אהרן־ובניו לכסת את־הקדש ואת־כל־כלי הקדש בנסע המחנה ואחרי־כן יבאו בני־קהת לשאת ולא־יגעו אל־הקדש ומתו אלה משא בני־קהת באהל מועד׃</p></div></div>
+      <div class="texte-fr"><p>Aaron et ses fils achèveront ainsi d’envelopper les choses saintes et tous les ustensiles sacrés, lors du départ du camp; alors seulement viendront les enfants de Kehath pour les porter, car ils ne doivent pas toucher aux choses saintes, sous peine de mort. C’est là la charge des enfants de Kehath dans la tente d’assignation.</p></div>
+    </div><div class="seif" id="v-4-16">
+      <span class="seif-num">4:16</span>
+      <div class="texte-heb"><div class="heb-n"><p>וּפְקֻדַּ֞ת אֶלְעָזָ֣ר&thinsp;<b>׀</b> בֶּן־אַהֲרֹ֣ן הַכֹּהֵ֗ן שֶׁ֤מֶן הַמָּאוֹר֙ וּקְטֹ֣רֶת הַסַּמִּ֔ים וּמִנְחַ֥ת הַתָּמִ֖יד וְשֶׁ֣מֶן הַמִּשְׁחָ֑ה פְּקֻדַּ֗ת כׇּל־הַמִּשְׁכָּן֙ וְכׇל־אֲשֶׁר־בּ֔וֹ בְּקֹ֖דֶשׁ וּבְכֵלָֽיו׃&nbsp;<span class="mam-spi-pe">{פ}</span><br></p></div><div class="heb-s"><p>ופקדת אלעזר&thinsp;<b>׀</b> בן־אהרן הכהן שמן המאור וקטרת הסמים ומנחת התמיד ושמן המשחה פקדת כל־המשכן וכל־אשר־בו בקדש ובכליו׃&nbsp;<span class="mam-spi-pe">{פ}</span><br></p></div></div>
+      <div class="texte-fr"><p>Les fonctions d’Eléazar, fils d’Aaron le pontife, comprendront l’huile du luminaire, l’encens aromatique, l’oblation perpétuelle et l’huile d’onction, la surveillance du tabernacle entier et de tout ce qu’il renferme, du sanctuaire et de son appareil."</p></div>
+    </div><div class="seif" id="v-4-17">
+      <span class="seif-num">4:17</span>
+      <div class="texte-heb"><div class="heb-n"><p>וַיְדַבֵּ֣ר יְהֹוָ֔ה אֶל־מֹשֶׁ֥ה וְאֶֽל־אַהֲרֹ֖ן לֵאמֹֽר׃</p></div><div class="heb-s"><p>וידבר יהוה אל־משה ואל־אהרן לאמר׃</p></div></div>
+      <div class="texte-fr"><p>L’Éternel parla ainsi à Moïse et à Aaron:</p></div>
+    </div><div class="seif" id="v-4-18">
+      <span class="seif-num">4:18</span>
+      <div class="texte-heb"><div class="heb-n"><p>אַל־תַּכְרִ֕יתוּ אֶת־שֵׁ֖בֶט מִשְׁפְּחֹ֣ת הַקְּהָתִ֑י מִתּ֖וֹךְ הַלְוִיִּֽם׃</p></div><div class="heb-s"><p>אל־תכריתו את־שבט משפחת הקהתי מתוך הלוים׃</p></div></div>
+      <div class="texte-fr"><p>"N’exposez point la branche des familles issues de Kehath à disparaître du milieu des Lévites;</p></div>
+    </div><div class="seif" id="v-4-19">
+      <span class="seif-num">4:19</span>
+      <div class="texte-heb"><div class="heb-n"><p>וְזֹ֣את&thinsp;<b>׀</b> עֲשׂ֣וּ לָהֶ֗ם וְחָיוּ֙ וְלֹ֣א יָמֻ֔תוּ בְּגִשְׁתָּ֖ם אֶת־קֹ֣דֶשׁ הַקֳּדָשִׁ֑ים אַהֲרֹ֤ן וּבָנָיו֙ יָבֹ֔אוּ וְשָׂמ֣וּ אוֹתָ֗ם אִ֥ישׁ אִ֛ישׁ עַל־עֲבֹדָת֖וֹ וְאֶל־מַשָּׂאֽוֹ׃</p></div><div class="heb-s"><p>וזאת&thinsp;<b>׀</b> עשו להם וחיו ולא ימתו בגשתם את־קדש הקדשים אהרן ובניו יבאו ושמו אותם איש איש על־עבדתו ואל־משאו׃</p></div></div>
+      <div class="texte-fr"><p>mais agissez ainsi à leur égard, afin qu’ils vivent au lieu de mourir, lorsqu’ils approcheront des saintetés éminentes: Aaron et ses fils viendront, et les commettront chacun à sa tâche et à ce qu’il doit porter,</p></div>
+    </div><div class="seif" id="v-4-20">
+      <span class="seif-num">4:20</span>
+      <div class="texte-heb"><div class="heb-n"><p>וְלֹא־יָבֹ֧אוּ לִרְא֛וֹת כְּבַלַּ֥ע אֶת־הַקֹּ֖דֶשׁ וָמֵֽתוּ׃&nbsp;<span class="mam-spi-pe">{פ}</span><br></p></div><div class="heb-s"><p>ולא־יבאו לראות כבלע את־הקדש ומתו׃&nbsp;<span class="mam-spi-pe">{פ}</span><br></p></div></div>
+      <div class="texte-fr"><p>de peur qu’ils n’entrent pour regarder, fût-ce un instant, les choses saintes, et qu’ils ne meurent."</p></div>
+    </div>
+</div>
+
+</div>
+
+<div class="sec" id="s-t2">
+  <div class="synthese-bloc"><p>La paracha <b>Bamidbar</b> (Nombres 1:1 à 4:20) ouvre le quatrième livre de la Torah. Au désert du Sinaï, un mois après l'érection du Tabernacle, D.ieu ordonne à Moïse de dénombrer les hommes de vingt ans et plus, aptes au service, tribu par tribu. La paracha décrit ensuite la disposition du camp autour du Tabernacle, la généalogie d'Aaron, la mission des Lévites, choisis à la place des premiers-nés, et les tâches de chaque famille lévitique, notamment celle de Kehath, chargée des objets les plus saints.</p>
+<h4>Plan</h4>
+
+<table style="width:100%; border-collapse:collapse; margin:12px 0;">
+<tr><th style="background:var(--surface2, #eef3f9); padding:8px; border:1px solid var(--border,#e2e8f0);">Versets</th><th style="background:var(--surface2, #eef3f9); padding:8px; border:1px solid var(--border,#e2e8f0);">Sujet</th><th style="background:var(--surface2, #eef3f9); padding:8px; border:1px solid var(--border,#e2e8f0);">Contenu</th></tr>
+<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">1:1-19</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Le recensement</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Ordre du dénombrement ; les douze princes de tribus</td></tr>
+<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">1:20-46</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Les chiffres</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Tribu par tribu : total de 603 550 hommes</td></tr>
+<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">1:47-54</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Les Lévites écartés</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Non comptés ; préposés au Tabernacle ; campent autour de lui</td></tr>
+<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">2:1-34</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Les camps</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Quatre bannières de trois tribus : Juda, Ruben, Éphraïm, Dan</td></tr>
+<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">3:1-13</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Aaron et les Lévites</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Fils d'Aaron ; Lévites donnés à Aaron ; échange avec les premiers-nés</td></tr>
+<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">3:14-39</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Recensement des Lévites</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Dès l'âge d'un mois : 22 000 ; Guershon, Kehath, Merari</td></tr>
+<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">3:40-51</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Rachat des premiers-nés</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">22 273 premiers-nés ; 273 rachetés à cinq sicles ; 1 365 sicles</td></tr>
+<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">4:1-20</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Les tâches de Kehath</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Couvrir l'arche, la table, le candélabre, les autels ; ne pas voir le sacré</td></tr>
+</table>
+<h4>Le recensement (1:1-46)</h4>
+<p>Le premier jour du deuxième mois de la deuxième année après la sortie d'Égypte, D.ieu parle à Moïse dans la tente d'assignation. Il ordonne de compter tous les hommes de vingt ans et plus, aptes au service militaire, « selon leurs familles et leurs maisons paternelles ». Un prince par tribu assiste Moïse et Aaron : Éliçour (Ruben), Cheloumiël (Siméon), Na'hchon (Juda), Netanel (Issachar), Éliav (Zabulon), Élichama (Éphraïm), Gamliel (Manassé), Avidan (Benjamin), Ahiézer (Dan), Pagiel (Asher), Élyasaf (Gad) et Ahira (Nephtali). Le total est de 603 550 hommes.</p>
+<h4>Les Lévites et les bannières (1:47-2:34)</h4>
+<p>La tribu de Lévi n'est pas comptée avec les autres : elle garde le Tabernacle, le démonte et le dresse, et campe autour de lui « afin qu'il n'y ait pas de colère » contre la communauté. Les autres tribus campent chacune sous sa bannière, à distance, en quatre camps : Juda à l'est (186 400 hommes), Ruben au sud (151 450), Éphraïm à l'ouest (108 100) et Dan au nord (157 600). Quand le camp se met en marche, il garde la même disposition, avec le Tabernacle et les Lévites au centre.</p>
+<h4>Les fils d'Aaron et les Lévites (3:1-13)</h4>
+<p>Les générations d'Aaron et de Moïse sont énumérées : Nadav, Avihou, Élazar et Itamar. Nadav et Avihou sont morts pour avoir offert un feu étranger. La tribu de Lévi est donnée à Aaron et à ses fils pour les assister. D.ieu déclare : « J'ai pris les Lévites parmi les enfants d'Israël à la place de tous les premiers-nés » : depuis la mort des premiers-nés d'Égypte, tout premier-né lui appartient.</p>
+<h4>Les trois familles lévitiques (3:14-39)</h4>
+<p>Les Lévites sont comptés dès l'âge d'un mois : Guershon 7 500, Kehath 8 600, Merari 6 200, soit 22 000. Chacune campe autour du Tabernacle : Guershon à l'ouest (tentures, couvertures, rideaux, cordages), Kehath au sud (arche, table, candélabre, autels, ustensiles, voile), Merari au nord (cadres, traverses, piliers, socles). Moïse, Aaron et ses fils campent à l'est. Le chef général des Lévites est Élazar.</p>
+<h4>Le rachat des premiers-nés (3:40-51)</h4>
+<p>Moïse compte les premiers-nés mâles d'Israël dès un mois : 22 273. Les Lévites les remplacent, et pour les 273 premiers-nés en surplus, Moïse reçoit cinq sicles par tête, soit 1 365 sicles, qu'il remet à Aaron et à ses fils.</p>
+<h4>Les tâches de Kehath (4:1-20)</h4>
+<p>Les Kehatites de trente à cinquante ans portent les objets très saints. Au départ du camp, Aaron et ses fils entrent, enveloppent l'arche dans le voile et des couvertures (peau de tahach, étoffe d'azur), couvrent la table, le candélabre, l'autel d'or, les ustensiles et l'autel des holocaustes. Ce n'est qu'ensuite que les Kehatites portent les objets, sans y toucher ni les regarder : ils en mourraient. Élazar est responsable de l'huile du luminaire, de l'encens, de l'offrande perpétuelle et de l'huile d'onction.</p></div>
+</div>
+
+<div class="sec" id="s-t4">
+  <div class="synthese-bloc"><p>Rachi s'appuie sur le Midrash (Tan'houma, Bamidbar Rabba), le Sifré et le Talmud pour expliquer le recensement, l'ordre des camps et le service des Lévites.</p>
+<h4>Pourquoi compter (1:1)</h4>
+<p>Parce qu'ils lui étaient chers, D.ieu les compte de temps en temps : à la sortie d'Égypte, après le veau d'or pour connaître le nombre des survivants, et maintenant au moment où il fait résider sa Présence parmi eux.</p>
+<h4>Les Lévites non comptés (1:49)</h4>
+<p>Selon Rachi, la légion du Roi mérite d'être comptée à part. Autre explication : D.ieu savait qu'un décret frapperait tous ceux de vingt ans et plus, qui mourraient au désert (Nombres 14:29) ; il a donc épargné les Lévites, qui n'ont pas pris part à la faute des explorateurs.</p>
+<h4>Les bannières et les couleurs (2:2)</h4>
+<p>Chaque tribu a un signe distinctif : un morceau d'étoffe de la couleur de sa pierre sur le pectoral du grand prêtre, pour que chacun reconnaisse sa bannière. Trois tribus sont rassemblées sous chaque bannière.</p>
+<h4>Une distance de deux mille coudées (2:2)</h4>
+<p>Les tribus campent à distance du Tabernacle, à la mesure d'un trajet de Chabbat, deux mille coudées (Josué 3:4), pour pouvoir venir y chercher l'enseignement le Chabbat.</p>
+<h4>La marche : comme on campe, on part (2:17)</h4>
+<p>Quand la nuée se lève, les prêtres sonnent les trompettes, et Juda part le premier. Les camps marchent en gardant leur position de campement, les Lévites et les chariots au centre.</p>
+<h4>Les fils d'Aaron, fils de Moïse (3:1)</h4>
+<p>Le verset parle des fils d'Aaron mais les nomme aussi « générations de Moïse » parce qu'il leur a enseigné la Torah : celui qui enseigne la Torah au fils de son prochain, l'Écriture le compte comme s'il l'avait engendré (Sanhédrin 19b).</p>
+<h4>Un mois et plus (3:15)</h4>
+<p>On ne compte un nouveau-né qu'à partir d'un mois, âge à partir duquel il est viable. Quand Moïse demande comment entrer dans les tentes pour compter les nourrissons, D.ieu répond : « Fais ta part, et Moi la mienne » : la Présence divine se tenait à l'entrée de chaque tente.</p>
+<h4>Le voisinage des camps (3:29, 3:38)</h4>
+<p>Rachi note un enseignement des Sages : « Malheur au méchant, malheur à son voisin » : les Rubénites campaient au sud près de Kehath, et c'est de là que viennent Datan, Aviram et les deux cent cinquante hommes de la révolte de Kora'h. « Heureux le juste, heureux son voisin » : Juda, Issachar et Zabulon campaient à l'est près de Moïse et devinrent des maîtres de Torah.</p>
+<h4>Le rachat des 273 (3:46-51)</h4>
+<p>Les 22 000 Lévites rachètent les premiers-nés d'Israël. Le surplus de 273 est racheté à cinq sicles, ce qui donne 1 365 sicles. Rachi explique comment Moïse a désigné les 273 : par tirage au sort, chaque premier-né tirant une tablette marquée « cinq sicles » ou « Lévite ».</p>
+<h4>Les points sur Aaron (3:39)</h4>
+<p>Le nom d'Aaron est marqué de points dans le verset pour indiquer qu'il n'était pas compté parmi les Lévites recensés (Bekhorot 4a).</p>
+<h4>Les tâches de Kehath (4:5-20)</h4>
+<p>Aaron et ses fils enveloppent chaque objet dans sa couverture pour que les Kehatites n'aient qu'à porter. Le feu venu du ciel reposait sous l'étoffe de pourpre en forme de lion, sans la brûler, car on avait retourné un grand récipient de cuivre dessus (Yoma 21b). Ceux qui touchent les objets saints sont passibles de mort par le Ciel.</p></div>
+</div>
+
+<div class="sec" id="s-t3">
+  <div class="synthese-bloc"><p>Rachi commente le sens du recensement, la disposition des camps, le service des Lévites et le rachat des premiers-nés.</p>
+<table style="width:100%; border-collapse:collapse; margin:12px 0;">
+<tr><th style="background:var(--surface2, #eef3f9); padding:8px; border:1px solid var(--border,#e2e8f0);">Verset</th><th style="background:var(--surface2, #eef3f9); padding:8px; border:1px solid var(--border,#e2e8f0);">Commentaire de Rachi</th></tr>
+<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">« Il parla au désert du Sinaï » (1:1)</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Parce qu'ils lui étaient chers, D.ieu les compte souvent : sortie d'Égypte, après le veau d'or, avant la résidence de la Présence</td></tr>
+<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">« Selon leurs maisons paternelles » (1:2)</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Celui dont le père est d'une tribu et la mère d'une autre prend place avec la tribu de son père (Bava Batra 109b)</td></tr>
+<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">« Tout homme sortant à l'armée » (1:3)</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Nul de moins de vingt ans ne sort à l'armée</td></tr>
+<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">« Ils déclarèrent leur généalogie » (1:18)</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Ils apportèrent leurs registres et des témoins pour établir leur appartenance à une tribu</td></tr>
+<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">« Tu ne compteras pas la tribu de Lévi » (1:49)</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">La légion du Roi est comptée à part ; ou : D.ieu a épargné les Lévites du décret du désert</td></tr>
+<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">« Le profane qui s'approchera sera mis à mort » (1:51)</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Mort par le Ciel, non par un tribunal</td></tr>
+<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">« Chacun sous sa bannière, avec des signes » (2:2)</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Un signe de couleur par tribu, la couleur de sa pierre du pectoral</td></tr>
+<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">« À distance » (2:2)</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Deux mille coudées, la distance d'un trajet de Chabbat</td></tr>
+<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">« Ils partiront en premier » (2:9)</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Les camps marchent dans la même disposition que lorsqu'ils campent</td></tr>
+<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">« Générations d'Aaron et de Moïse » (3:1)</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Enseigner la Torah au fils d'autrui, c'est comme l'engendrer (Sanhédrin 19b)</td></tr>
+<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">« Ils garderont sa charge » (3:7)</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Éviter qu'un profane approche du sanctuaire ; les Lévites représentent tout Israël, d'où les dîmes</td></tr>
+<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">« Je prends les Lévites » (3:12)</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">D.ieu les réclame en échange des premiers-nés qui lui appartiennent</td></tr>
+<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">« D'un mois et plus » (3:15)</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Âge à partir duquel un enfant est viable</td></tr>
+<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">« Sur l'ordre de D.ieu » (3:16)</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Moïse comptait à l'entrée des tentes, avec la Présence divine qui l'y précédait</td></tr>
+<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">« Les Kehatites au sud » (3:29)</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Voisins de Ruben : malheur au méchant, malheur à son voisin (Kora'h)</td></tr>
+<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">« Les points sur Aaron » (3:39)</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Aaron n'était pas compté parmi les Lévites recensés (Bekhorot 4a)</td></tr>
+<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">« Les bêtes des Lévites » (3:45)</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Elles ne rachètent que les premiers-nés d'ânes</td></tr>
+<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">« Mille trois cent soixante-cinq » (3:50)</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">200 × 5 + 70 × 5 + 3 × 5 sicles</td></tr>
+<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">« Les saintetés des saintetés » (4:4)</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">L'arche, la table, le candélabre, les autels, le voile et les ustensiles</td></tr>
+<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">« Ils ne mourront pas » (4:15)</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Celui qui touche aux objets saints est passible de mort par le Ciel</td></tr>
+<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">« Ne retranchez pas la tribu de Kehath » (4:18)</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">N'amenez pas les Kehatites à mourir en touchant les objets</td></tr>
+</table><div class="commentaires-sources">D'apres Rashi</div></div>
+</div>
+
+<div class="sec" id="s-t5">
+  <div class="synthese-bloc"><p>La paracha est la source de lois sur le recensement, le rôle des Lévites, le rachat du premier-né et l'étude de la Torah.</p>
+<ul>
+<li><b>Le premier-né de l'homme.</b> Il appartient à D.ieu depuis la plaie des premiers-nés d'Égypte. Le père le rachète auprès d'un cohen pour cinq sicles (3:47), cérémonie du <i>pidyon haben</i> le trente et unième jour (Choulhan Aroukh, <a href="../choulhan-aroukh/yd_305.html">Yoré Dé'a 305</a> et <a href="../choulhan-aroukh/yd_306.html">306</a>).</li>
+<li><b>Les Lévites et les dîmes.</b> Les Lévites tiennent la place des Israélites au service du Temple ; c'est pourquoi ils reçoivent la dîme (Rachi sur 3:8).</li>
+<li><b>L'accès aux objets saints.</b> Un profane qui prend part au service du Tabernacle est passible de mort par le Ciel (1:51, 3:10) ; le principe a conduit à l'interdit de s'approcher du service du Temple.</li>
+<li><b>Compter les personnes.</b> On évite de compter directement les personnes ; on compte des pièces ou des mots (Yoma 22b). Cette règle découle de l'usage de compter les Israélites par les sicles (Rachi sur 1:2).</li>
+<li><b>Enseigner la Torah.</b> Celui qui enseigne la Torah au fils de son prochain est considéré comme l'ayant engendré (Sanhédrin 19b ; Rachi sur 3:1). Voir Choulhan Aroukh, <a href="../choulhan-aroukh/yd_245.html">Yoré Dé'a 245</a> sur les obligations de l'enseignant et de l'élève.</li>
+<li><b>Le désert du Sinaï et la Torah.</b> La paracha de Bamidbar se lit toujours avant Chavouot ; le Midrash relie le don de la Torah au désert et à l'humilité (Bamidbar Rabba).</li>
+</ul>
+
+<p>Pour toute situation concrète, il faut consulter un rabbin compétent.</p></div>
+</div>
+
+<div class="nav-bas"><a class="hbtn" href="paracha_bechukotai.html">← Bechukotai</a><a class="hbtn qcm" href="qcm_paracha_bamidbar-paracha.html">📝 Faire le QCM</a><a class="hbtn" href="index.html">☰ Toutes les parachiot</a><a class="hbtn" href="paracha_nasso.html">Nasso →</a></div>
+</main>
+
+<footer>
+  Fait avec soin pour bien etudier 📖
+  <div class="fc"><strong>© 2026 Ton Coach Scolaire</strong> — Tous droits reserves<br>Sources : <a href="https://www.sefaria.org/Numbers_1:1-4:20" target="_blank">Sefaria</a></div>
+</footer>
+</body>
+</html>

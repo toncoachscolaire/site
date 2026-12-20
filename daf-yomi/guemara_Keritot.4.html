@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<!-- seo:debut -->
+<meta name="description" content="Talmud, Keritot 4 – Le blasphème, la graisse et le sang : texte en hébreu et en français passage par passage, Rachi et Tossafot, explication, halakha et QCM.">
+<link rel="canonical" href="https://toncoachscolaire.fr/daf-yomi/guemara_Keritot.4.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Ton Coach Scolaire">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Talmud, Keritot 4 – Le blasphème, la graisse et le sang">
+<meta property="og:description" content="Talmud, Keritot 4 – Le blasphème, la graisse et le sang : texte en hébreu et en français passage par passage, Rachi et Tossafot, explication, halakha et QCM.">
+<meta property="og:url" content="https://toncoachscolaire.fr/daf-yomi/guemara_Keritot.4.html">
+<meta property="og:image" content="https://toncoachscolaire.fr/og-etudes.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="../favicon.png">
+<meta name="theme-color" content="#58CC02">
+<!-- seo:fin -->
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Le blasphème, la graisse et le sang — Ton Coach Scolaire</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Frank+Ruhl+Libre:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+
+:root{
+  --primaire:#0f766e; --primaire-clair:#f0fdfa; --texte-primaire:#134e4a;
+  --secondaire:#b45309; --secondaire-clair:#fff7ed;
+  --ink:#0f172a; --ink2:#475569; --card:#fff; --surface2:#f8fafc;
+  --shadow-card:0 1px 3px rgba(0,0,0,.08);
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:'Plus Jakarta Sans',sans-serif;background:#f8fafc;color:var(--ink)}
+header{background:linear-gradient(135deg,#020617 0%,#0c1445 50%,#0f766e 100%);padding:28px 16px;color:#fff}
+.hi{max-width:980px;margin:auto}
+.hi img{height:40px;margin-bottom:10px}
+.hbdg{display:inline-block;background:rgba(255,255,255,.15);padding:4px 12px;border-radius:20px;font-size:.72rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;margin-bottom:10px}
+.hi h1{margin:6px 0;font-size:1.6rem;font-weight:800}
+.hi p{margin:0;opacity:.85;font-size:.95rem}
+.ref-heb{font-family:'Frank Ruhl Libre','Times New Roman',serif;direction:rtl;font-size:1.1rem;opacity:.9;margin-top:6px}
+
+.tw{background:#fff;border-bottom:1px solid #e2e8f0;position:sticky;top:0;z-index:10}
+.tabs{max-width:980px;margin:auto;display:flex;gap:4px;padding:8px 16px;overflow-x:auto}
+.tab{border:none;background:transparent;padding:10px 16px;border-radius:10px;font-weight:700;font-size:.88rem;cursor:pointer;color:var(--ink2);white-space:nowrap}
+.tab.active{background:var(--primaire-clair);color:var(--texte-primaire)}
+
+main{max-width:980px;margin:auto;padding:20px 16px 40px}
+.sec{display:none}
+.sec.active{display:block}
+
+.bloc-texte{background:var(--card);border-radius:16px;box-shadow:var(--shadow-card);overflow:hidden;margin-bottom:16px}
+.bloc-hd{padding:14px 18px;background:var(--primaire-clair);color:var(--texte-primaire);font-weight:800;font-size:.9rem;display:flex;justify-content:space-between;align-items:center}
+.toggle-btn{background:#fff;border:1px solid var(--primaire);color:var(--primaire);border-radius:20px;padding:5px 14px;font-size:.75rem;font-weight:700;cursor:pointer}
+.bloc-corps{padding:18px}
+.texte-heb{font-family:'Frank Ruhl Libre','Times New Roman',serif;direction:rtl;text-align:right;font-size:1.25rem;line-height:1.9;color:var(--ink)}
+.texte-heb p, .texte-fr p{margin:0 0 14px}
+.texte-heb p:last-child, .texte-fr p:last-child{margin-bottom:0}
+.texte-fr{font-size:1rem;line-height:1.75;color:var(--ink);margin-top:14px;padding-top:14px;border-top:1px dashed #e2e8f0}
+.texte-fr.masque, .texte-heb.masque{display:none}
+.langue-note{font-size:.72rem;color:var(--ink2);font-style:italic;margin-top:8px}
+.note-appel{color:var(--primaire);font-weight:700;cursor:default;font-size:.7em}
+.notes-bloc{margin-top:18px;padding-top:14px;border-top:1px solid #e2e8f0}
+.notes-titre{font-size:.72rem;font-weight:800;text-transform:uppercase;letter-spacing:.05em;color:var(--ink2);margin-bottom:8px}
+.notes-liste{margin:0;padding-left:20px;font-size:.85rem;color:var(--ink2);line-height:1.6}
+.notes-liste li{margin-bottom:6px}
+.note-num{font-weight:700;color:var(--primaire)}
+
+.commentaire{background:var(--card);border-radius:14px;box-shadow:var(--shadow-card);padding:16px 18px;margin-bottom:14px;border-left:4px solid var(--secondaire)}
+.commentaire-auteur{font-weight:800;color:var(--secondaire);font-size:.85rem;margin-bottom:8px}
+
+.halakha-bloc{background:var(--secondaire-clair);border-radius:16px;padding:20px;box-shadow:var(--shadow-card)}
+.halakha-titre{font-weight:800;color:var(--secondaire);font-size:.85rem;text-transform:uppercase;letter-spacing:.05em;margin-bottom:10px}
+.halakha-source{font-size:.82rem;color:var(--ink2);margin-top:12px;font-style:italic}
+
+.explication-bloc{background:var(--card);border-radius:16px;box-shadow:var(--shadow-card);padding:20px}
+.explication-bloc p{margin:0 0 14px;line-height:1.75;font-size:.98rem}
+.explication-bloc p:last-child{margin-bottom:0}
+.explication-bloc ul{margin:0 0 14px;padding-left:22px;line-height:1.7}
+.explication-bloc b{color:var(--texte-primaire)}
+.explication-bloc h4{font-size:.92rem;font-weight:800;color:var(--secondaire);margin:20px 0 10px;padding-top:14px;border-top:1px solid #e2e8f0}
+.explication-bloc h4:first-child{margin-top:0;padding-top:0;border-top:none}
+.explication-bloc table{font-family:'Plus Jakarta Sans',sans-serif}
+.commentaires-sources{margin-top:16px;padding-top:12px;border-top:1px dashed #e2e8f0;font-size:.75rem;color:var(--ink2);font-style:italic}
+
+.vide{color:var(--ink2);font-style:italic;font-size:.9rem;padding:20px;text-align:center}
+
+footer{text-align:center;padding:24px 16px;font-size:.82rem;color:var(--ink2)}
+footer a{color:var(--primaire)}
+.fc{margin-top:10px;font-size:.75rem}
+
+@media(max-width:600px){.hi h1{font-size:1.3rem}.texte-heb{font-size:1.1rem}}
+
+.hnav{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.hbtn{display:inline-block;background:rgba(255,255,255,.16);color:#fff;text-decoration:none;font-weight:700;font-size:.82rem;padding:8px 14px;border-radius:12px;border:1px solid rgba(255,255,255,.25)}
+.hbtn:hover{background:rgba(255,255,255,.28)}
+.hbtn.qcm{background:#fff;color:var(--texte-primaire);border-color:#fff}
+.modes{display:flex;gap:6px;flex-wrap:wrap}
+.mode-btn{background:#fff;border:1px solid var(--primaire);color:var(--primaire);border-radius:20px;padding:5px 14px;font-size:.75rem;font-weight:700;cursor:pointer;font-family:inherit}
+.mode-btn.on{background:var(--primaire);color:#fff}
+.seg-nav{display:flex;gap:6px;flex-wrap:wrap;padding:12px 18px;border-bottom:1px solid #eef2f7;background:#fff}
+.seg-nav a{min-width:30px;text-align:center;text-decoration:none;font-size:.75rem;font-weight:700;color:var(--ink2);background:var(--surface2);border-radius:8px;padding:4px 6px}
+.seg-nav a:hover{background:var(--primaire-clair);color:var(--texte-primaire)}
+.seg{padding:18px;border-bottom:1px solid #eef2f7;scroll-margin-top:64px}
+.seg:last-child{border-bottom:none}
+.seg-num{display:inline-block;background:var(--primaire);color:#fff;font-weight:800;font-size:.72rem;border-radius:8px;padding:3px 10px;margin-bottom:10px;letter-spacing:.03em}
+.seg .texte-fr{margin-top:12px;padding-top:12px}
+.bil[data-mode="fr"] .seg>.texte-heb{display:none}
+.bil[data-mode="fr"] .seg>.texte-fr{margin-top:0;padding-top:0;border-top:none}
+.bil[data-mode="heb"] .seg>.texte-fr{display:none}
+.bil .heb-s{display:none}
+.bil.sans-nikud .heb-n{display:none}
+.bil.sans-nikud .heb-s{display:block}
+.rcom{margin-top:12px;border:1px solid #e2e8f0;border-radius:12px;background:var(--surface2);overflow:hidden}
+.rcom>summary{cursor:pointer;padding:10px 14px;font-weight:700;font-size:.84rem;color:var(--secondaire);list-style:none;display:flex;justify-content:space-between;gap:8px}
+.rcom>summary::-webkit-details-marker{display:none}
+.rcom>summary::after{content:"▾";color:var(--ink2)}
+.rcom[open]>summary::after{content:"▴"}
+.rcom[open]>summary{border-bottom:1px solid #e2e8f0}
+.rnote{padding:10px 14px;border-bottom:1px dashed #e2e8f0;background:#fff;font-family:'Frank Ruhl Libre','Times New Roman',serif;direction:rtl;text-align:right;font-size:1.02rem;line-height:1.8}
+.rnote:last-child{border-bottom:none}
+.page-a-b{padding:8px 18px;background:var(--secondaire-clair);color:var(--secondaire);font-weight:800;font-size:.8rem;letter-spacing:.04em}
+@media(max-width:600px){.seg{padding:14px}}
+
+.ad-banner{display:block;max-width:900px;margin:18px auto 0;padding:0 16px;text-decoration:none}
+.ad-banner-inner{display:flex;align-items:center;gap:14px;background:var(--card);border-radius:18px;padding:14px 18px;box-shadow:var(--shadow-card);transition:transform .15s}
+.ad-banner:hover .ad-banner-inner{transform:translateY(-2px)}
+.ad-banner-tag{flex-shrink:0;font-size:.62rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--ink2);background:var(--surface2);border-radius:20px;padding:3px 10px}
+.ad-banner-icon{flex-shrink:0;width:46px;height:46px;object-fit:contain;background:var(--surface2);border-radius:12px;padding:4px}
+.ad-banner-text{flex:1;min-width:0}
+.ad-banner-title{font-size:.96rem;font-weight:800;color:var(--ink);margin-bottom:2px}
+.ad-banner-sub{font-size:.83rem;color:var(--ink2);font-weight:500}
+.ad-banner-cta{flex-shrink:0;font-size:.8rem;font-weight:800;color:var(--ink);background:#ffd166;padding:8px 16px;border-radius:12px;white-space:nowrap}
+@media(max-width:560px){.ad-banner-sub{display:none}.ad-banner-tag{display:none}}
+
+</style>
+<script>
+
+function showTab(id){
+  document.querySelectorAll('.sec').forEach(s=>s.classList.remove('active'));
+  document.querySelectorAll('.tab').forEach(t=>t.classList.remove('active'));
+  document.getElementById('s-'+id).classList.add('active');
+  document.getElementById('tab-'+id).classList.add('active');
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+function toggleLangue(blocId, langueAffichee){
+  const heb = document.getElementById(blocId+'-heb');
+  const fr = document.getElementById(blocId+'-fr');
+  const src = document.getElementById(blocId+'-src');
+  [heb, fr, src].forEach(el => { if(el) el.classList.add('masque'); });
+  if(langueAffichee==='heb'){ heb.classList.remove('masque'); }
+  else if(langueAffichee==='fr'){ fr.classList.remove('masque'); }
+  else if(langueAffichee==='src' && src){ src.classList.remove('masque'); }
+}
+
+function setMode(m,btn){
+  var b=document.getElementById('daf-bil'); if(!b) return;
+  b.setAttribute('data-mode',m);
+  document.querySelectorAll('.mode-btn[data-m]').forEach(function(x){x.classList.toggle('on',x===btn)});
+}
+function toggleNikud(btn){
+  var b=document.getElementById('daf-bil'); if(!b) return;
+  btn.classList.toggle('on',b.classList.toggle('sans-nikud'));
+}
+window.onload=()=>showTab('t1');
+
+</script>
+</head>
+<body>
+
+<header>
+  <div class="hi">
+    <a href="index.html" style="display:inline-flex;" title="Retour à l'accueil Daf Yomi">
+      <img src="../TonCoachScolaire.png" alt="Ton Coach Scolaire" onerror="this.style.display='none'">
+    </a>
+    <div class="hbdg">Keritot · Guemara</div>
+    <h1>Le blasphème, la graisse et le sang</h1>
+    <p>Daf 4</p>
+    <div class="hnav"><a class="hbtn" href="guemara_Keritot.3.html">← Daf 3</a><a class="hbtn qcm" href="qcm_guemara_Keritot.4.html">📝 Faire le QCM</a><a class="hbtn" href="index.html">☰ Tous les dapim</a><a class="hbtn" href="guemara_Keritot.5.html">Daf 5 →</a></div>
+  </div>
+</header>
+
+<div id="pub-zone" style="min-height:0;"></div>
+<script>
+fetch('../pub.html').then(r => r.ok ? r.text() : '').then(html => {
+  document.getElementById('pub-zone').innerHTML = html;
+}).catch(() => {});
+</script>
+
+<div class="tw">
+  <div class="tabs">
+    <button class="tab active" id="tab-t1" onclick="showTab('t1')">📜 Texte</button>
+    <button class="tab" id="tab-t2" onclick="showTab('t2')">💡 Explication</button>
+    <button class="tab" id="tab-t3" onclick="showTab('t3')">💬 Commentaires</button>
+    <button class="tab" id="tab-t4" onclick="showTab('t4')">⚖️ Halakha</button>
+  </div>
+</div>
+
+<main>
+
+<div class="sec active" id="s-t1">
+  <div class="bloc-texte bil" id="daf-bil" data-mode="bi">
+  <div class="bloc-hd"><span>📜 Texte et traduction</span>
+    <span class="modes">
+      <button class="mode-btn on" data-m="bi" onclick="setMode('bi',this)">Hébreu + français</button>
+      <button class="mode-btn" data-m="fr" onclick="setMode('fr',this)">Français</button>
+      <button class="mode-btn" data-m="heb" onclick="setMode('heb',this)">עברית</button>
+      <button class="mode-btn" onclick="toggleNikud(this)">Sans voyelles</button>
+    </span></div>
+  <div class="seg-nav"><a href="#seg-1">1</a><a href="#seg-2">2</a><a href="#seg-3">3</a><a href="#seg-4">4</a><a href="#seg-5">5</a><a href="#seg-6">6</a><a href="#seg-7">7</a><a href="#seg-8">8</a><a href="#seg-9">9</a><a href="#seg-10">10</a><a href="#seg-11">11</a><a href="#seg-12">12</a><a href="#seg-13">13</a><a href="#seg-14">14</a><a href="#seg-15">15</a><a href="#seg-16">16</a><a href="#seg-17">17</a><a href="#seg-18">18</a><a href="#seg-19">19</a><a href="#seg-20">20</a><a href="#seg-21">21</a><a href="#seg-22">22</a><a href="#seg-23">23</a><a href="#seg-24">24</a><a href="#seg-25">25</a><a href="#seg-26">26</a><a href="#seg-27">27</a><a href="#seg-28">28</a><a href="#seg-29">29</a><a href="#seg-30">30</a><a href="#seg-31">31</a><a href="#seg-32">32</a><a href="#seg-33">33</a><a href="#seg-34">34</a><a href="#seg-35">35</a><a href="#seg-36">36</a><a href="#seg-37">37</a><a href="#seg-38">38</a><a href="#seg-39">39</a><a href="#seg-40">40</a><a href="#seg-41">41</a><a href="#seg-42">42</a><a href="#seg-43">43</a><a href="#seg-44">44</a><a href="#seg-45">45</a><a href="#seg-46">46</a><a href="#seg-47">47</a><a href="#seg-48">48</a><a href="#seg-49">49</a><a href="#seg-50">50</a><a href="#seg-51">51</a><a href="#seg-52">52</a><a href="#seg-53">53</a><a href="#seg-54">54</a><a href="#seg-55">55</a><a href="#seg-56">56</a><a href="#seg-57">57</a><a href="#seg-58">58</a><a href="#seg-59">59</a><a href="#seg-60">60</a><a href="#seg-61">61</a><a href="#seg-62">62</a><a href="#seg-63">63</a><a href="#seg-64">64</a></div>
+  <div class="page-a-b">Amoud a</div><div class="seg" id="seg-1">
+      <span class="seg-num">1</span>
+      <div class="texte-heb"><div class="heb-n"><p>שְׂפָתָיו נֶהֱוֵי מַעֲשֶׂה גַּבֵּי מְגַדֵּף? אָמַר רָבָא: שָׁאנֵי מְגַדֵּף, הוֹאִיל וְיֶשְׁנוֹ בַּלֵּב, אֲבָל בְּעָלְמָא עֲקִימַת שְׂפָתָיו הָוֵי מַעֲשֶׂה.</p></div><div class="heb-s"><p>שפתיו נהוי מעשה גבי מגדף? אמר רבא: שאני מגדף, הואיל וישנו בלב, אבל בעלמא עקימת שפתיו הוי מעשה.</p></div></div>
+      <div class="texte-fr"><p>… de ses lèvres devrait être un acte pour le blasphémateur ! Rava a dit : le blasphémateur est différent, car [sa faute] est dans le cœur.</p></div>
+      <details class="rcom"><summary>📚 Rachi sur ce passage (2)</summary><div class="rnote">וישנו בלב - עיקר איסורו תלוי ברוע לבו ידע למי גידף הילכך לא חשיב מעשה אבל השתחואה אנו רואין משתחוה לעבודת כוכבים: </div><div class="rnote"><b>גליון:</b> הואיל וישנו בלב - עיקר איסורו במחשבת הלב ואין כאן מעשה ומה שמדבר אינו אלא משמיע איסורו אבל כפיפת קומתו היינו עיקר איסורו דאילו היה מדבר במקבל עבודת כוכבים בלא השתחואה לא מחייב דאין עיקר בלב אלא כפיפה היא החיוב. נראה לי:</div></details>
+    </div><div class="seg" id="seg-2">
+      <span class="seg-num">2</span>
+      <div class="texte-heb"><div class="heb-n"><p>מֵתִיב רַבִּי זֵירָא: יָצְאוּ עֵדִים זוֹמְמִין שֶׁאֵין בּוֹ מַעֲשֶׂה, וְאַמַּאי? הָא ״עַל פִּי״ כְּתִיב בָּהֶן! אָמַר רָבָא: שָׁאנֵי עֵדִים זוֹמְמִין, הוֹאִיל וְיֶשְׁנָן בִּרְאִיָּיה.</p></div><div class="heb-s"><p>מתיב רבי זירא: יצאו עדים זוממין שאין בו מעשה, ואמאי? הא ״על פי״ כתיב בהן! אמר רבא: שאני עדים זוממין, הואיל וישנן בראייה.</p></div></div>
+      <div class="texte-fr"><p>Rabbi Zeira a objecté : « sont exclus les témoins conspirateurs, qui ne font pas d'acte ». Mais « sur la parole de deux témoins » est écrit à leur sujet ! Rava a dit : les témoins conspirateurs sont différents, car [leur faute] est dans la vue.</p></div>
+      <details class="rcom"><summary>🔍 Tossafot sur ce passage (1)</summary><div class="rnote">הואיל וישנן בראיה - תימה מאי משני ממסית ומדיח ותירץ רבינו נסים במגילת סתרים דכיון דמגדף ישנו בלב כל הני נמי הכי הוא אבל עדים זוממין דאינן בלב אצטריך לשנויי דישנו בראיה ובספרו כתב עדים זוממין הואיל וישנו באם פי' באם לא יגיד ומפרש בפרק שבועת העדות דאין מתחייבין אלא בב"ד ולהכי מעקימת שפתים לא מחייבי דא"כ אפי' חוץ לב"ד נמי והגדתן לחוד דהיינו פיהן לא גרמא להו אבל בעלמא דמחייב ע"פ דבורן לחוד עקימת שפתיו הוי מעשה:</div></details><details class="rcom"><summary>📚 Rachi sur ce passage (3)</summary><div class="rnote">יצאו עדים זוממין - בתורת כהנים גבי פר כהן משיח והכי אמרינן אחר שריבינו דברים שהן בעבודת כוכבים ודברים שאינן בעבודת כוכבים יכול שאני מרבה המסית והמדיח ועדים זוממין ת"ל ועשה יצאו אלו שאין בהן מעשה יצאו מכלל חטאת:</div><div class="rnote">והא על פי כתיב בהו - ונימא עקימת פיו הוי מעשה:</div><div class="rnote">הואיל וישנן בראייה - עיקר עדותן בראיית העין שמעידין מה שראו הילכך לא חשיב מעשה:</div></details>
+    </div><div class="seg" id="seg-3">
+      <span class="seg-num">3</span>
+      <div class="texte-heb"><div class="heb-n"><p>הָאוֹכֵל חֵלֶב. תָּנוּ רַבָּנַן: ״כׇּל חֵלֶב שׁוֹר וְכֶשֶׂב וָעֵז לֹא תֹאכֵלוּ״ – לְחַיֵּיב עַל כׇּל אַחַת וְאַחַת, דִּבְרֵי רַבִּי יִשְׁמָעֵאל. וַחֲכָמִים אוֹמְרִים: אֵינוֹ חַיָּיב אֶלָּא אַחַת.</p></div><div class="heb-s"><p>האוכל חלב. תנו רבנן: ״כל חלב שור וכשב ועז לא תאכלו״ – לחייב על כל אחת ואחת, דברי רבי ישמעאל. וחכמים אומרים: אינו חייב אלא אחת.</p></div></div>
+      <div class="texte-fr"><p>« Celui qui mange du ‘helev. » Les Sages ont enseigné : « Toute graisse de bœuf, de mouton et de chèvre vous ne mangerez pas » (Lévitique 7:23) : pour être passible pour chacun, selon Rabbi Ichmaël ; et les Sages disent : il n'est passible que d'une [flagellation].</p></div>
+      <details class="rcom"><summary>📚 Rachi sur ce passage (1)</summary><div class="rnote">חייב על כל אחת ואחת - מלקות אם אכלן בהתראה אחת:</div></details>
+    </div><div class="seg" id="seg-4">
+      <span class="seg-num">4</span>
+      <div class="texte-heb"><div class="heb-n"><p>נֵימָא בְּהָא קָמִיפַּלְגִי, דְּרַבִּי יִשְׁמָעֵאל סָבַר: לוֹקִין עַל לָאו שֶׁבִּכְלָלוֹת, וְרַבָּנַן סָבְרִי: אֵין לוֹקִין עַל לָאו שֶׁבִּכְלָלוֹת?</p></div><div class="heb-s"><p>נימא בהא קמיפלגי, דרבי ישמעאל סבר: לוקין על לאו שבכללות, ורבנן סברי: אין לוקין על לאו שבכללות?</p></div></div>
+      <div class="texte-fr"><p>Disons qu'ils sont en désaccord sur ceci : Rabbi Ichmaël pense qu'on flagelle pour un interdit général, et les Sages qu'on ne flagelle pas pour un interdit général.</p></div>
+      <details class="rcom"><summary>📚 Rachi sur ce passage (2)</summary><div class="rnote">לוקין על לאו שבכללות - על כל אחד ואחד:</div><div class="rnote">ורבנן סברי אין לוקין - ואי תיקשי לא לילקי אפילו חדא דחדא מיהא לקי:
+</div></details>
+    </div><div class="seg" id="seg-5">
+      <span class="seg-num">5</span>
+      <div class="texte-heb"><div class="heb-n"><p>לְעוֹלָם סָבַר רַבִּי יִשְׁמָעֵאל: אֵין לוֹקִין עַל לָאו שֶׁבִּכְלָלוֹת, וְשָׁאנֵי הָכָא, דִּמְיַיתְּרִי לֵיהּ קְרָאֵי – נִכְתּוֹב קְרָא ״כׇּל חֵלֶב לֹא תֹאכֵלוּ״, ״שׁוֹר וְכֶשֶׂב וָעֵז״ לְמָה לִי? שְׁמַע מִינַּהּ לְחַלֵּק.</p></div><div class="heb-s"><p>לעולם סבר רבי ישמעאל: אין לוקין על לאו שבכללות, ושאני הכא, דמייתרי ליה קראי – נכתוב קרא ״כל חלב לא תאכלו״, ״שור וכשב ועז״ למה לי? שמע מינה לחלק.</p></div></div>
+      <div class="texte-fr"><p>En vérité, Rabbi Ichmaël pense qu'on ne flagelle pas pour un interdit général, mais ici c'est différent, car les versets sont superflus : qu'il écrive « toute graisse vous ne mangerez pas » ; pourquoi « bœuf, mouton et chèvre » ? Conclus-en : pour diviser.</p></div>
+      <details class="rcom"><summary>🔍 Tossafot sur ce passage (1)</summary><div class="rnote">שור וכשב ועז למה לי ש"מ לחלק - תימה מאי צריך ג' לחלק בחד סגי:</div></details>
+    </div><div class="seg" id="seg-6">
+      <span class="seg-num">6</span>
+      <div class="texte-heb"><div class="heb-n"><p>וְרַבָּנַן? אִי לָא כְּתִיב: ״שׁוֹר וְכֶשֶׂב וָעֵז״ הֲוָה אָמֵינָא: אֲפִילּוּ חֵלֶב חַיָּה בַּמַּשְׁמָע, לְהָכִי כְּתַב: ״שׁוֹר כֶּשֶׂב וָעֵז״, לְמֵימְרָא: דְּחֵלֶב שׁוֹר וְכֶשֶׂב וָעֵז הוּא דְּאָסוּר, אֲבָל דְּחַיָּה שְׁרֵי.</p></div><div class="heb-s"><p>ורבנן? אי לא כתיב: ״שור וכשב ועז״ הוה אמינא: אפילו חלב חיה במשמע, להכי כתב: ״שור כשב ועז״, למימרא: דחלב שור וכשב ועז הוא דאסור, אבל דחיה שרי.</p></div></div>
+      <div class="texte-fr"><p>Et les Sages ? Si n'était pas écrit « bœuf, mouton et chèvre », j'aurais dit que même la graisse de la bête sauvage est interdite ; c'est pourquoi il écrit « bœuf, mouton et chèvre », pour dire que toutes les graisses de la bête sauvage sont permises.</p></div>
+      
+    </div><div class="seg" id="seg-7">
+      <span class="seg-num">7</span>
+      <div class="texte-heb"><div class="heb-n"><p>שַׁפִּיר קָאָמְרִי לֵיהּ! אֶלָּא הַיְינוּ טַעְמָא, דְּרַבִּי יִשְׁמָעֵאל דְּקָסָבַר: אִם כֵּן, לִכְתּוֹב ״כׇּל חֵלֶב שׁוֹר לֹא תֹאכְלוּ״, ״כֶּשֶׂב וָעֵז״ לְמָה לִי? שְׁמַע מִינַּהּ לְחַלֵּק.</p></div><div class="heb-s"><p>שפיר קאמרי ליה! אלא היינו טעמא, דרבי ישמעאל דקסבר: אם כן, לכתוב ״כל חלב שור לא תאכלו״, ״כשב ועז״ למה לי? שמע מינה לחלק.</p></div></div>
+      <div class="texte-fr"><p>Ils lui répondent bien ! Plutôt, voici la raison de Rabbi Ichmaël : s'il en est ainsi, qu'il écrive « toute graisse de bœuf » ; pourquoi « mouton et chèvre » ? Conclus-en : pour diviser.</p></div>
+      
+    </div><div class="seg" id="seg-8">
+      <span class="seg-num">8</span>
+      <div class="texte-heb"><div class="heb-n"><p>וְרַבָּנַן סָבְרִי: אִי כְּתַב רַחֲמָנָא ״כׇּל חֵלֶב שׁוֹר״, הֲוָה אָמֵינָא: נֵילַף ״שׁוֹר״ ״שׁוֹר״ מִסִּינַי,</p></div><div class="heb-s"><p>ורבנן סברי: אי כתב רחמנא ״כל חלב שור״, הוה אמינא: נילף ״שור״ ״שור״ מסיני,</p></div></div>
+      <div class="texte-fr"><p>Et les Sages pensent : si le Miséricordieux avait écrit « toute graisse de bœuf », j'aurais dit : apprenons « bœuf » de « bête » dit au Sinaï (Exode 19:13).</p></div>
+      <details class="rcom"><summary>📚 Rachi sur ce passage (1)</summary><div class="rnote">ויליף שור שור משבת - למען ינוח שורך (שמות כ״ג:י״ב) מה התם חיה ועוף כיוצא בו דהכי מוקמינן בב"ק בפרק שור שנגח את הפרה (בבא קמא דף נד: ע"ש):</div></details>
+    </div><div class="seg" id="seg-9">
+      <span class="seg-num">9</span>
+      <div class="texte-heb"><div class="heb-n"><p>מָה גַּבֵּי סִינַי – חַיָּה וָעוֹף כַּיּוֹצֵא בָּהֶן, אַף גַּבֵּי אֲכִילָה – חַיָּה וָעוֹף כַּיּוֹצֵא בָּהֶן, לְהָכִי כְּתַב רַחֲמָנָא ״שׁוֹר וְכֶשֶׂב וָעֵז״, לְמֵימְרָא דְּהָנֵי דְּאָסוּר, אֲבָל חַיָּה וָעוֹף שְׁרֵי.</p></div><div class="heb-s"><p>מה גבי סיני – חיה ועוף כיוצא בהן, אף גבי אכילה – חיה ועוף כיוצא בהן, להכי כתב רחמנא ״שור וכשב ועז״, למימרא דהני דאסור, אבל חיה ועוף שרי.</p></div></div>
+      <div class="texte-fr"><p>De même qu'au Sinaï la bête sauvage et l'oiseau sont semblables, de même ici la bête sauvage et l'oiseau seraient semblables ; c'est pourquoi le Miséricordieux écrit « bœuf, mouton et chèvre », pour dire que toutes les graisses de la bête sauvage et de l'oiseau sont permises.</p></div>
+      
+    </div><div class="seg" id="seg-10">
+      <span class="seg-num">10</span>
+      <div class="texte-heb"><div class="heb-n"><p>שַׁפִּיר קָא אָמְרִי לֵיהּ! אֶלָּא הַיְינוּ טַעְמָא, דְּקָסָבַר: נִכְתּוֹב ״כׇּל חֵלֶב כֶּשֶׂב לֹא תֹאכֵלוּ״, אִי נָמֵי: ״כׇּל חֵלֶב עֵז לֹא תֹאכֵלוּ״, ״שׁוֹר וְכֶשֶׂב וָעֵז״ לְמָה לִי? שְׁמַע מִינַּהּ לְחַלֵּק.</p></div><div class="heb-s"><p>שפיר קא אמרי ליה! אלא היינו טעמא, דקסבר: נכתוב ״כל חלב כשב לא תאכלו״, אי נמי: ״כל חלב עז לא תאכלו״, ״שור וכשב ועז״ למה לי? שמע מינה לחלק.</p></div></div>
+      <div class="texte-fr"><p>Ils lui répondent bien ! Plutôt, voici la raison : qu'il écrive « toute graisse de mouton », ou « toute graisse de chèvre » ; pourquoi les trois ? Conclus-en : pour diviser.</p></div>
+      <details class="rcom"><summary>📚 Rachi sur ce passage (1)</summary><div class="rnote">כל חלב כשב - דליכא השתא ג"ש:</div></details>
+    </div><div class="seg" id="seg-11">
+      <span class="seg-num">11</span>
+      <div class="texte-heb"><div class="heb-n"><p>וְרַבָּנַן סָבְרִי: אִי כְּתַב ״כָּל חֵלֶב כֶּשֶׂב״, הֲוָה אָמֵינָא: חֵלֶב כֶּשֶׂב אָסוּר, וְשׁוֹר וָעֵז שְׁרֵי. וְכִי תֵּימָא, מַאי אוּלְמֵיהּ דְּכֶשֶׂב – מִשּׁוּם דְּנִתְרַבָּה בְּאַלְיָה,</p></div><div class="heb-s"><p>ורבנן סברי: אי כתב ״כל חלב כשב״, הוה אמינא: חלב כשב אסור, ושור ועז שרי. וכי תימא, מאי אולמיה דכשב – משום דנתרבה באליה,</p></div></div>
+      <div class="texte-fr"><p>Et les Sages pensent : s'il avait écrit « toute graisse de mouton », j'aurais dit : seulement le mouton, mais le bœuf et la chèvre sont permis. Et si tu dis : en quoi le mouton est-il plus fort ? Parce qu'il a une obligation accrue pour la queue grasse [offerte sur l'autel].</p></div>
+      
+    </div><div class="seg" id="seg-12">
+      <span class="seg-num">12</span>
+      <div class="texte-heb"><div class="heb-n"><p>וְכִדְתָנָא רַבִּי חֲנַנְיָא: לָמָּה מָנָה הַכָּתוּב אֵימוּרִין בְּשׁוֹר וְאֵימוּרִים בְּכֶשֶׂב, וְאֵימוּרִים, בְּעֵז, דִּכְתִיב: ״אַךְ בְּכוֹר שׁוֹר וְגוֹ׳?</p></div><div class="heb-s"><p>וכדתנא רבי חנניא: למה מנה הכתוב אימורין בשור ואימורים בכשב, ואימורים, בעז, דכתיב: ״אך בכור שור וגו׳?</p></div></div>
+      <div class="texte-fr"><p>Et comme l'a enseigné Rabbi ‘Hanina : pourquoi le verset a-t-il compté les parties offertes du premier-né du bœuf, celles du premier-né du mouton et celles du premier-né de la chèvre (Nombres 18:17) ?</p></div>
+      
+    </div><div class="seg" id="seg-13">
+      <span class="seg-num">13</span>
+      <div class="texte-heb"><div class="heb-n"><p>צְרִיכִי, דְּאִי כְּתַב שׁוֹר, הֲוָה אָמֵינָא: כֶּשֶׂב וָעֵז לָא יָלְפִינַן מִינֵּיהּ, דְּאִיכָּא לְמִיפְרַךְ: מָה לְשׁוֹר, שֶׁכֵּן נִתְרַבָּה בִּנְסָכִים.</p></div><div class="heb-s"><p>צריכי, דאי כתב שור, הוה אמינא: כשב ועז לא ילפינן מיניה, דאיכא למיפרך: מה לשור, שכן נתרבה בנסכים.</p></div></div>
+      <div class="texte-fr"><p>C'est nécessaire, car s'il avait écrit le bœuf, j'aurais dit que le mouton et la chèvre ne s'en apprennent pas : le bœuf a plus de libations.</p></div>
+      <details class="rcom"><summary>📚 Rachi sur ce passage (1)</summary><div class="rnote">שור נתרבה בנסכים - חצי ההין יהיה לפר:</div></details>
+    </div><div class="seg" id="seg-14">
+      <span class="seg-num">14</span>
+      <div class="texte-heb"><div class="heb-n"><p>נִכְתּוֹב רַחֲמָנָא בְּכֶשֶׂב וְנֵילַף שׁוֹר וָעֵז מִכֶּשֶׂב – אִיכָּא לְמִיפְרַךְ: מָה לְכֶשֶׂב, שֶׁכֵּן נִתְרַבָּה בְּאַלְיָה.</p></div><div class="heb-s"><p>נכתוב רחמנא בכשב ונילף שור ועז מכשב – איכא למיפרך: מה לכשב, שכן נתרבה באליה.</p></div></div>
+      <div class="texte-fr"><p>Que le Miséricordieux l'écrive pour le mouton et qu'on en apprenne le bœuf et la chèvre : le mouton a plus, pour la queue grasse.</p></div>
+      
+    </div><div class="seg" id="seg-15">
+      <span class="seg-num">15</span>
+      <div class="texte-heb"><div class="heb-n"><p>נִכְתּוֹב רַחֲמָנָא עֵז וְנֵילַף שׁוֹר וְכֶשֶׂב מִינֵּיהּ – אִיכָּא לְמִיפְרַךְ: מָה לְעֵז, שֶׁכֵּן נִתְרַבָּה אֵצֶל עֲבוֹדָה זָרָה.</p></div><div class="heb-s"><p>נכתוב רחמנא עז ונילף שור וכשב מיניה – איכא למיפרך: מה לעז, שכן נתרבה אצל עבודה זרה.</p></div></div>
+      <div class="texte-fr"><p>Qu'il l'écrive pour la chèvre et qu'on en apprenne le bœuf et le mouton : la chèvre a plus pour l'idolâtrie.</p></div>
+      <details class="rcom"><summary>📚 Rachi sur ce passage (1)</summary><div class="rnote">עז נתרבה בעבודת כוכבים - ביחיד:</div></details>
+    </div><div class="seg" id="seg-16">
+      <span class="seg-num">16</span>
+      <div class="texte-heb"><div class="heb-n"><p>מִן חַד לָא יָלְפִינַן, נִכְתּוֹב תַּרְתֵּי וְנֵילַף חֲדָא מִתַּרְתֵּי! הֵי דֵין? נֵילַף שׁוֹר מִכֶּשֶׂב וָעֵז – אִית לְהוֹן פִּירְכָא: מָה לְכֶשֶׂב וָעֵז, שֶׁכֵּן נִתְרַבּוּ אֵצֶל הַפֶּסַח!</p></div><div class="heb-s"><p>מן חד לא ילפינן, נכתוב תרתי ונילף חדא מתרתי! הי דין? נילף שור מכשב ועז – אית להון פירכא: מה לכשב ועז, שכן נתרבו אצל הפסח!</p></div></div>
+      <div class="texte-fr"><p>On n'apprend pas d'un seul ; qu'il en écrive deux et qu'on en apprenne le troisième. Lequel n'écrirait-il pas ? Le bœuf, appris du mouton et de la chèvre : ceux-ci ont plus, car ils servent au Pessa'h.</p></div>
+      <details class="rcom"><summary>📚 Rachi sur ce passage (2)</summary><div class="rnote">חד מתרי - הצד השוה שבהן שהן מין בהמה וחלבו אסור ואימורי בכוריהם קריבים:
+</div><div class="rnote">נתרבו אצל עבודת כוכבים - פר בצבור ועז ביחיד: </div></details>
+    </div><div class="seg" id="seg-17">
+      <span class="seg-num">17</span>
+      <div class="texte-heb"><div class="heb-n"><p>לָא נִכְתּוֹב כֶּשֶׂב וְנֵילַף מִשּׁוֹר וָעֵז – אִית לְהוֹן פִּירְכָא: מָה לְשׁוֹר וָעֵז, שֶׁכֵּן נִתְרַבָּה אֵצֶל עֲבוֹדָה זָרָה!</p></div><div class="heb-s"><p>לא נכתוב כשב ונילף משור ועז – אית להון פירכא: מה לשור ועז, שכן נתרבה אצל עבודה זרה!</p></div></div>
+      <div class="texte-fr"><p>Ne pas écrire le mouton, appris du bœuf et de la chèvre : ceux-ci ont plus pour l'idolâtrie.</p></div>
+      
+    </div><div class="seg" id="seg-18">
+      <span class="seg-num">18</span>
+      <div class="texte-heb"><div class="heb-n"><p>לָא נִכְתּוֹב עֵז, וְנֵילַף מִשּׁוֹר וְכֶשֶׂב – אִית לְהוֹן פִּירְכָא: מָה לְשׁוֹר וְכֶשֶׂב, שֶׁכֵּן יֵשׁ בּוֹ צַד רִיבּוּי! הִלְכָּךְ לָא יָלְפִי מֵהֲדָדֵי.</p></div><div class="heb-s"><p>לא נכתוב עז, ונילף משור וכשב – אית להון פירכא: מה לשור וכשב, שכן יש בו צד ריבוי! הלכך לא ילפי מהדדי.</p></div></div>
+      <div class="texte-fr"><p>Ne pas écrire la chèvre, appris du bœuf et du mouton : ceux-ci ont plus auprès de l'autel. [Les trois sont donc nécessaires.]</p></div>
+      <details class="rcom"><summary>📚 Rachi sur ce passage (1)</summary><div class="rnote">ה"ג מה לשור וכשב שכן יש בהן ריבוי אצל מזבח שור בנסכים וכשב באליה אבל עז אין בקרבנו ריבוי אצל מזבח:</div></details>
+    </div><div class="seg" id="seg-19">
+      <span class="seg-num">19</span>
+      <div class="texte-heb"><div class="heb-n"><p>שַׁפִּיר קָא אָמְרִי לֵיהּ! אֶלָּא לְעוֹלָם טַעְמָא דְּרַבִּי יִשְׁמָעֵאל כִּדְאָמְרִינַן מֵעִיקָּרָא, דְּאִם כֵּן נִכְתּוֹב ״כׇּל חֵלֶב״ וְלִישְׁתּוֹק. מַאי אָמְרַתְּ, הַאי דִּכְתַב ״שׁוֹר וְכֶשֶׂב וָעֵז״ לְמִשְׁרֵי חֵלֶב חַיָּה?</p></div><div class="heb-s"><p>שפיר קא אמרי ליה! אלא לעולם טעמא דרבי ישמעאל כדאמרינן מעיקרא, דאם כן נכתוב ״כל חלב״ ולישתוק. מאי אמרת, האי דכתב ״שור וכשב ועז״ למשרי חלב חיה?</p></div></div>
+      <div class="texte-fr"><p>Ils lui répondent bien ! Plutôt, la raison de Rabbi Ichmaël est en vérité celle que nous avons dite : qu'il écrive « toute graisse vous ne mangerez pas » et qu'il se taise. Et ce que tu as dit, que « bœuf, mouton et chèvre » vient permettre la bête sauvage ?</p></div>
+      
+    </div><div class="seg" id="seg-20">
+      <span class="seg-num">20</span>
+      <div class="texte-heb"><div class="heb-n"><p>הָא כִּי כְּתַב קְרָא – בְּעִנְיָינָא דְקָדָשִׁים, וְדָבָר לָמֵד מֵעִנְיָינוֹ.</p></div><div class="heb-s"><p>הא כי כתב קרא – בעניינא דקדשים, ודבר למד מעניינו.</p></div></div>
+      <div class="texte-fr"><p>Ce verset est écrit dans le passage des choses saintes, et une chose s'apprend de son contexte (Lévitique 7:25 : « la bête dont on offre un sacrifice »).</p></div>
+      <details class="rcom"><summary>📚 Rachi sur ce passage (1)</summary><div class="rnote">הא כי כתיב קרא בעניינא דקדשים כתיב - דכתיב (ויקרא ז) כי כל אוכל חלב מן הבהמה וגו' והואיל ובעניינא דקדשים כתיב ודאי אין חיה נוהגת בהו הלכך לא איצטריך שור וכבש למישרי חיה:</div></details>
+    </div><div class="seg" id="seg-21">
+      <span class="seg-num">21</span>
+      <div class="texte-heb"><div class="heb-n"><p>מִכְּלָל דְּרַבָּנַן סָבְרִי: לָא יָלְפִינַן דָּבָר לָמֵד מֵעִנְיָינוֹ? לָא, דְּכוּלֵּי עָלְמָא יָלְפִינַן דָּבָר הַלָּמֵד מֵעִנְיָינוֹ, וְהָכָא בְּהָא פְּלִיגִי, רַבִּי יִשְׁמָעֵאל סָבַר: לְמֵידִין לָאו מִלָּאו בֵּין מִלָּאו וּבֵין מִלָּאו דְּכָרֵת,</p></div><div class="heb-s"><p>מכלל דרבנן סברי: לא ילפינן דבר למד מעניינו? לא, דכולי עלמא ילפינן דבר הלמד מעניינו, והכא בהא פליגי, רבי ישמעאל סבר: למידין לאו מלאו בין מלאו ובין מלאו דכרת,</p></div></div>
+      <div class="texte-fr"><p>On en déduirait que les Sages pensent qu'on n'apprend pas une chose de son contexte ? Non ; tous admettent qu'une chose s'apprend de son contexte, et ici ils sont en désaccord sur ceci : Rabbi Ichmaël pense qu'on apprend un interdit d'un interdit, et un interdit du karet ;</p></div>
+      <details class="rcom"><summary>📚 Rachi sur ce passage (3)</summary><div class="rnote">מכלל דרבנן סברי - לא ילפינן לאו דכל חלב מעניינו בתמיה:</div><div class="rnote">דכולי עלמא ילפינן דבר למד מעניינו - בעלמא אבל הכא לאו עניינו דהאי לאו והאי כרת:</div><div class="rnote">והכא בהא קמיפלגי כו' - גירסא זו הכתובה בספרים משובשת היא ועל ידי פרשנים טועין שלא היו בקיאין בשמועה ופירשוה בשיבוש בתוך הגירסא וכך הצעה ולא יותר והכא בהא קמיפלגי מר סבר למידין לאו מלאו ולאו מכרת ומר סבר לאו מלאו ילפינן לאו מכרת לא ילפינן והכי פירושא ר' ישמעאל סבר למידין דבר מעניינו בין לאו מלאו בין לאו מכרת:</div></details>
+    </div><div class="seg" id="seg-22">
+      <span class="seg-num">22</span>
+      <div class="texte-heb"><div class="heb-n"><p>דְּ״כׇל חֵלֶב שׁוֹר וְכֶשֶׂב וָעֵז״, מִלָּאו דְּ״חֻקַּת עוֹלָם לְדֹרֹתֵיכֶם בְּכֹל מוֹשְׁבֹתֵיכֶם כׇּל חֵלֶב וְכׇל דָּם לֹא תֹאכֵלוּ״, דִּכְתִיב בְּעִנְיָינָא דְקָדָשִׁים, וּבְקָדָשִׁים לָא אִית בְּהוֹן חַיָּה, אַף ״כׇּל חֵלֶב שׁוֹר״, כִּי כְּתִיב לֵיהּ סְתָמָא לֵיכָּא לְסַפּוֹקֵי בְּחַיָּה, הִלְכָּךְ ״שׁוֹר וְכֶשֶׂב וָעֵז״ לְחַלֵּק הוּא דַּאֲתָא, לְחַיֵּיב עַל כׇּל אַחַת וְאַחַת.</p></div><div class="heb-s"><p>ד״כל חלב שור וכשב ועז״, מלאו ד״חקת עולם לדרתיכם בכל מושבתיכם כל חלב וכל דם לא תאכלו״, דכתיב בעניינא דקדשים, ובקדשים לא אית בהון חיה, אף ״כל חלב שור״, כי כתיב ליה סתמא ליכא לספוקי בחיה, הלכך ״שור וכשב ועז״ לחלק הוא דאתא, לחייב על כל אחת ואחת.</p></div></div>
+      <div class="texte-fr"><p>« toute graisse de bœuf, de mouton et de chèvre » s'apprend de l'interdit « statut perpétuel… vous ne mangerez ni graisse ni sang » (Lévitique 3:17), écrit dans le passage des choses saintes, où il n'y a pas de bête sauvage ; donc « bœuf, mouton et chèvre » vient pour diviser.</p></div>
+      
+    </div><div class="seg" id="seg-23">
+      <span class="seg-num">23</span>
+      <div class="texte-heb"><div class="heb-n"><p>וְיָלְפִינַן לָאו דְּ״כׇל חֵלֶב״ וְלָאו דְּ״חֻקַּת עוֹלָם״ מִכָּרֵת דְּ״כִי כׇּל אוֹכֵל חֵלֶב מִן הַבְּהֵמָה אֲשֶׁר יַקְרִיבוּ מִמֶּנָּה״, מָה הָהוּא לְחַלֵּק – אַף הַדִּין לְחַלֵּק.</p></div><div class="heb-s"><p>וילפינן לאו ד״כל חלב״ ולאו ד״חקת עולם״ מכרת ד״כי כל אוכל חלב מן הבהמה אשר יקריבו ממנה״, מה ההוא לחלק – אף הדין לחלק.</p></div></div>
+      <div class="texte-fr"><p>Et l'on apprend l'interdit de « toute graisse » et celui de « statut perpétuel » du karet (Lévitique 7:25) : de même que celui-ci vient diviser [les ‘hatat], de même celui-là vient diviser [les flagellations].</p></div>
+      
+    </div><div class="seg" id="seg-24">
+      <span class="seg-num">24</span>
+      <div class="texte-heb"><div class="heb-n"><p>וְרַבָּנַן, לָאו מִלָּאו יָלְפִינַן, לָאו מִכָּרֵת לָא יָלְפִינַן.</p></div><div class="heb-s"><p>ורבנן, לאו מלאו ילפינן, לאו מכרת לא ילפינן.</p></div></div>
+      <div class="texte-fr"><p>Et les Sages : un interdit s'apprend d'un interdit, mais un interdit ne s'apprend pas du karet.</p></div>
+      <details class="rcom"><summary>📚 Rachi sur ce passage (1)</summary><div class="rnote">ורבנן סברי - לאו מלאו למידין זה מזה כשהן בפרשה אחת דבר למד מעניינו כי ההיא דבשר בחלב השנויה בפ' כל הבשר (חולין קטו:) לא תאכלנו בבשר בחלב הכתוב מדבר אבל לאו מכרת כעין הכא לא ילפינן דבר למד מעניינו הלכך אי לא כתיב שור וכשב ועז ה"א חיה במשמע:</div></details>
+    </div><div class="seg" id="seg-25">
+      <span class="seg-num">25</span>
+      <div class="texte-heb"><div class="heb-n"><p>וְאִיבָּעֵית אֵימָא: הַיְינוּ טַעְמַיְיהוּ דְּרַבָּנַן, כְּדַאֲמַר לֵיהּ רַב מָרִי לְרַב זְבִיד: ״אֶלָּא מֵעַתָּה, אַלְיָה דְחוּלִּין תִּיתְּסַר אֲמַר לֵיהּ״ – ״עָלֶיךָ אָמַר קְרָא: ״כׇּל חֵלֶב שׁוֹר וְכֶשֶׂב וָעֵז״, דָּבָר הַשָּׁוֶה בִּשְׁלׇשְׁתָּן בָּעִינַן, וְלֵיכָּא״.</p></div><div class="heb-s"><p>ואיבעית אימא: היינו טעמייהו דרבנן, כדאמר ליה רב מרי לרב זביד: ״אלא מעתה, אליה דחולין תיתסר אמר ליה״ – ״עליך אמר קרא: ״כל חלב שור וכשב ועז״, דבר השוה בשלשתן בעינן, וליכא״.</p></div></div>
+      <div class="texte-fr"><p>Et si tu veux, dis que la raison des Sages est celle que Rav Mari a dite à Rav Zevid : s'il en est ainsi, la queue grasse d'une bête profane devrait être interdite ! Il lui a dit : le verset dit « toute graisse de bœuf, de mouton et de chèvre » : il faut une chose qui soit commune aux trois.</p></div>
+      <details class="rcom"><summary>📚 Rachi sur ce passage (3)</summary><div class="rnote">ואי בעית אימא טעמייהו דרבנן - משום דהאי שור וכשב ועז מיבעי להו לכדרב מרי:</div><div class="rnote">אליה דחולין תיתסר - דחלב איקרי בפרק כל הבשר (חולין קיז.):</div><div class="rnote">ששוה בשלשתן - שנקרא חלב בשלשתן ואליה לא איקרי חלב אלא בכשב:</div></details>
+    </div><div class="seg" id="seg-26">
+      <span class="seg-num">26</span>
+      <div class="texte-heb"><div class="heb-n"><p>הִלְכָּךְ: כִּי אֲתָא ״שׁוֹר וְכֶשֶׂב וָעֵז״ – לְמִישְׁרֵי אַלְיָה דְחוּלִּין הוּא דַּאֲתָא. וְרַבִּי יִשְׁמָעֵאל, אָמַר לָךְ: אִם כֵּן, לֵימָא קְרָא ״כׇּל חֵלֶב שׁוֹר וְכֶשֶׂב״, עֵז לְמָה לִי? שְׁמַע מִינַּהּ לְחַלֵּק.</p></div><div class="heb-s"><p>הלכך: כי אתא ״שור וכשב ועז״ – למישרי אליה דחולין הוא דאתא. ורבי ישמעאל, אמר לך: אם כן, לימא קרא ״כל חלב שור וכשב״, עז למה לי? שמע מינה לחלק.</p></div></div>
+      <div class="texte-fr"><p>Donc, « bœuf, mouton et chèvre » vient permettre la queue grasse profane. Et Rabbi Ichmaël te dira : alors qu'il écrive « bœuf et mouton » ; pourquoi la chèvre ? Conclus-en : pour diviser.</p></div>
+      <details class="rcom"><summary>📚 Rachi sur ce passage (1)</summary><div class="rnote">א"כ נכתוב כל חלב שור וכשב - ומהתם ממעיטנא אליה דבעינן דבר השוה בשניהן:
+</div></details>
+    </div><div class="seg" id="seg-27">
+      <span class="seg-num">27</span>
+      <div class="texte-heb"><div class="heb-n"><p>אָמַר רַבִּי חֲנִינָא: מוֹדֶה רַבִּי יִשְׁמָעֵאל לְעִנְיַן קׇרְבָּן שֶׁאֵין מֵבִיא אֶלָּא חַטָּאת אַחַת, מַאי טַעְמָא? דְּלָא דָּמֵי הָדֵין לָאו לְלָאו דַּעֲרָיוֹת.</p></div><div class="heb-s"><p>אמר רבי חנינא: מודה רבי ישמעאל לענין קרבן שאין מביא אלא חטאת אחת, מאי טעמא? דלא דמי הדין לאו ללאו דעריות.</p></div></div>
+      <div class="texte-fr"><p>Rabbi ‘Hanina a dit : Rabbi Ichmaël admet, pour le sacrifice, qu'il n'apporte qu'un seul [‘hatat]. Pourquoi ? Parce que ce n'est pas comme l'interdit des unions [où chaque union a son interdit].</p></div>
+      <details class="rcom"><summary>📚 Rachi sur ce passage (1)</summary><div class="rnote">לאו דעריות - להכי נקט עריות דאיכא מילי טובא ואיכא לאו בכל חדא:</div></details>
+    </div><div class="seg" id="seg-28">
+      <span class="seg-num">28</span>
+      <div class="texte-heb"><div class="heb-n"><p>תָּנוּ רַבָּנַן: ״וְעָשָׂה אַחַת״ ״וְעָשָׂה הֵנָּה״ – לְחַיֵּיב עַל כׇּל אַחַת וְאַחַת,</p></div><div class="heb-s"><p>תנו רבנן: ״ועשה אחת״ ״ועשה הנה״ – לחייב על כל אחת ואחת,</p></div></div>
+      <div class="texte-fr"><p>Les Sages ont enseigné : « et il fera l'une », « et il fera celles-ci » (Lévitique 4:2) : pour être passible pour chacune.</p></div>
+      <details class="rcom"><summary>📚 Rachi sur ce passage (1)</summary><div class="rnote">מאחת מהנה - משמע מאחת חייב הנה כמה חטאות:</div></details>
+    </div><div class="seg" id="seg-29">
+      <span class="seg-num">29</span>
+      <div class="texte-heb"><div class="heb-n"><p>שֶׁאִם אָכַל חֵלֶב וְחֵלֶב, שֵׁם אֶחָד בִּשְׁנֵי הֶעְלֵמוֹת – חַיָּיב שְׁתַּיִם, שְׁתֵּי שֵׁמוֹת בְּהֶעְלֵם אַחַת – חַיָּיב שְׁתַּיִם.</p></div><div class="heb-s"><p>שאם אכל חלב וחלב, שם אחד בשני העלמות – חייב שתים, שתי שמות בהעלם אחת – חייב שתים.</p></div></div>
+      <div class="texte-fr"><p>Car s'il a mangé de la graisse et encore de la graisse, d'un seul nom en deux oublis, il est passible de deux ; de deux noms en un seul oubli, il est passible de deux.</p></div>
+      <details class="rcom"><summary>📚 Rachi sur ce passage (2)</summary><div class="rnote">חלב וחלב - שני זיתי חלב:</div><div class="rnote">שם אחד - חלב הכליות או חלב הדקין שם אחד בהעלם אחד ל"ג:</div></details>
+    </div><div class="seg" id="seg-30">
+      <span class="seg-num">30</span>
+      <div class="texte-heb"><div class="heb-n"><p>אֲמַר לֵיהּ רָמֵי בַּר חָמָא לְרַב חִסְדָּא: בִּשְׁלָמָא שֵׁם אֶחָד בִּשְׁנֵי הֶעְלֵמוֹת חַיָּיב שְׁתַּיִם, מִשּׁוּם דְּהֶעְלֵמוֹת מְחַלְּקִין. אֶלָּא שְׁנֵי שֵׁמוֹת בְּהֶעְלֵם אַחַת, אַמַּאי חַיָּיב שְׁתַּיִם? הָא בָּעִינַן הֶעְלֵמוֹת מְוחַלְּקִין, וְלֵיכָּא!</p></div><div class="heb-s"><p>אמר ליה רמי בר חמא לרב חסדא: בשלמא שם אחד בשני העלמות חייב שתים, משום דהעלמות מחלקין. אלא שני שמות בהעלם אחת, אמאי חייב שתים? הא בעינן העלמות מוחלקין, וליכא!</p></div></div>
+      <div class="texte-fr"><p>Rami bar ‘Hama a dit à Rav ‘Hisda : d'accord pour un seul nom en deux oublis, car les oublis divisent ; mais deux noms en un seul oubli, pourquoi ?</p></div>
+      <details class="rcom"><summary>📚 Rachi sur ce passage (2)</summary><div class="rnote">שני שמות - כזית משעל הכוליא וכזית משעל הדקין:</div><div class="rnote">דהעלמות מחלקין - דכיון דנודע לו בינתים הרי הן שתי שגגות וחטאת בידיעה תלה רחמנא דכתיב (ויקרא ד) או הודע אליו:</div></details>
+    </div><div class="seg" id="seg-31">
+      <span class="seg-num">31</span>
+      <div class="texte-heb"><div class="heb-n"><p>אֲמַר לֵיהּ: הָכָא בְּמַאי עָסְקִינַן – כְּגוֹן דַּאֲכַל חֵלֶב דְּנוֹתָר, דְּמִחַיַּיב מִשּׁוּם נוֹתָר וּמִשּׁוּם חֵלֶב. אֲמַר לֵיהּ: אִם כֵּן, נִיחַיַּיב נָמֵי מִשּׁוּם קוֹדֶשׁ!</p></div><div class="heb-s"><p>אמר ליה: הכא במאי עסקינן – כגון דאכל חלב דנותר, דמחייב משום נותר ומשום חלב. אמר ליה: אם כן, ניחייב נמי משום קודש!</p></div></div>
+      <div class="texte-fr"><p>Il lui a dit : ici, nous parlons de celui qui a mangé de la graisse de notar, passible pour notar et pour ‘helev. Il lui a dit : alors qu'il soit passible aussi pour la chose sainte [d'un acham de détournement] !</p></div>
+      <details class="rcom"><summary>📚 Rachi sur ce passage (2)</summary><div class="rnote">חלב דנותר - דאיכא שתי שגגות משתי כריתות חלב ונותר וחייב שתי חטאות:</div><div class="rnote">ניחייב נמי משום קדש - אשם מעילות:</div></details>
+    </div><div class="seg" id="seg-32">
+      <span class="seg-num">32</span>
+      <div class="texte-heb"><div class="heb-n"><p>אֶלָּא אָמַר רַב שֵׁשֶׁת: כְּגוֹן דַּאֲכַל חֵלֶב דְּהֶקְדֵּשׁ, וְרַבִּי יְהוּדָה הִיא. דְּתַנְיָא: אָכַל חֵלֶב נְבֵלָה, אָכַל חֵלֶב מוּקְדָּשִׁין – חַיָּיב שְׁתַּיִם. רַבִּי יְהוּדָה אוֹמֵר: חֵלֶב מוּקְדָּשִׁין – לוֹקֶה שָׁלֹשׁ.</p></div><div class="heb-s"><p>אלא אמר רב ששת: כגון דאכל חלב דהקדש, ורבי יהודה היא. דתניא: אכל חלב נבלה, אכל חלב מוקדשין – חייב שתים. רבי יהודה אומר: חלב מוקדשין – לוקה שלש.</p></div></div>
+      <div class="texte-fr"><p>Plutôt, Rav Chéchet a dit : de celui qui a mangé de la graisse consacrée, selon Rabbi Yehouda, car il est enseigné : celui qui mange de la graisse d'une nevéla, ou de la graisse consacrée, est flagellé deux fois ; Rabbi Yehouda dit : la graisse consacrée, trois fois.</p></div>
+      <details class="rcom"><summary>📚 Rachi sur ce passage (3)</summary><div class="rnote">אלא אמר רב ששת כגון שאכל חלב דקודש - ולעולם משום חלב חייב שתים ולהכי לא חשיב אשם מעילות אלא של שם אחד ורבי יהודה היא דמחייב אחלב מוקדשין שתים משום חלב ושני שמות דקתני משום דבחלב מוקדשין כתיבי תרי קראי:</div><div class="rnote">חלב נבלה לוקה שתים - משום חלב ומשום נבלה והמוקדשין משום חלב ומשום זרות:</div><div class="rnote">ג' - ב' משום חלב כדמפ' לקמן וא' משום זרות:</div></details>
+    </div><div class="seg" id="seg-33">
+      <span class="seg-num">33</span>
+      <div class="texte-heb"><div class="heb-n"><p>מְחַיְּיכוּ עֲלַהּ בְּמַעְרְבָא: וְנוֹקְמַהּ כְּגוֹן חֵלֶב דְּשׁוֹר וְכֶשֶׂב וָעֵז, וְרַבִּי יִשְׁמָעֵאל הִיא, דְּאָמַר: לוֹקֶה שְׁלֹשׁ!</p></div><div class="heb-s"><p>מחייכו עלה במערבא: ונוקמה כגון חלב דשור וכשב ועז, ורבי ישמעאל היא, דאמר: לוקה שלש!</p></div></div>
+      <div class="texte-fr"><p>On s'en est moqué en Occident : qu'on l'explique par la graisse de bœuf, de mouton et de chèvre, selon Rabbi Ichmaël !</p></div>
+      <details class="rcom"><summary>📚 Rachi sur ce passage (1)</summary><div class="rnote">ונוקמה - להא דלעיל דקתני ב' שמות כלומר משתי בהמות משני מינין ור' ישמעאל היא:</div></details>
+    </div><div class="page-a-b">Amoud b</div><div class="seg" id="seg-34">
+      <span class="seg-num">34</span>
+      <div class="texte-heb"><div class="heb-n"><p>אַלְמָא לָא אוֹקְמַהּ כְּרַבִּי יִשְׁמָעֵאל, דְּאָמַר רַבִּי חֲנִינָא: מוֹדֶה הָיָה רַבִּי יִשְׁמָעֵאל לְעִנְיַן קׇרְבָּן שֶׁאֵינוֹ חַיָּיב אֶלָּא חַטָּאת אַחַת, הַשְׁתָּא נָמֵי כְּרַבִּי יְהוּדָה לָא מִתּוֹקְמָא, דְּהָא אָמַר רַבִּי אֱלִיעֶזֶר: מוֹדֶה הָיָה רַבִּי יְהוּדָה לְעִנְיַן קׇרְבָּן שֶׁאֵין מֵבִיא אֶלָּא חַטָּאת אַחַת!</p></div><div class="heb-s"><p>אלמא לא אוקמה כרבי ישמעאל, דאמר רבי חנינא: מודה היה רבי ישמעאל לענין קרבן שאינו חייב אלא חטאת אחת, השתא נמי כרבי יהודה לא מתוקמא, דהא אמר רבי אליעזר: מודה היה רבי יהודה לענין קרבן שאין מביא אלא חטאת אחת!</p></div></div>
+      <div class="texte-fr"><p>Pourquoi ne l'a-t-on pas expliquée selon Rabbi Ichmaël ? À cause de Rabbi ‘Hanina, qui dit que Rabbi Ichmaël admet pour le sacrifice. De même, Rabbi Eliézer n'a-t-il pas dit : Rabbi Yehouda admet pour le sacrifice ?</p></div>
+      <details class="rcom"><summary>🔍 Tossafot sur ce passage (1)</summary><div class="rnote">מודה רבי יהודה לענין קרבן - אע"פ דלעיל אמר כ"מ שיש ב' לאוין וכרת אחת חילוק חטאות ביניהן היינו דוקא בב' דברים כגון סך ומפטם אבל בדבר אחד לא אמר חילוק:</div></details><details class="rcom"><summary>📚 Rachi sur ce passage (1)</summary><div class="rnote">לענין קרבן - וברייתא דלעיל בקרבן קמיירי דגבי חטאות כתיב ועשה מאחת מהנה:
+</div></details>
+    </div><div class="seg" id="seg-35">
+      <span class="seg-num">35</span>
+      <div class="texte-heb"><div class="heb-n"><p>אֶלָּא אָמַר רֵישׁ לָקִישׁ מִשּׁוּם בַּר תּאוּטֵנִי: הָכָא בְּמַאי עָסְקִינַן – כְּגוֹן שֶׁאֲכָלָן בִּשְׁנֵי תַמְחוּיִין, וְאַלִּיבָּא דְּרַבִּי יְהוֹשֻׁעַ, דְּאָמַר: תַּמְחוּיִין מְחַלְּקִים.</p></div><div class="heb-s"><p>אלא אמר ריש לקיש משום בר תאוטני: הכא במאי עסקינן – כגון שאכלן בשני תמחויין, ואליבא דרבי יהושע, דאמר: תמחויין מחלקים.</p></div></div>
+      <div class="texte-fr"><p>Plutôt, Rech Lakich a dit au nom de bar Taoutni : ici, il s'agit de celui qui l'a mangée dans deux plats, selon Rabbi Yehochoua, qui dit que les plats divisent.</p></div>
+      <details class="rcom"><summary>📚 Rachi sur ce passage (3)</summary><div class="rnote">הב"ע - הא דקתני ב' שמות כגון שאכלן בב' תמחוין ב' מאכלין דהיינו ב' שמות כגון תבשיל וצלי:  </div><div class="rnote">(ל"א <b>חייב ב' -</b> א' משום חלב וא' משום קדש אשם מעילה ודלא כר' יהודה דמחייב משום חלב שתים משום ב' לאוין דכתיבי בחלב בתרי פסוקי):</div><div class="rnote">דרבי יהושע - בפרק אמרו לו (לקמן כריתות טו:):  </div></details>
+    </div><div class="seg" id="seg-36">
+      <span class="seg-num">36</span>
+      <div class="texte-heb"><div class="heb-n"><p>גּוּפָא: אָכַל חֵלֶב נְבֵילָה – לוֹקֶה שְׁתַּיִם, חֵלֶב מוּקְדָּשִׁין – לוֹקֶה שְׁתַּיִם, רַבִּי יְהוּדָה אוֹמֵר: חֵלֶב מוּקְדָּשִׁין – לוֹקֶה שָׁלֹשׁ.</p></div><div class="heb-s"><p>גופא: אכל חלב נבילה – לוקה שתים, חלב מוקדשין – לוקה שתים, רבי יהודה אומר: חלב מוקדשין – לוקה שלש.</p></div></div>
+      <div class="texte-fr"><p>Revenons au texte : celui qui mange de la graisse de nevéla est flagellé deux fois ; de la graisse consacrée, deux fois ; Rabbi Yehouda dit : de la graisse consacrée, trois fois.</p></div>
+      
+    </div><div class="seg" id="seg-37">
+      <span class="seg-num">37</span>
+      <div class="texte-heb"><div class="heb-n"><p>אֲמַר לֵיהּ רַב שֵׁיזְבִי לְרָבָא: בִּשְׁלָמָא לְרַבִּי יְהוּדָה, הַיְינוּ דִּכְתִיבִי קְרָאֵי: ״חֻקַּת עוֹלָם״. ״כׇּל חֵלֶב שׁוֹר וְכֶשֶׂב וָעֵז לֹא תֹאכֵלוּ״, ״וְכׇל זָר לֹא יֹאכַל קֹדֶשׁ״ – הָא תְּלָתָא לָאוִין. אֶלָּא לְרַבָּנַן, מַאי טַעְמַיְיהוּ?</p></div><div class="heb-s"><p>אמר ליה רב שיזבי לרבא: בשלמא לרבי יהודה, היינו דכתיבי קראי: ״חקת עולם״. ״כל חלב שור וכשב ועז לא תאכלו״, ״וכל זר לא יאכל קדש״ – הא תלתא לאוין. אלא לרבנן, מאי טעמייהו?</p></div></div>
+      <div class="texte-fr"><p>Rav Cheizvi a dit à Rava : d'accord selon Rabbi Yehouda, ce sont les trois versets écrits : « statut perpétuel », « toute graisse de bœuf » et « l'étranger ne mangera pas de chose sainte » ; mais les Sages, quelle est leur raison ?</p></div>
+      <details class="rcom"><summary>📚 Rachi sur ce passage (1)</summary><div class="rnote">תרי קראי - חד בקדשים חוקת עולם וחד בין בחולין בין בקדשים הילכך בחלב המוקדשים איכא שני לאוין משום חלב וחלב חולין נפקא ליה לר' יהודה כדאמרינן בפ' אלו עוברין (פסחים מג:) כי כל אוכל חלב מן הבהמה אין לי אלא חלב תמימין הראוי ליקרב חלב בעלי מומין מנין תלמוד לומר כל חלב חולין מנין תלמוד לומר כי כל:</div></details>
+    </div><div class="seg" id="seg-38">
+      <span class="seg-num">38</span>
+      <div class="texte-heb"><div class="heb-n"><p>קָסָבְרִי: לָאו דְּ״חֻקַּת עוֹלָם״ בְּקָדָשִׁים, וְלָאו דְּ״חֵלֶב שׁוֹר״ בְּחוּלִּין. וּצְרִיכִי,</p></div><div class="heb-s"><p>קסברי: לאו ד״חקת עולם״ בקדשים, ולאו ד״חלב שור״ בחולין. וצריכי,</p></div></div>
+      <div class="texte-fr"><p>Ils pensent : l'interdit de « statut perpétuel » vise les choses saintes, et celui de « toute graisse de bœuf » vise le profane ; et il faut les deux.</p></div>
+      <details class="rcom"><summary>📚 Rachi sur ce passage (1)</summary><div class="rnote">קסברי רבנן לאו דחקת עולם בקדשים - דהא בעניינא דקדשים כתיב ולאו דכל חלב בחולין ולא בקדשים:</div></details>
+    </div><div class="seg" id="seg-39">
+      <span class="seg-num">39</span>
+      <div class="texte-heb"><div class="heb-n"><p>דְּאִי כְּתַב רַחֲמָנָא בְּקָדָשִׁים, הֲוָה אָמֵינָא: קָדָשִׁים הוּא דַּחֲמִירִי, דְּאָסוּר חֶלְבּוֹ, אֲבָל חוּלִּין – אֵימָא לָא, מִשּׁוּם הָכִי כְּתַב רַחֲמָנָא: ״כׇּל חֵלֶב שׁוֹר״.</p></div><div class="heb-s"><p>דאי כתב רחמנא בקדשים, הוה אמינא: קדשים הוא דחמירי, דאסור חלבו, אבל חולין – אימא לא, משום הכי כתב רחמנא: ״כל חלב שור״.</p></div></div>
+      <div class="texte-fr"><p>Car si le Miséricordieux l'avait écrit pour les choses saintes, j'aurais dit : les choses saintes, oui ; mais le profane, je dirais que sa graisse n'est pas interdite. C'est pourquoi il a écrit « toute graisse de bœuf ».</p></div>
+      <details class="rcom"><summary>📚 Rachi sur ce passage (1)</summary><div class="rnote">ה"ג אבל דחולין דאסור חלבו אימא לא - והכי פירושא אבל חולין דקילי אימא לא אסיר חלבו. דאסור חלבו אימא לא כלומר אימא לא אסור חלבו ולשון הפוך היא לשון גרסא ירושלמית:
+</div></details>
+    </div><div class="seg" id="seg-40">
+      <span class="seg-num">40</span>
+      <div class="texte-heb"><div class="heb-n"><p>וְאִי כְּתַב: ״כׇּל חֵלֶב שׁוֹר״, הֲוָה אָמֵינָא: חֵלֶב דְחוּלִּין הוּא דְּאָסוּר מִשּׁוּם דְּלֹא הוּתַּר מִכְּלָלוֹ, אֲבָל חֵלֶב מוּקְדָּשִׁין דְּהוּתַּר מִכְּלָלוֹ, הֲוָה אָמֵינָא: מִדְּהוּתַּר בְּשָׂרָן אִישְׁתְּרִי נָמֵי חֶלְבָּן, צְרִיכִי.</p></div><div class="heb-s"><p>ואי כתב: ״כל חלב שור״, הוה אמינא: חלב דחולין הוא דאסור משום דלא הותר מכללו, אבל חלב מוקדשין דהותר מכללו, הוה אמינא: מדהותר בשרן אישתרי נמי חלבן, צריכי.</p></div></div>
+      <div class="texte-fr"><p>Et s'il avait écrit « toute graisse de bœuf », j'aurais dit : la graisse du profane, dont l'interdit n'a jamais été levé ; mais celle des choses saintes, dont l'interdit a été levé [pour la queue grasse], je dirais que non.</p></div>
+      <details class="rcom"><summary>📚 Rachi sur ce passage (1)</summary><div class="rnote">חלב מוקדשין הותר מכללו - דהא אליה איקרי חלב בכבש ואישתראי בשור ועז:</div></details>
+    </div><div class="seg" id="seg-41">
+      <span class="seg-num">41</span>
+      <div class="texte-heb"><div class="heb-n"><p>וְרַבִּי יְהוּדָה סָבַר: כִּי כְּתִיב ״חֵלֶב שׁוֹר״, בָּעִנְיָינָא דְקָדָשִׁים כְּתִיב.</p></div><div class="heb-s"><p>ורבי יהודה סבר: כי כתיב ״חלב שור״, בעניינא דקדשים כתיב.</p></div></div>
+      <div class="texte-fr"><p>Et Rabbi Yehouda pense que « graisse de bœuf » aussi est écrit dans le passage des choses saintes, car il est dit ensuite : « car quiconque mange la graisse de la bête dont on offre un sacrifice » ; une chose s'apprend de son contexte.</p></div>
+      <details class="rcom"><summary>📚 Rachi sur ce passage (1)</summary><div class="rnote">ור' יהודה סבר כי כתיב נמי כו' - כדאמרן לעיל:</div></details>
+    </div><div class="seg" id="seg-42">
+      <span class="seg-num">42</span>
+      <div class="texte-heb"><div class="heb-n"><p>אֶלָּא מִכְּלָל דְּרַבָּנַן סָבְרִי: לָא יָלְפִינַן דָּבָר הַלָּמֵד מֵעִנְיָינוֹ?</p></div><div class="heb-s"><p>אלא מכלל דרבנן סברי: לא ילפינן דבר הלמד מעניינו?</p></div></div>
+      <div class="texte-fr"><p>On en déduirait que les Sages pensent qu'on n'apprend pas une chose de son contexte ?</p></div>
+      <details class="rcom"><summary>📚 Rachi sur ce passage (1)</summary><div class="rnote">מכלל דרבנן לא ילפי - בתמיה:</div></details>
+    </div><div class="seg" id="seg-43">
+      <span class="seg-num">43</span>
+      <div class="texte-heb"><div class="heb-n"><p>לָא, דְּכוּלֵּי עָלְמָא דָּבָר הַלָּמֵד מֵעִנְיָינוֹ, וּבְהָא קָמִיפַּלְגִי, רַבִּי יְהוּדָה סָבַר: לְמֵידִין לָאו מִלָּאו וְלָאו מִכָּרֵת, וְרַבָּנַן סָבְרִי: לָאו מִלָּאו יָלְפִינַן, לָאו מִכָּרֵת לָא יָלְפִינַן.</p></div><div class="heb-s"><p>לא, דכולי עלמא דבר הלמד מעניינו, ובהא קמיפלגי, רבי יהודה סבר: למידין לאו מלאו ולאו מכרת, ורבנן סברי: לאו מלאו ילפינן, לאו מכרת לא ילפינן.</p></div></div>
+      <div class="texte-fr"><p>Non ; tous admettent qu'une chose s'apprend de son contexte, et ils sont en désaccord sur ceci : Rabbi Yehouda pense qu'on apprend un interdit d'un interdit et un interdit du karet ; les Sages, qu'on apprend un interdit d'un interdit, mais pas un interdit du karet.</p></div>
+      <details class="rcom"><summary>📚 Rachi sur ce passage (2)</summary><div class="rnote">לאו מלאו ולאו מכרת למידין - דבר מעניינו בין לאו מלאו כגון בעלמא גבי אבר מן חי בפ' (כל הבשר) (חולין קב.) בין לאו מכרת כגון הכא מה כרת בקדשים אף לאו בקדשים:
+</div><div class="rnote">ורבנן סברי לאו מלאו הוא דילפינן - כי התם אבל לאו מכרת לא ילפינן הלכך בחולין כתיב. ואף בזו הספרים משובשים וכולה גרסא ליתא:  </div></details>
+    </div><div class="seg" id="seg-44">
+      <span class="seg-num">44</span>
+      <div class="texte-heb"><div class="heb-n"><p>אֶלָּא לְרַבִּי יְהוּדָה, ״כׇּל חֵלֶב וְכׇל דָּם לֹא תֹאכֵלוּ״, לְמַאי אֲתָא? מִיבְּעֵי לֵיהּ לְהַקִּישׁ, דְּתַנְיָא: ״כׇּל חֵלֶב וְכׇל דָּם לֹא תֹאכֵלוּ״, מָה חֵלֶב לוֹקֶה שְׁתַּיִם – אַף דָּם לוֹקֶה שְׁתַּיִם, דִּבְרֵי רַבִּי יְהוּדָה. וַחֲכָמִים אוֹמְרִים: אֵין בּוֹ אֶלָּא אַזְהָרָה אֶחָת.</p></div><div class="heb-s"><p>אלא לרבי יהודה, ״כל חלב וכל דם לא תאכלו״, למאי אתא? מיבעי ליה להקיש, דתניא: ״כל חלב וכל דם לא תאכלו״, מה חלב לוקה שתים – אף דם לוקה שתים, דברי רבי יהודה. וחכמים אומרים: אין בו אלא אזהרה אחת.</p></div></div>
+      <div class="texte-fr"><p>Mais selon Rabbi Yehouda, à quoi sert « vous ne mangerez ni graisse ni sang » ? Il en a besoin pour comparer le sang à la graisse, car il est enseigné : de même que pour la graisse on est flagellé deux fois, de même pour le sang, selon Rabbi Yehouda ; et les Sages disent : il n'y a qu'un avertissement.</p></div>
+      <details class="rcom"><summary>📚 Rachi sur ce passage (1)</summary><div class="rnote"> ה"ג ת"ר כל חלב וכל דם לא תאכלו ר' יהודה אומר מה חלב לוקה שתים אף דם לוקה שתים וחכ"א אין בו אלא אזהרה אחת:</div></details>
+    </div><div class="seg" id="seg-45">
+      <span class="seg-num">45</span>
+      <div class="texte-heb"><div class="heb-n"><p>וּמַאי שְׁנָא חֵלֶב דְּלוֹקֶה שְׁתַּיִם בְּלָא הֶיקֵּישָׁא, דִּכְתַב בֵּיהּ תְּרֵי קְרָאֵי ״כׇּל חֵלֶב וְכׇל דָּם לֹא תֹאכֵלוּ״, ״כׇּל חֵלֶב שׁוֹר וְכֶשֶׂב״? דָּם נָמֵי בְּלָאו הֶיקֵּישָׁא נִילְקֵי שְׁתַּיִם, דִּכְתִיב בֵּיהּ תְּרֵי לָאוִין ״כׇּל חֵלֶב וְכׇל דָּם לֹא תֹאכֵלוּ״, ״וְכׇל דָּם לֹא תֹאכְלוּ בְּכֹל מוֹשְׁבֹתֵיכֶם לָעוֹף וְלַבְּהֵמָה״!</p></div><div class="heb-s"><p>ומאי שנא חלב דלוקה שתים בלא היקישא, דכתב ביה תרי קראי ״כל חלב וכל דם לא תאכלו״, ״כל חלב שור וכשב״? דם נמי בלאו היקישא נילקי שתים, דכתיב ביה תרי לאוין ״כל חלב וכל דם לא תאכלו״, ״וכל דם לא תאכלו בכל מושבתיכם לעוף ולבהמה״!</p></div></div>
+      <div class="texte-fr"><p>En quoi la graisse est-elle différente, qu'on est flagellé deux fois sans comparaison ? Parce que deux versets sont écrits. Pour le sang aussi, deux versets sont écrits (Lévitique 3:17 et 7:26) !</p></div>
+      <details class="rcom"><summary>🔍 Tossafot sur ce passage (1)</summary><div class="rnote">דם נמי לילקי ג' - תימה ל"ל למימר בלאו דזרות בלא"ה משכחת ביה דחד כתיב ביה בהדיא כל דם לא תאכלו בכל מושבותיכם ומן היקישא יש עוד שנים מה חלב לוקה ב' אף דם כו' וא"כ בלא זרות איכא תלתא:</div></details><details class="rcom"><summary>📚 Rachi sur ce passage (1)</summary><div class="rnote">מאי שנא חלב - כלומר מ"ט כתביה לדם בהדי חלב ליכתביה באנפי נפשיה ואנא ידענא דלוקה ב' דמ"ש חלב דלוקה שתים בלא הקישא כלומר דם נמי כתיבי ב' קראי אי הוה כתיב באנפי נפשיה כגון כל דם לא תאכלו לכתוב בחקת עולם ל"ל דכתיב בהדי חלב:
+</div></details>
+    </div><div class="seg" id="seg-46">
+      <span class="seg-num">46</span>
+      <div class="texte-heb"><div class="heb-n"><p>אֶלָּא אֵימָא: מָה חֵלֶב לוֹקֶה שָׁלֹשׁ, אַף דָּם לוֹקֶה שָׁלֹשׁ.</p></div><div class="heb-s"><p>אלא אימא: מה חלב לוקה שלש, אף דם לוקה שלש.</p></div></div>
+      <div class="texte-fr"><p>Dis plutôt : de même que pour la graisse on est flagellé trois fois, de même pour le sang trois fois.</p></div>
+      <details class="rcom"><summary>📚 Rachi sur ce passage (1)</summary><div class="rnote">אלא לרבנן - כיון דתרצינן דלר' יהודה לא בעי הקישא אלא משום זרות ורבנן פליגי עליה ואמרי אין בו אלא אזהרה אחת מכלל דסבירא להו מזרות נמי אימעיט ולדידהו הקישא ל"ל:</div></details>
+    </div><div class="seg" id="seg-47">
+      <span class="seg-num">47</span>
+      <div class="texte-heb"><div class="heb-n"><p>וּמַאי שְׁנָא חֵלֶב דְּלוֹקֶה שָׁלֹשׁ? דִּכְתִיב בֵּיהּ הָלֵין תְּרֵי לָאוִין וְלָאו דְּזָרוּת – הָא תְּלָתָא? דָּם נָמֵי!</p></div><div class="heb-s"><p>ומאי שנא חלב דלוקה שלש? דכתיב ביה הלין תרי לאוין ולאו דזרות – הא תלתא? דם נמי!</p></div></div>
+      <div class="texte-fr"><p>Et en quoi la graisse est-elle différente, qu'on est flagellé trois fois ? Parce que ces deux [interdits] sont écrits, plus celui de l'étranger. Pour le sang aussi !</p></div>
+      
+    </div><div class="seg" id="seg-48">
+      <span class="seg-num">48</span>
+      <div class="texte-heb"><div class="heb-n"><p>אִיצְטְרִיךְ, סָלְקָא דַּעְתָּךְ אָמֵינָא: הוֹאִיל וְאִיתְמְעִיט דָּם מִטּוּמְאָה – לִיתְמְעִיט מִזָּרוּת, קָא מַשְׁמַע לַן הֶיקֵּישָׁא.</p></div><div class="heb-s"><p>איצטריך, סלקא דעתך אמינא: הואיל ואיתמעיט דם מטומאה – ליתמעיט מזרות, קא משמע לן היקישא.</p></div></div>
+      <div class="texte-fr"><p>C'était nécessaire : on aurait pu penser que, puisque le sang est exclu [du détournement], il est aussi exclu de l'interdit de l'étranger ; il nous apprend [que non].</p></div>
+      <details class="rcom"><summary>📚 Rachi sur ce passage (2)</summary><div class="rnote">דם אימעיט ממעילה בסוף כל הבשר בשחיטת חולין (דף קיז:) ואימא כי היכי דאימעיט מזרות קרבן מעילה אימעיט נמי ממלקות דזרות קמ"ל: </div><div class="rnote">ה"ג <b>ס"ד אמינא הואיל ואימעיט ממעילה אימעיט נמי מזרות קמ"ל</b>: </div></details>
+    </div><div class="seg" id="seg-49">
+      <span class="seg-num">49</span>
+      <div class="texte-heb"><div class="heb-n"><p>וְאֶלָּא לְרַבָּנַן, הֶקֵּישָׁא לְמַאי אֲתָא?</p></div><div class="heb-s"><p>ואלא לרבנן, הקישא למאי אתא?</p></div></div>
+      <div class="texte-fr"><p>Mais selon les Sages, à quoi sert la comparaison ?</p></div>
+      
+    </div><div class="seg" id="seg-50">
+      <span class="seg-num">50</span>
+      <div class="texte-heb"><div class="heb-n"><p>מִיבְּעֵי לֵיהּ לְכִדְתַנְיָא: ״כׇּל חֵלֶב וְכׇל דָּם לֹא תֹאכֵלוּ״, מָה חֵלֶב מְיוּחָד שֶׁחֶלְבּוֹ חָלוּק מִבְּשָׂרוֹ, וְאֵין מִצְטָרְפִין זֶה עִם זֶה – אַף דָּם, שֶׁדָּמוֹ חָלוּק מִבְּשָׂרוֹ.</p></div><div class="heb-s"><p>מיבעי ליה לכדתניא: ״כל חלב וכל דם לא תאכלו״, מה חלב מיוחד שחלבו חלוק מבשרו, ואין מצטרפין זה עם זה – אף דם, שדמו חלוק מבשרו.</p></div></div>
+      <div class="texte-fr"><p>Ils en ont besoin pour ce qui est enseigné : « ni graisse ni sang » : de même que la graisse est spécifique, car sa graisse est distincte de sa chair [et ils ne se joignent pas], de même le sang d'une bête dont le sang est distinct de la chair [ne se joint pas à elle].</p></div>
+      <details class="rcom"><summary>📚 Rachi sur ce passage (3)</summary><div class="rnote">מה חלב מיוחד שחלבו חלוק מבשרו - שלא נאמר איסור חלב אלא בשור וכשב ועז שחלבן אסור ובשרן מותר:</div><div class="rnote">ואינן מצטרפין זה עם זה - לאיסור שבה שהרי אין כאן אלא איסור החלב לבדו ואין היתר מצטרף לאיסור חוץ מאיסורי נזיר:</div><div class="rnote">אף דם - אע"פ שאיסורו נוהג בטמאין וראוי להצטרף הדם והבשר להתחייב בכזית משניהן משום טמא לא יצטרפו שנלמד דם מחלב מה החלב על כרחיה לחלקו מפרידו מלהצטרף שהרי חלוקין זה לאיסור וזה להיתר דאין איסור והיתר מצטרפים אף דם הטמאים הואיל ודמן חלוק מבשרן שיש על הדם איסור כרת משום דם מה שאין כן בבשר אינו מצטרף אפילו לענין (איסור) לטמא:
+</div></details>
+    </div><div class="seg" id="seg-51">
+      <span class="seg-num">51</span>
+      <div class="texte-heb"><div class="heb-n"><p>אוֹצִיא דַּם שְׁרָצִים, הוֹאִיל דְּאֵין דָּמָן חָלוּק מִבְּשָׂרָן – מִצְטָרְפִין.</p></div><div class="heb-s"><p>אוציא דם שרצים, הואיל דאין דמן חלוק מבשרן – מצטרפין.</p></div></div>
+      <div class="texte-fr"><p>J'exclurai le sang des reptiles, dont le sang n'est pas distinct de la chair [et se joint à elle].</p></div>
+      <details class="rcom"><summary>📚 Rachi sur ce passage (1)</summary><div class="rnote">יצאו שרצים - מדין ההיקש הזה הואיל ואין דמן חלוק מבשרן שאינו מוזהר על דמן משום דם אלא משום שרץ כדאמרי' בפר' דם שחיטה (לקמן כריתות כא:) יצאו שרצים שאין בהן טומאה קלה כו' הילכך מצטרפין זה עם זה שהרי שם אחד להן הילכך דם נחש ובשרו מצטרפין דאין מוזהר על דמן משום דם כדאמרינן בפרק דם שחיטה (שם) שאין אזהרת דם אלא בבהמה חיה ועוף כו':</div></details>
+    </div><div class="seg" id="seg-52">
+      <span class="seg-num">52</span>
+      <div class="texte-heb"><div class="heb-n"><p>וְהָא מֵהָכָא נָפְקָא? מֵהָתָם נָפְקָא: ״וְזֶה לָכֶם הַטָּמֵא״ – לִימֵּד עַל דַּם הַשֶּׁרֶץ וְהַשֶּׁרֶץ שֶׁמִּצְטָרְפִין זֶה עִם זֶה!</p></div><div class="heb-s"><p>והא מהכא נפקא? מהתם נפקא: ״וזה לכם הטמא״ – לימד על דם השרץ והשרץ שמצטרפין זה עם זה!</p></div></div>
+      <div class="texte-fr"><p>Mais cela se tire-t-il d'ici ? Cela se tire de là : « Et voici ce qui est impur pour vous parmi les reptiles » (Lévitique 11:29) : pour enseigner que le sang et la chair du reptile se joignent.</p></div>
+      <details class="rcom"><summary>📚 Rachi sur ce passage (1)</summary><div class="rnote">דם שרץ מוזה נפקא - דאי ללמוד לשרץ גופיה הא כתיב אלה הטמאים לכם:</div></details>
+    </div><div class="seg" id="seg-53">
+      <span class="seg-num">53</span>
+      <div class="texte-heb"><div class="heb-n"><p>אִי לָאו הֶיקֵּישָׁא, סָלְקָא דַּעְתָּךְ אָמֵינָא: הָנֵי מִילֵּי לְטוּמְאָה, אֲבָל לַאֲכִילָה – אֵימָא לָא, אַשְׁמְעִינַן הֶיקֵּישָׁא לַאֲכִילָה.</p></div><div class="heb-s"><p>אי לאו היקישא, סלקא דעתך אמינא: הני מילי לטומאה, אבל לאכילה – אימא לא, אשמעינן היקישא לאכילה.</p></div></div>
+      <div class="texte-fr"><p>Sans la comparaison, j'aurais dit : pour l'impureté [le volume d'une lentille], mais pour la consommation [le volume d'une olive], non ; il nous apprend [qu'ils se joignent].</p></div>
+      <details class="rcom"><summary>🔍 Tossafot sur ce passage (1)</summary><div class="rnote">ה"מ לענין טומאה - דחמיר דשיעורו בכעדשה אבל לענין אכילה דבכזית אימא לא תימה דנימא הקישא ונשתוק מוזה לכם הטמא ולגמר טומאה מאכילה:</div></details><details class="rcom"><summary>📚 Rachi sur ce passage (2)</summary><div class="rnote">לטומאה - לכעדשה:</div><div class="rnote">לאכילה - בכזית:</div></details>
+    </div><div class="seg" id="seg-54">
+      <span class="seg-num">54</span>
+      <div class="texte-heb"><div class="heb-n"><p>אָמַר רָבִינָא: הִילְכָּךְ, דַּם נָחָשׁ וּבְשָׂרוֹ מִצְטָרְפִין. מַאי קָא מַשְׁמַע לַן? הַיְינוּ הֶיקֵּישָׁא! סָלְקָא דַּעְתָּךְ אָמֵינָא: שֶׁרֶץ, דְּאִיתְרַבִּי לְטוּמְאָה – אִיתְרַבִּי לַאֲכִילָה. נָחָשׁ, דְּלָא אִיתְרַבִּי לְטוּמְאָה – לָא אִיתְרַבִּי לַאֲכִילָה, קָא מַשְׁמַע לַן הֶיקֵּישָׁא: כׇּל מִילֵּי דְּאֵין דָּמוֹ חָלוּק מִבְּשָׂרוֹ מַשְׁמַע.</p></div><div class="heb-s"><p>אמר רבינא: הילכך, דם נחש ובשרו מצטרפין. מאי קא משמע לן? היינו היקישא! סלקא דעתך אמינא: שרץ, דאיתרבי לטומאה – איתרבי לאכילה. נחש, דלא איתרבי לטומאה – לא איתרבי לאכילה, קא משמע לן היקישא: כל מילי דאין דמו חלוק מבשרו משמע.</p></div></div>
+      <div class="texte-fr"><p>Ravina a dit : donc, le sang du serpent et sa chair se joignent. Que nous apprend-il ? On aurait pu penser : le reptile, dont le sang est inclus pour l'impureté, est inclus pour la consommation ; le serpent, dont le sang n'est pas inclus pour l'impureté, non ; il nous apprend [que si].</p></div>
+      <details class="rcom"><summary>📚 Rachi sur ce passage (3)</summary><div class="rnote">הילכך - דאמרת כל שאין דמו חלוק מבשרו מצטרפין:</div><div class="rnote">נחש נמי - אע"ג דלאו בר טומאה הוא מצטרף דמו לבשרו לכזית לאכילה דאין מוזהרין על דמו אלא משום בשרו:</div><div class="rnote">דאיתרבו לטומאה - כדאמרן וזה לכם הטמא לימד על דם השרץ ובשרו שמצטרפין לטומאה:</div></details>
+    </div><div class="seg" id="seg-55">
+      <span class="seg-num">55</span>
+      <div class="texte-heb"><div class="heb-n"><p>אָמַר רָבָא: שָׁלֹשׁ כָּרֵיתוֹת הָאֲמוּרוֹת בַּדָּם. לְמַאי? אַחַת לְדַם חוּלִּין, וְאַחַת לְדַם קָדָשִׁים, וְאַחַת לְדַם הַתַּמְצִית.</p></div><div class="heb-s"><p>אמר רבא: שלש כריתות האמורות בדם. למאי? אחת לדם חולין, ואחת לדם קדשים, ואחת לדם התמצית.</p></div></div>
+      <div class="texte-fr"><p>Rava a dit : trois karet sont dits pour le sang. Pourquoi ? Un pour le sang du profane, un pour le sang des choses saintes, et un pour le sang qui s'écoule (tamtsit).</p></div>
+      <details class="rcom"><summary>📚 Rachi sur ce passage (1)</summary><div class="rnote">ג' כריתות - תרין באחרי מות וחד בצו את אהרן:</div></details>
+    </div><div class="seg" id="seg-56">
+      <span class="seg-num">56</span>
+      <div class="texte-heb"><div class="heb-n"><p>הָנִיחָא לְרַבִּי יְהוּדָה, דְּתַנְיָא: דַּם הַתַּמְצִית בְּאַזְהָרָה, רַבִּי יְהוּדָה אוֹמֵר: בְּכָרֵת.</p></div><div class="heb-s"><p>הניחא לרבי יהודה, דתניא: דם התמצית באזהרה, רבי יהודה אומר: בכרת.</p></div></div>
+      <div class="texte-fr"><p>Cela va selon Rabbi Yehouda, car il est enseigné : le sang qui s'écoule est sous un interdit, mais sans karet ; Rabbi Yehouda dit : avec karet.</p></div>
+      
+    </div><div class="seg" id="seg-57">
+      <span class="seg-num">57</span>
+      <div class="texte-heb"><div class="heb-n"><p>אֶלָּא לְרַבָּנַן, הַהִיא לְמַאי אֲתָא? וַאֲפִילּוּ לְרַבִּי יְהוּדָה, כָּרֵת נָפְקָא לֵיהּ מִן ״כׇּל דָּם״!</p></div><div class="heb-s"><p>אלא לרבנן, ההיא למאי אתא? ואפילו לרבי יהודה, כרת נפקא ליה מן ״כל דם״!</p></div></div>
+      <div class="texte-fr"><p>Mais selon les Sages, à quoi sert-il ? Et même selon Rabbi Yehouda, il tire ce karet d'ailleurs, de « tout sang ».</p></div>
+      <details class="rcom"><summary>📚 Rachi sur ce passage (1)</summary><div class="rnote">ואפי' לר' יהודה - לא נפקא ליה דם התמצית מחד מהנך כריתות:</div></details>
+    </div><div class="seg" id="seg-58">
+      <span class="seg-num">58</span>
+      <div class="texte-heb"><div class="heb-n"><p>דְּתַנְיָא: רַבִּי יְהוּדָה אוֹמֵר: ״דָּם״, מָה תַּלְמוּד לוֹמַר ״כׇּל דָּם״?</p></div><div class="heb-s"><p>דתניא: רבי יהודה אומר: ״דם״, מה תלמוד לומר ״כל דם״?</p></div></div>
+      <div class="texte-fr"><p>Car il est enseigné : Rabbi Yehouda dit : « sang » [aurait suffi] ; pourquoi le verset dit-il « tout sang » (Lévitique 17:10) ?</p></div>
+      <details class="rcom"><summary>📚 Rachi sur ce passage (2)</summary><div class="rnote">דם - הוה ליה למיכתב:</div><div class="rnote">מה ת"ל כל דם - באחרי מות איש איש מבית ישראל ומן הגר הגר בתוכם אשר יאכל כל דם ונתתי פני וגו' אין לי שיהא בכרת אלא דם קדשים שהנפש יוצאה בו שמתכפר בו שראוי לכפרה על המזבח דהא כפרה כתיבא הכא ואני נתתיו לכם על המזבח לכפר והני הוא דראויין לכפרה:</div></details>
+    </div><div class="seg" id="seg-59">
+      <span class="seg-num">59</span>
+      <div class="texte-heb"><div class="heb-n"><p>אֵין לִי אֶלָּא דַּם קָדָשִׁים שֶׁהַנֶּפֶשׁ יוֹצֵא בּוֹ, דַּם חוּלִּין וְדַם הַתַּמְצִית, מִנַּיִן? תַּלְמוּד לוֹמַר: ״כׇּל דָּם״!</p></div><div class="heb-s"><p>אין לי אלא דם קדשים שהנפש יוצא בו, דם חולין ודם התמצית, מנין? תלמוד לומר: ״כל דם״!</p></div></div>
+      <div class="texte-fr"><p>Je n'ai que le sang des choses saintes, par lequel l'âme sort et qui expie ; d'où le sang du profane et le sang qui s'écoule ? Le verset dit : « tout sang ».</p></div>
+      <details class="rcom"><summary>📚 Rachi sur ce passage (1)</summary><div class="rnote">דם חולין ודם התמצית - לקדשים דאינם ראוין לכפרה כדאמרינן בסוף תמיד נשחט בפסחים (דף סה.):</div></details>
+    </div><div class="seg" id="seg-60">
+      <span class="seg-num">60</span>
+      <div class="texte-heb"><div class="heb-n"><p>אֶלָּא אֵימָא: אֶחָד לְדַם חוּלִּין, וְאֶחָד לְדַם קָדָשִׁים, וְאֶחָד לְדַם כִּיסּוּי.</p></div><div class="heb-s"><p>אלא אימא: אחד לדם חולין, ואחד לדם קדשים, ואחד לדם כיסוי.</p></div></div>
+      <div class="texte-fr"><p>Dis plutôt : un pour le sang du profane, un pour le sang des choses saintes, et un pour le sang qu'on recouvre [de la bête sauvage et de l'oiseau].</p></div>
+      <details class="rcom"><summary>🔍 Tossafot sur ce passage (2)</summary><div class="rnote">אלא אימא חד לחולין - ולר' יהודה נמי חד לקדשים ודם התמצית וחד לדם חולין וחד לדם כסוי וברייתא דקתני דם חולין ודם התמצית מנין לאו דוקא דליהוי תרווייהו מחד קרא דכל:</div><div class="rnote">לדם כיסוי - איצטריך קרא דלא נימא לא תאכלנו על הארץ תשפכנו כמים דמשמע הא אין נשפך אין חייבין עליו קמ"ל:</div></details><details class="rcom"><summary>📚 Rachi sur ce passage (1)</summary><div class="rnote">אלא - לעולם רבנן דלא נפקא לחולין מריבויא דקרא דכל ואע"ג דלית להו כרת בדם התמצית מיבעי להו חד כרת לדם כיסוי לדם חיה ועוף שכיסהו ונתגלה סד"א בטלה אגב ארעא ואי הדר אכלה עפרא בעלמא הוא ולא ליחייב קמ"ל:
+</div></details>
+    </div><div class="seg" id="seg-61">
+      <span class="seg-num">61</span>
+      <div class="texte-heb"><div class="heb-n"><p>וְאָמַר רָבָא: חֲמִשָּׁה לָאוִין הָאֲמוּרִין בְּדָם לָמָּה? אַחַת לְדַם חוּלִּין, וְאַחַת לְדַם קָדָשִׁים, וְאַחַת לְדַם כִּיסּוּי, וְאַחַת לְדַם אֵיבָרִין, וְאַחַת לְדַם הַתַּמְצִית.</p></div><div class="heb-s"><p>ואמר רבא: חמשה לאוין האמורין בדם למה? אחת לדם חולין, ואחת לדם קדשים, ואחת לדם כיסוי, ואחת לדם איברין, ואחת לדם התמצית.</p></div></div>
+      <div class="texte-fr"><p>Et Rava a dit : pourquoi cinq interdits sont-ils dits pour le sang ? Un pour le sang du profane, un pour celui des choses saintes, un pour le sang qu'on recouvre, un pour le sang des membres, et un pour le sang qui s'écoule.</p></div>
+      <details class="rcom"><summary>📚 Rachi sur ce passage (1)</summary><div class="rnote">ה' לאוין - הנך דלא אתו לדרשה חד (ויקרא ג׳:י״ז) דחקת עולם וחד בצו את אהרן (שם ז) כל דם לא תאכלו בכל מושבותיכם וחד באחרי מות (שם יז) דם כל בשר לא תאכלו וחד בראה אנכי (דברים י״ב:ט״ז) לא תאכלו על הארץ תשפכנו כמים הרי ה' ודכתיב לעיל מיניה לא תאכל הנפש עם הבשר באבר מן החי משתעי ודכתיב בתריה לא תאכלנו מוקמינן בפרק כל הבשר בשחיטת חולין (דף קטו:) אזהרה לבשר בחלב ועוד כתיב בראה אנכי רק את דמו לא תאכלו ומוקמינן ליה בפרק שני דבכורות (דף טו.) לחלב פסולי המוקדשים ודכתיב באחרי מות כל נפש מכם לא תאכל דם מוקים ליה תורת כהנים להזהיר גדולים על הקטנים:</div></details>
+    </div><div class="seg" id="seg-62">
+      <span class="seg-num">62</span>
+      <div class="texte-heb"><div class="heb-n"><p>אָמַר רַבִּי אִילָא: אָכַל מַעֲשֵׂר דָּגָן וְתִירוֹשׁ וְיִצְהָר – לוֹקֶה שָׁלֹשׁ. וְהָא אֵין לוֹקִין עַל לָאו שֶׁבִּכְלָלוֹת! שָׁאנֵי הָכָא, דִּמְיַיתְּרִי קְרָאֵי –</p></div><div class="heb-s"><p>אמר רבי אילא: אכל מעשר דגן ותירוש ויצהר – לוקה שלש. והא אין לוקין על לאו שבכללות! שאני הכא, דמייתרי קראי –</p></div></div>
+      <div class="texte-fr"><p>Rabbi Ila a dit : celui qui a mangé [hors de Jérusalem] la dîme du blé, du vin et de l'huile est flagellé trois fois. Mais on ne flagelle pas pour un interdit général ! Ici c'est différent, car les versets sont superflus.</p></div>
+      <details class="rcom"><summary>📚 Rachi sur ce passage (1)</summary><div class="rnote">א"ר אילא אכל מעשר - שני של דגן ותירוש ויצהר לוקה ג' משום לא תוכל לאכול בשעריך וגו':</div></details>
+    </div><div class="seg" id="seg-63">
+      <span class="seg-num">63</span>
+      <div class="texte-heb"><div class="heb-n"><p>מִכְּדִי כְּתַב רַחֲמָנָא: ״וְאָכַלְתָּ לִפְנֵי ה׳ אֱלֹהֶיךָ מַעְשַׂר דְּגָנְךָ תִּירֹשְׁךָ וְיִצְהָרֶךָ״, בִּפְנִים – אִין, בַּחוּץ – לָא, לְמָה לִי דִּכְתַב רַחֲמָנָא: ״לֹא תוּכַל לֶאֱכֹל בִּשְׁעָרֶיךָ מַעְשַׂר דְּגָנְךָ וְתִירֹשְׁךָ וְיִצְהָרֶךָ״? לְחַלֵּק.</p></div><div class="heb-s"><p>מכדי כתב רחמנא: ״ואכלת לפני ה׳ אלהיך מעשר דגנך תירשך ויצהרך״, בפנים – אין, בחוץ – לא, למה לי דכתב רחמנא: ״לא תוכל לאכל בשעריך מעשר דגנך ותירשך ויצהרך״? לחלק.</p></div></div>
+      <div class="texte-fr"><p>Puisque le Miséricordieux a écrit : « Tu mangeras devant l'Éternel ton Dieu… la dîme de ton blé, de ton vin et de ton huile » (Deutéronome 14:23), [on en déduit] : à l'intérieur, oui ; à l'extérieur, non. Pourquoi écrire « tu ne pourras pas manger dans tes portes la dîme de ton blé, de ton vin et de ton huile » (12:17) ? Pour diviser.</p></div>
+      
+    </div><div class="seg" id="seg-64">
+      <span class="seg-num">64</span>
+      <div class="texte-heb"><div class="heb-n"><p>אִי מֵהָהוּא, הֲוָה אָמֵינָא: הָנֵי מִילֵּי בַּעֲשֵׂה, אֲבָל בְּלָאו אֵימָא לָא, אַמְּטוּ לְהָכִי</p></div><div class="heb-s"><p>אי מההוא, הוה אמינא: הני מילי בעשה, אבל בלאו אימא לא, אמטו להכי</p></div></div>
+      <div class="texte-fr"><p>Si c'était de celui-là, j'aurais dit : cela vaut comme commandement positif, mais il ne transgresse pas un interdit ; c'est pourquoi…</p></div>
+      <details class="rcom"><summary>📚 Rachi sur ce passage (1)</summary><div class="rnote">בעשה - לאו הבא מכלל עשה עשה:</div></details>
+    </div>
+  </div>
+</div>
+
+<div class="sec" id="s-t2">
+  <div class="explication-bloc"><p>Le daf 4 n'a pas de michna. Il continue l'analyse de la liste : il définit l'« acte » pour le blasphémateur et les témoins conspirateurs, puis consacre l'essentiel de la discussion au ‘helev (graisse interdite) et au sang. Il se demande quand une faute donne plusieurs flagellations ou plusieurs ‘hatat, et d'où viennent les différents interdits et karet du sang.</p>
+<h4>1. L'acte du blasphémateur et des témoins</h4><p>Si, pour Rabbi Yo'hanan, la flexion du corps est un acte, le mouvement des lèvres devrait en être un pour le blasphémateur. Rava répond que le blasphème est avant tout « dans le cœur » : la parole ne fait qu'exprimer une intention. De même, les témoins conspirateurs (qui ne font pas de sacrifice pour leur faute) ne sont pas jugés sur leur parole mais sur ce qu'ils prétendent avoir vu.</p>
+<h4>2. La graisse de bœuf, de mouton et de chèvre</h4><p>Rabbi Ichmaël rend passible d'une flagellation par espèce pour « toute graisse de bœuf, de mouton et de chèvre » ; les Sages, d'une seule. La Guemara rejette successivement plusieurs explications du désaccord, car les Sages ont chaque fois une bonne raison pour les trois mots : exclure la bête sauvage (et l'oiseau, que l'on aurait inclus par l'analogie avec le Sinaï) ; empêcher de restreindre l'interdit au mouton, qui a « plus » par sa queue grasse offerte. Rabbi ‘Hanina illustre ce raisonnement par les trois premiers-nés : chaque espèce a une particularité (le bœuf ses libations, le mouton sa queue, la chèvre l'idolâtrie, le mouton et la chèvre le Pessa'h), et aucune ne s'apprend des autres.</p><table style="width:100%; border-collapse:collapse; margin:12px 0;">
+<tr><th style="background:var(--surface2, #eef3f9); padding:8px; border:1px solid var(--border,#e2e8f0);">Explication finale</th><th style="background:var(--surface2, #eef3f9); padding:8px; border:1px solid var(--border,#e2e8f0);">Rabbi Ichmaël</th><th style="background:var(--surface2, #eef3f9); padding:8px; border:1px solid var(--border,#e2e8f0);">Les Sages</th></tr>
+<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Principe</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">On apprend un interdit d'un interdit et du karet</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">On apprend un interdit d'un interdit, pas du karet</td></tr>
+<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Bête sauvage</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Exclue par le contexte (« statut perpétuel » parle des sacrifices)</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Exclue par « bœuf, mouton et chèvre »</td></tr>
+<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Les trois mots</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Servent à diviser (comme le karet divise les ‘hatat)</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Servent à exclure la bête sauvage, ou la queue grasse (Rav Mari)</td></tr>
+<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Pour le ‘hatat</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Un seul (Rabbi ‘Hanina), car ce n'est pas comme les unions</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Un seul</td></tr>
+</table>
+<h4>3. Deux noms de graisse</h4><p>Une baraïta enseigne : deux olives de graisse d'un même nom en deux oublis, deux ‘hatat ; de deux « noms » en un seul oubli, deux ‘hatat aussi. Qu'est-ce que deux noms ? Rav ‘Hisda : graisse de notar (mais il faudrait alors ajouter le détournement) ; Rav Chéchet : graisse consacrée selon Rabbi Yehouda, qui flagelle trois fois ; on s'en moque en Terre d'Israël, et l'on rappelle que Rabbi Yehouda, comme Rabbi Ichmaël, admet un seul ‘hatat. Conclusion de Rech Lakich : deux plats différents (rôti et cuit), selon Rabbi Yehochoua, pour qui les plats divisent.</p>
+<h4>4. Graisse consacrée et sang</h4><p>Selon les Sages, « statut perpétuel » interdit la graisse des sacrifices et « toute graisse de bœuf » celle du profane ; les deux sont nécessaires, car on n'aurait pas déduit le profane des sacrifices plus stricts, ni les sacrifices, dont une partie de la graisse (la queue) est permise, du profane. Pour Rabbi Yehouda, les deux versets visent les sacrifices (d'où trois flagellations avec l'interdit de l'étranger), et la comparaison du sang à la graisse lui sert à flageller trois fois pour le sang, malgré l'exclusion du sang du détournement. Les Sages tirent de la comparaison que le sang ne se joint pas à la chair là où ils sont distincts, mais se joint chez le reptile et même le serpent. Rava compte trois karet pour le sang (profane, saint, sang qu'on recouvre) et cinq interdits (avec le sang des membres et celui qui s'écoule). Rabbi Ila enfin flagelle trois fois celui qui mange hors de Jérusalem la seconde dîme du blé, du vin et de l'huile, car le verset superflu divise.</p></div>
+</div>
+
+<div class="sec" id="s-t3">
+  <div class="explication-bloc"><p><b>Rachi</b> précise que le blasphème a sa faute dans l'intention du cœur (on sait qui il a maudit), alors que la prosternation se voit. Il rappelle la source des témoins conspirateurs (Torat Cohanim, le taureau du cohen oint). Il explique les particularités de chaque espèce (« un demi-hin pour le taureau »), le sens de « deux noms » (la graisse des reins et celle des intestins, ou deux plats) et les versets des trois karet et des cinq interdits du sang. Il signale à deux reprises que la version des livres est fautive, ajoutée par des commentateurs qui ne maîtrisaient pas le passage.</p>
+<p>Les <b>Tossafot</b> rapportent la réponse de Rabbénou Nissim (Meguilat Setarim) sur les témoins conspirateurs ; ils demandent pourquoi trois mots seraient nécessaires pour diviser, un seul suffisant ; ils expliquent que Rabbi Yehouda, qui divise les ‘hatat quand il y a deux interdits pour deux actes (composer et s'enduire), ne divise pas pour un seul acte (manger la graisse consacrée). Ils discutent pourquoi un karet distinct est nécessaire pour le sang qu'on recouvre.</p>
+<p>Les commentaires de Rachi et des Tossafot sont reproduits sous chaque passage de la Guemara (onglet Texte).</p><div class="commentaires-sources">D'après Tosafot, Rashi</div></div>
+</div>
+
+<div class="sec" id="s-t4">
+  <div class="halakha-bloc">
+    <div class="halakha-titre">⚖️ Loi pratique</div>
+    <p>Le Rambam tranche comme les Sages : celui qui mange la graisse d'un bœuf, d'un mouton et d'une chèvre est flagellé une seule fois (Maakhalot Assourot 7:1 et Sanhédrin 18:3) ; la graisse de la bête sauvage et de l'oiseau est permise (7:4) ; le sang interdit sous peine de karet est celui de la bête domestique, de la bête sauvage et de l'oiseau, pas celui des poissons et des sauterelles (6:1) ; celui qui mange la seconde dîme de blé, de vin et d'huile hors de Jérusalem est flagellé pour chacun (Maasser Chéni 2:5).</p>
+    
+  </div>
+</div>
+
+</main>
+
+<footer>
+  Fait avec soin pour bien réviser ✏️
+  <div class="fc"><strong>© 2026 Ton Coach Scolaire</strong> — Tous droits réservés<br>Sources : <a href="https://www.sefaria.org/Keritot.4" target="_blank">Sefaria</a></div>
+</footer>
+</body>
+</html>

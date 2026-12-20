@@ -1,0 +1,1731 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+<!-- seo:debut -->
+<meta name="description" content="Daf Yomi : le Talmud daf par daf, en hébreu et en français passage par passage, avec Rachi, Tossafot, explication et QCM.">
+<link rel="canonical" href="https://toncoachscolaire.fr/daf-yomi/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Ton Coach Scolaire">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Daf Yomi">
+<meta property="og:description" content="Daf Yomi : le Talmud daf par daf, en hébreu et en français passage par passage, avec Rachi, Tossafot, explication et QCM.">
+<meta property="og:url" content="https://toncoachscolaire.fr/daf-yomi/">
+<meta property="og:image" content="https://toncoachscolaire.fr/og-etudes.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="../favicon.png">
+<meta name="theme-color" content="#58CC02">
+<!-- seo:fin -->
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="Ton Coach Scolaire">
+  <meta name="copyright" content="© 2026 Ton Coach Scolaire — Tous droits réservés">
+  <title>Daf Yomi — Ton Coach Scolaire</title>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Frank+Ruhl+Libre:wght@400;500;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #F7F9FC;
+      --card: #FFFFFF;
+      --surface2: #EEF3F9;
+      --border: #E2E8F0;
+      --ink: #1A2B3C;
+      --ink2: #5B6B7D;
+      --ink3: #94A3B3;
+      --brand: #0f766e;
+      --brand-dark: #0c5a54;
+      --brand-light: #d9f5f2;
+      --accent: #b45309;
+      --shadow-card: 0 2px 8px rgba(26,43,60,.06);
+      --shadow-pop: 0 6px 18px rgba(26,43,60,.12);
+    }
+    [data-theme="dark"] {
+      --bg: #131B24;
+      --card: #1C2733;
+      --surface2: #22303E;
+      --border: #2E3D4C;
+      --ink: #F0F4F8;
+      --ink2: #B8C4D0;
+      --ink3: #7E8C9A;
+      --brand: #2dd4bf;
+      --brand-dark: #0f766e;
+      --brand-light: #0e2b28;
+      --accent: #f59e0b;
+      --shadow-card: 0 2px 8px rgba(0,0,0,.3);
+      --shadow-pop: 0 6px 18px rgba(0,0,0,.4);
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { color-scheme: light; }
+    html[data-theme="dark"] { color-scheme: dark; }
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      min-height: 100vh;
+      font-size: 17px;
+      line-height: 1.6;
+      transition: background-color .25s ease, color .25s ease;
+    }
+    header {
+      padding: 16px 24px;
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 16px; flex-wrap: wrap;
+      position: sticky; top: 0; z-index: 100;
+      background: var(--bg);
+      box-shadow: var(--shadow-card);
+    }
+    .header-left { display: flex; align-items: center; gap: 12px; }
+    .header-logo {
+      width: 44px; height: 44px; border-radius: 14px; object-fit: contain;
+      background: var(--surface2); padding: 4px;
+    }
+    .header-title { font-size: 1.2rem; font-weight: 800; }
+    .header-title span { color: var(--brand-dark); }
+    .header-right { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+    .social-btn {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 9px 16px; border-radius: 12px; text-decoration: none;
+      font-size: .83rem; font-weight: 700; transition: transform .15s;
+      color: var(--ink); background: var(--surface2);
+    }
+    .social-btn:hover { transform: translateY(-2px); box-shadow: var(--shadow-card); }
+    .theme-toggle {
+      width: 42px; height: 42px; border-radius: 12px;
+      border: none; background: var(--surface2);
+      cursor: pointer; display: flex; align-items: center; justify-content: center;
+      font-size: 1.1rem; transition: transform .15s; flex-shrink: 0;
+    }
+    .theme-toggle:hover { transform: translateY(-2px); box-shadow: var(--shadow-card); }
+    .hero { text-align: center; padding: 56px 20px 40px; }
+    .hero h1 {
+      font-size: clamp(2rem, 6vw, 3.2rem);
+      font-weight: 800; line-height: 1.15; margin-bottom: 14px;
+    }
+    .hero h1 .accent { color: var(--brand-dark); }
+    .hero-sub { color: var(--ink2); font-size: 1.08rem; max-width: 480px; margin: 0 auto; line-height: 1.6; font-weight: 500; }
+    .hero-sub-heb { font-family: 'Frank Ruhl Libre', serif; direction: rtl; font-size: 1rem; color: var(--ink3); margin-top: 6px; }
+    .ad-banner { display: block; max-width: 900px; margin: 0 auto; padding: 0 16px; text-decoration: none; }
+    .ad-banner-inner {
+      display: flex; align-items: center; gap: 14px;
+      background: var(--card); border-radius: 18px;
+      padding: 14px 18px; margin-top: 8px; transition: transform .15s;
+      box-shadow: var(--shadow-card);
+    }
+    .ad-banner:hover .ad-banner-inner { transform: translateY(-2px); box-shadow: var(--shadow-pop); }
+    .ad-banner-tag {
+      flex-shrink: 0; font-size: .62rem; font-weight: 700; letter-spacing: .06em;
+      text-transform: uppercase; color: var(--ink2); background: var(--surface2);
+      border-radius: 20px; padding: 3px 10px;
+    }
+    .ad-banner-icon {
+      flex-shrink: 0; width: 46px; height: 46px; object-fit: contain;
+      background: var(--surface2); border-radius: 12px; padding: 4px;
+    }
+    .ad-banner-text { flex: 1; min-width: 0; }
+    .ad-banner-title { font-size: .96rem; font-weight: 800; color: var(--ink); margin-bottom: 2px; }
+    .ad-banner-sub { font-size: .83rem; color: var(--ink2); font-weight: 500; }
+    .ad-banner-cta {
+      flex-shrink: 0; font-size: .8rem; font-weight: 800; color: var(--ink);
+      background: var(--accent); padding: 8px 16px; border-radius: 12px;
+      white-space: nowrap;
+    }
+    @media (max-width: 560px) { .ad-banner-sub { display: none; } .ad-banner-tag { display: none; } }
+
+    .tiles-section { padding: 36px 16px 12px; max-width: 920px; margin: 0 auto; }
+    .tiles-label {
+      font-size: .8rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase;
+      color: var(--ink2); margin-bottom: 18px; padding-left: 2px;
+    }
+    .tiles-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    @media (max-width: 760px) { .tiles-grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 460px) { .tiles-grid { grid-template-columns: 1fr; gap: 12px; } }
+    .tile {
+      position: relative; border-radius: 20px; padding: 22px 17px 18px;
+      cursor: pointer; background: var(--card);
+      min-height: 150px; display: flex; flex-direction: column;
+      user-select: none; box-shadow: var(--shadow-card);
+      transition: transform .18s ease, box-shadow .18s ease;
+      animation: tileIn .35s ease both;
+    }
+    .tile:nth-child(1) { animation-delay: .04s; }
+    .tile:nth-child(2) { animation-delay: .08s; }
+    .tile:nth-child(3) { animation-delay: .12s; }
+    .tile:nth-child(4) { animation-delay: .16s; }
+    .tile:nth-child(5) { animation-delay: .2s; }
+    .tile:nth-child(6) { animation-delay: .24s; }
+    @keyframes tileIn { from { opacity: 0; transform: translateY(14px); } }
+    .tile:hover { transform: translateY(-4px); box-shadow: var(--shadow-pop); }
+    .tile.active { transform: translateY(-4px); box-shadow: var(--shadow-pop); }
+    .tile-zeraim   { background: #E8F9DA; }
+    .tile-moed     { background: #E3F5FE; }
+    .tile-nashim   { background: #FFE8E8; }
+    .tile-nezikin  { background: #F5E9FE; }
+    .tile-kodashim { background: #FFF1DE; }
+    .tile-tohorot  { background: #DCE6FA; }
+    [data-theme="dark"] .tile-zeraim   { background: #1E3210; }
+    [data-theme="dark"] .tile-moed     { background: #16303E; }
+    [data-theme="dark"] .tile-nashim   { background: #3A1A1A; }
+    [data-theme="dark"] .tile-nezikin  { background: #2C1E3A; }
+    [data-theme="dark"] .tile-kodashim { background: #3A2A12; }
+    [data-theme="dark"] .tile-tohorot  { background: #16233F; }
+    .tile-emoji {
+      font-size: 1.6rem; line-height: 1; margin-bottom: 10px;
+      width: 46px; height: 46px; border-radius: 14px;
+      display: flex; align-items: center; justify-content: center;
+      background: rgba(255,255,255,.55);
+    }
+    [data-theme="dark"] .tile-emoji { background: rgba(0,0,0,.2); }
+    .tile-badge {
+      position: absolute; top: 14px; right: 14px; font-size: .62rem; font-weight: 800;
+      letter-spacing: .04em; text-transform: uppercase; background: rgba(255,255,255,.7);
+      border-radius: 20px; padding: 4px 10px; color: var(--ink);
+    }
+    [data-theme="dark"] .tile-badge { background: rgba(0,0,0,.3); }
+    .tile-level { font-size: 1.35rem; font-weight: 800; color: var(--ink); line-height: 1; margin-bottom: 3px; }
+    .tile-level-heb { font-family: 'Frank Ruhl Libre', serif; direction: rtl; font-size: .95rem; color: var(--ink2); margin-bottom: 3px; }
+    .tile-name { font-size: .78rem; font-weight: 500; color: var(--ink2); margin-bottom: 12px; line-height: 1.3; }
+    .tile-pills { display: flex; flex-wrap: wrap; gap: 5px; margin-top: auto; }
+    .tile-pill {
+      font-size: .66rem; font-weight: 700; padding: 4px 9px; border-radius: 10px;
+      background: rgba(255,255,255,.6); color: var(--ink2); white-space: nowrap;
+    }
+    [data-theme="dark"] .tile-pill { background: rgba(0,0,0,.25); }
+    #reveal-panel { max-width: 920px; margin: 0 auto; padding: 0 16px; }
+    @keyframes panelIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+    .panel-inner {
+      background: var(--card); border-radius: 22px;
+      margin-top: 18px; margin-bottom: 28px; overflow: hidden;
+      animation: panelIn .25s ease both; box-shadow: var(--shadow-pop);
+    }
+    .panel-header {
+      padding: 20px 24px 16px;
+      display: flex; align-items: center; justify-content: space-between; gap: 12px;
+      background: var(--surface2);
+    }
+    .panel-header-left { display: flex; align-items: center; gap: 10px; }
+    .panel-dot { width: 14px; height: 14px; border-radius: 5px; flex-shrink: 0; }
+    .panel-header h3 { font-size: 1.15rem; font-weight: 800; }
+    .panel-close {
+      width: 34px; height: 34px; border-radius: 10px; background: var(--card);
+      border: none; color: var(--ink); cursor: pointer;
+      display: flex; align-items: center; justify-content: center; font-size: .9rem;
+      transition: transform .15s; flex-shrink: 0;
+    }
+    .panel-close:hover { transform: scale(1.08); }
+    .panel-matieres { padding: 18px; display: grid; grid-template-columns: repeat(auto-fill, minmax(420px, 1fr)); gap: 12px; }
+    @media (max-width: 900px) { .panel-matieres { grid-template-columns: 1fr; } }
+    .mat-block { background: var(--surface2); border-radius: 16px; overflow: hidden; }
+    .mat-block-header { display: flex; align-items: center; gap: 10px; padding: 14px 16px; cursor: pointer; transition: background .15s; user-select: none; }
+    .mat-block-header:hover { background: var(--card); }
+    .mat-ico {
+      width: 36px; height: 36px; border-radius: 11px; display: flex; align-items: center; justify-content: center;
+      font-size: 1.05rem; flex-shrink: 0; background: var(--card);
+    }
+    .mat-block-title { flex: 1; font-size: .94rem; font-weight: 800; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .mat-block-title-heb { font-family: 'Frank Ruhl Libre', serif; direction: rtl; font-size: .8rem; font-weight: 500; color: var(--ink3); margin-left: 6px; }
+    .mat-block-counts { display: flex; flex-direction: column; align-items: flex-end; gap: 3px; flex-shrink: 0; margin-left: auto; }
+    .mat-block-count { font-size: .68rem; font-weight: 700; color: var(--ink2); background: var(--card); padding: 2px 9px; border-radius: 20px; white-space: nowrap; }
+    .mat-block-arrow { font-size: .7rem; color: var(--ink3); transition: transform .2s; flex-shrink: 0; }
+    .mat-block.open .mat-block-arrow { transform: rotate(90deg); }
+    .mat-block-content { display: none; padding: 0 14px 14px; }
+    .mat-block.open .mat-block-content { display: block; }
+    .chap-block { background: var(--card); border-radius: 12px; overflow: hidden; margin-top: 8px; }
+    .chap-block:first-child { margin-top: 0; }
+    .chap-block-header { display: flex; align-items: center; gap: 10px; padding: 11px 14px; cursor: pointer; transition: background .15s; user-select: none; }
+    .chap-block-header:hover { background: var(--surface2); }
+    .chap-block-title { flex: 1; font-size: .85rem; font-weight: 700; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .chap-block-content { display: none; padding: 0 12px 12px; }
+    .chap-block.open .chap-block-content { display: block; }
+    .chap-block.open .mat-block-arrow { transform: rotate(90deg); }
+    .mat-columns { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    @media (max-width: 560px) {
+      .mat-columns { grid-template-columns: 1fr; }
+      .mat-col-qcms { order: -1; margin-bottom: 4px; }
+    }
+    .mat-col-label {
+      font-size: .68rem; font-weight: 800; text-transform: uppercase; letter-spacing: .04em;
+      color: var(--ink3); margin-bottom: 8px; padding-top: 10px;
+    }
+    .qcm-nb-badge {
+      font-size: .64rem; font-weight: 800; color: var(--brand-dark); background: var(--brand-light);
+      padding: 2px 8px; border-radius: 20px; margin-left: auto; flex-shrink: 0;
+    }
+    .fiche-link {
+      display: flex; align-items: flex-start; gap: 10px; padding: 10px 10px; border-radius: 12px;
+      text-decoration: none; color: var(--ink2); font-size: .85rem; font-weight: 500;
+      margin-top: 5px; transition: all .15s; line-height: 1.35;
+    }
+    .fiche-link:hover { background: var(--card); color: var(--ink); }
+    .fiche-ico {
+      width: 26px; height: 26px; border-radius: 8px; background: var(--card);
+      display: flex; align-items: center; justify-content: center; font-size: .7rem; flex-shrink: 0;
+      margin-top: 1px;
+    }
+    .fiche-text { flex: 1; min-width: 0; }
+    .empty-msg { padding: 14px 10px; font-size: .85rem; color: var(--ink3); font-style: italic; }
+    footer {
+      text-align: center; padding: 36px 20px; color: var(--ink2); font-size: .85rem;
+      margin-top: 20px; line-height: 1.9;
+    }
+    footer a { color: var(--brand-dark); text-decoration: none; font-weight: 700; }
+    footer a:hover { text-decoration: underline; }
+    .footer-copy { font-size: .77rem; color: var(--ink3); margin-top: 8px; }
+    .footer-copy strong { color: var(--ink2); }
+    .back-link {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 8px 14px; border-radius: 10px; text-decoration: none;
+      font-size: .82rem; font-weight: 700; color: var(--ink2); background: var(--surface2);
+      transition: transform .15s;
+    }
+    .back-link:hover { transform: translateY(-2px); color: var(--ink); }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="header-left">
+    <img src="../TonCoachScolaire.png" alt="Logo" class="header-logo" onerror="this.style.display='none'">
+    <div class="header-title">Daf <span>Yomi</span></div>
+  </div>
+  <div class="header-right">
+    <a href="../etudes.html" class="back-link">Etudes</a>
+    <button class="theme-toggle" id="theme-toggle" aria-label="Changer de thème" title="Mode clair / sombre">🌙</button>
+  </div>
+</header>
+
+<div class="hero">
+  <h1>Étudie le <span class="accent">Talmud</span><br>Michna, Guemara, Halakha</h1>
+  <p class="hero-sub">Texte original · Explication · Commentaires · Loi pratique</p>
+  <p class="hero-sub-heb">תלמוד בבלי — משנה וגמרא</p>
+</div>
+
+<a href="https://maguen-chalom.com/collection" target="_blank" class="ad-banner">
+  <div class="ad-banner-inner">
+    <span class="ad-banner-tag">Publicité</span>
+    <img src="../maguen-chalom-logo.png" alt="Maguen-Chalom" class="ad-banner-icon">
+    <div class="ad-banner-text">
+      <div class="ad-banner-title">Maguen-Chalom</div>
+      <div class="ad-banner-sub">Découvre la collection de montres — style et élégance</div>
+    </div>
+    <div class="ad-banner-cta">Voir la collection →</div>
+  </div>
+</a>
+
+<div class="tiles-section">
+  <div class="tiles-label">Choisis un seder</div>
+  <div class="tiles-grid" id="tiles-grid"></div>
+</div>
+
+<div id="reveal-panel"></div>
+
+<footer>
+  Fait avec soin pour bien étudier 📖
+  <div class="footer-copy">
+    <strong>© 2026 Ton Coach Scolaire</strong> — Tous droits réservés.<br>
+    Textes sources : <a href="https://www.sefaria.org/" target="_blank">Sefaria.org</a><br>
+    Reproduction, copie ou diffusion interdites sans autorisation écrite de l'auteur.
+  </div>
+</footer>
+
+<script>
+// ═══════════════════════════════════════════
+// DONNÉES — 6 sedarim, 63 traités
+// Chaque traité : { id, label, labelHeb, ico, cls, chapitres: [] }
+// fiches contient à la fois les Michnayot et les daf de Guemara,
+// distingués par leur icône (📜 Michna, 📖 Guemara)
+// ═══════════════════════════════════════════
+const data = {
+  'zeraim': {
+    label: 'Zeraïm', labelHeb: 'זרעים', color: '#7FB89C',
+    traites: [
+      { id: 'berakhot', label: 'Berakhot', labelHeb: 'ברכות', ico: '🙏', cls: 'ico-berakhot', chapitres: [
+        { numero: 1, nom: 'De quand récite-t-on le Chema', fiches: [
+          { name: 'Michna 1:1 — Depuis quand récite-t-on le Chema le soir ?', href: 'michna_Mishnah_Berakhot.1.1.html', type: 'michna' },
+        ], qcms: [] },
+      
+        { numero: 3, nom: 'Mi shemeto motal', fiches: [
+          { name: 'Mishna 6', href: 'michna_Mishnah_Berakhot.3.6.html', type: 'michna' },
+          { name: 'Daf 26 — Guemara 26', href: 'guemara_Berakhot.26.html', type: 'guemara' },
+        ], qcms: [
+          { name: 'QCM Michna Berakhot 3:6', href: 'qcm_michna_Mishnah_Berakhot.3.6.html', nbQuestions: 5 },
+          { name: 'QCM Guemara Berakhot 26 (26a-26b)', href: 'qcm_guemara_Berakhot.26.html', nbQuestions: 15 },
+        ] },
+      
+        { numero: 4, nom: 'Tefilat hachahar', fiches: [
+          { name: 'Mishna 1', href: 'michna_Mishnah_Berakhot.4.1.html', type: 'michna' },
+        ], qcms: [
+          { name: 'QCM Michna Berakhot 4:1', href: 'qcm_michna_Mishnah_Berakhot.4.1.html', nbQuestions: 9 },
+        ] },
+      ] },
+      { id: 'peah', label: 'Péah', labelHeb: 'פאה', ico: '🌾', cls: 'ico-zeraim', chapitres: [] },
+      { id: 'demai', label: 'Demaï', labelHeb: 'דמאי', ico: '🌾', cls: 'ico-zeraim', chapitres: [] },
+      { id: 'kilayim', label: 'Kilayim', labelHeb: 'כלאים', ico: '🌾', cls: 'ico-zeraim', chapitres: [] },
+      { id: 'sheviit', label: 'Chevi\'it', labelHeb: 'שביעית', ico: '🌾', cls: 'ico-zeraim', chapitres: [] },
+      { id: 'terumot', label: 'Teroumot', labelHeb: 'תרומות', ico: '🌾', cls: 'ico-zeraim', chapitres: [] },
+      { id: 'maasrot', label: 'Ma\'assérot', labelHeb: 'מעשרות', ico: '🌾', cls: 'ico-zeraim', chapitres: [] },
+      { id: 'maaser-sheni', label: 'Ma\'asser Chéni', labelHeb: 'מעשר שני', ico: '🌾', cls: 'ico-zeraim', chapitres: [] },
+      { id: 'challah', label: 'Hala', labelHeb: 'חלה', ico: '🌾', cls: 'ico-zeraim', chapitres: [] },
+      { id: 'orlah', label: 'Orla', labelHeb: 'ערלה', ico: '🌾', cls: 'ico-zeraim', chapitres: [] },
+      { id: 'bikkurim', label: 'Bikourim', labelHeb: 'ביכורים', ico: '🌾', cls: 'ico-zeraim', chapitres: [] },
+    ]
+  },
+  'moed': {
+    label: 'Moëd', labelHeb: 'מועד', color: '#7F9CD4',
+    traites: [
+      { id: 'shabbat', label: 'Chabbat', labelHeb: 'שבת', ico: '🕯️', cls: 'ico-moed', chapitres: [
+        { numero: 18, nom: 'Mefannin', fiches: [
+          { name: 'Daf 127 — Guemara Chabbat 127 – L\'hospitalité, la visite des malades et juger en sa faveur', href: 'guemara_Shabbat.127.html', type: 'guemara' },
+        ], qcms: [
+          { name: 'QCM Guemara Chabbat 127 (127a)', href: 'qcm_guemara_Shabbat.127.html', nbQuestions: 15 },
+        ] },
+      ] },
+      { id: 'eruvin', label: 'Erouvin', labelHeb: 'עירובין', ico: '🏘️', cls: 'ico-moed', chapitres: [] },
+      { id: 'pesachim', label: 'Pessahim', labelHeb: 'פסחים', ico: '🍞', cls: 'ico-moed', chapitres: [
+        { numero: 10, nom: 'Arvei Pesachim', fiches: [
+          { name: 'Daf 117 — Guemara 117', href: 'guemara_Pesachim.117.html', type: 'guemara' },
+        ], qcms: [
+          { name: 'QCM Guemara Pesachim 117 (117a-117b)', href: 'qcm_guemara_Pesachim.117.html', nbQuestions: 15 },
+        ] },
+      ] },
+      { id: 'shekalim', label: 'Chekalim', labelHeb: 'שקלים', ico: '🪙', cls: 'ico-moed', chapitres: [] },
+      { id: 'yoma', label: 'Yoma', labelHeb: 'יומא', ico: '⚪', cls: 'ico-moed', chapitres: [
+        { numero: 4, nom: 'Taraf BaKalpi', fiches: [
+          { name: 'Mishna 1', href: 'michna_Mishnah_Yoma.4.1.html', type: 'michna' },
+          { name: 'Daf 39 — Guemara 39', href: 'guemara_Yoma.39.html', type: 'guemara' },
+        ], qcms: [
+          { name: 'QCM Michna Yoma 4:1', href: 'qcm_michna_Mishnah_Yoma.4.1.html', nbQuestions: 9 },
+          { name: 'QCM Guemara Yoma 39 (39a-39b)', href: 'qcm_guemara_Yoma.39.html', nbQuestions: 15 },
+        ] },
+      
+        { numero: 8, nom: 'Yom hakippurim', fiches: [
+          { name: 'Mishna 6', href: 'michna_Mishnah_Yoma.8.6.html', type: 'michna' },
+          { name: 'Daf 83 — Le malade, le boulmos et le doute de danger de mort', href: 'guemara_Yoma.83.html', type: 'guemara' },
+        ], qcms: [
+          { name: 'QCM Michna Yoma 8:6', href: 'qcm_michna_Mishnah_Yoma.8.6.html', nbQuestions: 8 },
+          { name: 'QCM Guemara Yoma 83 (83a-83b)', href: 'qcm_guemara_Yoma.83.html', nbQuestions: 15 },
+        ] },
+      ] },
+      { id: 'sukkah', label: 'Souka', labelHeb: 'סוכה', ico: '🌿', cls: 'ico-moed', chapitres: [
+        { numero: 1, nom: 'Hassouka hagevoha', fiches: [
+          { name: 'Daf 6 — Les mesures halakhiques et le nombre de parois de la souccah', href: 'guemara_Sukkah.6.html', type: 'guemara' },
+          { name: 'Daf 7 — La forme de la porte, le soleil et la résidence permanente', href: 'guemara_Sukkah.7.html', type: 'guemara' },
+        ], qcms: [
+          { name: 'QCM Guemara Sukkah 6 (6a-6b)', href: 'qcm_guemara_Sukkah.6.html', nbQuestions: 9 },
+          { name: 'QCM Guemara Sukkah 7 (7a-7b)', href: 'qcm_guemara_Sukkah.7.html', nbQuestions: 10 },
+        ] },
+      ] },
+      { id: 'beitza', label: 'Beitsa', labelHeb: 'ביצה', ico: '🥚', cls: 'ico-moed', chapitres: [] },
+      { id: 'rosh-hashanah', label: 'Roch Hachana', labelHeb: 'ראש השנה', ico: '🐏', cls: 'ico-moed', chapitres: [
+        { numero: 1, nom: 'Arba’ah Rashei Shanim', fiches: [
+          { name: 'Daf 17 — Guemara 17', href: 'guemara_Rosh_Hashanah.17.html', type: 'guemara' },
+        ], qcms: [
+          { name: 'QCM Guemara Roch Hachana 17 (17a-17b)', href: 'qcm_guemara_Rosh_Hashanah.17.html', nbQuestions: 14 },
+        ] },
+      ] },
+      { id: 'taanit', label: 'Ta\'anit', labelHeb: 'תענית', ico: '🌧️', cls: 'ico-moed', chapitres: [] },
+      { id: 'megillah', label: 'Meguila', labelHeb: 'מגילה', ico: '📜', cls: 'ico-moed', chapitres: [] },
+      { id: 'moed-katan', label: 'Moëd Katan', labelHeb: 'מועד קטן', ico: '📅', cls: 'ico-moed', chapitres: [] },
+      { id: 'chagigah', label: 'Haguiga', labelHeb: 'חגיגה', ico: '🎉', cls: 'ico-moed', chapitres: [] },
+    ]
+  },
+  'nashim': {
+    label: 'Nachim', labelHeb: 'נשים', color: '#D97F8D',
+    traites: [
+      { id: 'yevamot', label: 'Yevamot', labelHeb: 'יבמות', ico: '💍', cls: 'ico-nashim', chapitres: [] },
+      { id: 'ketubot', label: 'Ketoubot', labelHeb: 'כתובות', ico: '📜', cls: 'ico-nashim', chapitres: [
+        { numero: 2, nom: 'HaIshah SheNitarmelah', fiches: [
+          { name: 'Daf 22 — Guemara 22', href: 'guemara_Ketubot.22.html', type: 'guemara' },
+        ], qcms: [
+          { name: 'QCM Guemara Ketoubot 22 (22a-22b)', href: 'qcm_guemara_Ketubot.22.html', nbQuestions: 15 },
+        ] },
+      
+        { numero: 13, fiches: [
+          { name: 'Mishna 8', href: 'michna_Mishnah_Ketubot.13.8.html', type: 'michna' },
+          { name: 'Mishna 9', href: 'michna_Mishnah_Ketubot.13.9.html', type: 'michna' },
+          { name: 'Mishna 10', href: 'michna_Mishnah_Ketubot.13.10.html', type: 'michna' },
+          { name: 'Mishna 11', href: 'michna_Mishnah_Ketubot.13.11.html', type: 'michna' },
+          { name: 'Daf 110 — Actes réciproques, résidence conjugale et montée en Terre d\'Israël', href: 'guemara_Ketubot.110.html', type: 'guemara' },
+        ], qcms: [
+          { name: 'QCM Michna Ketubot 13:8', href: 'qcm_michna_Mishnah_Ketubot.13.8.html', nbQuestions: 8 },
+          { name: 'QCM Michna Ketubot 13:9', href: 'qcm_michna_Mishnah_Ketubot.13.9.html', nbQuestions: 8 },
+          { name: 'QCM Michna Ketubot 13:10', href: 'qcm_michna_Mishnah_Ketubot.13.10.html', nbQuestions: 8 },
+          { name: 'QCM Michna Ketubot 13:11', href: 'qcm_michna_Mishnah_Ketubot.13.11.html', nbQuestions: 8 },
+          { name: 'QCM Guemara Ketubot 110 (110a-110b)', href: 'qcm_guemara_Ketubot.110.html', nbQuestions: 15 },
+        ] },
+      ] },
+      { id: 'nedarim', label: 'Nedarim', labelHeb: 'נדרים', ico: '🤝', cls: 'ico-nashim', chapitres: [] },
+      { id: 'nazir', label: 'Nazir', labelHeb: 'נזיר', ico: '🙏', cls: 'ico-nashim', chapitres: [] },
+      { id: 'sotah', label: 'Sota', labelHeb: 'סוטה', ico: '⚖️', cls: 'ico-nashim', chapitres: [] },
+      { id: 'gittin', label: 'Guitin', labelHeb: 'גיטין', ico: '📜', cls: 'ico-nashim', chapitres: [] },
+      { id: 'kiddushin', label: 'Kidouchin', labelHeb: 'קידושין', ico: '💍', cls: 'ico-nashim', chapitres: [
+        { numero: 1, nom: 'Ha’isha nikneit', fiches: [
+          { name: 'Daf 32 — Guemara 32', href: 'guemara_Kiddushin.32.html', type: 'guemara' },
+        ], qcms: [
+          { name: 'QCM Guemara Kiddouchin 32 (32a-32b)', href: 'qcm_guemara_Kiddushin.32.html', nbQuestions: 15 },
+        ] },
+      ] },
+    ]
+  },
+  'nezikin': {
+    label: 'Nezikin', labelHeb: 'נזיקין', color: '#C295D6',
+    traites: [
+      { id: 'bava-kamma', label: 'Bava Kama', labelHeb: 'בבא קמא', ico: '⚖️', cls: 'ico-nezikin', chapitres: [] },
+      { id: 'bava-metzia', label: 'Bava Metsia', labelHeb: 'בבא מציעא', ico: '⚖️', cls: 'ico-nezikin', chapitres: [
+        { numero: 4, nom: 'Hazahav', fiches: [
+          { name: 'Mishna 12', href: 'michna_Mishnah_Bava_Metzia.4.12.html', type: 'michna' },
+          { name: 'Daf 60 — Mélanges, concurrence et embellissement ; néchekh et tarbit', href: 'guemara_Bava_Metzia.60.html', type: 'guemara' },
+        ], qcms: [
+          { name: 'QCM Michna Bava Metzia 4:12', href: 'qcm_michna_Mishnah_Bava_Metzia.4.12.html', nbQuestions: 8 },
+          { name: 'QCM Guemara Bava Metzia 60 (60a-60b)', href: 'qcm_guemara_Bava_Metzia.60.html', nbQuestions: 15 },
+        ] },
+
+        { numero: 5, nom: 'Eizehou Néchekh', fiches: [
+          { name: 'Mishna 1', href: 'michna_Mishnah_Bava_Metzia.5.1.html', type: 'michna' },
+          { name: 'Mishna 2', href: 'michna_Mishnah_Bava_Metzia.5.2.html', type: 'michna' },
+          { name: 'Mishna 3', href: 'michna_Mishnah_Bava_Metzia.5.3.html', type: 'michna' },
+          { name: 'Mishna 4', href: 'michna_Mishnah_Bava_Metzia.5.4.html', type: 'michna' },
+          { name: 'Mishna 5', href: 'michna_Mishnah_Bava_Metzia.5.5.html', type: 'michna' },
+          { name: 'Mishna 6', href: 'michna_Mishnah_Bava_Metzia.5.6.html', type: 'michna' },
+          { name: 'Mishna 7', href: 'michna_Mishnah_Bava_Metzia.5.7.html', type: 'michna' },
+          { name: 'Mishna 8', href: 'michna_Mishnah_Bava_Metzia.5.8.html', type: 'michna' },
+          { name: 'Mishna 9', href: 'michna_Mishnah_Bava_Metzia.5.9.html', type: 'michna' },
+          { name: 'Mishna 10-11', href: 'michna_Mishnah_Bava_Metzia.5.10.html', type: 'michna' },
+          { name: 'Daf 61 — Sources de l\'interdit de l\'intérêt, vol et lésion, restitution', href: 'guemara_Bava_Metzia.61.html', type: 'guemara' },
+          { name: 'Daf 62 — Restituer l\'intérêt, la règle de Rav Safra et le blé converti en vin', href: 'guemara_Bava_Metzia.62.html', type: 'guemara' },
+          { name: 'Daf 63 — Créance payée en produits, cours du marché et paiement pour l\'attente', href: 'guemara_Bava_Metzia.63.html', type: 'guemara' },
+          { name: 'Daf 64 — Surplus dans un paiement, ventes d\'avance et logement chez l\'emprunteur', href: 'guemara_Bava_Metzia.64.html', type: 'guemara' },
+          { name: 'Daf 65 — Avantages du prêteur, location et vente, vente avec acompte', href: 'guemara_Bava_Metzia.65.html', type: 'guemara' },
+          { name: 'Daf 66 — Paroles pour amadouer et asmakhta', href: 'guemara_Bava_Metzia.66.html', type: 'guemara' },
+          { name: 'Daf 67 — Renonciation par erreur et lois du gage foncier', href: 'guemara_Bava_Metzia.67.html', type: 'guemara' },
+          { name: 'Daf 68 — Gage foncier, prêts déguisés et salaire de l\'associé', href: 'guemara_Bava_Metzia.68.html', type: 'guemara' },
+          { name: 'Daf 69 — L\'associé qui travaille, louer de l\'argent et loyer augmenté', href: 'guemara_Bava_Metzia.69.html', type: 'guemara' },
+          { name: 'Daf 70 — L\'argent des orphelins et le bétail de fer', href: 'guemara_Bava_Metzia.70.html', type: 'guemara' },
+          { name: 'Daf 71 — Priorité du prêt, gravité de l\'intérêt et mandat d\'un non-Juif', href: 'guemara_Bava_Metzia.71.html', type: 'guemara' },
+          { name: 'Daf 72 — Conversion et intérêt, acte d\'intérêt et fixation d\'un prix', href: 'guemara_Bava_Metzia.72.html', type: 'guemara' },
+          { name: 'Daf 73 — Guemara 73', href: 'guemara_Bava_Metzia.73.html', type: 'guemara' },
+          { name: 'Daf 74 — La marque sur les tonneaux, les travaux qui manquent et les semences du métayer', href: 'guemara_Bava_Metzia.74.html', type: 'guemara' },
+          { name: 'Daf 75 — Guemara 75', href: 'guemara_Bava_Metzia.75.html', type: 'guemara' },
+        ], qcms: [
+          { name: 'QCM Michna Bava Metzia 5:1', href: 'qcm_michna_Mishnah_Bava_Metzia.5.1.html', nbQuestions: 8 },
+          { name: 'QCM Michna Bava Metzia 5:2', href: 'qcm_michna_Mishnah_Bava_Metzia.5.2.html', nbQuestions: 8 },
+          { name: 'QCM Michna Bava Metzia 5:3', href: 'qcm_michna_Mishnah_Bava_Metzia.5.3.html', nbQuestions: 8 },
+          { name: 'QCM Michna Bava Metzia 5:4', href: 'qcm_michna_Mishnah_Bava_Metzia.5.4.html', nbQuestions: 8 },
+          { name: 'QCM Michna Bava Metzia 5:5', href: 'qcm_michna_Mishnah_Bava_Metzia.5.5.html', nbQuestions: 8 },
+          { name: 'QCM Michna Bava Metzia 5:6', href: 'qcm_michna_Mishnah_Bava_Metzia.5.6.html', nbQuestions: 8 },
+          { name: 'QCM Michna Bava Metzia 5:7', href: 'qcm_michna_Mishnah_Bava_Metzia.5.7.html', nbQuestions: 8 },
+          { name: 'QCM Michna Bava Metzia 5:8', href: 'qcm_michna_Mishnah_Bava_Metzia.5.8.html', nbQuestions: 8 },
+          { name: 'QCM Michna Bava Metzia 5:9', href: 'qcm_michna_Mishnah_Bava_Metzia.5.9.html', nbQuestions: 9 },
+          { name: 'QCM Michna Bava Metzia 5:10-11', href: 'qcm_michna_Mishnah_Bava_Metzia.5.10.html', nbQuestions: 13 },
+          { name: 'QCM Guemara Bava Metzia 61 (61a-61b)', href: 'qcm_guemara_Bava_Metzia.61.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Bava Metzia 62 (62a-62b)', href: 'qcm_guemara_Bava_Metzia.62.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Bava Metzia 63 (63a-63b)', href: 'qcm_guemara_Bava_Metzia.63.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Bava Metzia 64 (64a-64b)', href: 'qcm_guemara_Bava_Metzia.64.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Bava Metzia 65 (65a-65b)', href: 'qcm_guemara_Bava_Metzia.65.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Bava Metzia 66 (66a-66b)', href: 'qcm_guemara_Bava_Metzia.66.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Bava Metzia 67 (67a-67b)', href: 'qcm_guemara_Bava_Metzia.67.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Bava Metzia 68 (68a-68b)', href: 'qcm_guemara_Bava_Metzia.68.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Bava Metzia 69 (69a-69b)', href: 'qcm_guemara_Bava_Metzia.69.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Bava Metzia 70 (70a-70b)', href: 'qcm_guemara_Bava_Metzia.70.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Bava Metzia 71 (71a-71b)', href: 'qcm_guemara_Bava_Metzia.71.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Bava Metzia 72 (72a-72b)', href: 'qcm_guemara_Bava_Metzia.72.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Bava Metzia 73 (73a-73b)', href: 'qcm_guemara_Bava_Metzia.73.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Bava Metzia 74 (74a-74b)', href: 'qcm_guemara_Bava_Metzia.74.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Bava Metzia 75 (75a-75b)', href: 'qcm_guemara_Bava_Metzia.75.html', nbQuestions: 15 },
+        ] },
+
+        { numero: 6, nom: 'Hasokher et haoumanin', fiches: [
+          { name: 'Mishna 1-2', href: 'michna_Mishnah_Bava_Metzia.6.1.html', type: 'michna' },
+        ], qcms: [
+          { name: 'QCM Michna Bava Metzia 6:1-2', href: 'qcm_michna_Mishnah_Bava_Metzia.6.1.html', nbQuestions: 11 },
+        ] },
+
+        { numero: 7, nom: 'Hasokher et haPoalim', fiches: [
+          { name: 'Daf 86 — Guemara Bava Metzia 86 – L\'hospitalité d\'Abraham et la mort de Rabba bar Na\'hmani', href: 'guemara_Bava_Metzia.86.html', type: 'guemara' },
+        ], qcms: [
+          { name: 'QCM Guemara Bava Metzia 86 (86a-86b)', href: 'qcm_guemara_Bava_Metzia.86.html', nbQuestions: 15 },
+        ] },
+      ] },
+      { id: 'bava-batra', label: 'Bava Batra', labelHeb: 'בבא בתרא', ico: '⚖️', cls: 'ico-nezikin', chapitres: [
+        { numero: 8, nom: 'Yesh Nochalin', fiches: [
+          { name: 'Daf 119 — Guemara 119', href: 'guemara_Bava_Batra.119.html', type: 'guemara' },
+        ], qcms: [
+          { name: 'QCM Guemara Bava Batra 119 (119a-119b)', href: 'qcm_guemara_Bava_Batra.119.html', nbQuestions: 15 },
+        ] },
+      ] },
+      { id: 'sanhedrin', label: 'Sanhédrin', labelHeb: 'סנהדרין', ico: '⚖️', cls: 'ico-nezikin', chapitres: [
+        { numero: 11, nom: 'Ellou hen hanekhnakin', fiches: [
+          { name: 'Mishna 4', href: 'michna_Mishnah_Sanhedrin.11.4.html', type: 'michna' },
+          { name: 'Mishna 5', href: 'michna_Mishnah_Sanhedrin.11.5.html', type: 'michna' },
+          { name: 'Daf 89 — Guemara Sanhedrin 89 – L\'ancien rebelle, le faux prophète et l\'épreuve d\'Abraham', href: 'guemara_Sanhedrin.89.html', type: 'guemara' },
+          { name: 'Daf 91 — Guemara 91', href: 'guemara_Sanhedrin.91.html', type: 'guemara' },
+        ], qcms: [
+          { name: 'QCM Michna Sanhedrin 11:4', href: 'qcm_michna_Mishnah_Sanhedrin.11.4.html', nbQuestions: 10 },
+          { name: 'QCM Michna Sanhedrin 11:5', href: 'qcm_michna_Mishnah_Sanhedrin.11.5.html', nbQuestions: 10 },
+          { name: 'QCM Guemara Sanhedrin 89 (89a-89b)', href: 'qcm_guemara_Sanhedrin.89.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Sanhedrin 91 (91a-91b)', href: 'qcm_guemara_Sanhedrin.91.html', nbQuestions: 15 },
+        ] },
+      ] },
+      { id: 'makkot', label: 'Makot', labelHeb: 'מכות', ico: '⚖️', cls: 'ico-nezikin', chapitres: [] },
+      { id: 'shevuot', label: 'Chevouot', labelHeb: 'שבועות', ico: '🤲', cls: 'ico-nezikin', chapitres: [] },
+      { id: 'eduyot', label: 'Edouyot', labelHeb: 'עדויות', ico: '📜', cls: 'ico-nezikin', chapitres: [] },
+      { id: 'avodah-zarah', label: 'Avoda Zara', labelHeb: 'עבודה זרה', ico: '⚖️', cls: 'ico-nezikin', chapitres: [] },
+      { id: 'avot', label: 'Avot', labelHeb: 'אבות', ico: '💭', cls: 'ico-nezikin', chapitres: [] },
+      { id: 'horayot', label: 'Horayot', labelHeb: 'הוריות', ico: '⚖️', cls: 'ico-nezikin', chapitres: [] },
+    ]
+  },
+  'kodashim': {
+    label: 'Kodachim', labelHeb: 'קדשים', color: '#E8A87C',
+    traites: [
+      { id: 'zevachim', label: 'Zevahim', labelHeb: 'זבחים', ico: '🕊️', cls: 'ico-kodashim', chapitres: [
+        { numero: 9, nom: 'HaMizbeach Mekaddesh', fiches: [
+          { name: 'Daf 88 — Guemara 88', href: 'guemara_Zevachim.88.html', type: 'guemara' },
+        ], qcms: [
+          { name: 'QCM Guemara Zevachim 88 (88a-88b)', href: 'qcm_guemara_Zevachim.88.html', nbQuestions: 15 },
+        ] },
+      
+        { numero: 14, nom: 'Parat Chatat', fiches: [
+          { name: 'Daf 118 — Guemara Zevachim 118 – Les bamot, Chilo et les années du Michkan', href: 'guemara_Zevachim.118.html', type: 'guemara' },
+        ], qcms: [
+          { name: 'QCM Guemara Zevachim 118 (118a-118b)', href: 'qcm_guemara_Zevachim.118.html', nbQuestions: 15 },
+        ] },
+      ] },
+      { id: 'menachot', label: 'Menahot', labelHeb: 'מנחות', ico: '🕊️', cls: 'ico-kodashim', chapitres: [
+        { numero: 4, nom: 'HaTekhelet', fiches: [
+          { name: 'Mishna 1', href: 'michna_Mishnah_Menachot.4.1.html', type: 'michna' },
+          { name: 'Daf 38 — Tsitsit : le blanc et le tekhelet', href: 'guemara_Menachot.38.html', type: 'guemara' },
+        ], qcms: [
+          { name: 'QCM Michna Menachot 4:1', href: 'qcm_michna_Mishnah_Menachot.4.1.html', nbQuestions: 8 },
+          { name: 'QCM Guemara Menachot 38 (38a-38b)', href: 'qcm_guemara_Menachot.38.html', nbQuestions: 15 },
+        ] },
+      
+        { numero: 9, fiches: [
+          { name: 'Mishna 8', href: 'michna_Mishnah_Menachot.9.8.html', type: 'michna' },
+          { name: 'Mishna 9', href: 'michna_Mishnah_Menachot.9.9.html', type: 'michna' },
+          { name: 'Daf 93 — L\'imposition des mains', href: 'guemara_Menachot.93.html', type: 'guemara' },
+        ], qcms: [
+          { name: 'QCM Michna Menachot 9:8', href: 'qcm_michna_Mishnah_Menachot.9.8.html', nbQuestions: 8 },
+          { name: 'QCM Michna Menachot 9:9', href: 'qcm_michna_Mishnah_Menachot.9.9.html', nbQuestions: 8 },
+          { name: 'QCM Guemara Menachot 93 (93a-93b)', href: 'qcm_guemara_Menachot.93.html', nbQuestions: 15 },
+        ] },
+      
+        { numero: 13, fiches: [
+          { name: 'Mishna 5', href: 'michna_Mishnah_Menachot.13.5.html', type: 'michna' },
+          { name: 'Mishna 6', href: 'michna_Mishnah_Menachot.13.6.html', type: 'michna' },
+          { name: 'Daf 107 — Vœux de vin, d\'huile et d\'holocauste', href: 'guemara_Menachot.107.html', type: 'guemara' },
+        ], qcms: [
+          { name: 'QCM Michna Menachot 13:5', href: 'qcm_michna_Mishnah_Menachot.13.5.html', nbQuestions: 8 },
+          { name: 'QCM Michna Menachot 13:6', href: 'qcm_michna_Mishnah_Menachot.13.6.html', nbQuestions: 8 },
+          { name: 'QCM Guemara Menachot 107 (107a-107b)', href: 'qcm_guemara_Menachot.107.html', nbQuestions: 15 },
+        ] },
+      ] },
+      { id: 'chullin', label: 'Houlin', labelHeb: 'חולין', ico: '🕊️', cls: 'ico-kodashim', chapitres: [
+        { numero: 8, nom: 'Kol haBassar', fiches: [
+          { name: 'Mishna 1', href: 'michna_Mishnah_Chullin.8.1.html', type: 'michna' },
+          { name: 'Mishna 2', href: 'michna_Mishnah_Chullin.8.2.html', type: 'michna' },
+          { name: 'Mishna 3', href: 'michna_Mishnah_Chullin.8.3.html', type: 'michna' },
+          { name: 'Mishna 4', href: 'michna_Mishnah_Chullin.8.4.html', type: 'michna' },
+          { name: 'Mishna 5', href: 'michna_Mishnah_Chullin.8.5.html', type: 'michna' },
+          { name: 'Mishna 6', href: 'michna_Mishnah_Chullin.8.6.html', type: 'michna' },
+          { name: 'Daf 103 — Guemara Houlin 103 – Fin de l\'interdit du membre d\'un animal vivant et début du chapitre 8', href: 'guemara_Chullin.103.html', type: 'guemara' },
+          { name: 'Daf 104 — Guemara Houlin 104 – La volaille et le fromage : Beit Chammaï et Beit Hillel', href: 'guemara_Chullin.104.html', type: 'guemara' },
+          { name: 'Daf 105 — Guemara Houlin 105 – L\'attente entre viande et fromage et les eaux de la main', href: 'guemara_Chullin.105.html', type: 'guemara' },
+          { name: 'Daf 106 — Guemara Houlin 106 – Les eaux de la main : oubli, fruits et limites du lavage', href: 'guemara_Chullin.106.html', type: 'guemara' },
+          { name: 'Daf 107 — Guemara Houlin 107 – Récipient pour les eaux de la main et michna 8:2', href: 'guemara_Chullin.107.html', type: 'guemara' },
+          { name: 'Daf 108 — Guemara Houlin 108 – Le goût qui interdit (noten ta\'am) et la goutte de lait', href: 'guemara_Chullin.108.html', type: 'guemara' },
+          { name: 'Daf 109 — Guemara Houlin 109 – Remuer et couvrir la marmite, le pis et le cœur', href: 'guemara_Chullin.109.html', type: 'guemara' },
+          { name: 'Daf 110 — Guemara Houlin 110 – La rigueur de Rav sur le pis, coutumes locales et le foie', href: 'guemara_Chullin.110.html', type: 'guemara' },
+          { name: 'Daf 111 — Guemara Houlin 111 – Le foie, le couteau, le radis et le goût d\'un goût', href: 'guemara_Chullin.111.html', type: 'guemara' },
+          { name: 'Daf 112 — Guemara Houlin 112 – Légumes, sel, kamka et salage de la viande', href: 'guemara_Chullin.112.html', type: 'guemara' },
+          { name: 'Daf 113 — Guemara Houlin 113 – Les trois mentions du chevreau et michna 8:4', href: 'guemara_Chullin.113.html', type: 'guemara' },
+          { name: 'Daf 114 — Guemara Houlin 114 – Les cas inclus par « dans le lait de sa mère »', href: 'guemara_Chullin.114.html', type: 'guemara' },
+          { name: 'Daf 115 — Guemara Houlin 115 – La source de l\'interdit de manger et de profiter', href: 'guemara_Chullin.115.html', type: 'guemara' },
+          { name: 'Daf 116 — Guemara Houlin 116 – Rabbi Akiva et Rabbi Yossi, la présure et michna 8:5-8:6', href: 'guemara_Chullin.116.html', type: 'guemara' },
+        ], qcms: [
+          { name: 'QCM Michna Houlin 8:1', href: 'qcm_michna_Mishnah_Chullin.8.1.html', nbQuestions: 10 },
+          { name: 'QCM Michna Houlin 8:2', href: 'qcm_michna_Mishnah_Chullin.8.2.html', nbQuestions: 9 },
+          { name: 'QCM Michna Houlin 8:3', href: 'qcm_michna_Mishnah_Chullin.8.3.html', nbQuestions: 9 },
+          { name: 'QCM Michna Houlin 8:4', href: 'qcm_michna_Mishnah_Chullin.8.4.html', nbQuestions: 8 },
+          { name: 'QCM Michna Houlin 8:5', href: 'qcm_michna_Mishnah_Chullin.8.5.html', nbQuestions: 6 },
+          { name: 'QCM Michna Houlin 8:6', href: 'qcm_michna_Mishnah_Chullin.8.6.html', nbQuestions: 5 },
+          { name: 'QCM Guemara Houlin 103 (103a-103b)', href: 'qcm_guemara_Chullin.103.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Houlin 104 (104a-104b)', href: 'qcm_guemara_Chullin.104.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Houlin 105 (105a-105b)', href: 'qcm_guemara_Chullin.105.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Houlin 106 (106a-106b)', href: 'qcm_guemara_Chullin.106.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Houlin 107 (107a-107b)', href: 'qcm_guemara_Chullin.107.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Houlin 108 (108a-108b)', href: 'qcm_guemara_Chullin.108.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Houlin 109 (109a-109b)', href: 'qcm_guemara_Chullin.109.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Houlin 110 (110a-110b)', href: 'qcm_guemara_Chullin.110.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Houlin 111 (111a-111b)', href: 'qcm_guemara_Chullin.111.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Houlin 112 (112a-112b)', href: 'qcm_guemara_Chullin.112.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Houlin 113 (113a-113b)', href: 'qcm_guemara_Chullin.113.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Houlin 114 (114a-114b)', href: 'qcm_guemara_Chullin.114.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Houlin 115 (115a-115b)', href: 'qcm_guemara_Chullin.115.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Houlin 116 (116a-116b)', href: 'qcm_guemara_Chullin.116.html', nbQuestions: 12 },
+        ] },
+      ] },
+      { id: 'bekhorot', label: 'Bekhorot', labelHeb: 'בכורות', ico: '🕊️', cls: 'ico-kodashim', chapitres: [
+        { numero: 1, nom: 'Halokeah oubar hamoro', fiches: [
+          { name: 'Mishna 1', href: 'michna_Mishnah_Bekhorot.1.1.html', type: 'michna' },
+          { name: 'Mishna 2', href: 'michna_Mishnah_Bekhorot.1.2.html', type: 'michna' },
+          { name: 'Mishna 3', href: 'michna_Mishnah_Bekhorot.1.3.html', type: 'michna' },
+          { name: 'Mishna 4', href: 'michna_Mishnah_Bekhorot.1.4.html', type: 'michna' },
+          { name: 'Mishna 5', href: 'michna_Mishnah_Bekhorot.1.5.html', type: 'michna' },
+          { name: 'Mishna 6', href: 'michna_Mishnah_Bekhorot.1.6.html', type: 'michna' },
+          { name: 'Mishna 7', href: 'michna_Mishnah_Bekhorot.1.7.html', type: 'michna' },
+          { name: 'Mishna 8', href: 'michna_Mishnah_Bekhorot.1.8.html', type: 'michna' },
+          { name: 'Daf 2 — L\'âne premier-né et la propriété d\'un non-Juif', href: 'guemara_Bekhorot.2.html', type: 'guemara' },
+          { name: 'Daf 3 — La part minimale de propriété non-juive', href: 'guemara_Bekhorot.3.html', type: 'guemara' },
+          { name: 'Daf 4 — Le rachat des premiers-nés au désert', href: 'guemara_Bekhorot.4.html', type: 'guemara' },
+          { name: 'Daf 5 — Le rachat de l\'âne premier-né et l\'introduction du croisement d\'espèces', href: 'guemara_Bekhorot.5.html', type: 'guemara' },
+          { name: 'Daf 6 — Les croisements d\'espèces et l\'interdiction du chameau', href: 'guemara_Bekhorot.6.html', type: 'guemara' },
+          { name: 'Daf 7 — L\'urine, le miel et la Michna des poissons', href: 'guemara_Bekhorot.7.html', type: 'guemara' },
+          { name: 'Daf 8 — Reproduction animale et la sagesse de Rabbi Yehochoua ben Hanania', href: 'guemara_Bekhorot.8.html', type: 'guemara' },
+          { name: 'Daf 9 — Le profit tiré de l\'âne premier-né et son bris de nuque', href: 'guemara_Bekhorot.9.html', type: 'guemara' },
+          { name: 'Daf 10 — Le bris de nuque et le montant minimal de rachat', href: 'guemara_Bekhorot.10.html', type: 'guemara' },
+          { name: 'Daf 11 — Le montant du rachat, le vol de l\'âne et les dix ânes hérités', href: 'guemara_Bekhorot.11.html', type: 'guemara' },
+          { name: 'Daf 12 — Les animaux exclus du rachat et l\'agneau qui meurt', href: 'guemara_Bekhorot.12.html', type: 'guemara' },
+          { name: 'Daf 13 — L\'acquisition auprès d\'un non-Juif et les priorités entre mitsvot', href: 'guemara_Bekhorot.13.html', type: 'guemara' },
+        ], qcms: [
+          { name: 'QCM Michna Bekhorot 1:1', href: 'qcm_michna_Mishnah_Bekhorot.1.1.html', nbQuestions: 6 },
+          { name: 'QCM Michna Bekhorot 1:2', href: 'qcm_michna_Mishnah_Bekhorot.1.2.html', nbQuestions: 5 },
+          { name: 'QCM Michna Bekhorot 1:3', href: 'qcm_michna_Mishnah_Bekhorot.1.3.html', nbQuestions: 6 },
+          { name: 'QCM Michna Bekhorot 1:4', href: 'qcm_michna_Mishnah_Bekhorot.1.4.html', nbQuestions: 4 },
+          { name: 'QCM Michna Bekhorot 1:5', href: 'qcm_michna_Mishnah_Bekhorot.1.5.html', nbQuestions: 8 },
+          { name: 'QCM Michna Bekhorot 1:6', href: 'qcm_michna_Mishnah_Bekhorot.1.6.html', nbQuestions: 5 },
+          { name: 'QCM Michna Bekhorot 1:7', href: 'qcm_michna_Mishnah_Bekhorot.1.7.html', nbQuestions: 5 },
+          { name: 'QCM Michna Bekhorot 1:8', href: 'qcm_michna_Mishnah_Bekhorot.1.8.html', nbQuestions: 6 },
+          { name: 'QCM Guemara Bekhorot 2 (2a-2b)', href: 'qcm_guemara_Bekhorot.2.html', nbQuestions: 7 },
+          { name: 'QCM Guemara Bekhorot 3 (3a-3b)', href: 'qcm_guemara_Bekhorot.3.html', nbQuestions: 8 },
+          { name: 'QCM Guemara Bekhorot 4 (4a-4b)', href: 'qcm_guemara_Bekhorot.4.html', nbQuestions: 13 },
+          { name: 'QCM Guemara Bekhorot 5 (5a-5b)', href: 'qcm_guemara_Bekhorot.5.html', nbQuestions: 9 },
+          { name: 'QCM Guemara Bekhorot 6 (6a-6b)', href: 'qcm_guemara_Bekhorot.6.html', nbQuestions: 9 },
+          { name: 'QCM Guemara Bekhorot 7 (7a-7b)', href: 'qcm_guemara_Bekhorot.7.html', nbQuestions: 9 },
+          { name: 'QCM Guemara Bekhorot 8 (8a-8b)', href: 'qcm_guemara_Bekhorot.8.html', nbQuestions: 9 },
+          { name: 'QCM Guemara Bekhorot 9 (9a-9b)', href: 'qcm_guemara_Bekhorot.9.html', nbQuestions: 9 },
+          { name: 'QCM Guemara Bekhorot 10 (10a-10b)', href: 'qcm_guemara_Bekhorot.10.html', nbQuestions: 9 },
+          { name: 'QCM Guemara Bekhorot 11 (11a-11b)', href: 'qcm_guemara_Bekhorot.11.html', nbQuestions: 9 },
+          { name: 'QCM Guemara Bekhorot 12 (12a-12b)', href: 'qcm_guemara_Bekhorot.12.html', nbQuestions: 9 },
+          { name: 'QCM Guemara Bekhorot 13 (13a-13b)', href: 'qcm_guemara_Bekhorot.13.html', nbQuestions: 10 },
+        ] },
+      
+        { numero: 2, nom: 'Halokeah oubar parato', fiches: [
+          { name: 'Mishna 1', href: 'michna_Mishnah_Bekhorot.2.1.html', type: 'michna' },
+          { name: 'Mishna 2', href: 'michna_Mishnah_Bekhorot.2.2.html', type: 'michna' },
+          { name: 'Mishna 4', href: 'michna_Mishnah_Bekhorot.2.4.html', type: 'michna' },
+          { name: 'Mishna 6', href: 'michna_Mishnah_Bekhorot.2.6.html', type: 'michna' },
+          { name: 'Mishna 7-8', href: 'michna_Mishnah_Bekhorot.2.7.html', type: 'michna' },
+          { name: 'Mishna 9', href: 'michna_Mishnah_Bekhorot.2.9.html', type: 'michna' },
+          { name: 'Daf 14 — Les animaux consacrés défectueux et l\'autel privé', href: 'guemara_Bekhorot.14.html', type: 'guemara' },
+          { name: 'Daf 15 — La gazelle, le cerf et le statut des petits', href: 'guemara_Bekhorot.15.html', type: 'guemara' },
+          { name: 'Daf 16 — Le tson barzel et la main du non-Juif au milieu', href: 'guemara_Bekhorot.16.html', type: 'guemara' },
+          { name: 'Daf 17 — Les animaux d\'apparence changée et la brebis aux deux mâles', href: 'guemara_Bekhorot.17.html', type: 'guemara' },
+          { name: 'Daf 18 — Les jumeaux, les dons de la prêtrise et les deux brebis', href: 'guemara_Bekhorot.18.html', type: 'guemara' },
+          { name: 'Daf 19 — Le premier-né sous un seul aspect et la majorité non visible', href: 'guemara_Bekhorot.19.html', type: 'guemara' },
+        ], qcms: [
+          { name: 'QCM Michna Bekhorot 2:1', href: 'qcm_michna_Mishnah_Bekhorot.2.1.html', nbQuestions: 5 },
+          { name: 'QCM Michna Bekhorot 2:2', href: 'qcm_michna_Mishnah_Bekhorot.2.2.html', nbQuestions: 7 },
+          { name: 'QCM Michna Bekhorot 2:4', href: 'qcm_michna_Mishnah_Bekhorot.2.4.html', nbQuestions: 6 },
+          { name: 'QCM Michna Bekhorot 2:6', href: 'qcm_michna_Mishnah_Bekhorot.2.6.html', nbQuestions: 7 },
+          { name: 'QCM Michna Bekhorot 2:7-8', href: 'qcm_michna_Mishnah_Bekhorot.2.7.html', nbQuestions: 6 },
+          { name: 'QCM Michna Bekhorot 2:9', href: 'qcm_michna_Mishnah_Bekhorot.2.9.html', nbQuestions: 5 },
+          { name: 'QCM Guemara Bekhorot 14 (14a-14b)', href: 'qcm_guemara_Bekhorot.14.html', nbQuestions: 10 },
+          { name: 'QCM Guemara Bekhorot 15 (15a-15b)', href: 'qcm_guemara_Bekhorot.15.html', nbQuestions: 10 },
+          { name: 'QCM Guemara Bekhorot 16 (16a-16b)', href: 'qcm_guemara_Bekhorot.16.html', nbQuestions: 14 },
+          { name: 'QCM Guemara Bekhorot 17', href: 'qcm_guemara_Bekhorot.17.html', nbQuestions: 12 },
+          { name: 'QCM Guemara Bekhorot 18 (18a-18b)', href: 'qcm_guemara_Bekhorot.18.html', nbQuestions: 12 },
+          { name: 'QCM Guemara Bekhorot 19 (19a-19b)', href: 'qcm_guemara_Bekhorot.19.html', nbQuestions: 12 },
+        ] },
+      
+        { numero: 3, nom: 'Halokeah behema min hanokhri', fiches: [
+          { name: 'Mishna 1', href: 'michna_Mishnah_Bekhorot.3.1.html', type: 'michna' },
+          { name: 'Mishna 2', href: 'michna_Mishnah_Bekhorot.3.2.html', type: 'michna' },
+          { name: 'Mishna 3', href: 'michna_Mishnah_Bekhorot.3.3.html', type: 'michna' },
+          { name: 'Mishna 4', href: 'michna_Mishnah_Bekhorot.3.4.html', type: 'michna' },
+          { name: 'Daf 20 — Les signes de naissance, la sécrétion trouble et le lait', href: 'guemara_Bekhorot.20.html', type: 'guemara' },
+          { name: 'Daf 21 — La dîme animale, l\'achat auprès d\'un Juif et la masse de sang', href: 'guemara_Bekhorot.21.html', type: 'guemara' },
+          { name: 'Daf 22 — La masse de sang, la pelote et la saumure de poisson', href: 'guemara_Bekhorot.22.html', type: 'guemara' },
+          { name: 'Daf 23 — L\'impureté annulée, la saumure et la règle de Rav', href: 'guemara_Bekhorot.23.html', type: 'guemara' },
+          { name: 'Daf 24 — La bête allaitante, le porc derrière la brebis et le poil du premier-né', href: 'guemara_Bekhorot.24.html', type: 'guemara' },
+          { name: 'Daf 25 — Bekhorot 25 – Le poil tombé du premier-né et la recherche de l\'animal à défaut', href: 'guemara_Bekhorot.25.html', type: 'guemara' },
+        ], qcms: [
+          { name: 'QCM Michna Bekhorot 3:1', href: 'qcm_michna_Mishnah_Bekhorot.3.1.html', nbQuestions: 10 },
+          { name: 'QCM Michna Bekhorot 3:2', href: 'qcm_michna_Mishnah_Bekhorot.3.2.html', nbQuestions: 6 },
+          { name: 'QCM Michna Bekhorot 3:3', href: 'qcm_michna_Mishnah_Bekhorot.3.3.html', nbQuestions: 6 },
+          { name: 'QCM Michna Bekhorot 3:4', href: 'qcm_michna_Mishnah_Bekhorot.3.4.html', nbQuestions: 8 },
+          { name: 'QCM Guemara Bekhorot 20 (20a-20b)', href: 'qcm_guemara_Bekhorot.20.html', nbQuestions: 12 },
+          { name: 'QCM Guemara Bekhorot 21 (21a-21b)', href: 'qcm_guemara_Bekhorot.21.html', nbQuestions: 12 },
+          { name: 'QCM Guemara Bekhorot 22 (22a-22b)', href: 'qcm_guemara_Bekhorot.22.html', nbQuestions: 12 },
+          { name: 'QCM Guemara Bekhorot 23 (23a-23b)', href: 'qcm_guemara_Bekhorot.23.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Bekhorot 24 (24a-24b)', href: 'qcm_guemara_Bekhorot.24.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Bekhorot 25 (25a-25b)', href: 'qcm_guemara_Bekhorot.25.html', nbQuestions: 15 },
+        ] },
+      
+        { numero: 4, nom: 'Ad kama', fiches: [
+          { name: 'Mishna 1-2', href: 'michna_Mishnah_Bekhorot.4.1.html', type: 'michna' },
+          { name: 'Mishna 3', href: 'michna_Mishnah_Bekhorot.4.3.html', type: 'michna' },
+          { name: 'Mishna 4', href: 'michna_Mishnah_Bekhorot.4.4.html', type: 'michna' },
+          { name: 'Mishna 5', href: 'michna_Mishnah_Bekhorot.4.5.html', type: 'michna' },
+          { name: 'Mishna 6', href: 'michna_Mishnah_Bekhorot.4.6.html', type: 'michna' },
+          { name: 'Mishna 7', href: 'michna_Mishnah_Bekhorot.4.7.html', type: 'michna' },
+          { name: 'Mishna 8', href: 'michna_Mishnah_Bekhorot.4.8.html', type: 'michna' },
+          { name: 'Mishna 9', href: 'michna_Mishnah_Bekhorot.4.9.html', type: 'michna' },
+          { name: 'Mishna 10', href: 'michna_Mishnah_Bekhorot.4.10.html', type: 'michna' },
+          { name: 'Daf 26 — Bekhorot 26 – La durée de soin du premier-né', href: 'guemara_Bekhorot.26.html', type: 'guemara' },
+          { name: 'Daf 27 — Bekhorot 27', href: 'guemara_Bekhorot.27.html', type: 'guemara' },
+          { name: 'Daf 28 — Bekhorot 28', href: 'guemara_Bekhorot.28.html', type: 'guemara' },
+          { name: 'Daf 29 — Bekhorot 29', href: 'guemara_Bekhorot.29.html', type: 'guemara' },
+          { name: 'Daf 30 — Guemara 30', href: 'guemara_Bekhorot.30.html', type: 'guemara' },
+        ], qcms: [
+          { name: 'QCM Michna Bekhorot 4:1-2', href: 'qcm_michna_Mishnah_Bekhorot.4.1.html', nbQuestions: 13 },
+          { name: 'QCM Michna Bekhorot 4:3', href: 'qcm_michna_Mishnah_Bekhorot.4.3.html', nbQuestions: 8 },
+          { name: 'QCM Michna Bekhorot 4:4', href: 'qcm_michna_Mishnah_Bekhorot.4.4.html', nbQuestions: 8 },
+          { name: 'QCM Michna Bekhorot 4:5', href: 'qcm_michna_Mishnah_Bekhorot.4.5.html', nbQuestions: 7 },
+          { name: 'QCM Michna Bekhorot 4:6', href: 'qcm_michna_Mishnah_Bekhorot.4.6.html', nbQuestions: 8 },
+          { name: 'QCM Michna Bekhorot 4:7', href: 'qcm_michna_Mishnah_Bekhorot.4.7.html', nbQuestions: 7 },
+          { name: 'QCM Michna Bekhorot 4:8', href: 'qcm_michna_Mishnah_Bekhorot.4.8.html', nbQuestions: 7 },
+          { name: 'QCM Michna Bekhorot 4:9', href: 'qcm_michna_Mishnah_Bekhorot.4.9.html', nbQuestions: 7 },
+          { name: 'QCM Michna Bekhorot 4:10', href: 'qcm_michna_Mishnah_Bekhorot.4.10.html', nbQuestions: 10 },
+          { name: 'QCM Guemara Bekhorot 26 (26a-26b)', href: 'qcm_guemara_Bekhorot.26.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Bekhorot 27 (27a-27b)', href: 'qcm_guemara_Bekhorot.27.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Bekhorot 28 (28a-28b)', href: 'qcm_guemara_Bekhorot.28.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Bekhorot 29 (29a-29b)', href: 'qcm_guemara_Bekhorot.29.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Bekhorot 30 (30a-30b)', href: 'qcm_guemara_Bekhorot.30.html', nbQuestions: 15 },
+        ] },
+      
+        { numero: 5, nom: 'Kol pesoulei hamoukdachin', fiches: [
+          { name: 'Mishna 1', href: 'michna_Mishnah_Bekhorot.5.1.html', type: 'michna' },
+          { name: 'Mishna 2', href: 'michna_Mishnah_Bekhorot.5.2.html', type: 'michna' },
+          { name: 'Mishna 3', href: 'michna_Mishnah_Bekhorot.5.3.html', type: 'michna' },
+          { name: 'Mishna 4', href: 'michna_Mishnah_Bekhorot.5.4.html', type: 'michna' },
+          { name: 'Mishna 5', href: 'michna_Mishnah_Bekhorot.5.5.html', type: 'michna' },
+          { name: 'Mishna 6', href: 'michna_Mishnah_Bekhorot.5.6.html', type: 'michna' },
+          { name: 'Daf 31 — Guemara 31', href: 'guemara_Bekhorot.31.html', type: 'guemara' },
+          { name: 'Daf 32 — Guemara 32', href: 'guemara_Bekhorot.32.html', type: 'guemara' },
+          { name: 'Daf 33 — Guemara 33', href: 'guemara_Bekhorot.33.html', type: 'guemara' },
+          { name: 'Daf 34 — Guemara 34', href: 'guemara_Bekhorot.34.html', type: 'guemara' },
+          { name: 'Daf 35 — Guemara 35', href: 'guemara_Bekhorot.35.html', type: 'guemara' },
+          { name: 'Daf 36 — Guemara 36', href: 'guemara_Bekhorot.36.html', type: 'guemara' },
+          { name: 'Daf 37 — Guemara 37', href: 'guemara_Bekhorot.37.html', type: 'guemara' },
+        ], qcms: [
+          { name: 'QCM Michna Bekhorot 5:1', href: 'qcm_michna_Mishnah_Bekhorot.5.1.html', nbQuestions: 10 },
+          { name: 'QCM Michna Bekhorot 5:2', href: 'qcm_michna_Mishnah_Bekhorot.5.2.html', nbQuestions: 13 },
+          { name: 'QCM Michna Bekhorot 5:3', href: 'qcm_michna_Mishnah_Bekhorot.5.3.html', nbQuestions: 9 },
+          { name: 'QCM Michna Bekhorot 5:4', href: 'qcm_michna_Mishnah_Bekhorot.5.4.html', nbQuestions: 7 },
+          { name: 'QCM Michna Bekhorot 5:5', href: 'qcm_michna_Mishnah_Bekhorot.5.5.html', nbQuestions: 5 },
+          { name: 'QCM Michna Bekhorot 5:6', href: 'qcm_michna_Mishnah_Bekhorot.5.6.html', nbQuestions: 8 },
+          { name: 'QCM Guemara Bekhorot 31 (31a-31b)', href: 'qcm_guemara_Bekhorot.31.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Bekhorot 32 (32a-32b)', href: 'qcm_guemara_Bekhorot.32.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Bekhorot 33 (33a-33b)', href: 'qcm_guemara_Bekhorot.33.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Bekhorot 34 (34a-34b)', href: 'qcm_guemara_Bekhorot.34.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Bekhorot 35 (35a-35b)', href: 'qcm_guemara_Bekhorot.35.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Bekhorot 36 (36a-36b)', href: 'qcm_guemara_Bekhorot.36.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Bekhorot 37 (37a-37b)', href: 'qcm_guemara_Bekhorot.37.html', nbQuestions: 15 },
+        ] },
+      
+        { numero: 6, nom: 'Al Elou Moumin', fiches: [
+          { name: 'Mishna 1', href: 'michna_Mishnah_Bekhorot.6.1.html', type: 'michna' },
+          { name: 'Mishna 2', href: 'michna_Mishnah_Bekhorot.6.2.html', type: 'michna' },
+          { name: 'Mishna 3', href: 'michna_Mishnah_Bekhorot.6.3.html', type: 'michna' },
+          { name: 'Mishna 4', href: 'michna_Mishnah_Bekhorot.6.4.html', type: 'michna' },
+          { name: 'Mishna 5', href: 'michna_Mishnah_Bekhorot.6.5.html', type: 'michna' },
+          { name: 'Mishna 6', href: 'michna_Mishnah_Bekhorot.6.6.html', type: 'michna' },
+          { name: 'Mishna 7', href: 'michna_Mishnah_Bekhorot.6.7.html', type: 'michna' },
+          { name: 'Mishna 8', href: 'michna_Mishnah_Bekhorot.6.8.html', type: 'michna' },
+          { name: 'Mishna 9', href: 'michna_Mishnah_Bekhorot.6.9.html', type: 'michna' },
+          { name: 'Mishna 10', href: 'michna_Mishnah_Bekhorot.6.10.html', type: 'michna' },
+          { name: 'Mishna 11', href: 'michna_Mishnah_Bekhorot.6.11.html', type: 'michna' },
+          { name: 'Mishna 12', href: 'michna_Mishnah_Bekhorot.6.12.html', type: 'michna' },
+          { name: 'Daf 38 — Les défauts de l\'œil, le tevallul et les larmes constantes', href: 'guemara_Bekhorot.38.html', type: 'guemara' },
+          { name: 'Daf 39 — Guemara Bekhorot 39 – Larmes constantes, nez, lèvre, gencives et queue', href: 'guemara_Bekhorot.39.html', type: 'guemara' },
+          { name: 'Daf 40 — Guemara 40', href: 'guemara_Bekhorot.40.html', type: 'guemara' },
+          { name: 'Daf 41 — Guemara 41', href: 'guemara_Bekhorot.41.html', type: 'guemara' },
+          { name: 'Daf 42 — Guemara 42', href: 'guemara_Bekhorot.42.html', type: 'guemara' },
+        ], qcms: [
+          { name: 'QCM Michna Bekhorot 6:1', href: 'qcm_michna_Mishnah_Bekhorot.6.1.html', nbQuestions: 8 },
+          { name: 'QCM Michna Bekhorot 6:2', href: 'qcm_michna_Mishnah_Bekhorot.6.2.html', nbQuestions: 10 },
+          { name: 'QCM Michna Bekhorot 6:3', href: 'qcm_michna_Mishnah_Bekhorot.6.3.html', nbQuestions: 10 },
+          { name: 'QCM Michna Bekhorot 6:4', href: 'qcm_michna_Mishnah_Bekhorot.6.4.html', nbQuestions: 8 },
+          { name: 'QCM Michna Bekhorot 6:5', href: 'qcm_michna_Mishnah_Bekhorot.6.5.html', nbQuestions: 6 },
+          { name: 'QCM Michna Bekhorot 6:6', href: 'qcm_michna_Mishnah_Bekhorot.6.6.html', nbQuestions: 5 },
+          { name: 'QCM Michna Bekhorot 6:7', href: 'qcm_michna_Mishnah_Bekhorot.6.7.html', nbQuestions: 5 },
+          { name: 'QCM Michna Bekhorot 6:8', href: 'qcm_michna_Mishnah_Bekhorot.6.8.html', nbQuestions: 5 },
+          { name: 'QCM Michna Bekhorot 6:9', href: 'qcm_michna_Mishnah_Bekhorot.6.9.html', nbQuestions: 5 },
+          { name: 'QCM Michna Bekhorot 6:10', href: 'qcm_michna_Mishnah_Bekhorot.6.10.html', nbQuestions: 5 },
+          { name: 'QCM Michna Bekhorot 6:11', href: 'qcm_michna_Mishnah_Bekhorot.6.11.html', nbQuestions: 6 },
+          { name: 'QCM Michna Bekhorot 6:12', href: 'qcm_michna_Mishnah_Bekhorot.6.12.html', nbQuestions: 8 },
+          { name: 'QCM Guemara Bekhorot 38 (38a-38b)', href: 'qcm_guemara_Bekhorot.38.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Bekhorot 39 (39a-39b)', href: 'qcm_guemara_Bekhorot.39.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Bekhorot 40 (40a-40b)', href: 'qcm_guemara_Bekhorot.40.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Bekhorot 41 (41a-41b)', href: 'qcm_guemara_Bekhorot.41.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Bekhorot 42 (42a-42b)', href: 'qcm_guemara_Bekhorot.42.html', nbQuestions: 15 },
+        ] },
+      
+        { numero: 7, nom: 'Moumin elou', fiches: [
+          { name: 'Mishna 1', href: 'michna_Mishnah_Bekhorot.7.1.html', type: 'michna' },
+          { name: 'Mishna 2', href: 'michna_Mishnah_Bekhorot.7.2.html', type: 'michna' },
+          { name: 'Mishna 3', href: 'michna_Mishnah_Bekhorot.7.3.html', type: 'michna' },
+          { name: 'Mishna 4', href: 'michna_Mishnah_Bekhorot.7.4.html', type: 'michna' },
+          { name: 'Mishna 5', href: 'michna_Mishnah_Bekhorot.7.5.html', type: 'michna' },
+          { name: 'Mishna 6', href: 'michna_Mishnah_Bekhorot.7.6.html', type: 'michna' },
+          { name: 'Mishna 7', href: 'michna_Mishnah_Bekhorot.7.7.html', type: 'michna' },
+          { name: 'Daf 43 — Guemara 43', href: 'guemara_Bekhorot.43.html', type: 'guemara' },
+          { name: 'Daf 44 — Guemara 44', href: 'guemara_Bekhorot.44.html', type: 'guemara' },
+          { name: 'Daf 45 — Guemara 45', href: 'guemara_Bekhorot.45.html', type: 'guemara' },
+        ], qcms: [
+          { name: 'QCM Michna Bekhorot 7:1', href: 'qcm_michna_Mishnah_Bekhorot.7.1.html', nbQuestions: 8 },
+          { name: 'QCM Michna Bekhorot 7:2', href: 'qcm_michna_Mishnah_Bekhorot.7.2.html', nbQuestions: 7 },
+          { name: 'QCM Michna Bekhorot 7:3', href: 'qcm_michna_Mishnah_Bekhorot.7.3.html', nbQuestions: 6 },
+          { name: 'QCM Michna Bekhorot 7:4', href: 'qcm_michna_Mishnah_Bekhorot.7.4.html', nbQuestions: 6 },
+          { name: 'QCM Michna Bekhorot 7:5', href: 'qcm_michna_Mishnah_Bekhorot.7.5.html', nbQuestions: 7 },
+          { name: 'QCM Michna Bekhorot 7:6', href: 'qcm_michna_Mishnah_Bekhorot.7.6.html', nbQuestions: 7 },
+          { name: 'QCM Michna Bekhorot 7:7', href: 'qcm_michna_Mishnah_Bekhorot.7.7.html', nbQuestions: 6 },
+          { name: 'QCM Guemara Bekhorot 43 (43a-43b)', href: 'qcm_guemara_Bekhorot.43.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Bekhorot 44 (44a-44b)', href: 'qcm_guemara_Bekhorot.44.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Bekhorot 45 (45a-45b)', href: 'qcm_guemara_Bekhorot.45.html', nbQuestions: 15 },
+        ] },
+      
+        { numero: 8, nom: 'Yech bekhor lanahala', fiches: [
+          { name: 'Mishna 1', href: 'michna_Mishnah_Bekhorot.8.1.html', type: 'michna' },
+          { name: 'Mishna 2', href: 'michna_Mishnah_Bekhorot.8.2.html', type: 'michna' },
+          { name: 'Mishna 3', href: 'michna_Mishnah_Bekhorot.8.3.html', type: 'michna' },
+          { name: 'Mishna 4', href: 'michna_Mishnah_Bekhorot.8.4.html', type: 'michna' },
+          { name: 'Mishna 5', href: 'michna_Mishnah_Bekhorot.8.5.html', type: 'michna' },
+          { name: 'Mishna 6', href: 'michna_Mishnah_Bekhorot.8.6.html', type: 'michna' },
+          { name: 'Mishna 7', href: 'michna_Mishnah_Bekhorot.8.7.html', type: 'michna' },
+          { name: 'Mishna 8', href: 'michna_Mishnah_Bekhorot.8.8.html', type: 'michna' },
+          { name: 'Mishna 9', href: 'michna_Mishnah_Bekhorot.8.9.html', type: 'michna' },
+          { name: 'Mishna 10', href: 'michna_Mishnah_Bekhorot.8.10.html', type: 'michna' },
+          { name: 'Daf 46 — Guemara 46', href: 'guemara_Bekhorot.46.html', type: 'guemara' },
+          { name: 'Daf 47 — Guemara 47', href: 'guemara_Bekhorot.47.html', type: 'guemara' },
+          { name: 'Daf 48 — Guemara 48', href: 'guemara_Bekhorot.48.html', type: 'guemara' },
+          { name: 'Daf 49 — Guemara 49', href: 'guemara_Bekhorot.49.html', type: 'guemara' },
+          { name: 'Daf 50 — Guemara 50', href: 'guemara_Bekhorot.50.html', type: 'guemara' },
+          { name: 'Daf 51 — Guemara 51', href: 'guemara_Bekhorot.51.html', type: 'guemara' },
+          { name: 'Daf 52 — Guemara 52', href: 'guemara_Bekhorot.52.html', type: 'guemara' },
+        ], qcms: [
+          { name: 'QCM Michna Bekhorot 8:1', href: 'qcm_michna_Mishnah_Bekhorot.8.1.html', nbQuestions: 7 },
+          { name: 'QCM Michna Bekhorot 8:2', href: 'qcm_michna_Mishnah_Bekhorot.8.2.html', nbQuestions: 5 },
+          { name: 'QCM Michna Bekhorot 8:3', href: 'qcm_michna_Mishnah_Bekhorot.8.3.html', nbQuestions: 6 },
+          { name: 'QCM Michna Bekhorot 8:4', href: 'qcm_michna_Mishnah_Bekhorot.8.4.html', nbQuestions: 6 },
+          { name: 'QCM Michna Bekhorot 8:5', href: 'qcm_michna_Mishnah_Bekhorot.8.5.html', nbQuestions: 6 },
+          { name: 'QCM Michna Bekhorot 8:6', href: 'qcm_michna_Mishnah_Bekhorot.8.6.html', nbQuestions: 7 },
+          { name: 'QCM Michna Bekhorot 8:7', href: 'qcm_michna_Mishnah_Bekhorot.8.7.html', nbQuestions: 6 },
+          { name: 'QCM Michna Bekhorot 8:8', href: 'qcm_michna_Mishnah_Bekhorot.8.8.html', nbQuestions: 6 },
+          { name: 'QCM Michna Bekhorot 8:9', href: 'qcm_michna_Mishnah_Bekhorot.8.9.html', nbQuestions: 7 },
+          { name: 'QCM Michna Bekhorot 8:10', href: 'qcm_michna_Mishnah_Bekhorot.8.10.html', nbQuestions: 6 },
+          { name: 'QCM Guemara Bekhorot 46 (46a-46b)', href: 'qcm_guemara_Bekhorot.46.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Bekhorot 47 (47a-47b)', href: 'qcm_guemara_Bekhorot.47.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Bekhorot 48 (48a-48b)', href: 'qcm_guemara_Bekhorot.48.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Bekhorot 49 (49a-49b)', href: 'qcm_guemara_Bekhorot.49.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Bekhorot 50 (50a-50b)', href: 'qcm_guemara_Bekhorot.50.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Bekhorot 51 (51a-51b)', href: 'qcm_guemara_Bekhorot.51.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Bekhorot 52 (52a-52b)', href: 'qcm_guemara_Bekhorot.52.html', nbQuestions: 15 },
+        ] },
+      
+        { numero: 9, nom: 'Maasser behema', fiches: [
+          { name: 'Mishna 1', href: 'michna_Mishnah_Bekhorot.9.1.html', type: 'michna' },
+          { name: 'Mishna 2', href: 'michna_Mishnah_Bekhorot.9.2.html', type: 'michna' },
+          { name: 'Mishna 3', href: 'michna_Mishnah_Bekhorot.9.3.html', type: 'michna' },
+          { name: 'Mishna 4', href: 'michna_Mishnah_Bekhorot.9.4.html', type: 'michna' },
+          { name: 'Mishna 5', href: 'michna_Mishnah_Bekhorot.9.5.html', type: 'michna' },
+          { name: 'Mishna 6', href: 'michna_Mishnah_Bekhorot.9.6.html', type: 'michna' },
+          { name: 'Mishna 7', href: 'michna_Mishnah_Bekhorot.9.7.html', type: 'michna' },
+          { name: 'Mishna 8', href: 'michna_Mishnah_Bekhorot.9.8.html', type: 'michna' },
+          { name: 'Daf 53 — La dîme du bétail : lieu, temps et espèces', href: 'guemara_Bekhorot.53.html', type: 'guemara' },
+          { name: 'Daf 54 — Associer les troupeaux : la distance de seize mil', href: 'guemara_Bekhorot.54.html', type: 'guemara' },
+          { name: 'Daf 55 — Le Jourdain, frontière des troupeaux, et l\'animal acheté', href: 'guemara_Bekhorot.55.html', type: 'guemara' },
+          { name: 'Daf 56 — L\'animal acheté, la prostituée et les frères associés', href: 'guemara_Bekhorot.56.html', type: 'guemara' },
+          { name: 'Daf 57 — Les animaux exclus de la dîme et les dates de réunion', href: 'guemara_Bekhorot.57.html', type: 'guemara' },
+          { name: 'Daf 58 — Les dates de réunion et la procédure de la dîme', href: 'guemara_Bekhorot.58.html', type: 'guemara' },
+          { name: 'Daf 59 — Le dixième dans l\'enclos et le compte apte à dix', href: 'guemara_Bekhorot.59.html', type: 'guemara' },
+          { name: 'Daf 60 — Les erreurs de comptage du dixième', href: 'guemara_Bekhorot.60.html', type: 'guemara' },
+          { name: 'Daf 61 — Le onzième, l\'envoyé et la fin du traité', href: 'guemara_Bekhorot.61.html', type: 'guemara' },
+        ], qcms: [
+          { name: 'QCM Michna Bekhorot 9:1', href: 'qcm_michna_Mishnah_Bekhorot.9.1.html', nbQuestions: 6 },
+          { name: 'QCM Michna Bekhorot 9:2', href: 'qcm_michna_Mishnah_Bekhorot.9.2.html', nbQuestions: 5 },
+          { name: 'QCM Michna Bekhorot 9:3', href: 'qcm_michna_Mishnah_Bekhorot.9.3.html', nbQuestions: 6 },
+          { name: 'QCM Michna Bekhorot 9:4', href: 'qcm_michna_Mishnah_Bekhorot.9.4.html', nbQuestions: 6 },
+          { name: 'QCM Michna Bekhorot 9:5', href: 'qcm_michna_Mishnah_Bekhorot.9.5.html', nbQuestions: 5 },
+          { name: 'QCM Michna Bekhorot 9:6', href: 'qcm_michna_Mishnah_Bekhorot.9.6.html', nbQuestions: 5 },
+          { name: 'QCM Michna Bekhorot 9:7', href: 'qcm_michna_Mishnah_Bekhorot.9.7.html', nbQuestions: 6 },
+          { name: 'QCM Michna Bekhorot 9:8', href: 'qcm_michna_Mishnah_Bekhorot.9.8.html', nbQuestions: 6 },
+          { name: 'QCM Guemara Bekhorot 53 (53a-53b)', href: 'qcm_guemara_Bekhorot.53.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Bekhorot 54 (54a-54b)', href: 'qcm_guemara_Bekhorot.54.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Bekhorot 55 (55a-55b)', href: 'qcm_guemara_Bekhorot.55.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Bekhorot 56 (56a-56b)', href: 'qcm_guemara_Bekhorot.56.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Bekhorot 57 (57a-57b)', href: 'qcm_guemara_Bekhorot.57.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Bekhorot 58 (58a-58b)', href: 'qcm_guemara_Bekhorot.58.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Bekhorot 59 (59a-59b)', href: 'qcm_guemara_Bekhorot.59.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Bekhorot 60 (60a-60b)', href: 'qcm_guemara_Bekhorot.60.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Bekhorot 61 (61a-61b)', href: 'qcm_guemara_Bekhorot.61.html', nbQuestions: 15 },
+        ] },
+      ] },
+      { id: 'arakhin', label: 'Arakhin', labelHeb: 'ערכין', ico: '📜', cls: 'ico-kodashim', chapitres: [
+        { numero: 1, nom: 'Hakol mearikhin', fiches: [
+          { name: 'Mishna 1', href: 'michna_Mishnah_Arakhin.1.1.html', type: 'michna' },
+          { name: 'Mishna 2', href: 'michna_Mishnah_Arakhin.1.2.html', type: 'michna' },
+          { name: 'Mishna 3', href: 'michna_Mishnah_Arakhin.1.3.html', type: 'michna' },
+          { name: 'Mishna 4', href: 'michna_Mishnah_Arakhin.1.4.html', type: 'michna' },
+          { name: 'Daf 2 — Tout le monde évalue et est évalué', href: 'guemara_Arakhin.2.html', type: 'guemara' },
+          { name: 'Daf 3 — Les cohanim et les « tout le monde »', href: 'guemara_Arakhin.3.html', type: 'guemara' },
+          { name: 'Daf 4 — Les cohanim, « personnes » et l\'évaluation non précisée', href: 'guemara_Arakhin.4.html', type: 'guemara' },
+          { name: 'Daf 5 — Membre consacré, nouveau-né et non-Juif', href: 'guemara_Arakhin.5.html', type: 'guemara' },
+          { name: 'Daf 6 — Dons de non-Juifs, charité et condamné à mort', href: 'guemara_Arakhin.6.html', type: 'guemara' },
+          { name: 'Daf 7 — Femme enceinte condamnée et minimum de l\'évaluation', href: 'guemara_Arakhin.7.html', type: 'guemara' },
+        ], qcms: [
+          { name: 'QCM Michna Arakhin 1:1', href: 'qcm_michna_Mishnah_Arakhin.1.1.html', nbQuestions: 6 },
+          { name: 'QCM Michna Arakhin 1:2', href: 'qcm_michna_Mishnah_Arakhin.1.2.html', nbQuestions: 6 },
+          { name: 'QCM Michna Arakhin 1:3', href: 'qcm_michna_Mishnah_Arakhin.1.3.html', nbQuestions: 8 },
+          { name: 'QCM Michna Arakhin 1:4', href: 'qcm_michna_Mishnah_Arakhin.1.4.html', nbQuestions: 8 },
+          { name: 'QCM Guemara Arakhin 2 (2a-2b)', href: 'qcm_guemara_Arakhin.2.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Arakhin 3 (3a-3b)', href: 'qcm_guemara_Arakhin.3.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Arakhin 4 (4a-4b)', href: 'qcm_guemara_Arakhin.4.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Arakhin 5 (5a-5b)', href: 'qcm_guemara_Arakhin.5.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Arakhin 6 (6a-6b)', href: 'qcm_guemara_Arakhin.6.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Arakhin 7 (7a-7b)', href: 'qcm_guemara_Arakhin.7.html', nbQuestions: 15 },
+        ] },
+
+        { numero: 2, nom: 'Ein ne\'erakhin', fiches: [
+          { name: 'Mishna 1', href: 'michna_Mishnah_Arakhin.2.1.html', type: 'michna' },
+          { name: 'Mishna 2', href: 'michna_Mishnah_Arakhin.2.2.html', type: 'michna' },
+          { name: 'Mishna 3', href: 'michna_Mishnah_Arakhin.2.3.html', type: 'michna' },
+          { name: 'Mishna 4', href: 'michna_Mishnah_Arakhin.2.4.html', type: 'michna' },
+          { name: 'Mishna 5', href: 'michna_Mishnah_Arakhin.2.5.html', type: 'michna' },
+          { name: 'Mishna 6', href: 'michna_Mishnah_Arakhin.2.6.html', type: 'michna' },
+          { name: 'Daf 8 — Doute sur le sang, lèpre et mois pleins', href: 'guemara_Arakhin.8.html', type: 'guemara' },
+          { name: 'Daf 9 — Mois pleins et manquants, longueur de l\'année', href: 'guemara_Arakhin.9.html', type: 'guemara' },
+          { name: 'Daf 10 — Trompettes, Hallel et instruments du Temple', href: 'guemara_Arakhin.10.html', type: 'guemara' },
+          { name: 'Daf 11 — Le chant des Lévites et ses sources', href: 'guemara_Arakhin.11.html', type: 'guemara' },
+          { name: 'Daf 12 — La destruction du Temple et le comput du Jubilé', href: 'guemara_Arakhin.12.html', type: 'guemara' },
+          { name: 'Daf 13 — Agneaux, Lévites chantres et évaluations', href: 'guemara_Arakhin.13.html', type: 'guemara' },
+        ], qcms: [
+          { name: 'QCM Michna Arakhin 2:1', href: 'qcm_michna_Mishnah_Arakhin.2.1.html', nbQuestions: 8 },
+          { name: 'QCM Michna Arakhin 2:2', href: 'qcm_michna_Mishnah_Arakhin.2.2.html', nbQuestions: 8 },
+          { name: 'QCM Michna Arakhin 2:3', href: 'qcm_michna_Mishnah_Arakhin.2.3.html', nbQuestions: 8 },
+          { name: 'QCM Michna Arakhin 2:4', href: 'qcm_michna_Mishnah_Arakhin.2.4.html', nbQuestions: 8 },
+          { name: 'QCM Michna Arakhin 2:5', href: 'qcm_michna_Mishnah_Arakhin.2.5.html', nbQuestions: 8 },
+          { name: 'QCM Michna Arakhin 2:6', href: 'qcm_michna_Mishnah_Arakhin.2.6.html', nbQuestions: 8 },
+          { name: 'QCM Guemara Arakhin 8 (8a-8b)', href: 'qcm_guemara_Arakhin.8.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Arakhin 9 (9a-9b)', href: 'qcm_guemara_Arakhin.9.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Arakhin 10 (10a-10b)', href: 'qcm_guemara_Arakhin.10.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Arakhin 11 (11a-11b)', href: 'qcm_guemara_Arakhin.11.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Arakhin 12 (12a-12b)', href: 'qcm_guemara_Arakhin.12.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Arakhin 13 (13a-13b)', href: 'qcm_guemara_Arakhin.13.html', nbQuestions: 15 },
+        ] },
+
+        { numero: 3, nom: 'Yesh baArakhin', fiches: [
+          { name: 'Mishna 1', href: 'michna_Mishnah_Arakhin.3.1.html', type: 'michna' },
+          { name: 'Mishna 2', href: 'michna_Mishnah_Arakhin.3.2.html', type: 'michna' },
+          { name: 'Mishna 3', href: 'michna_Mishnah_Arakhin.3.3.html', type: 'michna' },
+          { name: 'Mishna 4', href: 'michna_Mishnah_Arakhin.3.4.html', type: 'michna' },
+          { name: 'Mishna 5', href: 'michna_Mishnah_Arakhin.3.5.html', type: 'michna' },
+          { name: 'Daf 14 — Champ de patrimoine, bœuf averti et violeur', href: 'guemara_Arakhin.14.html', type: 'guemara' },
+          { name: 'Daf 15 — Le diffamateur, les dix épreuves et la médisance', href: 'guemara_Arakhin.15.html', type: 'guemara' },
+          { name: 'Daf 16 — Médisance, tsaraat et réprimande', href: 'guemara_Arakhin.16.html', type: 'guemara' },
+        ], qcms: [
+          { name: 'QCM Michna Arakhin 3:1', href: 'qcm_michna_Mishnah_Arakhin.3.1.html', nbQuestions: 8 },
+          { name: 'QCM Michna Arakhin 3:2', href: 'qcm_michna_Mishnah_Arakhin.3.2.html', nbQuestions: 8 },
+          { name: 'QCM Michna Arakhin 3:3', href: 'qcm_michna_Mishnah_Arakhin.3.3.html', nbQuestions: 8 },
+          { name: 'QCM Michna Arakhin 3:4', href: 'qcm_michna_Mishnah_Arakhin.3.4.html', nbQuestions: 8 },
+          { name: 'QCM Michna Arakhin 3:5', href: 'qcm_michna_Mishnah_Arakhin.3.5.html', nbQuestions: 8 },
+          { name: 'QCM Guemara Arakhin 14 (14a-14b)', href: 'qcm_guemara_Arakhin.14.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Arakhin 15 (15a-15b)', href: 'qcm_guemara_Arakhin.15.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Arakhin 16 (16a-16b)', href: 'qcm_guemara_Arakhin.16.html', nbQuestions: 15 },
+        ] },
+
+        { numero: 4, nom: 'Hessèg yad', fiches: [
+          { name: 'Mishna 1', href: 'michna_Mishnah_Arakhin.4.1.html', type: 'michna' },
+          { name: 'Mishna 2', href: 'michna_Mishnah_Arakhin.4.2.html', type: 'michna' },
+          { name: 'Mishna 3', href: 'michna_Mishnah_Arakhin.4.3.html', type: 'michna' },
+          { name: 'Mishna 4', href: 'michna_Mishnah_Arakhin.4.4.html', type: 'michna' },
+          { name: 'Daf 17 — Réprimande, moyens du vœu et offrande du lépreux', href: 'guemara_Arakhin.17.html', type: 'guemara' },
+          { name: 'Daf 18 — Le témoin, le moribond et les âges de l\'évaluation', href: 'guemara_Arakhin.18.html', type: 'guemara' },
+        ], qcms: [
+          { name: 'QCM Michna Arakhin 4:1', href: 'qcm_michna_Mishnah_Arakhin.4.1.html', nbQuestions: 8 },
+          { name: 'QCM Michna Arakhin 4:2', href: 'qcm_michna_Mishnah_Arakhin.4.2.html', nbQuestions: 8 },
+          { name: 'QCM Michna Arakhin 4:3', href: 'qcm_michna_Mishnah_Arakhin.4.3.html', nbQuestions: 8 },
+          { name: 'QCM Michna Arakhin 4:4', href: 'qcm_michna_Mishnah_Arakhin.4.4.html', nbQuestions: 8 },
+          { name: 'QCM Guemara Arakhin 17 (17a-17b)', href: 'qcm_guemara_Arakhin.17.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Arakhin 18 (18a-18b)', href: 'qcm_guemara_Arakhin.18.html', nbQuestions: 15 },
+        ] },
+
+        { numero: 5, nom: 'Ha\'omer mishkali', fiches: [
+          { name: 'Mishna 1', href: 'michna_Mishnah_Arakhin.5.1.html', type: 'michna' },
+          { name: 'Mishna 2', href: 'michna_Mishnah_Arakhin.5.2.html', type: 'michna' },
+          { name: 'Mishna 3', href: 'michna_Mishnah_Arakhin.5.3.html', type: 'michna' },
+          { name: 'Mishna 4', href: 'michna_Mishnah_Arakhin.5.4.html', type: 'michna' },
+          { name: 'Mishna 5', href: 'michna_Mishnah_Arakhin.5.5.html', type: 'michna' },
+          { name: 'Mishna 6', href: 'michna_Mishnah_Arakhin.5.6.html', type: 'michna' },
+          { name: 'Daf 19 — Vœux de poids, de hauteur et de membre', href: 'guemara_Arakhin.19.html', type: 'guemara' },
+          { name: 'Daf 20 — Moitié, vœux sur autrui et taureau consacré', href: 'guemara_Arakhin.20.html', type: 'guemara' },
+          { name: 'Daf 21 — Contrainte du tribunal, consentement et proclamation', href: 'guemara_Arakhin.21.html', type: 'guemara' },
+        ], qcms: [
+          { name: 'QCM Michna Arakhin 5:1', href: 'qcm_michna_Mishnah_Arakhin.5.1.html', nbQuestions: 8 },
+          { name: 'QCM Michna Arakhin 5:2', href: 'qcm_michna_Mishnah_Arakhin.5.2.html', nbQuestions: 8 },
+          { name: 'QCM Michna Arakhin 5:3', href: 'qcm_michna_Mishnah_Arakhin.5.3.html', nbQuestions: 8 },
+          { name: 'QCM Michna Arakhin 5:4', href: 'qcm_michna_Mishnah_Arakhin.5.4.html', nbQuestions: 8 },
+          { name: 'QCM Michna Arakhin 5:5', href: 'qcm_michna_Mishnah_Arakhin.5.5.html', nbQuestions: 8 },
+          { name: 'QCM Michna Arakhin 5:6', href: 'qcm_michna_Mishnah_Arakhin.5.6.html', nbQuestions: 8 },
+          { name: 'QCM Guemara Arakhin 19 (19a-19b)', href: 'qcm_guemara_Arakhin.19.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Arakhin 20 (20a-20b)', href: 'qcm_guemara_Arakhin.20.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Arakhin 21 (21a-21b)', href: 'qcm_guemara_Arakhin.21.html', nbQuestions: 15 },
+        ] },
+
+        { numero: 6, nom: 'Shum hayetomim', fiches: [
+          { name: 'Mishna 1', href: 'michna_Mishnah_Arakhin.6.1.html', type: 'michna' },
+          { name: 'Mishna 2', href: 'michna_Mishnah_Arakhin.6.2.html', type: 'michna' },
+          { name: 'Mishna 3', href: 'michna_Mishnah_Arakhin.6.3.html', type: 'michna' },
+          { name: 'Mishna 5', href: 'michna_Mishnah_Arakhin.6.5.html', type: 'michna' },
+          { name: 'Daf 22 — Les biens des orphelins : proclamation, dettes et tuteur', href: 'guemara_Arakhin.22.html', type: 'guemara' },
+          { name: 'Daf 23 — Collusion, garant de la ketouba et saisie du débiteur', href: 'guemara_Arakhin.23.html', type: 'guemara' },
+          { name: 'Daf 24 — Biens de la famille, valeur du moment et consécration pendant le jubilé', href: 'guemara_Arakhin.24.html', type: 'guemara' },
+        ], qcms: [
+          { name: 'QCM Michna Arakhin 6:1', href: 'qcm_michna_Mishnah_Arakhin.6.1.html', nbQuestions: 8 },
+          { name: 'QCM Michna Arakhin 6:2', href: 'qcm_michna_Mishnah_Arakhin.6.2.html', nbQuestions: 8 },
+          { name: 'QCM Michna Arakhin 6:3', href: 'qcm_michna_Mishnah_Arakhin.6.3.html', nbQuestions: 8 },
+          { name: 'QCM Michna Arakhin 6:5', href: 'qcm_michna_Mishnah_Arakhin.6.5.html', nbQuestions: 8 },
+          { name: 'QCM Guemara Arakhin 22 (22a-22b)', href: 'qcm_guemara_Arakhin.22.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Arakhin 23 (23a-23b)', href: 'qcm_guemara_Arakhin.23.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Arakhin 24 (24a-24b)', href: 'qcm_guemara_Arakhin.24.html', nbQuestions: 15 },
+        ] },
+      
+        { numero: 7, nom: 'Ein makdishin', fiches: [
+          { name: 'Mishna 1', href: 'michna_Mishnah_Arakhin.7.1.html', type: 'michna' },
+          { name: 'Mishna 2', href: 'michna_Mishnah_Arakhin.7.2.html', type: 'michna' },
+          { name: 'Mishna 3', href: 'michna_Mishnah_Arakhin.7.3.html', type: 'michna' },
+          { name: 'Mishna 4', href: 'michna_Mishnah_Arakhin.7.4.html', type: 'michna' },
+          { name: 'Mishna 5', href: 'michna_Mishnah_Arakhin.7.5.html', type: 'michna' },
+          { name: 'Daf 25 — Prix fixe du champ, rachat par le fils et champ non racheté au jubilé', href: 'guemara_Arakhin.25.html', type: 'guemara' },
+          { name: 'Daf 26 — La source de Rabbi Eliézer et le champ acheté de son père', href: 'guemara_Arakhin.26.html', type: 'guemara' },
+        ], qcms: [
+          { name: 'QCM Michna Arakhin 7:1', href: 'qcm_michna_Mishnah_Arakhin.7.1.html', nbQuestions: 8 },
+          { name: 'QCM Michna Arakhin 7:2', href: 'qcm_michna_Mishnah_Arakhin.7.2.html', nbQuestions: 8 },
+          { name: 'QCM Michna Arakhin 7:3', href: 'qcm_michna_Mishnah_Arakhin.7.3.html', nbQuestions: 8 },
+          { name: 'QCM Michna Arakhin 7:4', href: 'qcm_michna_Mishnah_Arakhin.7.4.html', nbQuestions: 8 },
+          { name: 'QCM Michna Arakhin 7:5', href: 'qcm_michna_Mishnah_Arakhin.7.5.html', nbQuestions: 8 },
+          { name: 'QCM Guemara Arakhin 25 (25a-25b)', href: 'qcm_guemara_Arakhin.25.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Arakhin 26 (26a-26b)', href: 'qcm_guemara_Arakhin.26.html', nbQuestions: 15 },
+        ] },
+      
+        { numero: 8, nom: 'Hamakdish sadehou', fiches: [
+          { name: 'Mishna 1', href: 'michna_Mishnah_Arakhin.8.1.html', type: 'michna' },
+          { name: 'Mishna 2', href: 'michna_Mishnah_Arakhin.8.2.html', type: 'michna' },
+          { name: 'Mishna 4', href: 'michna_Mishnah_Arakhin.8.4.html', type: 'michna' },
+          { name: 'Mishna 5', href: 'michna_Mishnah_Arakhin.8.5.html', type: 'michna' },
+          { name: 'Mishna 6', href: 'michna_Mishnah_Arakhin.8.6.html', type: 'michna' },
+          { name: 'Mishna 7', href: 'michna_Mishnah_Arakhin.8.7.html', type: 'michna' },
+          { name: 'Daf 27 — Les enchères du Temple et le cinquième du propriétaire', href: 'guemara_Arakhin.27.html', type: 'guemara' },
+          { name: 'Daf 28 — Vouer en anathème : pas tous ses biens, ni ce qui n\'est pas à soi', href: 'guemara_Arakhin.28.html', type: 'guemara' },
+          { name: 'Daf 29 — Anathèmes sans précision, premier-né et champ vendu', href: 'guemara_Arakhin.29.html', type: 'guemara' },
+        ], qcms: [
+          { name: 'QCM Michna Arakhin 8:1', href: 'qcm_michna_Mishnah_Arakhin.8.1.html', nbQuestions: 8 },
+          { name: 'QCM Michna Arakhin 8:2', href: 'qcm_michna_Mishnah_Arakhin.8.2.html', nbQuestions: 8 },
+          { name: 'QCM Michna Arakhin 8:4', href: 'qcm_michna_Mishnah_Arakhin.8.4.html', nbQuestions: 8 },
+          { name: 'QCM Michna Arakhin 8:5', href: 'qcm_michna_Mishnah_Arakhin.8.5.html', nbQuestions: 8 },
+          { name: 'QCM Michna Arakhin 8:6', href: 'qcm_michna_Mishnah_Arakhin.8.6.html', nbQuestions: 8 },
+          { name: 'QCM Michna Arakhin 8:7', href: 'qcm_michna_Mishnah_Arakhin.8.7.html', nbQuestions: 8 },
+          { name: 'QCM Guemara Arakhin 27 (27a-27b)', href: 'qcm_guemara_Arakhin.27.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Arakhin 28 (28a-28b)', href: 'qcm_guemara_Arakhin.28.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Arakhin 29 (29a-29b)', href: 'qcm_guemara_Arakhin.29.html', nbQuestions: 15 },
+        ] },
+      
+        { numero: 9, nom: 'Hamokher sadehou', fiches: [
+          { name: 'Mishna 1', href: 'michna_Mishnah_Arakhin.9.1.html', type: 'michna' },
+          { name: 'Mishna 2', href: 'michna_Mishnah_Arakhin.9.2.html', type: 'michna' },
+          { name: 'Mishna 3', href: 'michna_Mishnah_Arakhin.9.3.html', type: 'michna' },
+          { name: 'Mishna 4', href: 'michna_Mishnah_Arakhin.9.4.html', type: 'michna' },
+          { name: 'Mishna 5', href: 'michna_Mishnah_Arakhin.9.5.html', type: 'michna' },
+          { name: 'Mishna 6', href: 'michna_Mishnah_Arakhin.9.6.html', type: 'michna' },
+          { name: 'Mishna 7', href: 'michna_Mishnah_Arakhin.9.7.html', type: 'michna' },
+          { name: 'Mishna 8', href: 'michna_Mishnah_Arakhin.9.8.html', type: 'michna' },
+          { name: 'Daf 30 — Le calcul du rachat et l\'esclave hébreu', href: 'guemara_Arakhin.30.html', type: 'guemara' },
+          { name: 'Daf 31 — Les maisons des villes fortifiées et l\'institution de Hillel', href: 'guemara_Arakhin.31.html', type: 'guemara' },
+          { name: 'Daf 32 — La ville fortifiée et la sainteté du pays', href: 'guemara_Arakhin.32.html', type: 'guemara' },
+          { name: 'Daf 33 — Les maisons des villages et les villes des lévites', href: 'guemara_Arakhin.33.html', type: 'guemara' },
+          { name: 'Daf 34 — Le champ voué du cohen et la fin du traité', href: 'guemara_Arakhin.34.html', type: 'guemara' },
+        ], qcms: [
+          { name: 'QCM Michna Arakhin 9:1', href: 'qcm_michna_Mishnah_Arakhin.9.1.html', nbQuestions: 8 },
+          { name: 'QCM Michna Arakhin 9:2', href: 'qcm_michna_Mishnah_Arakhin.9.2.html', nbQuestions: 8 },
+          { name: 'QCM Michna Arakhin 9:3', href: 'qcm_michna_Mishnah_Arakhin.9.3.html', nbQuestions: 8 },
+          { name: 'QCM Michna Arakhin 9:4', href: 'qcm_michna_Mishnah_Arakhin.9.4.html', nbQuestions: 8 },
+          { name: 'QCM Michna Arakhin 9:5', href: 'qcm_michna_Mishnah_Arakhin.9.5.html', nbQuestions: 8 },
+          { name: 'QCM Michna Arakhin 9:6', href: 'qcm_michna_Mishnah_Arakhin.9.6.html', nbQuestions: 8 },
+          { name: 'QCM Michna Arakhin 9:7', href: 'qcm_michna_Mishnah_Arakhin.9.7.html', nbQuestions: 8 },
+          { name: 'QCM Michna Arakhin 9:8', href: 'qcm_michna_Mishnah_Arakhin.9.8.html', nbQuestions: 8 },
+          { name: 'QCM Guemara Arakhin 30 (30a-30b)', href: 'qcm_guemara_Arakhin.30.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Arakhin 31 (31a-31b)', href: 'qcm_guemara_Arakhin.31.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Arakhin 32 (32a-32b)', href: 'qcm_guemara_Arakhin.32.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Arakhin 33 (33a-33b)', href: 'qcm_guemara_Arakhin.33.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Arakhin 34 (34a-34b)', href: 'qcm_guemara_Arakhin.34.html', nbQuestions: 15 },
+        ] },
+      ] },
+      { id: 'temurah', label: 'Temoura', labelHeb: 'תמורה', ico: '🕊️', cls: 'ico-kodashim', chapitres: [
+        { numero: 1, nom: 'Hakol memirin', fiches: [
+          { name: 'Mishna 1', href: 'michna_Mishnah_Temurah.1.1.html', type: 'michna' },
+          { name: 'Mishna 2', href: 'michna_Mishnah_Temurah.1.2.html', type: 'michna' },
+          { name: 'Mishna 3', href: 'michna_Mishnah_Temurah.1.3.html', type: 'michna' },
+          { name: 'Mishna 4', href: 'michna_Mishnah_Temurah.1.4.html', type: 'michna' },
+          { name: 'Mishna 5', href: 'michna_Mishnah_Temurah.1.5.html', type: 'michna' },
+          { name: 'Mishna 6', href: 'michna_Mishnah_Temurah.1.6.html', type: 'michna' },
+          { name: 'Daf 2 — Tous font l\'échange ; l\'héritier, la femme, le non-Juif', href: 'guemara_Temurah.2.html', type: 'guemara' },
+          { name: 'Daf 3 — Les consécrations des non-Juifs et l\'interdiction sans acte', href: 'guemara_Temurah.3.html', type: 'guemara' },
+          { name: 'Daf 4 — Térouma avant les prémices ; l\'interdiction qui se corrige', href: 'guemara_Temurah.4.html', type: 'guemara' },
+          { name: 'Daf 5 — Abayé et Rava : l\'acte interdit prend-il effet ?', href: 'guemara_Temurah.5.html', type: 'guemara' },
+          { name: 'Daf 6 — Fin de la discussion d\'Abayé et Rava ; la bête défectueuse consacrée', href: 'guemara_Temurah.6.html', type: 'guemara' },
+          { name: 'Daf 7 — La bête défectueuse consacrée ; les cohanim et l\'échange', href: 'guemara_Temurah.7.html', type: 'guemara' },
+          { name: 'Daf 8 — Le cohen acquiert-il le premier-né ? Le vendre à un Israélite', href: 'guemara_Temurah.8.html', type: 'guemara' },
+          { name: 'Daf 9 — L\'échange entre espèces et entre nombres ; les questions de Rabbi Avin', href: 'guemara_Temurah.9.html', type: 'guemara' },
+          { name: 'Daf 10 — Qui ajoute le cinquième, qui fait l\'échange ; la consécration du fœtus', href: 'guemara_Temurah.10.html', type: 'guemara' },
+          { name: 'Daf 11 — Bar Pada et Rabbi Yo\'hanan ; consacrer un seul membre', href: 'guemara_Temurah.11.html', type: 'guemara' },
+          { name: 'Daf 12 — Ce qui ne transmet pas son statut : meduma, levain, bain rituel', href: 'guemara_Temurah.12.html', type: 'guemara' },
+          { name: 'Daf 13 — Ce qui fait l\'échange ; la dîme du bétail', href: 'guemara_Temurah.13.html', type: 'guemara' },
+        ], qcms: [
+          { name: 'QCM Michna Temurah 1:1', href: 'qcm_michna_Mishnah_Temurah.1.1.html', nbQuestions: 8 },
+          { name: 'QCM Michna Temurah 1:2', href: 'qcm_michna_Mishnah_Temurah.1.2.html', nbQuestions: 8 },
+          { name: 'QCM Michna Temurah 1:3', href: 'qcm_michna_Mishnah_Temurah.1.3.html', nbQuestions: 8 },
+          { name: 'QCM Michna Temurah 1:4', href: 'qcm_michna_Mishnah_Temurah.1.4.html', nbQuestions: 8 },
+          { name: 'QCM Michna Temurah 1:5', href: 'qcm_michna_Mishnah_Temurah.1.5.html', nbQuestions: 8 },
+          { name: 'QCM Michna Temurah 1:6', href: 'qcm_michna_Mishnah_Temurah.1.6.html', nbQuestions: 8 },
+          { name: 'QCM Guemara Temurah 2 (2a-2b)', href: 'qcm_guemara_Temurah.2.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Temurah 3 (3a-3b)', href: 'qcm_guemara_Temurah.3.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Temurah 4 (4a-4b)', href: 'qcm_guemara_Temurah.4.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Temurah 5 (5a-5b)', href: 'qcm_guemara_Temurah.5.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Temurah 6 (6a-6b)', href: 'qcm_guemara_Temurah.6.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Temurah 7 (7a-7b)', href: 'qcm_guemara_Temurah.7.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Temurah 8 (8a-8b)', href: 'qcm_guemara_Temurah.8.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Temurah 9 (9a-9b)', href: 'qcm_guemara_Temurah.9.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Temurah 10 (10a-10b)', href: 'qcm_guemara_Temurah.10.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Temurah 11 (11a-11b)', href: 'qcm_guemara_Temurah.11.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Temurah 12 (12a-12b)', href: 'qcm_guemara_Temurah.12.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Temurah 13 (13a-13b)', href: 'qcm_guemara_Temurah.13.html', nbQuestions: 15 },
+        ] },
+      
+        { numero: 2, nom: 'Yesh bakorbanot', fiches: [
+          { name: 'Mishna 1', href: 'michna_Mishnah_Temurah.2.1.html', type: 'michna' },
+          { name: 'Mishna 2', href: 'michna_Mishnah_Temurah.2.2.html', type: 'michna' },
+          { name: 'Mishna 3', href: 'michna_Mishnah_Temurah.2.3.html', type: 'michna' },
+          { name: 'Daf 14 — Offrandes de l\'individu et de la communauté ; les libations', href: 'guemara_Temurah.14.html', type: 'guemara' },
+          { name: 'Daf 15 — Le ‘hatat de la communauté ; les grappes', href: 'guemara_Temurah.15.html', type: 'guemara' },
+          { name: 'Daf 16 — Les halakhot oubliées ; consécration et échange', href: 'guemara_Temurah.16.html', type: 'guemara' },
+        ], qcms: [
+          { name: 'QCM Michna Temurah 2:1', href: 'qcm_michna_Mishnah_Temurah.2.1.html', nbQuestions: 8 },
+          { name: 'QCM Michna Temurah 2:2', href: 'qcm_michna_Mishnah_Temurah.2.2.html', nbQuestions: 8 },
+          { name: 'QCM Michna Temurah 2:3', href: 'qcm_michna_Mishnah_Temurah.2.3.html', nbQuestions: 8 },
+          { name: 'QCM Guemara Temurah 14 (14a-14b)', href: 'qcm_guemara_Temurah.14.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Temurah 15 (15a-15b)', href: 'qcm_guemara_Temurah.15.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Temurah 16 (16a-16b)', href: 'qcm_guemara_Temurah.16.html', nbQuestions: 15 },
+        ] },
+      
+        { numero: 3, nom: 'Elou kodashim', fiches: [
+          { name: 'Mishna 1', href: 'michna_Mishnah_Temurah.3.1.html', type: 'michna' },
+          { name: 'Mishna 2', href: 'michna_Mishnah_Temurah.3.2.html', type: 'michna' },
+          { name: 'Mishna 3', href: 'michna_Mishnah_Temurah.3.3.html', type: 'michna' },
+          { name: 'Mishna 4', href: 'michna_Mishnah_Temurah.3.4.html', type: 'michna' },
+          { name: 'Mishna 5', href: 'michna_Mishnah_Temurah.3.5.html', type: 'michna' },
+          { name: 'Daf 17 — L\'échange par erreur ; le petit des chelamim', href: 'guemara_Temurah.17.html', type: 'guemara' },
+          { name: 'Daf 18 — Le petit des chelamim ; la toda et l\'holocauste', href: 'guemara_Temurah.18.html', type: 'guemara' },
+          { name: 'Daf 19 — Le petit de la femelle mise à part ; sainteté du corps', href: 'guemara_Temurah.19.html', type: 'guemara' },
+          { name: 'Daf 20 — La femelle mise à part et l\'échange ; l\'holocauste de la communauté', href: 'guemara_Temurah.20.html', type: 'guemara' },
+          { name: 'Daf 21 — Le substitut du premier-né ; les trois anciens ; les ‘hatat qui meurent', href: 'guemara_Temurah.21.html', type: 'guemara' },
+        ], qcms: [
+          { name: 'QCM Michna Temurah 3:1', href: 'qcm_michna_Mishnah_Temurah.3.1.html', nbQuestions: 8 },
+          { name: 'QCM Michna Temurah 3:2', href: 'qcm_michna_Mishnah_Temurah.3.2.html', nbQuestions: 8 },
+          { name: 'QCM Michna Temurah 3:3', href: 'qcm_michna_Mishnah_Temurah.3.3.html', nbQuestions: 8 },
+          { name: 'QCM Michna Temurah 3:4', href: 'qcm_michna_Mishnah_Temurah.3.4.html', nbQuestions: 8 },
+          { name: 'QCM Michna Temurah 3:5', href: 'qcm_michna_Mishnah_Temurah.3.5.html', nbQuestions: 8 },
+          { name: 'QCM Guemara Temurah 17 (17a-17b)', href: 'qcm_guemara_Temurah.17.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Temurah 18 (18a-18b)', href: 'qcm_guemara_Temurah.18.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Temurah 19 (19a-19b)', href: 'qcm_guemara_Temurah.19.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Temurah 20 (20a-20b)', href: 'qcm_guemara_Temurah.20.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Temurah 21 (21a-21b)', href: 'qcm_guemara_Temurah.21.html', nbQuestions: 15 },
+        ] },
+      
+        { numero: 4, nom: 'Velad ha’hatat', fiches: [
+          { name: 'Mishna 1', href: 'michna_Mishnah_Temurah.4.1.html', type: 'michna' },
+          { name: 'Mishna 2', href: 'michna_Mishnah_Temurah.4.2.html', type: 'michna' },
+          { name: 'Mishna 3', href: 'michna_Mishnah_Temurah.4.3.html', type: 'michna' },
+          { name: 'Mishna 4', href: 'michna_Mishnah_Temurah.4.4.html', type: 'michna' },
+          { name: 'Daf 22 — Le ‘hatat perdu et son remplaçant', href: 'guemara_Temurah.22.html', type: 'guemara' },
+          { name: 'Daf 23 — Rav Houna et Rabbi Abba ; les treize troncs du Temple', href: 'guemara_Temurah.23.html', type: 'guemara' },
+        ], qcms: [
+          { name: 'QCM Michna Temurah 4:1', href: 'qcm_michna_Mishnah_Temurah.4.1.html', nbQuestions: 8 },
+          { name: 'QCM Michna Temurah 4:2', href: 'qcm_michna_Mishnah_Temurah.4.2.html', nbQuestions: 8 },
+          { name: 'QCM Michna Temurah 4:3', href: 'qcm_michna_Mishnah_Temurah.4.3.html', nbQuestions: 8 },
+          { name: 'QCM Michna Temurah 4:4', href: 'qcm_michna_Mishnah_Temurah.4.4.html', nbQuestions: 8 },
+          { name: 'QCM Guemara Temurah 22 (22a-22b)', href: 'qcm_guemara_Temurah.22.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Temurah 23 (23a-23b)', href: 'qcm_guemara_Temurah.23.html', nbQuestions: 15 },
+        ] },
+      
+        { numero: 5, nom: 'Keitsad maarimin', fiches: [
+          { name: 'Mishna 1', href: 'michna_Mishnah_Temurah.5.1.html', type: 'michna' },
+          { name: 'Mishna 2', href: 'michna_Mishnah_Temurah.5.2.html', type: 'michna' },
+          { name: 'Mishna 3', href: 'michna_Mishnah_Temurah.5.3.html', type: 'michna' },
+          { name: 'Mishna 4', href: 'michna_Mishnah_Temurah.5.4.html', type: 'michna' },
+          { name: 'Mishna 5', href: 'michna_Mishnah_Temurah.5.5.html', type: 'michna' },
+          { name: 'Mishna 6', href: 'michna_Mishnah_Temurah.5.6.html', type: 'michna' },
+          { name: 'Daf 24 — Les ‘hatat de précaution ; l\'artifice sur le premier-né', href: 'guemara_Temurah.24.html', type: 'guemara' },
+          { name: 'Daf 25 — Le petit des consécrations ; « s\'il l\'a exclu, il est exclu »', href: 'guemara_Temurah.25.html', type: 'guemara' },
+          { name: 'Daf 26 — Deux saintetés sur une bête ; les formules de l\'échange', href: 'guemara_Temurah.26.html', type: 'guemara' },
+          { name: 'Daf 27 — Le double sens de « ta\'hat » ; l\'estimation de la valeur', href: 'guemara_Temurah.27.html', type: 'guemara' },
+        ], qcms: [
+          { name: 'QCM Michna Temurah 5:1', href: 'qcm_michna_Mishnah_Temurah.5.1.html', nbQuestions: 8 },
+          { name: 'QCM Michna Temurah 5:2', href: 'qcm_michna_Mishnah_Temurah.5.2.html', nbQuestions: 8 },
+          { name: 'QCM Michna Temurah 5:3', href: 'qcm_michna_Mishnah_Temurah.5.3.html', nbQuestions: 8 },
+          { name: 'QCM Michna Temurah 5:4', href: 'qcm_michna_Mishnah_Temurah.5.4.html', nbQuestions: 8 },
+          { name: 'QCM Michna Temurah 5:5', href: 'qcm_michna_Mishnah_Temurah.5.5.html', nbQuestions: 8 },
+          { name: 'QCM Michna Temurah 5:6', href: 'qcm_michna_Mishnah_Temurah.5.6.html', nbQuestions: 8 },
+          { name: 'QCM Guemara Temurah 24 (24a-24b)', href: 'qcm_guemara_Temurah.24.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Temurah 25 (25a-25b)', href: 'qcm_guemara_Temurah.25.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Temurah 26 (26a-26b)', href: 'qcm_guemara_Temurah.26.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Temurah 27 (27a-27b)', href: 'qcm_guemara_Temurah.27.html', nbQuestions: 15 },
+        ] },
+      
+        { numero: 6, nom: 'Kol haassourin', fiches: [
+          { name: 'Mishna 1', href: 'michna_Mishnah_Temurah.6.1.html', type: 'michna' },
+          { name: 'Mishna 2', href: 'michna_Mishnah_Temurah.6.2.html', type: 'michna' },
+          { name: 'Mishna 3', href: 'michna_Mishnah_Temurah.6.3.html', type: 'michna' },
+          { name: 'Mishna 4', href: 'michna_Mishnah_Temurah.6.4.html', type: 'michna' },
+          { name: 'Mishna 5', href: 'michna_Mishnah_Temurah.6.5.html', type: 'michna' },
+          { name: 'Daf 28 — Les bêtes interdites pour l\'autel', href: 'guemara_Temurah.28.html', type: 'guemara' },
+          { name: 'Daf 29 — Le salaire de la prostituée', href: 'guemara_Temurah.29.html', type: 'guemara' },
+          { name: 'Daf 30 — Le prix du chien ; les petits des bêtes interdites', href: 'guemara_Temurah.30.html', type: 'guemara' },
+        ], qcms: [
+          { name: 'QCM Michna Temurah 6:1', href: 'qcm_michna_Mishnah_Temurah.6.1.html', nbQuestions: 8 },
+          { name: 'QCM Michna Temurah 6:2', href: 'qcm_michna_Mishnah_Temurah.6.2.html', nbQuestions: 8 },
+          { name: 'QCM Michna Temurah 6:3', href: 'qcm_michna_Mishnah_Temurah.6.3.html', nbQuestions: 8 },
+          { name: 'QCM Michna Temurah 6:4', href: 'qcm_michna_Mishnah_Temurah.6.4.html', nbQuestions: 8 },
+          { name: 'QCM Michna Temurah 6:5', href: 'qcm_michna_Mishnah_Temurah.6.5.html', nbQuestions: 8 },
+          { name: 'QCM Guemara Temurah 28 (28a-28b)', href: 'qcm_guemara_Temurah.28.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Temurah 29 (29a-29b)', href: 'qcm_guemara_Temurah.29.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Temurah 30 (30a-30b)', href: 'qcm_guemara_Temurah.30.html', nbQuestions: 15 },
+        ] },
+      
+        { numero: 7, nom: 'Yesh bekodshei mizbea’h', fiches: [
+          { name: 'Mishna 1', href: 'michna_Mishnah_Temurah.7.1.html', type: 'michna' },
+          { name: 'Mishna 2', href: 'michna_Mishnah_Temurah.7.2.html', type: 'michna' },
+          { name: 'Mishna 3', href: 'michna_Mishnah_Temurah.7.3.html', type: 'michna' },
+          { name: 'Mishna 4', href: 'michna_Mishnah_Temurah.7.4.html', type: 'michna' },
+          { name: 'Mishna 5', href: 'michna_Mishnah_Temurah.7.5.html', type: 'michna' },
+          { name: 'Mishna 6', href: 'michna_Mishnah_Temurah.7.6.html', type: 'michna' },
+          { name: 'Daf 31 — Consécrations de l\'autel et de l\'entretien du Temple', href: 'guemara_Temurah.31.html', type: 'guemara' },
+          { name: 'Daf 32 — Changer de sainteté ; vouer aux cohanim ; la bête morte', href: 'guemara_Temurah.32.html', type: 'guemara' },
+          { name: 'Daf 33 — Bête consacrée morte ; ce qu\'on enterre et ce qu\'on brûle', href: 'guemara_Temurah.33.html', type: 'guemara' },
+          { name: 'Daf 34 — Fin de la michna 7:6 ; la cendre ; fin du traité', href: 'guemara_Temurah.34.html', type: 'guemara' },
+        ], qcms: [
+          { name: 'QCM Michna Temurah 7:1', href: 'qcm_michna_Mishnah_Temurah.7.1.html', nbQuestions: 8 },
+          { name: 'QCM Michna Temurah 7:2', href: 'qcm_michna_Mishnah_Temurah.7.2.html', nbQuestions: 8 },
+          { name: 'QCM Michna Temurah 7:3', href: 'qcm_michna_Mishnah_Temurah.7.3.html', nbQuestions: 8 },
+          { name: 'QCM Michna Temurah 7:4', href: 'qcm_michna_Mishnah_Temurah.7.4.html', nbQuestions: 8 },
+          { name: 'QCM Michna Temurah 7:5', href: 'qcm_michna_Mishnah_Temurah.7.5.html', nbQuestions: 8 },
+          { name: 'QCM Michna Temurah 7:6', href: 'qcm_michna_Mishnah_Temurah.7.6.html', nbQuestions: 8 },
+          { name: 'QCM Guemara Temurah 31 (31a-31b)', href: 'qcm_guemara_Temurah.31.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Temurah 32 (32a-32b)', href: 'qcm_guemara_Temurah.32.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Temurah 33 (33a-33b)', href: 'qcm_guemara_Temurah.33.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Temurah 34 (34a-34b)', href: 'qcm_guemara_Temurah.34.html', nbQuestions: 15 },
+        ] },
+      ] },
+      { id: 'keritot', label: 'Keritot', labelHeb: 'כריתות', ico: '📜', cls: 'ico-kodashim', chapitres: [
+        { numero: 1, nom: 'Shloshim veshesh keritot', fiches: [
+          { name: 'Mishna 1', href: 'michna_Mishnah_Keritot.1.1.html', type: 'michna' },
+          { name: 'Mishna 2', href: 'michna_Mishnah_Keritot.1.2.html', type: 'michna' },
+          { name: 'Mishna 3', href: 'michna_Mishnah_Keritot.1.3.html', type: 'michna' },
+          { name: 'Mishna 4', href: 'michna_Mishnah_Keritot.1.4.html', type: 'michna' },
+          { name: 'Mishna 5', href: 'michna_Mishnah_Keritot.1.5.html', type: 'michna' },
+          { name: 'Mishna 6', href: 'michna_Mishnah_Keritot.1.6.html', type: 'michna' },
+          { name: 'Mishna 7', href: 'michna_Mishnah_Keritot.1.7.html', type: 'michna' },
+          { name: 'Daf 2 — Les trente-six karet ; pourquoi les michnayot comptent', href: 'guemara_Keritot.2.html', type: 'guemara' },
+          { name: 'Daf 3 — Diviser les ‘hatat ; Chabbat, idolâtrie et nécromancien', href: 'guemara_Keritot.3.html', type: 'guemara' },
+          { name: 'Daf 4 — Le blasphème, la graisse et le sang', href: 'guemara_Keritot.4.html', type: 'guemara' },
+          { name: 'Daf 5 — Le grain nouveau, l\'analogie verbale et l\'huile d\'onction', href: 'guemara_Keritot.5.html', type: 'guemara' },
+          { name: 'Daf 6 — Les présages, l\'encens et l\'huile d\'onction', href: 'guemara_Keritot.6.html', type: 'guemara' },
+          { name: 'Daf 7 — La fin du chapitre 1 et les femmes qui ont avorté', href: 'guemara_Keritot.7.html', type: 'guemara' },
+          { name: 'Daf 8 — Plusieurs obligations de sacrifice ; ceux qui manquent d\'expiation', href: 'guemara_Keritot.8.html', type: 'guemara' },
+        ], qcms: [
+          { name: 'QCM Michna Keritot 1:1', href: 'qcm_michna_Mishnah_Keritot.1.1.html', nbQuestions: 8 },
+          { name: 'QCM Michna Keritot 1:2', href: 'qcm_michna_Mishnah_Keritot.1.2.html', nbQuestions: 8 },
+          { name: 'QCM Michna Keritot 1:3', href: 'qcm_michna_Mishnah_Keritot.1.3.html', nbQuestions: 8 },
+          { name: 'QCM Michna Keritot 1:4', href: 'qcm_michna_Mishnah_Keritot.1.4.html', nbQuestions: 8 },
+          { name: 'QCM Michna Keritot 1:5', href: 'qcm_michna_Mishnah_Keritot.1.5.html', nbQuestions: 8 },
+          { name: 'QCM Michna Keritot 1:6', href: 'qcm_michna_Mishnah_Keritot.1.6.html', nbQuestions: 8 },
+          { name: 'QCM Michna Keritot 1:7', href: 'qcm_michna_Mishnah_Keritot.1.7.html', nbQuestions: 8 },
+          { name: 'QCM Guemara Keritot 2 (2a-2b)', href: 'qcm_guemara_Keritot.2.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Keritot 3 (3a-3b)', href: 'qcm_guemara_Keritot.3.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Keritot 4 (4a-4b)', href: 'qcm_guemara_Keritot.4.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Keritot 5 (5a-5b)', href: 'qcm_guemara_Keritot.5.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Keritot 6 (6a-6b)', href: 'qcm_guemara_Keritot.6.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Keritot 7 (7a-7b)', href: 'qcm_guemara_Keritot.7.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Keritot 8 (8a-8b)', href: 'qcm_guemara_Keritot.8.html', nbQuestions: 15 },
+        ] },
+      
+        { numero: 2, nom: 'Arbaa me’houssarei kappara', fiches: [
+          { name: 'Mishna 1', href: 'michna_Mishnah_Keritot.2.1.html', type: 'michna' },
+          { name: 'Mishna 2', href: 'michna_Mishnah_Keritot.2.2.html', type: 'michna' },
+          { name: 'Mishna 3', href: 'michna_Mishnah_Keritot.2.3.html', type: 'michna' },
+          { name: 'Mishna 4', href: 'michna_Mishnah_Keritot.2.4.html', type: 'michna' },
+          { name: 'Mishna 5', href: 'michna_Mishnah_Keritot.2.5.html', type: 'michna' },
+          { name: 'Mishna 6', href: 'michna_Mishnah_Keritot.2.6.html', type: 'michna' },
+          { name: 'Daf 9 — Faute volontaire et fautes répétées', href: 'guemara_Keritot.9.html', type: 'guemara' },
+          { name: 'Daf 10 — Le second enfant selon Rabbi Yehouda ; le sacrifice variable ; la servante', href: 'guemara_Keritot.10.html', type: 'guemara' },
+          { name: 'Daf 11 — La servante fiancée ; les témoins et le compte des ‘hatat', href: 'guemara_Keritot.11.html', type: 'guemara' },
+        ], qcms: [
+          { name: 'QCM Michna Keritot 2:1', href: 'qcm_michna_Mishnah_Keritot.2.1.html', nbQuestions: 8 },
+          { name: 'QCM Michna Keritot 2:2', href: 'qcm_michna_Mishnah_Keritot.2.2.html', nbQuestions: 8 },
+          { name: 'QCM Michna Keritot 2:3', href: 'qcm_michna_Mishnah_Keritot.2.3.html', nbQuestions: 8 },
+          { name: 'QCM Michna Keritot 2:4', href: 'qcm_michna_Mishnah_Keritot.2.4.html', nbQuestions: 8 },
+          { name: 'QCM Michna Keritot 2:5', href: 'qcm_michna_Mishnah_Keritot.2.5.html', nbQuestions: 8 },
+          { name: 'QCM Michna Keritot 2:6', href: 'qcm_michna_Mishnah_Keritot.2.6.html', nbQuestions: 8 },
+          { name: 'QCM Guemara Keritot 9 (9a-9b)', href: 'qcm_guemara_Keritot.9.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Keritot 10 (10a-10b)', href: 'qcm_guemara_Keritot.10.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Keritot 11 (11a-11b)', href: 'qcm_guemara_Keritot.11.html', nbQuestions: 15 },
+        ] },
+      
+        { numero: 3, nom: 'Amrou lo akhalta', fiches: [
+          { name: 'Mishna 1', href: 'michna_Mishnah_Keritot.3.1.html', type: 'michna' },
+          { name: 'Mishna 2', href: 'michna_Mishnah_Keritot.3.2.html', type: 'michna' },
+          { name: 'Mishna 3', href: 'michna_Mishnah_Keritot.3.3.html', type: 'michna' },
+          { name: 'Mishna 4', href: 'michna_Mishnah_Keritot.3.4.html', type: 'michna' },
+          { name: 'Mishna 5', href: 'michna_Mishnah_Keritot.3.5.html', type: 'michna' },
+          { name: 'Mishna 6', href: 'michna_Mishnah_Keritot.3.6.html', type: 'michna' },
+          { name: 'Mishna 7', href: 'michna_Mishnah_Keritot.3.7.html', type: 'michna' },
+          { name: 'Mishna 8', href: 'michna_Mishnah_Keritot.3.8.html', type: 'michna' },
+          { name: 'Mishna 9', href: 'michna_Mishnah_Keritot.3.9.html', type: 'michna' },
+          { name: 'Mishna 10', href: 'michna_Mishnah_Keritot.3.10.html', type: 'michna' },
+          { name: 'Daf 12 — Celui qui nie face aux témoins ; le temps de manger', href: 'guemara_Keritot.12.html', type: 'guemara' },
+          { name: 'Daf 13 — Mesures de temps ; le vin et l\'enseignement ; un acte, plusieurs sacrifices', href: 'guemara_Keritot.13.html', type: 'guemara' },
+          { name: 'Daf 14 — Interdit qui englobe et qui ajoute ; une union, plusieurs interdits', href: 'guemara_Keritot.14.html', type: 'guemara' },
+          { name: 'Daf 15 — Noms et corps distincts ; les questions d\'Emmaüs', href: 'guemara_Keritot.15.html', type: 'guemara' },
+          { name: 'Daf 16 — Les cinq me\'ilot ; Rabbi Akiva et Rabbi Éliézer sur les Chabbat', href: 'guemara_Keritot.16.html', type: 'guemara' },
+        ], qcms: [
+          { name: 'QCM Michna Keritot 3:1', href: 'qcm_michna_Mishnah_Keritot.3.1.html', nbQuestions: 8 },
+          { name: 'QCM Michna Keritot 3:2', href: 'qcm_michna_Mishnah_Keritot.3.2.html', nbQuestions: 8 },
+          { name: 'QCM Michna Keritot 3:3', href: 'qcm_michna_Mishnah_Keritot.3.3.html', nbQuestions: 8 },
+          { name: 'QCM Michna Keritot 3:4', href: 'qcm_michna_Mishnah_Keritot.3.4.html', nbQuestions: 8 },
+          { name: 'QCM Michna Keritot 3:5', href: 'qcm_michna_Mishnah_Keritot.3.5.html', nbQuestions: 8 },
+          { name: 'QCM Michna Keritot 3:6', href: 'qcm_michna_Mishnah_Keritot.3.6.html', nbQuestions: 8 },
+          { name: 'QCM Michna Keritot 3:7', href: 'qcm_michna_Mishnah_Keritot.3.7.html', nbQuestions: 8 },
+          { name: 'QCM Michna Keritot 3:8', href: 'qcm_michna_Mishnah_Keritot.3.8.html', nbQuestions: 8 },
+          { name: 'QCM Michna Keritot 3:9', href: 'qcm_michna_Mishnah_Keritot.3.9.html', nbQuestions: 8 },
+          { name: 'QCM Michna Keritot 3:10', href: 'qcm_michna_Mishnah_Keritot.3.10.html', nbQuestions: 8 },
+          { name: 'QCM Guemara Keritot 12 (12a-12b)', href: 'qcm_guemara_Keritot.12.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Keritot 13 (13a-13b)', href: 'qcm_guemara_Keritot.13.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Keritot 14 (14a-14b)', href: 'qcm_guemara_Keritot.14.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Keritot 15 (15a-15b)', href: 'qcm_guemara_Keritot.15.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Keritot 16 (16a-16b)', href: 'qcm_guemara_Keritot.16.html', nbQuestions: 15 },
+        ] },
+      
+        { numero: 4, nom: 'Safek akhal', fiches: [
+          { name: 'Mishna 1', href: 'michna_Mishnah_Keritot.4.1.html', type: 'michna' },
+          { name: 'Mishna 2', href: 'michna_Mishnah_Keritot.4.2.html', type: 'michna' },
+          { name: 'Mishna 3', href: 'michna_Mishnah_Keritot.4.3.html', type: 'michna' },
+          { name: 'Daf 17 — Fin du chapitre 3 ; l\'acham talouy, un morceau ou deux', href: 'guemara_Keritot.17.html', type: 'guemara' },
+          { name: 'Daf 18 — L\'acham talouy : interdit établi et connaissance du doute', href: 'guemara_Keritot.18.html', type: 'guemara' },
+          { name: 'Daf 19 — La faute inconnue et le mit\'assek', href: 'guemara_Keritot.19.html', type: 'guemara' },
+        ], qcms: [
+          { name: 'QCM Michna Keritot 4:1', href: 'qcm_michna_Mishnah_Keritot.4.1.html', nbQuestions: 8 },
+          { name: 'QCM Michna Keritot 4:2', href: 'qcm_michna_Mishnah_Keritot.4.2.html', nbQuestions: 8 },
+          { name: 'QCM Michna Keritot 4:3', href: 'qcm_michna_Mishnah_Keritot.4.3.html', nbQuestions: 8 },
+          { name: 'QCM Guemara Keritot 17 (17a-17b)', href: 'qcm_guemara_Keritot.17.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Keritot 18 (18a-18b)', href: 'qcm_guemara_Keritot.18.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Keritot 19 (19a-19b)', href: 'qcm_guemara_Keritot.19.html', nbQuestions: 15 },
+        ] },
+      
+        { numero: 5, nom: 'Dam she’hita', fiches: [
+          { name: 'Mishna 1', href: 'michna_Mishnah_Keritot.5.1.html', type: 'michna' },
+          { name: 'Mishna 2', href: 'michna_Mishnah_Keritot.5.2.html', type: 'michna' },
+          { name: 'Mishna 3', href: 'michna_Mishnah_Keritot.5.3.html', type: 'michna' },
+          { name: 'Mishna 4', href: 'michna_Mishnah_Keritot.5.4.html', type: 'michna' },
+          { name: 'Mishna 5', href: 'michna_Mishnah_Keritot.5.5.html', type: 'michna' },
+          { name: 'Mishna 6', href: 'michna_Mishnah_Keritot.5.6.html', type: 'michna' },
+          { name: 'Mishna 7', href: 'michna_Mishnah_Keritot.5.7.html', type: 'michna' },
+          { name: 'Mishna 8', href: 'michna_Mishnah_Keritot.5.8.html', type: 'michna' },
+          { name: 'Daf 20 — Le mit\'assek, les braises du Chabbat et le sang', href: 'guemara_Keritot.20.html', type: 'guemara' },
+          { name: 'Daf 21 — Le sang interdit : la règle de l\'oiseau et de la bête', href: 'guemara_Keritot.21.html', type: 'guemara' },
+          { name: 'Daf 22 — Le sang de la saignée et le doute de me\'ila', href: 'guemara_Keritot.22.html', type: 'guemara' },
+          { name: 'Daf 23 — Les morceaux de ‘helev, de consacré et de notar ; l\'acham talouy sans faute', href: 'guemara_Keritot.23.html', type: 'guemara' },
+        ], qcms: [
+          { name: 'QCM Michna Keritot 5:1', href: 'qcm_michna_Mishnah_Keritot.5.1.html', nbQuestions: 8 },
+          { name: 'QCM Michna Keritot 5:2', href: 'qcm_michna_Mishnah_Keritot.5.2.html', nbQuestions: 8 },
+          { name: 'QCM Michna Keritot 5:3', href: 'qcm_michna_Mishnah_Keritot.5.3.html', nbQuestions: 8 },
+          { name: 'QCM Michna Keritot 5:4', href: 'qcm_michna_Mishnah_Keritot.5.4.html', nbQuestions: 8 },
+          { name: 'QCM Michna Keritot 5:5', href: 'qcm_michna_Mishnah_Keritot.5.5.html', nbQuestions: 8 },
+          { name: 'QCM Michna Keritot 5:6', href: 'qcm_michna_Mishnah_Keritot.5.6.html', nbQuestions: 8 },
+          { name: 'QCM Michna Keritot 5:7', href: 'qcm_michna_Mishnah_Keritot.5.7.html', nbQuestions: 8 },
+          { name: 'QCM Michna Keritot 5:8', href: 'qcm_michna_Mishnah_Keritot.5.8.html', nbQuestions: 8 },
+          { name: 'QCM Guemara Keritot 20 (20a-20b)', href: 'qcm_guemara_Keritot.20.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Keritot 21 (21a-21b)', href: 'qcm_guemara_Keritot.21.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Keritot 22 (22a-22b)', href: 'qcm_guemara_Keritot.22.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Keritot 23 (23a-23b)', href: 'qcm_guemara_Keritot.23.html', nbQuestions: 15 },
+        ] },
+      
+        { numero: 6, nom: 'Hamevi acham talouy', fiches: [
+          { name: 'Mishna 1', href: 'michna_Mishnah_Keritot.6.1.html', type: 'michna' },
+          { name: 'Mishna 2', href: 'michna_Mishnah_Keritot.6.2.html', type: 'michna' },
+          { name: 'Mishna 3', href: 'michna_Mishnah_Keritot.6.3.html', type: 'michna' },
+          { name: 'Mishna 4', href: 'michna_Mishnah_Keritot.6.4.html', type: 'michna' },
+          { name: 'Mishna 5', href: 'michna_Mishnah_Keritot.6.5.html', type: 'michna' },
+          { name: 'Mishna 6', href: 'michna_Mishnah_Keritot.6.6.html', type: 'michna' },
+          { name: 'Mishna 7', href: 'michna_Mishnah_Keritot.6.7.html', type: 'michna' },
+          { name: 'Mishna 8', href: 'michna_Mishnah_Keritot.6.8.html', type: 'michna' },
+          { name: 'Mishna 9', href: 'michna_Mishnah_Keritot.6.9.html', type: 'michna' },
+          { name: 'Daf 24 — L\'acham talouy sans faute, l\'abandon de propriété', href: 'guemara_Keritot.24.html', type: 'guemara' },
+          { name: 'Daf 25 — L\'acham des pieux et ce que Kippour expie', href: 'guemara_Keritot.25.html', type: 'guemara' },
+          { name: 'Daf 26 — Ce que Kippour n\'expie pas, l\'argent de l\'acham', href: 'guemara_Keritot.26.html', type: 'guemara' },
+          { name: 'Daf 27 — La plus-value du sacré, le sacrifice qui varie', href: 'guemara_Keritot.27.html', type: 'guemara' },
+          { name: 'Daf 28 — Les moutons et les chèvres, fin du traité', href: 'guemara_Keritot.28.html', type: 'guemara' },
+        ], qcms: [
+          { name: 'QCM Michna Keritot 6:1', href: 'qcm_michna_Mishnah_Keritot.6.1.html', nbQuestions: 8 },
+          { name: 'QCM Michna Keritot 6:2', href: 'qcm_michna_Mishnah_Keritot.6.2.html', nbQuestions: 8 },
+          { name: 'QCM Michna Keritot 6:3', href: 'qcm_michna_Mishnah_Keritot.6.3.html', nbQuestions: 8 },
+          { name: 'QCM Michna Keritot 6:4', href: 'qcm_michna_Mishnah_Keritot.6.4.html', nbQuestions: 8 },
+          { name: 'QCM Michna Keritot 6:5', href: 'qcm_michna_Mishnah_Keritot.6.5.html', nbQuestions: 8 },
+          { name: 'QCM Michna Keritot 6:6', href: 'qcm_michna_Mishnah_Keritot.6.6.html', nbQuestions: 8 },
+          { name: 'QCM Michna Keritot 6:7', href: 'qcm_michna_Mishnah_Keritot.6.7.html', nbQuestions: 8 },
+          { name: 'QCM Michna Keritot 6:8', href: 'qcm_michna_Mishnah_Keritot.6.8.html', nbQuestions: 8 },
+          { name: 'QCM Michna Keritot 6:9', href: 'qcm_michna_Mishnah_Keritot.6.9.html', nbQuestions: 8 },
+          { name: 'QCM Guemara Keritot 24 (24a-24b)', href: 'qcm_guemara_Keritot.24.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Keritot 25 (25a-25b)', href: 'qcm_guemara_Keritot.25.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Keritot 26 (26a-26b)', href: 'qcm_guemara_Keritot.26.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Keritot 27 (27a-27b)', href: 'qcm_guemara_Keritot.27.html', nbQuestions: 15 },
+          { name: 'QCM Guemara Keritot 28 (28a-28b)', href: 'qcm_guemara_Keritot.28.html', nbQuestions: 15 },
+        ] },
+      ] },
+      { id: 'meilah', label: 'Me\'ila', labelHeb: 'מעילה', ico: '📜', cls: 'ico-kodashim', chapitres: [] },
+      { id: 'tamid', label: 'Tamid', labelHeb: 'תמיד', ico: '🕊️', cls: 'ico-kodashim', chapitres: [] },
+      { id: 'middot', label: 'Midot', labelHeb: 'מדות', ico: '🏛️', cls: 'ico-kodashim', chapitres: [] },
+      { id: 'kinnim', label: 'Kinim', labelHeb: 'קנים', ico: '🕊️', cls: 'ico-kodashim', chapitres: [] },
+    ]
+  },
+  'tohorot': {
+    label: 'Tohorot', labelHeb: 'טהרות', color: '#7FC4D4',
+    traites: [
+      { id: 'keilim', label: 'Kélim', labelHeb: 'כלים', ico: '💧', cls: 'ico-tohorot', chapitres: [] },
+      { id: 'oholot', label: 'Oholot', labelHeb: 'אהלות', ico: '💧', cls: 'ico-tohorot', chapitres: [] },
+      { id: 'negaim', label: 'Négaïm', labelHeb: 'נגעים', ico: '💧', cls: 'ico-tohorot', chapitres: [] },
+      { id: 'parah', label: 'Para', labelHeb: 'פרה', ico: '💧', cls: 'ico-tohorot', chapitres: [] },
+      { id: 'tohorot-massekhet', label: 'Tohorot', labelHeb: 'טהרות', ico: '💧', cls: 'ico-tohorot', chapitres: [] },
+      { id: 'mikvaot', label: 'Mikvaot', labelHeb: 'מקואות', ico: '💧', cls: 'ico-tohorot', chapitres: [] },
+      { id: 'niddah', label: 'Nida', labelHeb: 'נדה', ico: '💧', cls: 'ico-tohorot', chapitres: [
+        { numero: 3, nom: 'HaMappelet Chatikhah', fiches: [
+          { name: 'Mishna 1', href: 'michna_Mishnah_Niddah.3.1.html', type: 'michna' },
+          { name: 'Mishna 2', href: 'michna_Mishnah_Niddah.3.2.html', type: 'michna' },
+          { name: 'Daf 21 — Guemara 21', href: 'guemara_Niddah.21.html', type: 'guemara' },
+        ], qcms: [
+          { name: 'QCM Michna Niddah 3:1', href: 'qcm_michna_Mishnah_Niddah.3.1.html', nbQuestions: 5 },
+          { name: 'QCM Michna Niddah 3:2', href: 'qcm_michna_Mishnah_Niddah.3.2.html', nbQuestions: 5 },
+          { name: 'QCM Guemara Niddah 21 (21a-21b)', href: 'qcm_guemara_Niddah.21.html', nbQuestions: 15 },
+        ] },
+      
+        { numero: 5, fiches: [
+          { name: 'Mishna 3', href: 'michna_Mishnah_Niddah.5.3.html', type: 'michna' },
+          { name: 'Daf 43 — Zav, émission séminale et enfant d\'un jour', href: 'guemara_Niddah.43.html', type: 'guemara' },
+        ], qcms: [
+          { name: 'QCM Michna Niddah 5:3', href: 'qcm_michna_Mishnah_Niddah.5.3.html', nbQuestions: 8 },
+          { name: 'QCM Guemara Niddah 43 (43a-43b)', href: 'qcm_guemara_Niddah.43.html', nbQuestions: 15 },
+        ] },
+      ] },
+      { id: 'makhshirin', label: 'Makhchirin', labelHeb: 'מכשירין', ico: '💧', cls: 'ico-tohorot', chapitres: [] },
+      { id: 'zavim', label: 'Zavim', labelHeb: 'זבים', ico: '💧', cls: 'ico-tohorot', chapitres: [] },
+      { id: 'tevul-yom', label: 'Tevoul Yom', labelHeb: 'טבול יום', ico: '💧', cls: 'ico-tohorot', chapitres: [] },
+      { id: 'yadayim', label: 'Yadaïm', labelHeb: 'ידים', ico: '💧', cls: 'ico-tohorot', chapitres: [] },
+      { id: 'uktzin', label: 'Oukatsin', labelHeb: 'עוקצין', ico: '💧', cls: 'ico-tohorot', chapitres: [] },
+    ]
+  },
+};
+
+const sedarimMeta = {
+  'zeraim':   { emoji: '🌾', tileClass: 'tile-zeraim',   court: 'Zeraïm',   nom: 'Semences' },
+  'moed':     { emoji: '📅', tileClass: 'tile-moed',     court: 'Moëd',     nom: 'Fêtes' },
+  'nashim':   { emoji: '💍', tileClass: 'tile-nashim',   court: 'Nachim',   nom: 'Femmes' },
+  'nezikin':  { emoji: '⚖️', tileClass: 'tile-nezikin',  court: 'Nezikin',  nom: 'Dommages' },
+  'kodashim': { emoji: '🕊️', tileClass: 'tile-kodashim', court: 'Kodachim', nom: 'Sacrifices' },
+  'tohorot':  { emoji: '💧', tileClass: 'tile-tohorot',  court: 'Tohorot',  nom: 'Puretés' },
+};
+
+const ordreSedarim = ['zeraim', 'moed', 'nashim', 'nezikin', 'kodashim', 'tohorot'];
+
+function compterFiches(traite) {
+  return (traite.chapitres || []).reduce((s, c) => s + (c.fiches || []).length, 0);
+}
+function compterQcms(traite) {
+  return (traite.chapitres || []).reduce((s, c) => s + (c.qcms || []).length, 0);
+}
+
+function renderTiles() {
+  const grid = document.getElementById('tiles-grid');
+  if (!grid) return;
+
+  const html = ordreSedarim.map(id => {
+    const seder = data[id];
+    const meta = sedarimMeta[id];
+    if (!seder || !meta) return '';
+
+    const totalFiches = seder.traites.reduce((s, t) => s + compterFiches(t), 0);
+    const totalQcms = seder.traites.reduce((s, t) => s + compterQcms(t), 0);
+    const badge = (totalFiches === 0 && totalQcms === 0)
+      ? 'À venir'
+      : totalQcms > 0
+        ? `${totalFiches} fiche${totalFiches !== 1 ? 's' : ''} · ${totalQcms} QCM`
+        : `${totalFiches} fiche${totalFiches !== 1 ? 's' : ''}`;
+
+    const traitesAvecContenu = seder.traites.filter(t => compterFiches(t) > 0 || compterQcms(t) > 0);
+    const pillsHtml = (traitesAvecContenu.length > 0 ? traitesAvecContenu : seder.traites.slice(0, 4))
+      .map(t => `<span class="tile-pill">${t.label}</span>`)
+      .join('');
+
+    return `
+    <div class="tile ${meta.tileClass}" onclick="openPanel('${id}')" id="tile-${id}">
+      <div class="tile-badge">${badge}</div>
+      <div class="tile-emoji">${meta.emoji}</div>
+      <div class="tile-level">${meta.court}</div>
+      <div class="tile-level-heb">${seder.labelHeb}</div>
+      <div class="tile-name">${meta.nom} — ${seder.traites.length} traités</div>
+      <div class="tile-pills">${pillsHtml}</div>
+    </div>`;
+  }).join('');
+
+  grid.innerHTML = html;
+}
+
+renderTiles();
+
+let current = null;
+
+function openPanel(id) {
+  const panel = document.getElementById('reveal-panel');
+  document.querySelectorAll('.tile').forEach(t => t.classList.remove('active'));
+
+  if (current === id) {
+    current = null;
+    panel.innerHTML = '';
+    return;
+  }
+
+  current = id;
+  document.getElementById('tile-' + id).classList.add('active');
+  const d = data[id];
+
+  const traitesHtml = d.traites.map(tr => {
+    const chapitres = tr.chapitres || [];
+    const totalFichesTraite = compterFiches(tr);
+    const totalQcmsTraite = compterQcms(tr);
+
+    const chapitresHtml = chapitres.length === 0
+      ? `<div class="empty-msg">Pas encore de chapitres disponibles.</div>`
+      : chapitres.map(ch => {
+          const fiches = ch.fiches || [];
+          const qcms = ch.qcms || [];
+
+          const fichesHtml = fiches.length === 0
+            ? `<div class="empty-msg">Pas encore de fiches disponibles.</div>`
+            : fiches.map(f => {
+                const ico = f.type === 'guemara' ? '📖' : '📜';
+                return `<a class="fiche-link" href="${f.href}"><div class="fiche-ico">${ico}</div><div class="fiche-text">${f.name}</div></a>`;
+              }).join('');
+
+          const qcmsHtml = qcms.length === 0
+            ? `<div class="empty-msg">Pas encore de QCM disponible.</div>`
+            : qcms.map(q =>
+                `<a class="fiche-link" href="${q.href}"><div class="fiche-ico">📝</div><div class="fiche-text">${q.name}${q.nbQuestions ? `<span class="qcm-nb-badge">${q.nbQuestions} questions</span>` : ''}</div></a>`
+              ).join('');
+
+          const chapId = `ch-${tr.id}-${ch.numero}`;
+          return `
+            <div class="chap-block" id="${chapId}">
+              <div class="chap-block-header" onclick="toggleChap('${chapId}')">
+                <span class="chap-block-title">Chapitre ${ch.numero}${ch.nom ? ` — ${ch.nom}` : ''}</span>
+                <div class="mat-block-counts">
+                  <span class="mat-block-count">${fiches.length} fiche${fiches.length !== 1 ? 's' : ''}</span>
+                  <span class="mat-block-count">${qcms.length} QCM</span>
+                </div>
+                <span class="mat-block-arrow">▶</span>
+              </div>
+              <div class="chap-block-content">
+                <div class="mat-columns">
+                  <div class="mat-col-fiches">
+                    <div class="mat-col-label">📚 Fiches (Michna / Guemara)</div>
+                    ${fichesHtml}
+                  </div>
+                  <div class="mat-col-qcms">
+                    <div class="mat-col-label">📝 QCM d'évaluation</div>
+                    ${qcmsHtml}
+                  </div>
+                </div>
+              </div>
+            </div>`;
+        }).join('');
+
+    const badgeFiches = `${totalFichesTraite} fiche${totalFichesTraite !== 1 ? 's' : ''}`;
+    const badgeQcms = `${totalQcmsTraite} QCM`;
+
+    return `
+      <div class="mat-block" id="mb-${tr.id}">
+        <div class="mat-block-header" onclick="toggleMat('mb-${tr.id}')">
+          <div class="mat-ico ${tr.cls}">${tr.ico}</div>
+          <span class="mat-block-title">${tr.label}<span class="mat-block-title-heb">${tr.labelHeb}</span></span>
+          <div class="mat-block-counts">
+            <span class="mat-block-count">${badgeFiches}</span>
+            <span class="mat-block-count">${badgeQcms}</span>
+          </div>
+          <span class="mat-block-arrow">▶</span>
+        </div>
+        <div class="mat-block-content">${chapitresHtml}</div>
+      </div>`;
+  }).join('');
+
+  panel.innerHTML = `
+    <div class="panel-inner">
+      <div class="panel-header">
+        <div class="panel-header-left">
+          <div class="panel-dot" style="background:${d.color}"></div>
+          <h3>${d.label} <span style="font-family:'Frank Ruhl Libre',serif;font-weight:500;color:var(--ink3);font-size:.85rem">${d.labelHeb}</span></h3>
+        </div>
+        <button class="panel-close" onclick="closePanel()">✕</button>
+      </div>
+      <div class="panel-matieres">${traitesHtml}</div>
+    </div>`;
+
+  setTimeout(() => panel.scrollIntoView({ behavior: 'smooth', block: 'start' }), 60);
+}
+
+function closePanel() {
+  document.getElementById('reveal-panel').innerHTML = '';
+  document.querySelectorAll('.tile').forEach(t => t.classList.remove('active'));
+  current = null;
+}
+
+function toggleMat(id) {
+  document.getElementById(id).classList.toggle('open');
+}
+
+function toggleChap(id) {
+  document.getElementById(id).classList.toggle('open');
+}
+
+const themeToggle = document.getElementById('theme-toggle');
+const htmlEl = document.documentElement;
+
+function appliquerTheme(theme) {
+  htmlEl.setAttribute('data-theme', theme);
+  themeToggle.textContent = theme === 'dark' ? '☀️' : '🌙';
+  try { localStorage.setItem('tcs-theme', theme); } catch (e) {}
+}
+
+let themeInitial = 'light';
+try {
+  const sauvegarde = localStorage.getItem('tcs-theme');
+  if (sauvegarde === 'dark' || sauvegarde === 'light') {
+    themeInitial = sauvegarde;
+  } else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+    themeInitial = 'dark';
+  }
+} catch (e) {}
+appliquerTheme(themeInitial);
+
+themeToggle.addEventListener('click', () => {
+  const actuel = htmlEl.getAttribute('data-theme');
+  appliquerTheme(actuel === 'dark' ? 'light' : 'dark');
+});
+</script>
+
+</body>
+</html>

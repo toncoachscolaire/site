@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<!-- seo:debut -->
+<meta name="description" content="Michna Keritot 1:1 : texte en hébreu et en français passage par passage, Rachi et Tossafot, explication, halakha et QCM.">
+<link rel="canonical" href="https://toncoachscolaire.fr/daf-yomi/michna_Mishnah_Keritot.1.1.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Ton Coach Scolaire">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Michna Keritot 1:1">
+<meta property="og:description" content="Michna Keritot 1:1 : texte en hébreu et en français passage par passage, Rachi et Tossafot, explication, halakha et QCM.">
+<meta property="og:url" content="https://toncoachscolaire.fr/daf-yomi/michna_Mishnah_Keritot.1.1.html">
+<meta property="og:image" content="https://toncoachscolaire.fr/og-etudes.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="../favicon.png">
+<meta name="theme-color" content="#58CC02">
+<!-- seo:fin -->
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mishna 1 — Ton Coach Scolaire</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Frank+Ruhl+Libre:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+
+:root{
+  --primaire:#0f766e; --primaire-clair:#f0fdfa; --texte-primaire:#134e4a;
+  --secondaire:#b45309; --secondaire-clair:#fff7ed;
+  --ink:#0f172a; --ink2:#475569; --card:#fff; --surface2:#f8fafc;
+  --shadow-card:0 1px 3px rgba(0,0,0,.08);
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:'Plus Jakarta Sans',sans-serif;background:#f8fafc;color:var(--ink)}
+header{background:linear-gradient(135deg,#020617 0%,#0c1445 50%,#0f766e 100%);padding:28px 16px;color:#fff}
+.hi{max-width:980px;margin:auto}
+.hi img{height:40px;margin-bottom:10px}
+.hbdg{display:inline-block;background:rgba(255,255,255,.15);padding:4px 12px;border-radius:20px;font-size:.72rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;margin-bottom:10px}
+.hi h1{margin:6px 0;font-size:1.6rem;font-weight:800}
+.hi p{margin:0;opacity:.85;font-size:.95rem}
+.ref-heb{font-family:'Frank Ruhl Libre','Times New Roman',serif;direction:rtl;font-size:1.1rem;opacity:.9;margin-top:6px}
+
+.tw{background:#fff;border-bottom:1px solid #e2e8f0;position:sticky;top:0;z-index:10}
+.tabs{max-width:980px;margin:auto;display:flex;gap:4px;padding:8px 16px;overflow-x:auto}
+.tab{border:none;background:transparent;padding:10px 16px;border-radius:10px;font-weight:700;font-size:.88rem;cursor:pointer;color:var(--ink2);white-space:nowrap}
+.tab.active{background:var(--primaire-clair);color:var(--texte-primaire)}
+
+main{max-width:980px;margin:auto;padding:20px 16px 40px}
+.sec{display:none}
+.sec.active{display:block}
+
+.bloc-texte{background:var(--card);border-radius:16px;box-shadow:var(--shadow-card);overflow:hidden;margin-bottom:16px}
+.bloc-hd{padding:14px 18px;background:var(--primaire-clair);color:var(--texte-primaire);font-weight:800;font-size:.9rem;display:flex;justify-content:space-between;align-items:center}
+.toggle-btn{background:#fff;border:1px solid var(--primaire);color:var(--primaire);border-radius:20px;padding:5px 14px;font-size:.75rem;font-weight:700;cursor:pointer}
+.bloc-corps{padding:18px}
+.texte-heb{font-family:'Frank Ruhl Libre','Times New Roman',serif;direction:rtl;text-align:right;font-size:1.25rem;line-height:1.9;color:var(--ink)}
+.texte-heb p, .texte-fr p{margin:0 0 14px}
+.texte-heb p:last-child, .texte-fr p:last-child{margin-bottom:0}
+.texte-fr{font-size:1rem;line-height:1.75;color:var(--ink);margin-top:14px;padding-top:14px;border-top:1px dashed #e2e8f0}
+.texte-fr.masque, .texte-heb.masque{display:none}
+.langue-note{font-size:.72rem;color:var(--ink2);font-style:italic;margin-top:8px}
+.note-appel{color:var(--primaire);font-weight:700;cursor:default;font-size:.7em}
+.notes-bloc{margin-top:18px;padding-top:14px;border-top:1px solid #e2e8f0}
+.notes-titre{font-size:.72rem;font-weight:800;text-transform:uppercase;letter-spacing:.05em;color:var(--ink2);margin-bottom:8px}
+.notes-liste{margin:0;padding-left:20px;font-size:.85rem;color:var(--ink2);line-height:1.6}
+.notes-liste li{margin-bottom:6px}
+.note-num{font-weight:700;color:var(--primaire)}
+
+.commentaire{background:var(--card);border-radius:14px;box-shadow:var(--shadow-card);padding:16px 18px;margin-bottom:14px;border-left:4px solid var(--secondaire)}
+.commentaire-auteur{font-weight:800;color:var(--secondaire);font-size:.85rem;margin-bottom:8px}
+
+.halakha-bloc{background:var(--secondaire-clair);border-radius:16px;padding:20px;box-shadow:var(--shadow-card)}
+.halakha-titre{font-weight:800;color:var(--secondaire);font-size:.85rem;text-transform:uppercase;letter-spacing:.05em;margin-bottom:10px}
+.halakha-source{font-size:.82rem;color:var(--ink2);margin-top:12px;font-style:italic}
+
+.explication-bloc{background:var(--card);border-radius:16px;box-shadow:var(--shadow-card);padding:20px}
+.explication-bloc p{margin:0 0 14px;line-height:1.75;font-size:.98rem}
+.explication-bloc p:last-child{margin-bottom:0}
+.explication-bloc ul{margin:0 0 14px;padding-left:22px;line-height:1.7}
+.explication-bloc b{color:var(--texte-primaire)}
+.explication-bloc h4{font-size:.92rem;font-weight:800;color:var(--secondaire);margin:20px 0 10px;padding-top:14px;border-top:1px solid #e2e8f0}
+.explication-bloc h4:first-child{margin-top:0;padding-top:0;border-top:none}
+.explication-bloc table{font-family:'Plus Jakarta Sans',sans-serif}
+.commentaires-sources{margin-top:16px;padding-top:12px;border-top:1px dashed #e2e8f0;font-size:.75rem;color:var(--ink2);font-style:italic}
+
+.vide{color:var(--ink2);font-style:italic;font-size:.9rem;padding:20px;text-align:center}
+
+footer{text-align:center;padding:24px 16px;font-size:.82rem;color:var(--ink2)}
+footer a{color:var(--primaire)}
+.fc{margin-top:10px;font-size:.75rem}
+
+@media(max-width:600px){.hi h1{font-size:1.3rem}.texte-heb{font-size:1.1rem}}
+
+.hnav{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.hbtn{display:inline-block;background:rgba(255,255,255,.16);color:#fff;text-decoration:none;font-weight:700;font-size:.82rem;padding:8px 14px;border-radius:12px;border:1px solid rgba(255,255,255,.25)}
+.hbtn:hover{background:rgba(255,255,255,.28)}
+.hbtn.qcm{background:#fff;color:var(--texte-primaire);border-color:#fff}
+.modes{display:flex;gap:6px;flex-wrap:wrap}
+.mode-btn{background:#fff;border:1px solid var(--primaire);color:var(--primaire);border-radius:20px;padding:5px 14px;font-size:.75rem;font-weight:700;cursor:pointer;font-family:inherit}
+.mode-btn.on{background:var(--primaire);color:#fff}
+.seg-nav{display:flex;gap:6px;flex-wrap:wrap;padding:12px 18px;border-bottom:1px solid #eef2f7;background:#fff}
+.seg-nav a{min-width:30px;text-align:center;text-decoration:none;font-size:.75rem;font-weight:700;color:var(--ink2);background:var(--surface2);border-radius:8px;padding:4px 6px}
+.seg-nav a:hover{background:var(--primaire-clair);color:var(--texte-primaire)}
+.seg{padding:18px;border-bottom:1px solid #eef2f7;scroll-margin-top:64px}
+.seg:last-child{border-bottom:none}
+.seg-num{display:inline-block;background:var(--primaire);color:#fff;font-weight:800;font-size:.72rem;border-radius:8px;padding:3px 10px;margin-bottom:10px;letter-spacing:.03em}
+.seg .texte-fr{margin-top:12px;padding-top:12px}
+.bil[data-mode="fr"] .seg>.texte-heb{display:none}
+.bil[data-mode="fr"] .seg>.texte-fr{margin-top:0;padding-top:0;border-top:none}
+.bil[data-mode="heb"] .seg>.texte-fr{display:none}
+.bil .heb-s{display:none}
+.bil.sans-nikud .heb-n{display:none}
+.bil.sans-nikud .heb-s{display:block}
+.rcom{margin-top:12px;border:1px solid #e2e8f0;border-radius:12px;background:var(--surface2);overflow:hidden}
+.rcom>summary{cursor:pointer;padding:10px 14px;font-weight:700;font-size:.84rem;color:var(--secondaire);list-style:none;display:flex;justify-content:space-between;gap:8px}
+.rcom>summary::-webkit-details-marker{display:none}
+.rcom>summary::after{content:"▾";color:var(--ink2)}
+.rcom[open]>summary::after{content:"▴"}
+.rcom[open]>summary{border-bottom:1px solid #e2e8f0}
+.rnote{padding:10px 14px;border-bottom:1px dashed #e2e8f0;background:#fff;font-family:'Frank Ruhl Libre','Times New Roman',serif;direction:rtl;text-align:right;font-size:1.02rem;line-height:1.8}
+.rnote:last-child{border-bottom:none}
+.page-a-b{padding:8px 18px;background:var(--secondaire-clair);color:var(--secondaire);font-weight:800;font-size:.8rem;letter-spacing:.04em}
+@media(max-width:600px){.seg{padding:14px}}
+
+.ad-banner{display:block;max-width:900px;margin:18px auto 0;padding:0 16px;text-decoration:none}
+.ad-banner-inner{display:flex;align-items:center;gap:14px;background:var(--card);border-radius:18px;padding:14px 18px;box-shadow:var(--shadow-card);transition:transform .15s}
+.ad-banner:hover .ad-banner-inner{transform:translateY(-2px)}
+.ad-banner-tag{flex-shrink:0;font-size:.62rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--ink2);background:var(--surface2);border-radius:20px;padding:3px 10px}
+.ad-banner-icon{flex-shrink:0;width:46px;height:46px;object-fit:contain;background:var(--surface2);border-radius:12px;padding:4px}
+.ad-banner-text{flex:1;min-width:0}
+.ad-banner-title{font-size:.96rem;font-weight:800;color:var(--ink);margin-bottom:2px}
+.ad-banner-sub{font-size:.83rem;color:var(--ink2);font-weight:500}
+.ad-banner-cta{flex-shrink:0;font-size:.8rem;font-weight:800;color:var(--ink);background:#ffd166;padding:8px 16px;border-radius:12px;white-space:nowrap}
+@media(max-width:560px){.ad-banner-sub{display:none}.ad-banner-tag{display:none}}
+
+</style>
+<script>
+
+function showTab(id){
+  document.querySelectorAll('.sec').forEach(s=>s.classList.remove('active'));
+  document.querySelectorAll('.tab').forEach(t=>t.classList.remove('active'));
+  document.getElementById('s-'+id).classList.add('active');
+  document.getElementById('tab-'+id).classList.add('active');
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+function toggleLangue(blocId, langueAffichee){
+  const heb = document.getElementById(blocId+'-heb');
+  const fr = document.getElementById(blocId+'-fr');
+  const src = document.getElementById(blocId+'-src');
+  [heb, fr, src].forEach(el => { if(el) el.classList.add('masque'); });
+  if(langueAffichee==='heb'){ heb.classList.remove('masque'); }
+  else if(langueAffichee==='fr'){ fr.classList.remove('masque'); }
+  else if(langueAffichee==='src' && src){ src.classList.remove('masque'); }
+}
+
+function setMode(m,btn){
+  var b=document.getElementById('daf-bil'); if(!b) return;
+  b.setAttribute('data-mode',m);
+  document.querySelectorAll('.mode-btn[data-m]').forEach(function(x){x.classList.toggle('on',x===btn)});
+}
+function toggleNikud(btn){
+  var b=document.getElementById('daf-bil'); if(!b) return;
+  btn.classList.toggle('on',b.classList.toggle('sans-nikud'));
+}
+window.onload=()=>showTab('t1');
+
+</script>
+</head>
+<body>
+
+<header>
+  <div class="hi">
+    <a href="index.html" style="display:inline-flex;" title="Retour à l'accueil Daf Yomi">
+      <img src="../TonCoachScolaire.png" alt="Ton Coach Scolaire" onerror="this.style.display='none'">
+    </a>
+    <div class="hbdg">Keritot · Michna</div>
+    <h1>Mishna 1 · Daf 2a</h1>
+    <p>Chapitre 1, Michna 1</p>
+    <div class="hnav"><a class="hbtn qcm" href="qcm_michna_Mishnah_Keritot.1.1.html">📝 Faire le QCM</a><a class="hbtn" href="index.html">☰ Tous les dapim</a><a class="hbtn" href="guemara_Keritot.2.html">Guemara du daf 2 →</a></div>
+  </div>
+</header>
+
+<div id="pub-zone" style="min-height:0;"></div>
+<script>
+fetch('../pub.html').then(r => r.ok ? r.text() : '').then(html => {
+  document.getElementById('pub-zone').innerHTML = html;
+}).catch(() => {});
+</script>
+
+<div class="tw">
+  <div class="tabs">
+    <button class="tab active" id="tab-t1" onclick="showTab('t1')">📜 Texte</button>
+    <button class="tab" id="tab-t2" onclick="showTab('t2')">💡 Explication</button>
+    <button class="tab" id="tab-t3" onclick="showTab('t3')">💬 Commentaires</button>
+    <button class="tab" id="tab-t4" onclick="showTab('t4')">⚖️ Halakha</button>
+  </div>
+</div>
+
+<main>
+
+<div class="sec active" id="s-t1">
+  <div class="bloc-texte bil" id="daf-bil" data-mode="bi">
+  <div class="bloc-hd"><span>📜 Texte et traduction</span>
+    <span class="modes">
+      <button class="mode-btn on" data-m="bi" onclick="setMode('bi',this)">Hébreu + français</button>
+      <button class="mode-btn" data-m="fr" onclick="setMode('fr',this)">Français</button>
+      <button class="mode-btn" data-m="heb" onclick="setMode('heb',this)">עברית</button>
+      <button class="mode-btn" onclick="toggleNikud(this)">Sans voyelles</button>
+    </span></div>
+  <div class="seg-nav"><a href="#seg-1">1</a></div>
+  <div class="seg" id="seg-1">
+      <span class="seg-num">1</span>
+      <div class="texte-heb"><div class="heb-n"><p>מַתְנִי׳ <strong><big>שְׁלֹשִׁים</big></strong> וָשֵׁשׁ כָּרֵיתוֹת בְּתוֹרָה: הַבָּא עַל הָאֵם, וְעַל אֵשֶׁת אָב, וְעַל הַכַּלָּה, הַבָּא עַל הַזָּכוּר, וְעַל הַבְּהֵמָה, וְאִשָּׁה הַמְּבִיאָה הַבְּהֵמָה עָלֶיהָ, הַבָּא עַל אִשָּׁה וּבִתָּהּ, וְאֵשֶׁת אִישׁ, הַבָּא עַל אֲחוֹתוֹ, וְעַל אֲחוֹת אָבִיו, וְעַל אֲחוֹת אִמּוֹ, וְעַל אֲחוֹת אִשְׁתּוֹ, וְעַל אֵשֶׁת אָחִיו, וְעַל אֵשֶׁת אֲחִי אָבִיו, וְעַל אֵשֶׁת אֲחִי אִמּוֹ, וְעַל הַנִּדָּה. וְהַמְגַדֵּף, וְעוֹבֵד עֲבוֹדָה זָרָה, וְהַנּוֹתֵן מִזַּרְעוֹ לַמּוֹלֶךְ, וּבַעַל אוֹב, וּמְחַלֵּל שַׁבָּת, וְטָמֵא שֶׁאָכַל קֹדֶשׁ, וְהַבָּא אֶל הַמִּקְדָּשׁ טָמֵא, וְהָאוֹכֶל חֵלֶב, וָדָם, וְנוֹתָר, וּפִיגּוּל, וְהַשּׁוֹחֵט, וּמַעֲלֶה בַּחוּץ, וְהָאוֹכֵל חָמֵץ בַּפֶּסַח, וְהָאוֹכֵל וְהָעוֹשֶׂה מְלָאכָה בְּיוֹם הַכִּפּוּרִים, וְהַמְפַטֵּם אֶת הַשֶּׁמֶן, וְהַמְפַטֵּם אֶת הַקְּטֹרֶת, וְהַסָּךְ אֶת הַשֶּׁמֶן הַמִּשְׁחָה. וְהַפֶּסַח וְהַמִּילָה מִצְוַת עֲשֵׂה.</p></div><div class="heb-s"><p>מתני׳ <strong><big>שלשים</big></strong> ושש כריתות בתורה: הבא על האם, ועל אשת אב, ועל הכלה, הבא על הזכור, ועל הבהמה, ואשה המביאה הבהמה עליה, הבא על אשה ובתה, ואשת איש, הבא על אחותו, ועל אחות אביו, ועל אחות אמו, ועל אחות אשתו, ועל אשת אחיו, ועל אשת אחי אביו, ועל אשת אחי אמו, ועל הנדה. והמגדף, ועובד עבודה זרה, והנותן מזרעו למולך, ובעל אוב, ומחלל שבת, וטמא שאכל קדש, והבא אל המקדש טמא, והאוכל חלב, ודם, ונותר, ופיגול, והשוחט, ומעלה בחוץ, והאוכל חמץ בפסח, והאוכל והעושה מלאכה ביום הכפורים, והמפטם את השמן, והמפטם את הקטרת, והסך את השמן המשחה. והפסח והמילה מצות עשה.</p></div></div>
+      <div class="texte-fr"><p><b>MICHNA (1:1, 2a).</b> Il y a dans la Torah trente-six [fautes passibles de] karet : celui qui a des relations avec sa mère, avec la femme de son père, avec sa belle-fille ; celui qui a des relations avec un homme, avec une bête, et la femme qui fait venir une bête sur elle ; celui qui a des relations avec une femme et sa fille, et avec une femme mariée ; celui qui a des relations avec sa sœur, avec la sœur de son père, avec la sœur de sa mère, avec la sœur de sa femme, avec la femme de son frère, avec la femme du frère de son père, avec la femme du frère de sa mère, et avec une femme nidda. Le blasphémateur, celui qui sert une idole, celui qui donne de sa descendance au Molekh, le nécromancien (ba'al ov), celui qui profane le Chabbat ; l'impur qui a mangé une chose sainte, celui qui entre impur dans le Sanctuaire ; celui qui mange de la graisse interdite (‘helev), du sang, du notar et du piggoul ; celui qui égorge et celui qui offre [une offrande] à l'extérieur ; celui qui mange du ‘hamets à Pessa'h, celui qui mange et celui qui fait un travail à Yom Kippour ; celui qui compose l'huile [d'onction], celui qui compose l'encens, et celui qui s'enduit de l'huile d'onction. Le Pessa'h et la circoncision sont des commandements positifs.</p></div>
+      
+    </div>
+  </div>
+</div>
+
+<div class="sec" id="s-t2">
+  <div class="explication-bloc"><p>Le traité Keritot s'ouvre sur la liste complète des fautes pour lesquelles la Torah prononce le karet, le « retranchement ». Cette peine, infligée par le Ciel, vise celui qui commet la faute volontairement sans avoir été averti par des témoins ; s'il y a eu avertissement, certaines de ces fautes relèvent de la mort par le tribunal (lapidation, bûcher, strangulation), d'autres de la flagellation. Le sujet du traité n'est pas la peine elle-même mais ses conséquences : quand la faute est commise par erreur (chogeg), elle oblige à un sacrifice expiatoire, le ‘hatat. C'est pourquoi la michna dresse d'abord cet inventaire.</p><p>L'ordre de la liste n'est pas arbitraire. Rachi et les Tossafot expliquent qu'elle commence par les unions interdites punies de lapidation (mère, femme du père, belle-fille, homme, bête), les plus graves ; viennent ensuite « une femme et sa fille », punie du bûcher (avec la petite-fille, la belle-mère et sa mère), puis la femme mariée, punie de strangulation, puis les unions qui n'entraînent que le karet. Suivent les fautes de culte (blasphème, idolâtrie, Molekh, nécromancie, Chabbat), celles du Temple et des sacrifices (impureté, ‘helev, sang, notar, piggoul, offrande à l'extérieur), celles des fêtes (‘hamets, Kippour) et des objets saints (huile et encens). La liste s'achève sur deux commandements positifs, le sacrifice de Pessa'h et la circoncision, dont la négligence est aussi punie de karet.</p>
+<table style="width:100%; border-collapse:collapse; margin:12px 0;">
+<tr><th style="background:var(--surface2, #eef3f9); padding:8px; border:1px solid var(--border,#e2e8f0);">Groupe</th><th style="background:var(--surface2, #eef3f9); padding:8px; border:1px solid var(--border,#e2e8f0);">Fautes</th><th style="background:var(--surface2, #eef3f9); padding:8px; border:1px solid var(--border,#e2e8f0);">Remarque</th></tr>
+<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Unions punies de lapidation</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Mère, femme du père, belle-fille, homme, bête (homme et femme)</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Citées d'abord, car les plus graves</td></tr>
+<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Bûcher, strangulation</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Une femme et sa fille ; femme mariée</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Petite-fille, belle-mère incluses</td></tr>
+<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Karet seul</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Sœur, tantes, belle-sœur, femmes des oncles, nidda</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Unions sans peine du tribunal</td></tr>
+<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Culte</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Blasphème, idolâtrie, Molekh, nécromancie, Chabbat</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Certaines punies de mort avec avertissement</td></tr>
+<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Temple et sacrifices</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Impur dans le Sanctuaire ou mangeant du saint, ‘helev, sang, notar, piggoul, offrir dehors</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Le karet de notar et piggoul est dérivé au daf 5</td></tr>
+<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Fêtes et objets saints</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">‘Hamets à Pessa'h, Kippour, huile d'onction, encens</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);"></td></tr>
+<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Commandements positifs</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Sacrifice de Pessa'h, circoncision</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Pas de sacrifice pour leur erreur</td></tr>
+</table></div>
+</div>
+
+<div class="sec" id="s-t3">
+  <div class="explication-bloc"><p><b>Rachi</b> précise que toutes ces fautes sont punies de karet quand elles sont commises volontairement sans avertissement ; avec avertissement, certaines relèvent de la strangulation, d'autres de la lapidation, d'autres de la flagellation ; par erreur, elles obligent à un ‘hatat. Il explique que « une femme et sa fille » inclut la petite-fille, la fille de son fils, sa propre fille et sa petite-fille, la belle-mère, sa mère et la mère du beau-père. Pour le blasphémateur, il rapporte deux avis (Sanhédrin 56) : celui qui bénit (c'est-à-dire maudit) le Nom, ou celui qui chante pour une idole. Il indique les versets du karet de l'égorgement et de l'offrande à l'extérieur (Lévitique 17:4 et 17:9), du Pessa'h (Nombres 9:13) et de la circoncision (Genèse 17:14). Les <b>Tossafot</b> confirment l'ordre : lapidation, puis bûcher, puis strangulation.</p></div>
+</div>
+
+<div class="sec" id="s-t4">
+  <div class="halakha-bloc">
+    <div class="halakha-titre">⚖️ Loi pratique</div>
+    <p>Le Rambam reprend cette liste des trente-six fautes passibles de karet (lois des Erreurs, Chegagot 1:4) et précise que, pour toutes, sauf le blasphème, le Pessa'h et la circoncision, celui qui les commet par erreur apporte un ‘hatat fixe.</p>
+    
+  </div>
+</div>
+
+</main>
+
+<footer>
+  Fait avec soin pour bien réviser ✏️
+  <div class="fc"><strong>© 2026 Ton Coach Scolaire</strong> — Tous droits réservés<br>Sources : <a href="https://www.sefaria.org/Mishnah_Keritot.1.1" target="_blank">Sefaria</a></div>
+</footer>
+</body>
+</html>
