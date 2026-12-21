@@ -3,9 +3,9 @@
  "site": "https://toncoachscolaire.fr/",
  "description": "Catalogue de toncoachscolaire.fr, généré depuis l'accueil par site_seo.py. Ne pas modifier à la main.",
  "totaux": {
-  "fiches": 183,
-  "qcms": 189,
-  "controles": 27,
+  "fiches": 189,
+  "qcms": 195,
+  "controles": 34,
   "etudes": {
    "choulhan-aroukh": 1943,
    "daf-yomi": 877,
@@ -147,6 +147,14 @@
      "page": "revisions-3eme-maths.html",
      "fiches": [
       {
+       "titre": "Entraînement type brevet de mathématiques",
+       "url": "fiche_brevet_maths_entrainement_troisieme.html"
+      },
+      {
+       "titre": "Algorithmique et programmation : Scratch",
+       "url": "fiche_scratch_algorithmique_troisieme.html"
+      },
+      {
        "titre": "Théorème de Thalès",
        "url": "fiche_Theoreme_de_Thales_troisieme.html"
       },
@@ -216,6 +224,16 @@
       }
      ],
      "qcms": [
+      {
+       "titre": "Entraînement type brevet de mathématiques",
+       "url": "qcm_brevet_maths_entrainement_troisieme.html",
+       "nbQuestions": 15
+      },
+      {
+       "titre": "Algorithmique et programmation : Scratch",
+       "url": "qcm_scratch_algorithmique_troisieme.html",
+       "nbQuestions": 15
+      },
       {
        "titre": "Le Théorème de Thalès",
        "url": "qcm_theoreme_thales_troisieme.html",
@@ -304,6 +322,27 @@
      ],
      "controles": [
       {
+       "titre": "Sujet type brevet de mathématiques (contrôle complet)",
+       "url": "controle_brevet_blanc_maths_troisieme.html",
+       "type": "sujet type brevet",
+       "duree": "2 heures",
+       "bareme": "20 points"
+      },
+      {
+       "titre": "Racines carrées (contrôle complet)",
+       "url": "controle_racines_carrees_maths_troisieme.html",
+       "type": "contrôle",
+       "duree": "1 heure",
+       "bareme": "20 points"
+      },
+      {
+       "titre": "Algorithmique et programmation : Scratch (contrôle complet)",
+       "url": "controle_scratch_algorithmique_maths_troisieme.html",
+       "type": "contrôle",
+       "duree": "45 minutes",
+       "bareme": "20 points"
+      },
+      {
        "titre": "Fractions et équations (contrôle complet)",
        "url": "controle_fractions_equations_maths_troisieme.html",
        "type": "contrôle",
@@ -339,6 +378,10 @@
      "ico": "⚗️",
      "page": "revisions-3eme-physique-chimie.html",
      "fiches": [
+      {
+       "titre": "Interactions, forces et gravitation",
+       "url": "fiche_interactions_forces_gravitation_troisieme.html"
+      },
       {
        "titre": "Ions et Tests Caracteristiques",
        "url": "fiche_Ions_et_tests_caracteristiques_troisieme.html"
@@ -385,6 +428,11 @@
       }
      ],
      "qcms": [
+      {
+       "titre": "Interactions, forces et gravitation",
+       "url": "qcm_interactions_forces_gravitation_troisieme.html",
+       "nbQuestions": 15
+      },
       {
        "titre": "Ions et Tests Caractéristiques",
        "url": "qcm_ions_tests_caracteristiques_troisieme.html",
@@ -442,6 +490,13 @@
       }
      ],
      "controles": [
+      {
+       "titre": "Mouvement et interactions (contrôle complet)",
+       "url": "controle_mouvement_interactions_physique_troisieme.html",
+       "type": "contrôle",
+       "duree": "1 heure",
+       "bareme": "20 points"
+      },
       {
        "titre": "Structure des atomes et des ions (contrôle complet)",
        "url": "controle_atomes_ions_physique_troisieme.html",
@@ -905,6 +960,78 @@
        "url": "controle_seconde_guerre_mondiale_histoire_troisieme.html",
        "type": "sujet type brevet",
        "duree": "1 heure",
+       "bareme": "20 points"
+      }
+     ]
+    },
+    {
+     "id": "emc-3e",
+     "label": "EMC",
+     "ico": "⚖️",
+     "page": "revisions-3eme-emc.html",
+     "fiches": [
+      {
+       "titre": "Acquérir et partager les valeurs de la République",
+       "url": "fiche_valeurs_republique_emc_troisieme.html"
+      }
+     ],
+     "qcms": [
+      {
+       "titre": "Acquérir et partager les valeurs de la République",
+       "url": "qcm_valeurs_republique_emc_troisieme.html",
+       "nbQuestions": 15
+      }
+     ],
+     "controles": [
+      {
+       "titre": "Acquérir et partager les valeurs de la République (contrôle complet)",
+       "url": "controle_valeurs_republique_emc_troisieme.html",
+       "type": "contrôle",
+       "duree": "45 minutes",
+       "bareme": "20 points"
+      }
+     ]
+    },
+    {
+     "id": "tech-3e",
+     "label": "Technologie",
+     "ico": "🔧",
+     "page": "revisions-3eme-technologie.html",
+     "fiches": [
+      {
+       "titre": "Programmer la pergola bioclimatique",
+       "url": "fiche_pergola_programmation_troisieme.html"
+      },
+      {
+       "titre": "La pergola bioclimatique : impact et gestion des informations",
+       "url": "fiche_pergola_impact_informations_troisieme.html"
+      }
+     ],
+     "qcms": [
+      {
+       "titre": "Programmer la pergola bioclimatique",
+       "url": "qcm_pergola_programmation_troisieme.html",
+       "nbQuestions": 15
+      },
+      {
+       "titre": "La pergola bioclimatique : impact et gestion des informations",
+       "url": "qcm_pergola_impact_informations_troisieme.html",
+       "nbQuestions": 15
+      }
+     ],
+     "controles": [
+      {
+       "titre": "Programmer la pergola bioclimatique (contrôle complet)",
+       "url": "controle_pergola_programmation_technologie_troisieme.html",
+       "type": "contrôle",
+       "duree": "45 minutes",
+       "bareme": "20 points"
+      },
+      {
+       "titre": "Pergola bioclimatique : impact et gestion des informations (contrôle complet)",
+       "url": "controle_pergola_impact_informations_technologie_troisieme.html",
+       "type": "contrôle",
+       "duree": "45 minutes",
        "bareme": "20 points"
       }
      ]

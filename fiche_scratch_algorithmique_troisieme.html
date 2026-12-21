@@ -1,0 +1,848 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<!-- seo:debut -->
+<meta name="description" content="Scratch — Maths 3ème (brevet) : fiche de révision interactive avec cours, exercices corrigés et test d&#x27;entraînement. Ton Coach Scolaire.">
+<link rel="canonical" href="https://toncoachscolaire.fr/fiche_scratch_algorithmique_troisieme.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Ton Coach Scolaire">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Scratch — Maths 3ème (brevet)">
+<meta property="og:description" content="Scratch — Maths 3ème (brevet) : fiche de révision interactive avec cours, exercices corrigés et test d&#x27;entraînement. Ton Coach Scolaire.">
+<meta property="og:url" content="https://toncoachscolaire.fr/fiche_scratch_algorithmique_troisieme.html">
+<meta property="og:image" content="https://toncoachscolaire.fr/og-image.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="favicon.png">
+<meta name="theme-color" content="#58CC02">
+<!-- seo:fin -->
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="author" content="Ton Coach Scolaire">
+<meta name="copyright" content="© 2025 Ton Coach Scolaire — Tous droits réservés">
+<title>Scratch — Maths 3ème (brevet)</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+
+:root{
+  --bg:#F7F9FC;--card:#FFFFFF;--surface2:#EEF3F9;--border:#E2E8F0;
+  --ink:#1A2B3C;--ink2:#5B6B7D;--ink3:#94A3B3;
+  --brand:#58CC02;--brand-dark:#3D9401;--brand-light:#E8F9DA;
+  --accent:#FFC800;--accent-light:#FFF6D9;
+  --t1:#1CB0F6;--t2:#58CC02;--t3:#CE82FF;--t4:#FF9600;--t5:#FF4B4B;--t6:#1CB0F6;
+  --t1b:#E3F5FE;--t2b:#E8F9DA;--t3b:#F5E9FE;--t4b:#FFF1DE;--t5b:#FFE8E8;--t6b:#E3F5FE;
+  --texte-f1:#0B6BA8;--texte-f2:#3D9401;--texte-f3:#7B3FA0;--texte-f4:#B35F00;--texte-f5:#C82929;--texte-f6:#0B6BA8;
+  --tc1:#FF4B4B;--tc2:#1CB0F6;--ok:#3D9401;--bad:#EA2B2B;
+  --shadow-card:0 2px 8px rgba(26,43,60,.06);
+  --shadow-pop:0 4px 14px rgba(26,43,60,.1);
+  --shadow-pop-sm:0 2px 8px rgba(26,43,60,.08);
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Plus Jakarta Sans',sans-serif;background:var(--bg);color:var(--ink);min-height:100vh;font-size:17px;line-height:1.65}
+header{background:var(--brand);padding:32px 24px 26px;position:relative;overflow:hidden}
+.hi{max-width:980px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;position:relative;z-index:1}
+.ht img{height:46px;border-radius:14px;margin-bottom:10px;display:block;background:rgba(255,255,255,.15);padding:4px}
+.hbdg{display:inline-block;background:rgba(255,255,255,.2);border-radius:20px;padding:4px 12px;font-size:.66rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#fff;margin-bottom:8px}
+header h1{font-family:'Plus Jakarta Sans',sans-serif;font-size:clamp(1.5rem,3.5vw,2.1rem);font-weight:800;color:#fff;line-height:1.2;margin-bottom:5px}
+header h1 em{font-style:normal;color:#fff}
+header p{font-size:.86rem;color:rgba(255,255,255,.85);font-weight:500}
+.rb{background:rgba(255,255,255,.16);border-radius:16px;padding:14px 18px;text-align:center;min-width:148px;flex-shrink:0}
+.rbl{font-size:.6rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.7);margin-bottom:5px}
+.rs{font-size:1.25rem;letter-spacing:2px;margin-bottom:4px;display:block;color:var(--accent)}
+.rsc{font-family:'Plus Jakarta Sans',sans-serif;font-size:1.4rem;font-weight:800;color:#fff;line-height:1}
+.rst{font-size:.78rem;color:rgba(255,255,255,.65)}
+.rp{font-size:.72rem;color:rgba(255,255,255,.75);margin-top:2px;font-weight:600}
+.rbar{width:100%;height:6px;background:rgba(255,255,255,.2);border-radius:10px;margin-top:7px;overflow:hidden}
+.rbar-f{height:100%;border-radius:10px;background:var(--accent);width:0%;transition:width .5s}
+.cs{background:var(--ink);padding:9px 20px;display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap}
+.cs-t{font-size:.77rem;color:rgba(255,255,255,.85);font-weight:600}
+.cs-b{display:inline-flex;align-items:center;gap:5px;background:var(--accent);color:var(--ink);text-decoration:none;padding:5px 14px;border-radius:20px;font-size:.75rem;font-weight:800;transition:transform .15s}
+.cs-b:hover{transform:scale(1.04)}
+.tw{background:var(--card);position:sticky;top:0;z-index:100;box-shadow:var(--shadow-card)}
+.tabs{display:flex;max-width:980px;margin:auto;padding:0 12px;overflow-x:auto;gap:2px}
+.tab{flex-shrink:0;padding:12px 14px;background:transparent;border:none;border-bottom:3px solid transparent;font-family:'Plus Jakarta Sans',sans-serif;font-size:.78rem;font-weight:700;cursor:pointer;color:var(--ink3);transition:all .2s;white-space:nowrap;border-radius:8px 8px 0 0}
+.tab:hover{color:var(--ink2);background:var(--surface2)}
+.tab.t1.active{color:var(--t1);border-bottom-color:var(--t1);background:var(--t1b)}
+.tab.t2.active{color:var(--t2);border-bottom-color:var(--t2);background:var(--t2b)}
+.tab.t3.active{color:var(--t3);border-bottom-color:var(--t3);background:var(--t3b)}
+.tab.t4.active{color:var(--t4);border-bottom-color:var(--t4);background:var(--t4b)}
+.tab.t5.active{color:var(--t5);border-bottom-color:var(--t5);background:var(--t5b)}
+.tab.t6.active{color:var(--t6);border-bottom-color:var(--t6);background:var(--t6b)}
+.tab.tp.active{color:var(--brand-dark);border-bottom-color:var(--brand);background:var(--brand-light)}
+.tab.tc1.active{color:var(--tc1);border-bottom-color:var(--tc1);background:var(--t5b)}
+.tab.tc2.active{color:var(--tc2);border-bottom-color:var(--tc2);background:var(--t1b)}
+main{max-width:980px;margin:auto;padding:28px 16px 80px}
+.sec{display:none}.sec.active{display:block}
+.si{display:flex;align-items:center;gap:14px;margin-bottom:22px;padding-bottom:18px;border-bottom:2px solid var(--border)}
+.sico{width:52px;height:52px;border-radius:16px;display:flex;align-items:center;justify-content:center;font-size:1.5rem;flex-shrink:0}
+.si1{background:var(--t1b)}.si2{background:var(--t2b)}.si3{background:var(--t3b)}
+.si4{background:var(--t4b)}.si5{background:var(--t5b)}.si6{background:var(--t6b)}
+.sip{background:var(--brand-light);color:var(--brand-dark)}.sic1{background:var(--t5b);color:var(--tc1)}.sic2{background:var(--t1b);color:var(--tc2)}
+.st h2{font-family:'Plus Jakarta Sans',sans-serif;font-size:1.25rem;font-weight:800}
+.st p{color:var(--ink2);font-size:.85rem;margin-top:2px;font-weight:500}
+.cours{background:var(--card);border-radius:18px;padding:18px 22px;margin-bottom:14px;box-shadow:var(--shadow-card);border-left:5px solid}
+.c1{border-left-color:var(--t1)}.c2{border-left-color:var(--t2)}.c3{border-left-color:var(--t3)}
+.c4{border-left-color:var(--t4)}.c5{border-left-color:var(--t5)}.c6{border-left-color:var(--t6)}
+.clbl{font-size:.66rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--ink2);margin-bottom:9px}
+.form{font-family:'Plus Jakarta Sans',sans-serif;font-weight:700;border-radius:12px;padding:10px 15px;font-size:.9rem;margin:6px 0;display:block;line-height:1.8}
+.f1{background:var(--t1b);color:var(--texte-f1)}
+.f2{background:var(--t2b);color:var(--texte-f2)}
+.f3{background:var(--t3b);color:var(--texte-f3)}
+.f4{background:var(--t4b);color:var(--texte-f4)}
+.f5{background:var(--t5b);color:var(--texte-f5)}
+.f6{background:var(--t6b);color:var(--texte-f6)}
+.mn{font-family:'Plus Jakarta Sans',monospace;font-size:.86rem;background:var(--surface2);padding:2px 7px;border-radius:6px;color:var(--ink);display:inline-block;font-weight:700}
+.tip{background:var(--accent-light);border-radius:12px;padding:11px 15px;font-size:.86rem;margin-top:9px;line-height:1.7}
+.tip b{display:block;font-size:.64rem;text-transform:uppercase;letter-spacing:.1em;color:#8A6D00;margin-bottom:3px}
+.ex{background:var(--surface2);border-radius:12px;padding:12px 16px;margin-top:9px;font-size:.86rem;line-height:1.85;white-space:pre-line}
+.ex b{display:block;font-family:'Plus Jakarta Sans',sans-serif;font-size:.64rem;text-transform:uppercase;letter-spacing:.1em;color:var(--ink2);margin-bottom:0}
+.pt{background:var(--t2b);border-radius:12px;padding:11px 15px;margin-top:9px;font-size:.85rem;font-style:normal;color:var(--texte-f2);line-height:1.6}
+.pt::before{content:'✏️ Rédaction attendue : ';font-weight:700;font-size:.63rem;letter-spacing:.1em;text-transform:uppercase;color:var(--ok);display:block;margin-bottom:4px}
+.methode{background:var(--t3b);border-radius:14px;padding:14px 18px;margin:12px 0}
+.mlbl{font-size:.64rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--texte-f3);margin-bottom:9px}
+.steps{list-style:none;padding:0}
+.steps li{font-size:.88rem;padding:6px 0;border-bottom:1px dashed rgba(0,0,0,.08);line-height:1.75;font-weight:500}
+.steps li:last-child{border:none}
+.steps li::before{content:'▸ ';color:var(--texte-f3);font-weight:700}
+.lvl{font-size:.64rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;padding:3px 9px;border-radius:14px;margin-left:5px}
+.le{background:var(--t2b);color:var(--texte-f2)}
+.lm{background:var(--accent-light);color:#8A6D00}
+.lh{background:var(--t5b);color:var(--texte-f5)}
+.div{display:flex;align-items:center;gap:9px;margin:22px 0 13px;font-size:.66rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--ink2)}
+.div::before,.div::after{content:'';flex:1;height:2px;background:var(--border);border-radius:2px}
+.pr{display:flex;align-items:center;gap:10px;margin:16px 0 6px}
+.pb{flex:1;height:8px;background:var(--surface2);border-radius:10px;overflow:hidden}
+.pf{height:100%;border-radius:10px;width:0%;transition:width .4s}
+.pf1{background:var(--t1)}.pf2{background:var(--t2)}.pf3{background:var(--t3)}
+.pf4{background:var(--t4)}.pf5{background:var(--t5)}.pf6{background:var(--t6)}
+.pt2{font-size:.76rem;color:var(--ink2);font-weight:700;white-space:nowrap}
+.ctbl{width:100%;border-collapse:separate;border-spacing:0;font-size:.85rem;margin:10px 0;border-radius:12px;overflow:hidden;box-shadow:var(--shadow-card)}
+.ctbl th{padding:9px 12px;text-align:center;font-size:.7rem;letter-spacing:.06em;text-transform:uppercase;font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;background:var(--brand);color:#fff}
+.ctbl td{padding:9px 12px;border-bottom:1px solid var(--border);text-align:center;font-size:.84rem;background:var(--card)}
+.ctbl td.lab{font-family:'Plus Jakarta Sans',sans-serif;font-size:.84rem;font-weight:700;text-align:left;background:var(--surface2)}
+.ctbl tr:last-child td{border-bottom:none}
+.schema-bloc{background:var(--card);border-radius:16px;padding:18px 20px;margin:12px 0;box-shadow:var(--shadow-card)}
+.schema-titre{font-size:.68rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--ink2);margin-bottom:12px}
+.schema-corps{display:flex;gap:18px;flex-wrap:wrap;align-items:flex-start}
+.schema-svg{flex-shrink:0;max-width:100%;background:var(--surface2);border-radius:12px;padding:10px;display:inline-block}
+.schema-svg svg{display:block;width:260px;max-width:100%;height:auto}
+.schema-legendes{flex:1;min-width:180px;display:flex;flex-direction:column;gap:8px}
+.schema-legende{display:flex;align-items:flex-start;gap:8px;font-size:.86rem;line-height:1.5}
+.schema-num{flex-shrink:0;width:22px;height:22px;border-radius:50%;background:var(--tc1);color:#fff;font-size:.72rem;font-weight:800;display:flex;align-items:center;justify-content:center}
+@media(max-width:520px){.schema-corps{flex-direction:column}.schema-svg{align-self:center}}
+.frise-bloc{background:var(--card);border-radius:16px;padding:18px 20px;margin:12px 0;overflow-x:auto;box-shadow:var(--shadow-card)}
+.frise-titre{font-size:.68rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--ink2);margin-bottom:22px}
+.frise-ligne{display:flex;align-items:flex-start;gap:0;min-width:min-content;position:relative;padding-top:8px}
+.frise-etape{flex:1;min-width:110px;display:flex;flex-direction:column;align-items:center;text-align:center;position:relative;padding:0 8px}
+.frise-date{font-size:.7rem;font-weight:800;color:var(--brand-dark);margin-bottom:11px;white-space:nowrap;position:relative;z-index:1;background:var(--card);padding:0 4px}
+.frise-point-track{position:relative;width:100%;height:14px;display:flex;align-items:center;justify-content:center;margin-bottom:9px}
+.frise-point-track::before{content:'';position:absolute;left:0;right:50%;top:50%;height:3px;background:var(--border);transform:translateY(-50%);border-radius:2px}
+.frise-point-track::after{content:'';position:absolute;left:50%;right:0;top:50%;height:3px;background:var(--border);transform:translateY(-50%);border-radius:2px}
+.frise-etape:first-child .frise-point-track::before{display:none}
+.frise-etape:last-child .frise-point-track::after{display:none}
+.frise-point{width:16px;height:16px;border-radius:50%;background:var(--brand);position:relative;z-index:2;flex-shrink:0;box-shadow:0 0 0 4px var(--brand-light)}
+.frise-label{font-size:.78rem;color:var(--ink2);line-height:1.4;font-weight:500}
+.exo{background:var(--card);border-radius:16px;padding:17px 21px;margin-bottom:11px;box-shadow:var(--shadow-card);transition:box-shadow .15s}
+.exo:hover{box-shadow:var(--shadow-pop-sm)}
+.exo-hd{display:flex;align-items:center;gap:7px;margin-bottom:8px;font-size:.68rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--ink2)}
+.exo>p{font-size:.94rem;font-weight:700;line-height:1.6;margin-bottom:9px}
+.ctx{background:var(--surface2);border-radius:12px;padding:9px 13px;font-size:.86rem;color:var(--ink2);margin-bottom:10px;line-height:1.75;font-weight:500}
+.ctx b{font-family:'Plus Jakarta Sans',sans-serif;font-size:.7rem;text-transform:uppercase;letter-spacing:.08em;color:var(--ink2);display:block;margin-bottom:3px}
+.opts{display:flex;flex-direction:column;gap:6px}
+.opts label{display:flex;align-items:flex-start;gap:9px;padding:11px 14px;background:var(--surface2);border:2px solid transparent;border-radius:14px;cursor:pointer;font-size:.9rem;font-weight:600;transition:all .14s;line-height:1.5}
+.opts label:hover{border-color:var(--brand);background:var(--brand-light)}
+.fi{width:100%;padding:11px 14px;border:2px solid var(--border);border-radius:14px;font-family:'Plus Jakarta Sans',sans-serif;font-size:.9rem;font-weight:600;background:var(--surface2);color:var(--ink);outline:none;transition:border .14s;margin-top:6px}
+.fi:focus{border-color:var(--brand);background:var(--card)}
+.btn{padding:11px 22px;border-radius:14px;border:none;font-family:'Plus Jakarta Sans',sans-serif;font-size:.84rem;font-weight:800;cursor:pointer;transition:all .14s;margin-top:9px;margin-right:6px;box-shadow:0 3px 0 rgba(0,0,0,.15)}
+.btn:hover{filter:brightness(1.05)}
+.btn:active{transform:translateY(2px);box-shadow:none}
+.b1{background:var(--t1);color:#fff}.b2{background:var(--t2);color:#fff}.b3{background:var(--t3);color:#fff}
+.b4{background:var(--t4);color:#fff}.b5{background:var(--t5);color:#fff}.b6{background:var(--t6);color:#fff}
+.bc1{background:var(--tc1);color:#fff}.bc2{background:var(--tc2);color:#fff}
+.bg{background:var(--surface2);border:none;color:var(--ink2);box-shadow:none}
+.bg:hover{background:var(--border);color:var(--ink)}
+.res{display:none;margin-top:9px;padding:11px 15px;border-radius:14px;font-size:.86rem;line-height:1.6;font-weight:600}
+.res.ok{background:var(--t2b)}.res.bad{background:var(--t5b)}
+.ok-l{color:var(--ok);font-weight:800}.bad-l{color:var(--bad);font-weight:800}
+.expl{margin-top:5px;color:var(--ink2);font-size:.83rem;line-height:1.9;font-weight:500}
+.corr{display:none;margin-top:9px;background:var(--surface2);border-radius:14px;padding:13px 17px;font-size:.86rem;line-height:2}
+.corr .s{color:var(--ink2);border-bottom:1px dashed var(--border);padding:4px 0;font-weight:500}
+.corr .s:last-child{border:none;color:var(--ink);font-weight:700}
+.corr .s::before{content:'▸ ';color:var(--ok)}
+.chdr{border-radius:18px;padding:19px 23px;margin-bottom:22px;display:flex;align-items:flex-start;gap:14px;box-shadow:var(--shadow-card)}
+.chdr1{background:var(--t5b)}
+.chdr2{background:var(--t1b)}
+.cbdg{color:#fff;font-size:.64rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;padding:4px 11px;border-radius:14px;white-space:nowrap;flex-shrink:0;margin-top:2px}
+.cbdg1{background:var(--tc1)}.cbdg2{background:var(--tc2)}
+.cinfo h3{font-family:'Plus Jakarta Sans',sans-serif;font-size:1.1rem;font-weight:800;margin-bottom:6px}
+.cinfo p,.cinfo ul{font-size:.85rem;line-height:1.7;font-weight:500}
+.cinfo ul{padding-left:16px;margin-top:6px}
+.cexo{background:var(--card);border-radius:18px;padding:21px 23px;margin-bottom:15px;box-shadow:var(--shadow-card)}
+.cehd{display:flex;align-items:center;justify-content:space-between;margin-bottom:13px;padding-bottom:11px;border-bottom:2px solid var(--border);flex-wrap:wrap;gap:8px}
+.cen{font-family:'Plus Jakarta Sans',sans-serif;font-size:1.1rem;font-weight:800}
+.cen1{color:var(--tc1)}.cen2{color:var(--tc2)}
+.cpts{border-radius:14px;padding:3px 11px;font-size:.76rem;font-weight:800}
+.cpts1{background:var(--t5b);color:var(--tc1)}
+.cpts2{background:var(--t1b);color:var(--tc2)}
+.csub{margin-top:11px;padding:11px 15px;background:var(--surface2);border-radius:12px;font-size:.9rem;line-height:1.9;font-weight:500}
+.csub b{font-family:'Plus Jakarta Sans',sans-serif;font-size:.66rem;text-transform:uppercase;letter-spacing:.1em;color:var(--ink2);display:block;margin-bottom:4px}
+.ans{margin-top:9px;min-height:65px;background:var(--surface2);border-radius:12px;padding:6px 11px;font-size:.87rem;color:var(--ink3);font-style:italic}
+.ans.tall{min-height:105px}
+.ans.xt{min-height:145px}
+.cco{display:none;margin-top:12px;background:var(--t2b);border-radius:14px;padding:14px 18px}
+.ccoh{font-size:.68rem;font-weight:800;text-transform:uppercase;letter-spacing:.12em;color:var(--ok);margin-bottom:10px}
+.ccob .l{display:block;border-bottom:1px dashed rgba(61,148,1,.25);padding:4px 0;color:var(--ink2);font-size:.84rem;font-weight:500}
+.ccob .l:last-child{border:none;color:var(--ink);font-weight:700}
+.ccob .l::before{content:'▸ ';color:var(--ok)}
+.ccob .hi{color:var(--ok);font-weight:700}
+.cta{background:var(--brand);border-radius:22px;padding:28px 24px;margin:32px 0 0;text-align:center;position:relative;overflow:hidden}
+.cta-inner{position:relative;z-index:1}
+.cta-icon{font-size:2rem;margin-bottom:10px;display:block}
+.cta-title{font-family:'Plus Jakarta Sans',sans-serif;font-size:1.15rem;font-weight:800;color:#fff;margin-bottom:8px}
+.cta-title em{font-style:normal;color:var(--accent)}
+.cta-sub{font-size:.85rem;color:rgba(255,255,255,.85);margin-bottom:18px;line-height:1.5;max-width:460px;margin-left:auto;margin-right:auto;font-weight:500}
+.cta-steps{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin-bottom:20px}
+.cta-step{background:rgba(255,255,255,.18);border-radius:20px;padding:6px 14px;font-size:.75rem;color:#fff;font-weight:700}
+.cta-btn{display:inline-flex;align-items:center;gap:7px;background:var(--accent);color:var(--ink);text-decoration:none;padding:12px 28px;border-radius:16px;font-family:'Plus Jakarta Sans',sans-serif;font-size:.88rem;font-weight:800;transition:transform .2s;box-shadow:0 3px 0 rgba(0,0,0,.15)}
+.cta-btn:hover{transform:translateY(-2px)}
+footer{text-align:center;padding:26px;font-size:.78rem;color:var(--ink2);margin-top:24px;line-height:1.9}
+.fc{font-size:.7rem;color:var(--ink3);margin-top:6px}
+.fc strong{color:var(--ink2)}
+footer a{color:var(--brand-dark);text-decoration:none;font-weight:700}
+@media(max-width:600px){header h1{font-size:1.35rem}.hi{flex-direction:column;align-items:flex-start}.rb{align-self:stretch}main{padding:16px 10px 60px}}
+
+
+</style>
+<script>
+
+let ta=0,tc2=0;
+const sc={t1:0,t2:0,t3:0,t4:0,t5:0,t6:0},tot={t1:0,t2:0,t3:0,t4:0,t5:0,t6:0},ans={};
+function showTab(id){
+  document.querySelectorAll('.sec').forEach(s=>s.classList.remove('active'));
+  document.querySelectorAll('.tab').forEach(t=>t.classList.remove('active'));
+  document.getElementById('s-'+id).classList.add('active');
+  document.getElementById('tab-'+id).classList.add('active');
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+function check(id,cor,ex,s){
+  const ch=document.getElementsByName(id);let sel=null;
+  for(let c of ch)if(c.checked)sel=c.value;
+  const r=document.getElementById(id+'-r');
+  if(!sel){r.innerHTML="<span class='bad-l'>&#9888; Choisis une reponse !</span>";r.className='res bad';r.style.display='block';return;}
+  if(ans[id])return;ans[id]=true;tot[s]++;ta++;
+  if(sel===cor){sc[s]++;tc2++;r.innerHTML="<span class='ok-l'>&#10004; Correct !</span><div class='expl'>"+ex+"</div>";r.className='res ok';}
+  else{r.innerHTML="<span class='bad-l'>&#10008; Incorrect. Consulte la correction.</span><div class='expl'>"+ex+"</div>";r.className='res bad';}
+  r.style.display='block';upP(s);upR();
+}
+function checkF(id,cor,ex,s){
+  const inp=document.getElementById(id+'-i'),r=document.getElementById(id+'-r');
+  const val=inp.value.trim().toLowerCase().replace(/\s+/g,'').replace(/,/g,'.');
+  const a=cor.split('|').map(v=>v.trim().toLowerCase().replace(/\s+/g,'').replace(/,/g,'.'));
+  if(!val){r.innerHTML="<span class='bad-l'>&#9888; Ecris ta reponse !</span>";r.className='res bad';r.style.display='block';return;}
+  if(ans[id])return;ans[id]=true;tot[s]++;ta++;
+  if(a.includes(val)){sc[s]++;tc2++;r.innerHTML="<span class='ok-l'>&#10004; Correct !</span><div class='expl'>"+ex+"</div>";r.className='res ok';}
+  else{r.innerHTML="<span class='bad-l'>&#10008; Incorrect. Consulte la correction ci-dessous.</span><div class='expl'>"+ex+"</div>";r.className='res bad';}
+  r.style.display='block';upP(s);upR();
+}
+function upP(s){
+  const p=tot[s]>0?Math.round(sc[s]/tot[s]*100):0;
+  const b=document.getElementById('pb-'+s),t=document.getElementById('pt-'+s);
+  if(b)b.style.width=p+'%';if(t)t.textContent=sc[s]+' / '+tot[s]+' . '+p+'%';
+}
+function upR(){
+  const p=ta>0?Math.round(tc2/ta*100):0;
+  document.getElementById('r-c').textContent=tc2;document.getElementById('r-t').textContent=ta;
+  document.getElementById('r-p').textContent=ta>0?p+'%':'-';document.getElementById('r-b').style.width=p+'%';
+  const s=p>=90?5:p>=75?4:p>=55?3:p>=35?2:p>=10?1:0;
+  document.getElementById('r-s').textContent='*'.repeat(s)+'.'.repeat(5-s);
+  const b=document.getElementById('r-b');
+  b.style.background=p>=75?'linear-gradient(90deg,#22c55e,#16a34a)':p>=50?'linear-gradient(90deg,#f59e0b,#ca8a04)':'linear-gradient(90deg,#93c5fd,#2563eb)';
+}
+function toggle(id){const e=document.getElementById(id);e.style.display=(e.style.display==='block')?'none':'block';}
+function showCorr(id){const e=document.getElementById(id);e.style.display='block';e.scrollIntoView({behavior:'smooth',block:'nearest'});}
+window.onload=()=>showTab('t1');
+
+</script>
+<style id="ctp-nav-css">.ctp-nav{max-width:960px;margin:12px auto;padding:0 14px;display:flex;gap:8px;flex-wrap:wrap;justify-content:center}.ctp-nav a{display:inline-block;text-decoration:none;font:700 .85rem 'Plus Jakarta Sans',system-ui,sans-serif;padding:9px 16px;border-radius:99px;border:2px solid #58CC02;background:#fff;color:#3D9401}.ctp-nav a.ctrl{border-color:#7A4BC9;color:#7A4BC9}.ctp-nav a:hover{filter:brightness(.95)}[data-theme=dark] .ctp-nav a{background:#1C2733}</style></head>
+<body>
+
+<header>
+  <div class="hi">
+    <div class="ht">
+      <img src="TonCoachScolaire.png" alt="Ton Coach Scolaire">
+      <div class="hbdg">Maths · 3ème · Brevet</div>
+      <h1>Algorithmique et programmation : Scratch</h1>
+      <p>Lire, compléter et écrire des scripts : boucles, conditions, variables, figures et programmes de calcul</p>
+    </div>
+    <div class="rb">
+      <div class="rbl">Mon score</div>
+      <span class="rs" id="r-s">SS</span>
+      <div class="rsc"><span id="r-c">0</span><span class="rst"> / <span id="r-t">0</span></span></div>
+      <div class="rp" id="r-p">-</div>
+      <div class="rbar"><div class="rbar-f" id="r-b"></div></div>
+    </div>
+  </div>
+</header>
+<div class="ctp-nav" id="ctp-nav"><a href="qcm_scratch_algorithmique_troisieme.html">📝 Faire le QCM</a><a class="ctrl" href="controle_scratch_algorithmique_maths_troisieme.html">🧪 Faire le contrôle</a><a class="ctrl" href="controle_brevet_blanc_maths_troisieme.html">🧪 Faire le contrôle</a></div><span id="lien-vrai-ctrl"></span>
+
+
+<div class="cs">
+  <span class="cs-t">📲 Nouvelles fiches en story — Abonne-toi &amp; active la 🔔</span>
+  <a href="https://www.instagram.com/toncoachscolaire?igsh=bHo0em05OHk3bDVt&utm_source=qr" target="_blank" class="cs-b">◈ @toncoachscolaire</a>
+</div>
+
+<div class="tw">
+  <div class="tabs">
+    <button class="tab t1 active" id="tab-t1" onclick="showTab('t1')">🐱 S1 — Les bases de Scratch</button>
+<button class="tab t2" id="tab-t2" onclick="showTab('t2')">🔁 S2 — Boucles et conditions</button>
+<button class="tab t3" id="tab-t3" onclick="showTab('t3')">🧮 S3 — Programmes de calcul et blocs</button>
+<button class="tab tp" id="tab-tp" onclick="showTab('tp')">🔎 Problèmes</button>
+<button class="tab tc2" id="tab-tc2" onclick="showTab('tc2')">📋 Test</button>
+  </div>
+</div>
+
+<main>
+
+<div class="sec active" id="s-t1">
+  <div class="si"><div class="sico si1">🐱</div>
+  <div class="st"><h2>Série 1 — Lire et écrire un script</h2><p>Lutin, scène, événements, déplacements et variables</p></div></div>
+
+  <div class="cours c1">
+    <div class="clbl">📖 Lutin, scène et script</div>
+    <p style="font-size:.89rem;margin-bottom:8px">Dans Scratch, un programme s'appelle un script. Il est formé de blocs que l'on emboîte et il commande un personnage, le lutin, qui se déplace sur la scène. La scène est un repère : le centre a pour coordonnées (0 ; 0), x va de −240 à 240 et y de −180 à 180. Un script commence toujours par un bloc d'événement (chapeau), par exemple « quand le drapeau vert est cliqué ».</p>
+    <table class="ctbl">
+      <tr><th>Famille de blocs</th><th>Couleur</th><th>Exemples</th></tr>
+      <tr><td class="lab">Événements</td><td>jaune</td><td>quand le drapeau vert est cliqué, quand la touche espace est pressée</td></tr>
+      <tr><td class="lab">Mouvement</td><td>bleu</td><td>avancer de 10, tourner de 15 degrés, aller à x : 0 y : 0, s'orienter à 90</td></tr>
+      <tr><td class="lab">Stylo</td><td>vert foncé</td><td>stylo en position d'écriture, relever le stylo, effacer tout</td></tr>
+      <tr><td class="lab">Contrôle</td><td>orange</td><td>répéter 10 fois, répéter jusqu'à, si … alors, attendre 1 seconde</td></tr>
+    </table>
+    <div class="tip"><b>Orientation</b>S'orienter à 90 fait regarder le lutin vers la droite, 0 vers le haut, 180 vers le bas, −90 vers la gauche.</div>
+    <div class="pt">"Un script commence par un événement, puis exécute les blocs de haut en bas, dans l'ordre."</div>
+  </div>
+
+  <div class="cours c1">
+    <div class="clbl">📖 Se déplacer et tracer</div>
+    <p style="font-size:.89rem;margin-bottom:8px">Le bloc « avancer de n » déplace le lutin de n pas dans la direction où il regarde. « Tourner de a degrés » le fait pivoter. Si le stylo est en position d'écriture, le lutin laisse une trace : c'est ainsi qu'on trace des figures. Pour tracer un polygone régulier à n côtés, le lutin tourne à chaque sommet de l'angle extérieur, égal à 360 ÷ n degrés.</p>
+    <table class="ctbl">
+      <tr><th>Figure</th><th>Nombre de côtés</th><th>Angle à tourner</th></tr>
+      <tr><td class="lab">Triangle équilatéral</td><td>3</td><td>120°</td></tr>
+      <tr><td class="lab">Carré</td><td>4</td><td>90°</td></tr>
+      <tr><td class="lab">Pentagone régulier</td><td>5</td><td>72°</td></tr>
+      <tr><td class="lab">Hexagone régulier</td><td>6</td><td>60°</td></tr>
+    </table>
+    <div class="tip"><b>Piège classique</b>Pour un triangle équilatéral, on tourne de 120° et non de 60° : le lutin tourne de l'angle extérieur, pas de l'angle intérieur.</div>
+    <div class="pt">"Pour un polygone régulier à n côtés, on répète n fois : avancer, puis tourner de 360 ÷ n degrés."</div>
+  </div>
+
+  <div class="cours c1">
+    <div class="clbl">📖 Les variables</div>
+    <p style="font-size:.89rem;margin-bottom:8px">Une variable est une case mémoire qui porte un nom et contient une valeur, par exemple « score » ou « longueur ». Le bloc « mettre score à 0 » lui donne une valeur ; « ajouter 1 à score » augmente sa valeur. Le bloc « demander … et attendre » enregistre la réponse de l'utilisateur dans la variable réponse.</p>
+    <div class="methode">
+      <div class="mlbl">🔢 Suivre un script pas à pas</div>
+      <ul class="steps">
+        <li>Repérer les variables et leur valeur de départ.</li>
+        <li>Exécuter les blocs un par un, dans l'ordre, en notant la nouvelle valeur de chaque variable après chaque bloc.</li>
+        <li>Dans une boucle, refaire le tour autant de fois qu'indiqué.</li>
+        <li>Lire ce qu'affiche le lutin (dire …) à la fin.</li>
+      </ul>
+    </div>
+    <div class="pt">"Une variable garde sa valeur tant qu'un bloc ne la modifie pas."</div>
+  </div>
+
+  <div class="pr"><div class="pb"><div class="pf pf1" id="pb-t1"></div></div><div class="pt2" id="pt-t1">0 / 0</div></div>
+  <div class="div">⭐ Facile</div>
+<div class="exo">
+    <div class="exo-hd"> <span class="lvl le">Facile</span></div>
+    <p>Par quoi commence toujours un script Scratch ?</p>
+    <div class="opts">
+      <label><input type="radio" name="q11" value="A"> Un bloc stylo</label>
+      <label><input type="radio" name="q11" value="B"> Un bloc d'événement (chapeau)</label>
+      <label><input type="radio" name="q11" value="C"> Un bloc répéter</label>
+    </div>
+    <button class="btn b1" onclick="check('q11','B','Sans bloc d événement, le script ne se lance jamais.','t1')">Vérifier</button>
+    <div class="res" id="q11-r"></div>
+  </div>
+<div class="exo">
+    <div class="exo-hd"> <span class="lvl le">Facile</span></div>
+    <p>Quelles sont les coordonnées du centre de la scène ?</p>
+    <div class="opts">
+      <label><input type="radio" name="q12" value="A"> (240 ; 180)</label>
+      <label><input type="radio" name="q12" value="B"> (−240 ; −180)</label>
+      <label><input type="radio" name="q12" value="C"> (0 ; 0)</label>
+    </div>
+    <button class="btn b1" onclick="check('q12','C','Le centre de la scène est l origine du repère.','t1')">Vérifier</button>
+    <div class="res" id="q12-r"></div>
+  </div>
+<div class="exo">
+    <div class="exo-hd"> <span class="lvl le">Facile</span></div>
+    <p>Le lutin est orienté à 90. Où regarde-t-il ?</p>
+    <div class="opts">
+      <label><input type="radio" name="q13" value="A"> Vers la droite</label>
+      <label><input type="radio" name="q13" value="B"> Vers le haut</label>
+      <label><input type="radio" name="q13" value="C"> Vers la gauche</label>
+    </div>
+    <button class="btn b1" onclick="check('q13','A','90 = droite, 0 = haut, 180 = bas, −90 = gauche.','t1')">Vérifier</button>
+    <div class="res" id="q13-r"></div>
+  </div>
+<div class="div">⭐⭐ Intermédiaire</div>
+<div class="exo">
+    <div class="exo-hd"> <span class="lvl lm">Intermédiaire</span></div>
+    <p>De quel angle faut-il tourner pour tracer un hexagone régulier ?</p>
+    <div class="opts">
+      <label><input type="radio" name="q14" value="A"> 90°</label>
+      <label><input type="radio" name="q14" value="B"> 60°</label>
+      <label><input type="radio" name="q14" value="C"> 120°</label>
+    </div>
+    <button class="btn b1" onclick="check('q14','B','360 ÷ 6 = 60°.','t1')">Vérifier</button>
+    <div class="res" id="q14-r"></div>
+  </div>
+<div class="exo">
+    <div class="exo-hd"> <span class="lvl lm">Intermédiaire</span></div>
+    <p>« mettre a à 5 » puis « ajouter 3 à a » : combien vaut a ?</p>
+    <div class="opts">
+      <label><input type="radio" name="q15" value="A"> 3</label>
+      <label><input type="radio" name="q15" value="B"> 5</label>
+      <label><input type="radio" name="q15" value="C"> 8</label>
+    </div>
+    <button class="btn b1" onclick="check('q15','C','a vaut d abord 5, puis 5 + 3 = 8.','t1')">Vérifier</button>
+    <div class="res" id="q15-r"></div>
+  </div>
+<div class="div">⭐⭐⭐ Avancé</div>
+<div class="exo">
+    <div class="exo-hd"> <span class="lvl lh">Avancé</span></div>
+    <p>Le lutin est en (0 ; 0), orienté à 0. Il avance de 50. Où est-il ?</p>
+    <div class="opts">
+      <label><input type="radio" name="q16" value="A"> (0 ; 50)</label>
+      <label><input type="radio" name="q16" value="B"> (50 ; 0)</label>
+      <label><input type="radio" name="q16" value="C"> (0 ; −50)</label>
+    </div>
+    <button class="btn b1" onclick="check('q16','A','Orienté à 0, il monte : y augmente de 50.','t1')">Vérifier</button>
+    <div class="res" id="q16-r"></div>
+  </div>
+<div class="exo">
+    <div class="exo-hd"> <span class="lvl lh">Avancé</span></div>
+    <p>Écris (un bloc par ligne) un script qui trace un carré de côté 80 sans utiliser de boucle.</p>
+    <button class="bg btn" onclick="toggle('q17')">📋 Correction</button>
+    <div class="corr" id="q17">
+      <div class="s">quand le drapeau vert est cliqué ; stylo en position d'écriture</div>
+      <div class="s">avancer de 80 ; tourner de 90 degrés (écrit quatre fois)</div>
+      <div class="s">Ce script est long : la boucle « répéter 4 fois » permet de l'écrire en 3 blocs seulement.</div>
+    </div>
+  </div>
+</div>
+
+
+<div class="sec" id="s-t2">
+  <div class="si"><div class="sico si2">🔁</div>
+  <div class="st"><h2>Série 2 — Répéter et tester</h2><p>Les boucles répéter, répéter jusqu'à, et les conditions si … alors … sinon</p></div></div>
+
+  <div class="cours c2">
+    <div class="clbl">📖 La boucle « répéter n fois »</div>
+    <p style="font-size:.89rem;margin-bottom:8px">Une boucle exécute plusieurs fois les mêmes blocs. « Répéter 4 fois » exécute 4 fois les blocs qu'elle contient. On l'utilise dès qu'une action se répète : tracer les côtés d'un polygone, compter, avancer pas à pas.</p>
+    <table class="ctbl">
+      <tr><th>Script</th><th>Effet</th></tr>
+      <tr><td class="lab">répéter 4 fois : avancer de 80, tourner de 90</td><td>trace un carré de côté 80</td></tr>
+      <tr><td class="lab">répéter 3 fois : avancer de 100, tourner de 120</td><td>trace un triangle équilatéral de côté 100</td></tr>
+      <tr><td class="lab">répéter 10 fois : ajouter 2 à n</td><td>augmente n de 20</td></tr>
+    </table>
+    <div class="pt">"La boucle « répéter n fois » évite de recopier n fois les mêmes blocs."</div>
+  </div>
+
+  <div class="cours c2">
+    <div class="clbl">📖 Les conditions</div>
+    <p style="font-size:.89rem;margin-bottom:8px">Le bloc « si … alors » n'exécute ses blocs que si la condition est vraie. « Si … alors … sinon » choisit entre deux actions. Une condition est une comparaison (réponse &gt; 10, x = 0) ou un test (touche le bord ?). On peut combiner deux conditions avec « et » (les deux doivent être vraies) ou « ou » (au moins une).</p>
+    <div class="tip"><b>Égalité stricte</b>« réponse &gt; 10 » est faux si la réponse vaut exactement 10 : relis bien le signe de comparaison.</div>
+    <div class="pt">"Si la condition est vraie, le lutin exécute le premier bloc ; sinon, il exécute le second."</div>
+  </div>
+
+  <div class="cours c2">
+    <div class="clbl">📖 Boucles « répéter jusqu'à » et « répéter indéfiniment »</div>
+    <p style="font-size:.89rem;margin-bottom:8px">« Répéter jusqu'à condition » recommence tant que la condition est fausse et s'arrête dès qu'elle devient vraie. « Répéter indéfiniment » ne s'arrête jamais : on l'utilise dans les jeux pour tester sans cesse les touches du clavier.</p>
+    <div class="methode">
+      <div class="mlbl">🔢 Compter les tours d'une boucle « jusqu'à »</div>
+      <ul class="steps">
+        <li>Noter la valeur de départ de la variable.</li>
+        <li>Avant chaque tour, tester la condition : si elle est vraie, la boucle s'arrête.</li>
+        <li>Sinon, exécuter les blocs et noter la nouvelle valeur.</li>
+        <li>Compter les tours effectués.</li>
+      </ul>
+    </div>
+    <div class="pt">"La boucle « répéter jusqu'à » s'arrête dès que la condition devient vraie."</div>
+  </div>
+
+  <div class="pr"><div class="pb"><div class="pf pf2" id="pb-t2"></div></div><div class="pt2" id="pt-t2">0 / 0</div></div>
+  <div class="div">⭐ Facile</div>
+<div class="exo">
+    <div class="exo-hd"> <span class="lvl le">Facile</span></div>
+    <p>Que trace « répéter 4 fois : avancer de 50, tourner de 90 » (stylo baissé) ?</p>
+    <div class="opts">
+      <label><input type="radio" name="q21" value="A"> Un segment de 200</label>
+      <label><input type="radio" name="q21" value="B"> Un carré de côté 50</label>
+      <label><input type="radio" name="q21" value="C"> Un triangle</label>
+    </div>
+    <button class="btn b2" onclick="check('q21','B','Quatre côtés de 50 et quatre angles droits.','t2')">Vérifier</button>
+    <div class="res" id="q21-r"></div>
+  </div>
+<div class="exo">
+    <div class="exo-hd"> <span class="lvl le">Facile</span></div>
+    <p>Quelle boucle ne s'arrête jamais ?</p>
+    <div class="opts">
+      <label><input type="radio" name="q22" value="A"> Répéter 10 fois</label>
+      <label><input type="radio" name="q22" value="B"> Répéter jusqu'à</label>
+      <label><input type="radio" name="q22" value="C"> Répéter indéfiniment</label>
+    </div>
+    <button class="btn b2" onclick="check('q22','C','Elle tourne tant que le programme n est pas arrêté.','t2')">Vérifier</button>
+    <div class="res" id="q22-r"></div>
+  </div>
+<div class="div">⭐⭐ Intermédiaire</div>
+<div class="exo">
+    <div class="exo-hd"> <span class="lvl lm">Intermédiaire</span></div>
+    <p>« si réponse > 10 alors dire Gagné sinon dire Perdu ». On répond 10. Que dit le lutin ?</p>
+    <div class="opts">
+      <label><input type="radio" name="q23" value="A"> Perdu</label>
+      <label><input type="radio" name="q23" value="B"> Gagné</label>
+      <label><input type="radio" name="q23" value="C"> Rien</label>
+    </div>
+    <button class="btn b2" onclick="check('q23','A','10 > 10 est faux, donc on exécute le sinon.','t2')">Vérifier</button>
+    <div class="res" id="q23-r"></div>
+  </div>
+<div class="exo">
+    <div class="exo-hd"> <span class="lvl lm">Intermédiaire</span></div>
+    <p>n vaut 0. « répéter 5 fois : ajouter 3 à n ». Combien vaut n ?</p>
+    <div class="opts">
+      <label><input type="radio" name="q24" value="A"> 5</label>
+      <label><input type="radio" name="q24" value="B"> 15</label>
+      <label><input type="radio" name="q24" value="C"> 8</label>
+    </div>
+    <button class="btn b2" onclick="check('q24','B','5 × 3 = 15.','t2')">Vérifier</button>
+    <div class="res" id="q24-r"></div>
+  </div>
+<div class="exo">
+    <div class="exo-hd"> <span class="lvl lm">Intermédiaire</span></div>
+    <p>n vaut 1. « répéter jusqu'à n > 20 : mettre n à n × 2 ». Valeur finale de n ?</p>
+    <div class="opts">
+      <label><input type="radio" name="q25" value="A"> 20</label>
+      <label><input type="radio" name="q25" value="B"> 16</label>
+      <label><input type="radio" name="q25" value="C"> 32</label>
+    </div>
+    <button class="btn b2" onclick="check('q25','C','1, 2, 4, 8, 16, 32 : on s arrête à 32 > 20.','t2')">Vérifier</button>
+    <div class="res" id="q25-r"></div>
+  </div>
+<div class="div">⭐⭐⭐ Avancé</div>
+<div class="exo">
+    <div class="exo-hd"> <span class="lvl lh">Avancé</span></div>
+    <p>La condition « x > 0 et y > 0 » est vraie quand le lutin est…</p>
+    <div class="opts">
+      <label><input type="radio" name="q26" value="A"> En haut à droite de la scène</label>
+      <label><input type="radio" name="q26" value="B"> En bas à gauche</label>
+      <label><input type="radio" name="q26" value="C"> Sur un bord</label>
+    </div>
+    <button class="btn b2" onclick="check('q26','A','x positif : à droite ; y positif : en haut.','t2')">Vérifier</button>
+    <div class="res" id="q26-r"></div>
+  </div>
+<div class="exo">
+    <div class="exo-hd"> <span class="lvl lh">Avancé</span></div>
+    <p>Écris un script qui demande un nombre et dit « pair » ou « impair ».</p>
+    <button class="bg btn" onclick="toggle('q27')">📋 Correction</button>
+    <div class="corr" id="q27">
+      <div class="s">quand le drapeau vert est cliqué ; demander « Choisis un nombre » et attendre</div>
+      <div class="s">si (réponse modulo 2) = 0 alors dire « pair » sinon dire « impair »</div>
+      <div class="s">Le reste de la division par 2 vaut 0 pour un nombre pair.</div>
+    </div>
+  </div>
+</div>
+
+
+<div class="sec" id="s-t3">
+  <div class="si"><div class="sico si3">🧮</div>
+  <div class="st"><h2>Série 3 — Programmes de calcul, blocs personnalisés, brevet</h2><p>Traduire un programme de calcul, créer un bloc, répondre aux questions du brevet</p></div></div>
+
+  <div class="cours c3">
+    <div class="clbl">📖 Un programme de calcul en Scratch</div>
+    <p style="font-size:.89rem;margin-bottom:8px">Au brevet, un script traduit souvent un programme de calcul : on demande un nombre, puis on enchaîne des opérations sur une variable. Pour trouver le résultat, on suit le script pas à pas ; pour trouver une formule, on remplace le nombre de départ par x.</p>
+    <table class="ctbl">
+      <tr><th>Bloc</th><th>Calcul (départ x = 3)</th></tr>
+      <tr><td class="lab">demander un nombre ; mettre n à réponse</td><td>n = 3</td></tr>
+      <tr><td class="lab">mettre n à n + 4</td><td>n = 7</td></tr>
+      <tr><td class="lab">mettre n à n × 2</td><td>n = 14</td></tr>
+      <tr><td class="lab">mettre n à n − 8</td><td>n = 6 ; formule : 2(x + 4) − 8 = 2x</td></tr>
+    </table>
+    <div class="pt">"Avec x au départ, ce script donne 2(x + 4) − 8 = 2x : il double le nombre choisi."</div>
+  </div>
+
+  <div class="cours c3">
+    <div class="clbl">📖 Les blocs personnalisés</div>
+    <p style="font-size:.89rem;margin-bottom:8px">Dans « Mes blocs », on peut créer un bloc personnalisé, par exemple « carré (côté) », qui contient les instructions pour tracer un carré. On l'utilise ensuite comme un bloc ordinaire, avec la valeur voulue : carré 50, carré 100. Cela rend le script plus court et plus lisible.</p>
+    <div class="tip"><b>Paramètre</b>Le paramètre (côté) prend la valeur donnée à chaque appel : « carré 30 » trace un carré de côté 30.</div>
+    <div class="pt">"Un bloc personnalisé regroupe des instructions qu'on peut réutiliser avec des valeurs différentes."</div>
+  </div>
+
+  <div class="cours c3">
+    <div class="clbl">📖 Méthode pour l'exercice Scratch du brevet</div>
+    <p style="font-size:.89rem;margin-bottom:8px">L'exercice Scratch du brevet demande en général : de dire ce que trace ou calcule un script, de compléter un bloc manquant, de corriger une erreur, ou d'écrire une formule. Il faut justifier en citant les blocs.</p>
+    <div class="methode">
+      <div class="mlbl">🔢 Les quatre réflexes</div>
+      <ul class="steps">
+        <li>Lire le bloc d'événement et les valeurs de départ (position, orientation, variables).</li>
+        <li>Suivre le script bloc par bloc, en écrivant les valeurs.</li>
+        <li>Pour une figure : compter les répétitions et calculer 360 ÷ n.</li>
+        <li>Conclure par une phrase : « Le lutin trace … » ou « Le programme affiche … ».</li>
+      </ul>
+    </div>
+    <div class="pt">"Le script répète 5 fois : avancer de 60, tourner de 72 ; il trace donc un pentagone régulier de côté 60."</div>
+  </div>
+
+  <div class="pr"><div class="pb"><div class="pf pf3" id="pb-t3"></div></div><div class="pt2" id="pt-t3">0 / 0</div></div>
+  <div class="div">⭐ Facile</div>
+<div class="exo">
+    <div class="exo-hd"> <span class="lvl le">Facile</span></div>
+    <p>Script : mettre n à réponse ; mettre n à n + 5 ; mettre n à n × 3. On répond 2. Résultat ?</p>
+    <div class="opts">
+      <label><input type="radio" name="q31" value="A"> 17</label>
+      <label><input type="radio" name="q31" value="B"> 21</label>
+      <label><input type="radio" name="q31" value="C"> 11</label>
+    </div>
+    <button class="btn b3" onclick="check('q31','B','(2 + 5) × 3 = 21.','t3')">Vérifier</button>
+    <div class="res" id="q31-r"></div>
+  </div>
+<div class="exo">
+    <div class="exo-hd"> <span class="lvl le">Facile</span></div>
+    <p>Quelle formule donne le script précédent avec x au départ ?</p>
+    <div class="opts">
+      <label><input type="radio" name="q32" value="A"> 3x + 5</label>
+      <label><input type="radio" name="q32" value="B"> x + 15</label>
+      <label><input type="radio" name="q32" value="C"> 3(x + 5)</label>
+    </div>
+    <button class="btn b3" onclick="check('q32','C','On ajoute 5 puis on multiplie par 3.','t3')">Vérifier</button>
+    <div class="res" id="q32-r"></div>
+  </div>
+<div class="div">⭐⭐ Intermédiaire</div>
+<div class="exo">
+    <div class="exo-hd"> <span class="lvl lm">Intermédiaire</span></div>
+    <p>Que trace « répéter 5 fois : avancer de 60, tourner de 72 » ?</p>
+    <div class="opts">
+      <label><input type="radio" name="q33" value="A"> Un pentagone régulier de côté 60</label>
+      <label><input type="radio" name="q33" value="B"> Un hexagone</label>
+      <label><input type="radio" name="q33" value="C"> Un carré</label>
+    </div>
+    <button class="btn b3" onclick="check('q33','A','5 côtés et 360 ÷ 5 = 72.','t3')">Vérifier</button>
+    <div class="res" id="q33-r"></div>
+  </div>
+<div class="exo">
+    <div class="exo-hd"> <span class="lvl lm">Intermédiaire</span></div>
+    <p>Un bloc « carré (côté) » est appelé avec carré 40. Quel est le périmètre tracé ?</p>
+    <div class="opts">
+      <label><input type="radio" name="q34" value="A"> 1 600</label>
+      <label><input type="radio" name="q34" value="B"> 160</label>
+      <label><input type="radio" name="q34" value="C"> 40</label>
+    </div>
+    <button class="btn b3" onclick="check('q34','B','4 × 40 = 160.','t3')">Vérifier</button>
+    <div class="res" id="q34-r"></div>
+  </div>
+<div class="exo">
+    <div class="exo-hd"> <span class="lvl lm">Intermédiaire</span></div>
+    <p>Pour tracer 3 carrés côte à côte, il faut entre chaque carré…</p>
+    <div class="opts">
+      <label><input type="radio" name="q35" value="A"> Effacer tout</label>
+      <label><input type="radio" name="q35" value="B"> Tourner de 180°</label>
+      <label><input type="radio" name="q35" value="C"> Relever le stylo et se déplacer</label>
+    </div>
+    <button class="btn b3" onclick="check('q35','C','Sinon un trait relierait les carrés.','t3')">Vérifier</button>
+    <div class="res" id="q35-r"></div>
+  </div>
+<div class="div">⭐⭐⭐ Avancé</div>
+<div class="exo">
+    <div class="exo-hd"> <span class="lvl lh">Avancé</span></div>
+    <p>Un script trace un triangle mais l'élève a écrit « tourner de 60 ». Qu'obtient-il ?</p>
+    <div class="opts">
+      <label><input type="radio" name="q36" value="A"> Une partie d'hexagone (la figure ne se ferme pas)</label>
+      <label><input type="radio" name="q36" value="B"> Un triangle équilatéral</label>
+      <label><input type="radio" name="q36" value="C"> Un carré</label>
+    </div>
+    <button class="btn b3" onclick="check('q36','A','Il faut tourner de 120° ; avec 60° on obtient 3 côtés d un hexagone.','t3')">Vérifier</button>
+    <div class="res" id="q36-r"></div>
+  </div>
+<div class="exo">
+    <div class="exo-hd"> <span class="lvl lh">Avancé</span></div>
+    <p>Le script « mettre n à réponse ; mettre n à n × n ; mettre n à n − 1 » est lancé avec 5. Que dit-il ? Écris la formule.</p>
+    <button class="bg btn" onclick="toggle('q37')">📋 Correction</button>
+    <div class="corr" id="q37">
+      <div class="s">n = 5, puis 25, puis 24 : le lutin dit 24.</div>
+      <div class="s">Formule : x² − 1 (ou (x − 1)(x + 1)).</div>
+    </div>
+  </div>
+</div>
+
+
+<div class="sec" id="s-tp">
+  <div class="si"><div class="sico sip">🔎</div>
+  <div class="st"><h2>Problèmes — Contextes variés</h2><p>Lis l'énoncé, repère les données, rédige la solution</p></div></div>
+
+  <div class="div">Problème 1 — La rosace</div>
+<div class="exo">
+    <div class="exo-hd"> <span class="lvl le">Facile</span></div>
+    <p>Un lutin exécute : stylo en position d'écriture ; répéter 6 fois : [répéter 4 fois : avancer de 50, tourner de 90] ; tourner de 60. a) Que trace la boucle intérieure ? b) Combien de fois est-elle exécutée ? c) Décris la figure obtenue.</p>
+    <button class="bg btn" onclick="toggle('pb1')">📋 Correction</button>
+    <div class="corr" id="pb1">
+      <div class="s">a) La boucle intérieure trace un carré de côté 50.</div>
+      <div class="s">b) Elle est exécutée 6 fois.</div>
+      <div class="s">c) Six carrés tournés de 60° les uns par rapport aux autres autour du point de départ : une rosace (6 × 60 = 360).</div>
+    </div>
+  </div>
+<div class="div">Problème 2 — Le jeu du nombre</div>
+<div class="exo">
+    <div class="exo-hd"> <span class="lvl lm">Intermédiaire</span></div>
+    <p>Script : mettre secret à nombre aléatoire entre 1 et 100 ; répéter jusqu'à réponse = secret : [demander « Propose un nombre » ; si réponse > secret alors dire « Trop grand » sinon si réponse < secret alors dire « Trop petit »] ; dire « Bravo ». a) Que fait ce programme ? b) Le secret est 37. On propose 50, puis 25, puis 37. Qu'affiche le lutin ? c) Comment compter le nombre d'essais ?</p>
+    <button class="bg btn" onclick="toggle('pb2')">📋 Correction</button>
+    <div class="corr" id="pb2">
+      <div class="s">a) Il fait deviner un nombre choisi au hasard entre 1 et 100, en guidant le joueur.</div>
+      <div class="s">b) « Trop grand », puis « Trop petit », puis « Bravo ».</div>
+      <div class="s">c) Créer une variable essais, la mettre à 0 au départ et ajouter 1 à essais à chaque proposition.</div>
+    </div>
+  </div>
+<div class="div">Problème 3 — Programme de calcul</div>
+<div class="exo">
+    <div class="exo-hd"> <span class="lvl lm">Intermédiaire</span></div>
+    <p>Script : demander un nombre ; mettre a à réponse ; mettre b à a − 3 ; mettre c à a + 3 ; dire b × c. a) Qu'affiche le lutin si on répond 7 ? b) Écris le résultat en fonction de x. c) Quel nombre de départ faut-il choisir pour obtenir 0 ?</p>
+    <button class="bg btn" onclick="toggle('pb3')">📋 Correction</button>
+    <div class="corr" id="pb3">
+      <div class="s">a) b = 4, c = 10 : il dit 40.</div>
+      <div class="s">b) (x − 3)(x + 3) = x² − 9.</div>
+      <div class="s">c) x² − 9 = 0 : x = 3 ou x = −3.</div>
+    </div>
+  </div>
+<div class="div">Problème 4 — Corriger un script</div>
+<div class="exo">
+    <div class="exo-hd"> <span class="lvl lh">Avancé</span></div>
+    <p>Léa veut tracer un triangle équilatéral de côté 100 puis revenir à son point de départ, orientée comme au début. Son script : s'orienter à 90 ; stylo en position d'écriture ; répéter 3 fois : [avancer de 100 ; tourner de 60]. a) Pourquoi la figure ne se ferme-t-elle pas ? b) Corrige le script. c) Combien de degrés le lutin a-t-il tourné au total dans le script corrigé ?</p>
+    <button class="bg btn" onclick="toggle('pb4')">📋 Correction</button>
+    <div class="corr" id="pb4">
+      <div class="s">a) Elle tourne de 60° au lieu de l'angle extérieur 120° : on obtient trois côtés d'un hexagone.</div>
+      <div class="s">b) Remplacer « tourner de 60 » par « tourner de 120 ».</div>
+      <div class="s">c) 3 × 120 = 360° : le lutin a fait un tour complet et retrouve son orientation de départ.</div>
+    </div>
+  </div>
+</div>
+
+
+<div class="sec" id="s-tc2">
+  <div class="si"><div class="sico sic2">📋</div>
+  <div class="st"><h2>Test — Algorithmique et programmation : Scratch</h2><p>Lire, compléter et écrire des scripts</p></div></div>
+
+  <div class="chdr chdr2">
+    <div class="cbdg cbdg2">📋 Test d'entraînement · 20 points</div>
+    <div class="cinfo">
+      <h3>Test d'entraînement corrigé — Algorithmique et programmation : Scratch</h3>
+      <p>Ce test corrigé sert à t'entraîner. Ensuite, fais le vrai contrôle : le <a href="controle_scratch_algorithmique_maths_troisieme.html">contrôle complet en ligne</a>, que tu envoies au coach pour être noté.</p>
+      <ul>
+        <li>Durée : 30 min · Calculatrice NON autorisée</li>
+        <li>Montre tous tes calculs · Rédige des phrases pour les interprétations</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="cexo">
+    <div class="cehd"><div class="cen cen2">Exercice 1 — Lire un script</div><div class="cpts cpts2">6 pts</div></div>
+    
+    <div class="csub">
+      <b>a) — 3 pts</b>Script : mettre n à 4 ; répéter 3 fois : [ajouter 5 à n] ; mettre n à n × 2. Donne la valeur de n après la boucle, puis à la fin, en détaillant.
+      <div class="ans tall">Calculs…</div>
+    </div>
+    <button class="btn bc1" onclick="showCorr('cc1a')">📋 Correction a)</button>
+    <div class="cco" id="cc1a"><div class="ccoh">✔ Correction — Barème : 1 pt par valeur</div><div class="ccob">
+      <span class="l">Après la boucle : 4 + 5 + 5 + 5 = 19.</span>
+      <span class="l">À la fin : 19 × 2 = <span class="hi">38</span>.</span>
+    </div></div>
+
+    <div class="csub">
+      <b>b) — 3 pts</b>Que trace « répéter 8 fois : avancer de 40, tourner de 45 » ? Justifie.
+      <div class="ans tall">Calculs…</div>
+    </div>
+    <button class="btn bc1" onclick="showCorr('cc1b')">📋 Correction b)</button>
+    <div class="cco" id="cc1b"><div class="ccoh">✔ Correction — Barème : 1 pt figure, 1 pt côté, 1 pt justification</div><div class="ccob">
+      <span class="l">8 répétitions et 8 × 45 = 360° : un <span class="hi">octogone régulier</span> de côté 40.</span>
+    </div></div>
+  </div>
+
+  <div class="cexo">
+    <div class="cehd"><div class="cen cen2">Exercice 2 — Compléter et corriger</div><div class="cpts cpts2">6 pts</div></div>
+    
+    <div class="csub">
+      <b>a) — 3 pts</b>Complète pour tracer un pentagone régulier de côté 70 : répéter … fois : avancer de 70 ; tourner de … degrés.
+      <div class="ans tall">Calculs…</div>
+    </div>
+    <button class="btn bc1" onclick="showCorr('cc2a')">📋 Correction a)</button>
+    <div class="cco" id="cc2a"><div class="ccoh">✔ Correction — Barème : 1,5 pt par valeur</div><div class="ccob">
+      <span class="l">répéter <span class="hi">5</span> fois ; tourner de <span class="hi">72</span> degrés (360 ÷ 5).</span>
+    </div></div>
+
+    <div class="csub">
+      <b>b) — 3 pts</b>« si note > 10 alors dire Admis sinon dire Refusé ». Avec 10, le lutin dit Refusé, alors qu'on voulait Admis à partir de 10. Corrige.
+      <div class="ans tall">Calculs…</div>
+    </div>
+    <button class="btn bc1" onclick="showCorr('cc2b')">📋 Correction b)</button>
+    <div class="cco" id="cc2b"><div class="ccoh">✔ Correction — Barème : 1,5 pt erreur, 1,5 pt correction</div><div class="ccob">
+      <span class="l">10 > 10 est faux.</span>
+      <span class="l">Écrire « si note > 9 » ou « si non (note < 10) » : avec 10, le lutin dit Admis.</span>
+    </div></div>
+  </div>
+
+  <div class="cexo">
+    <div class="cehd"><div class="cen cen2">Exercice 3 — Programme de calcul</div><div class="cpts cpts2">8 pts</div></div>
+    
+    <div class="csub">
+      <b>a) — 3 pts</b>Script : mettre n à réponse ; mettre n à n + 1 ; mettre n à n × n ; mettre n à n − 1. Qu'affiche-t-il avec 3 ?
+      <div class="ans tall">Calculs…</div>
+    </div>
+    <button class="btn bc1" onclick="showCorr('cc3a')">📋 Correction a)</button>
+    <div class="cco" id="cc3a"><div class="ccoh">✔ Correction — Barème : 1 pt par étape</div><div class="ccob">
+      <span class="l">3 + 1 = 4 ; 4 × 4 = 16 ; 16 − 1 = <span class="hi">15</span>.</span>
+    </div></div>
+
+    <div class="csub">
+      <b>b) — 3 pts</b>Écris le résultat en fonction de x et développe.
+      <div class="ans tall">Calculs…</div>
+    </div>
+    <button class="btn bc1" onclick="showCorr('cc3b')">📋 Correction b)</button>
+    <div class="cco" id="cc3b"><div class="ccoh">✔ Correction — Barème : 1,5 pt formule, 1,5 pt développement</div><div class="ccob">
+      <span class="l">(x + 1)² − 1 = x² + 2x + 1 − 1 = <span class="hi">x² + 2x</span>.</span>
+    </div></div>
+
+    <div class="csub">
+      <b>c) — 2 pts</b>Pour quels nombres de départ le résultat est-il 0 ?
+      <div class="ans tall">Calculs…</div>
+    </div>
+    <button class="btn bc1" onclick="showCorr('cc3c')">📋 Correction c)</button>
+    <div class="cco" id="cc3c"><div class="ccoh">✔ Correction — Barème : 1 pt factorisation, 1 pt solutions</div><div class="ccob">
+      <span class="l">x² + 2x = x(x + 2) = 0 : <span class="hi">x = 0 ou x = −2</span>.</span>
+    </div></div>
+  </div>
+</div>
+
+</main>
+
+
+<div style="max-width:980px;margin:auto;padding:0 16px">
+  <div class="cta">
+    <div class="cta-inner">
+      <span class="cta-icon">📲</span>
+      <div class="cta-title">Tu veux être le premier à recevoir les <em>prochaines fiches</em> ?</div>
+      <p class="cta-sub">Abonne-toi et active les notifications 🔔 — nouvelles fiches en story</p>
+      <div class="cta-steps"><span class="cta-step">1️⃣ Clique</span><span class="cta-step">2️⃣ Abonne-toi</span><span class="cta-step">3️⃣ Active la 🔔</span></div>
+      <a href="https://www.instagram.com/toncoachscolaire?igsh=bHo0em05OHk3bDVt&utm_source=qr" target="_blank" class="cta-btn">◈ Suivre @toncoachscolaire</a>
+    </div>
+  </div>
+</div>
+
+<footer>
+  Fait avec soin pour bien réviser ✏️ ·
+  <a href="https://www.youtube.com/@TonCoachScolaire" target="_blank">YouTube</a> ·
+  <a href="https://www.instagram.com/toncoachscolaire?igsh=bHo0em05OHk3bDVt&utm_source=qr" target="_blank">Instagram</a>
+  <div class="fc">
+    <strong>© 2025 Ton Coach Scolaire</strong> — Tous droits réservés · Reproduction interdite · L.111-1 CPI<br>Sources : <a href="https://eduscol.education.fr" target="_blank">Programme de mathématiques, cycle 4, algorithmique et programmation (Éduscol)</a> · <a href="https://scratch.mit.edu" target="_blank">Scratch, site officiel</a>
+  </div>
+</footer>
+<div class="ctp-nav" id="ctp-nav"><a href="qcm_scratch_algorithmique_troisieme.html">📝 Faire le QCM</a><a class="ctrl" href="controle_scratch_algorithmique_maths_troisieme.html">🧪 Faire le contrôle</a><a class="ctrl" href="controle_brevet_blanc_maths_troisieme.html">🧪 Faire le contrôle</a></div>
+</body>
+</html>

@@ -454,6 +454,8 @@ const data = {
         { name: 'Le Système Nerveux et les Réflexes', href: 'qcm_systeme_nerveux_reflexes_troisieme.html', nbQuestions: 12 },
       ] },
       { id: 'maths-3e', label: 'Maths', ico: '📐', cls: 'ico-maths', fiches: [
+        { name: 'Entraînement type brevet de mathématiques', href: 'fiche_brevet_maths_entrainement_troisieme.html' },
+        { name: 'Algorithmique et programmation : Scratch', href: 'fiche_scratch_algorithmique_troisieme.html' },
         { name: 'Théorème de Thalès', href: 'fiche_Theoreme_de_Thales_troisieme.html' },
         { name: 'Fonctions Lineaires et Affines', href: 'fiche_Fonctions_lineaires_affines_troisieme.html' },
         { name: 'Theoreme de Thales et sa Reciproque', href: 'fiche_Thales_reciproque_troisieme.html' },
@@ -473,6 +475,8 @@ const data = {
         { name: 'Probabilites', href: 'fiche_probabilites_troisieme.html' },
       ],
       qcms: [
+        { name: 'Entraînement type brevet de mathématiques', href: 'qcm_brevet_maths_entrainement_troisieme.html', nbQuestions: 15 },
+        { name: 'Algorithmique et programmation : Scratch', href: 'qcm_scratch_algorithmique_troisieme.html', nbQuestions: 15 },
         { name: 'Le Théorème de Thalès', href: 'qcm_theoreme_thales_troisieme.html', nbQuestions: 15 },
         { name: 'Puissances et Notation Scientifique', href: 'qcm_puissances_notation_scientifique_troisieme.html', nbQuestions: 15 },
         { name: 'Les Racines Carrées', href: 'qcm_racines_carrees_troisieme.html', nbQuestions: 14 },
@@ -492,6 +496,7 @@ const data = {
         { name: 'Équations, équations produit et inéquations du premier degré', href: 'qcm_equations_et_inequations_du_premier_degre_troisieme.html', nbQuestions: 15 },
       ] },
       { id: 'pc-3e', label: 'Physique-Chimie', ico: '⚗️', cls: 'ico-physique', fiches: [
+        { name: 'Interactions, forces et gravitation', href: 'fiche_interactions_forces_gravitation_troisieme.html' },
         { name: 'Ions et Tests Caracteristiques', href: 'fiche_Ions_et_tests_caracteristiques_troisieme.html' },
         { name: 'Circuits Electriques en Serie et en Derivation', href: 'fiche_Circuits_serie_derivation_troisieme.html' },
         { name: 'Energie Cinetique et Energie Potentielle', href: 'fiche_energie_cinetique_potentielle_troisieme.html' },
@@ -505,6 +510,7 @@ const data = {
         { name: 'Acides, bases et transformation chimique', href: 'fiche_acides_bases_transformation_chimique_troisieme.html' },
       ],
       qcms: [
+        { name: 'Interactions, forces et gravitation', href: 'qcm_interactions_forces_gravitation_troisieme.html', nbQuestions: 15 },
         { name: 'Ions et Tests Caractéristiques', href: 'qcm_ions_tests_caracteristiques_troisieme.html', nbQuestions: 13 },
         { name: 'Énergie Cinétique et Énergie Potentielle', href: 'qcm_energie_cinetique_potentielle_troisieme.html', nbQuestions: 14 },
         { name: 'Mouvement et Vitesse', href: 'qcm_mouvement_vitesse_troisieme.html', nbQuestions: 14 },
@@ -592,6 +598,20 @@ const data = {
         { name: '1944-1947 : Refonder la République, Redéfinir la Démocratie', href: 'qcm_refonder_republique_1944_1947_troisieme.html', nbQuestions: 15 },
         { name: 'La Ve République, de la République Gaullienne à l\'Alternance', href: 'qcm_ve_republique_gaullienne_alternance_troisieme.html', nbQuestions: 15 },
       ]},
+      { id: 'emc-3e', label: 'EMC', ico: '⚖️', cls: 'ico-histoire', fiches: [
+        { name: 'Acquérir et partager les valeurs de la République', href: 'fiche_valeurs_republique_emc_troisieme.html' },
+      ],
+      qcms: [
+        { name: 'Acquérir et partager les valeurs de la République', href: 'qcm_valeurs_republique_emc_troisieme.html', nbQuestions: 15 },
+      ] },
+      { id: 'tech-3e', label: 'Technologie', ico: '🔧', cls: 'ico-techno', fiches: [
+        { name: 'Programmer la pergola bioclimatique', href: 'fiche_pergola_programmation_troisieme.html' },
+        { name: 'La pergola bioclimatique : impact et gestion des informations', href: 'fiche_pergola_impact_informations_troisieme.html' },
+      ],
+      qcms: [
+        { name: 'Programmer la pergola bioclimatique', href: 'qcm_pergola_programmation_troisieme.html', nbQuestions: 15 },
+        { name: 'La pergola bioclimatique : impact et gestion des informations', href: 'qcm_pergola_impact_informations_troisieme.html', nbQuestions: 15 },
+      ] },
     ]
   },
   '2nd': {
@@ -896,14 +916,23 @@ renderTiles();
 
 // ── Contrôles : classe puis matière ──
 const controles = {
-  '3e': { 'SVT': [
+  '3e': { 'Technologie': [
+    { name: 'Programmer la pergola bioclimatique (contrôle complet)', href: 'controle_pergola_programmation_technologie_troisieme.html' },
+    { name: 'Pergola bioclimatique : impact et gestion des informations (contrôle complet)', href: 'controle_pergola_impact_informations_technologie_troisieme.html' },
+  ], 'EMC': [
+    { name: 'Acquérir et partager les valeurs de la République (contrôle complet)', href: 'controle_valeurs_republique_emc_troisieme.html' },
+  ], 'SVT': [
     { name: 'Biodiversité et évolution (contrôle complet)', href: 'controle_biodiversite_evolution_svt_troisieme.html' },
     { name: 'Génétique et ADN (contrôle complet)', href: 'controle_genetique_adn_svt_troisieme.html' },
   ], 'Physique-Chimie': [
+    { name: 'Mouvement et interactions (contrôle complet)', href: 'controle_mouvement_interactions_physique_troisieme.html' },
     { name: 'Structure des atomes et des ions (contrôle complet)', href: 'controle_atomes_ions_physique_troisieme.html' },
     { name: 'Chapitre 3 — Acides et bases (contrôle 1)', href: 'controle_acides_bases_troisieme.html' },
     { name: 'Chapitre 3 — Acides et bases (contrôle 2)', href: 'controle_acides_bases_2_troisieme.html' },
   ], 'Maths': [
+    { name: 'Sujet type brevet de mathématiques (contrôle complet)', href: 'controle_brevet_blanc_maths_troisieme.html' },
+    { name: 'Racines carrées (contrôle complet)', href: 'controle_racines_carrees_maths_troisieme.html' },
+    { name: 'Algorithmique et programmation : Scratch (contrôle complet)', href: 'controle_scratch_algorithmique_maths_troisieme.html' },
     { name: 'Fractions et équations (contrôle complet)', href: 'controle_fractions_equations_maths_troisieme.html' },
     { name: 'Développement et factorisation (contrôle complet)', href: 'controle_developpement_factorisation_maths_troisieme.html' },
     { name: 'Théorème de Thalès et réciproque (contrôle complet)', href: 'controle_theoreme_thales_maths_troisieme.html' },
@@ -930,7 +959,7 @@ const controles = {
     { name: 'La Seconde Guerre mondiale, une guerre d\'anéantissement (sujet type brevet)', href: 'controle_seconde_guerre_mondiale_histoire_troisieme.html' },
   ] },
 };
-const ctrlMatieres = ['Physique-Chimie', 'Maths', 'SVT', 'Français', 'Histoire-Géographie', 'Anglais'];
+const ctrlMatieres = ['Physique-Chimie', 'Maths', 'SVT', 'Français', 'Histoire-Géographie', 'Anglais', 'Technologie', 'EMC'];
 let ctrlClasse = '3e', ctrlMat = 'Physique-Chimie';
 function ctrlRender() {
   const cl = document.getElementById('ctrl-classes');
