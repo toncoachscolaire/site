@@ -5,7 +5,7 @@
  "totaux": {
   "fiches": 183,
   "qcms": 189,
-  "controles": 21,
+  "controles": 27,
   "etudes": {
    "choulhan-aroukh": 1943,
    "daf-yomi": 877,
@@ -123,7 +123,22 @@
        "nbQuestions": 12
       }
      ],
-     "controles": []
+     "controles": [
+      {
+       "titre": "Biodiversité et évolution (contrôle complet)",
+       "url": "controle_biodiversite_evolution_svt_troisieme.html",
+       "type": "contrôle",
+       "duree": "1 heure",
+       "bareme": "20 points"
+      },
+      {
+       "titre": "Génétique et ADN (contrôle complet)",
+       "url": "controle_genetique_adn_svt_troisieme.html",
+       "type": "contrôle",
+       "duree": "1 heure",
+       "bareme": "20 points"
+      }
+     ]
     },
     {
      "id": "maths-3e",
@@ -289,6 +304,27 @@
      ],
      "controles": [
       {
+       "titre": "Fractions et équations (contrôle complet)",
+       "url": "controle_fractions_equations_maths_troisieme.html",
+       "type": "contrôle",
+       "duree": "1 heure",
+       "bareme": "20 points"
+      },
+      {
+       "titre": "Développement et factorisation (contrôle complet)",
+       "url": "controle_developpement_factorisation_maths_troisieme.html",
+       "type": "contrôle",
+       "duree": "1 heure",
+       "bareme": "20 points"
+      },
+      {
+       "titre": "Théorème de Thalès et réciproque (contrôle complet)",
+       "url": "controle_theoreme_thales_maths_troisieme.html",
+       "type": "contrôle",
+       "duree": "1 heure",
+       "bareme": "20 points"
+      },
+      {
        "titre": "Équations et inéquations du premier degré",
        "url": "controle_equations_inequations_premier_degre_troisieme.html",
        "type": "contrôle",
@@ -406,6 +442,13 @@
       }
      ],
      "controles": [
+      {
+       "titre": "Structure des atomes et des ions (contrôle complet)",
+       "url": "controle_atomes_ions_physique_troisieme.html",
+       "type": "contrôle",
+       "duree": "1 heure",
+       "bareme": "20 points"
+      },
       {
        "titre": "Chapitre 3 — Acides et bases (contrôle 1)",
        "url": "controle_acides_bases_troisieme.html",
