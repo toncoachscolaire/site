@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-21",
+ "mis_a_jour": "2026-12-22",
  "site": "https://toncoachscolaire.fr/",
  "description": "Catalogue de toncoachscolaire.fr, généré depuis l'accueil par site_seo.py. Ne pas modifier à la main.",
  "totaux": {
@@ -7,7 +7,7 @@
   "qcms": 195,
   "controles": 34,
   "etudes": {
-   "choulhan-aroukh": 1955,
+   "choulhan-aroukh": 1959,
    "daf-yomi": 877,
    "tanakh": 1595
   }
