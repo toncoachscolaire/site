@@ -312,7 +312,7 @@
 <div class="hero">
   <h1>Révise <span class="accent">intelligemment</span><br>avec tes fiches interactives</h1>
   <p class="hero-sub">Cours · Exercices · Corrections · Du collège au lycée</p>
-  <div class="hero-cta"><a href="brevet-3eme.html" class="hero-btn">🎓 Spécial brevet 3ème</a><a href="#controles" class="hero-btn sec">📝 Contrôles corrigés</a><a href="parents.html" class="hero-btn sec">👪 Parents</a></div>
+  <div class="hero-cta"><a href="brevet-3eme.html" class="hero-btn">🎓 Spécial brevet 3ème</a><a href="bac-terminale.html" class="hero-btn">🎓 Spécial bac Terminale</a><a href="#controles" class="hero-btn sec">📝 Contrôles corrigés</a><a href="parents.html" class="hero-btn sec">👪 Parents</a></div>
 </div>
 
 <div class="tiles-section">
@@ -351,7 +351,7 @@
   Fait avec soin pour bien réviser ✏️ &nbsp;·&nbsp;
   <a href="https://www.youtube.com/@TonCoachScolaire" target="_blank">YouTube</a> &nbsp;·&nbsp;
   <a href="https://www.instagram.com/toncoachscolaire?igsh=bHo0em05OHk3bDVt&utm_source=qr" target="_blank">Instagram</a>
-  <div class="footer-links"><a href="brevet-3eme.html">Brevet 3ème</a> &nbsp;·&nbsp; <a href="parents.html">Parents</a> &nbsp;·&nbsp; <a href="revisions-3eme.html">Révisions par matière</a> &nbsp;·&nbsp; <a href="etudes.html">Études juives</a></div>
+  <div class="footer-links"><a href="brevet-3eme.html">Brevet 3ème</a> &nbsp;·&nbsp; <a href="bac-terminale.html">Bac Terminale</a> &nbsp;·&nbsp; <a href="parents.html">Parents</a> &nbsp;·&nbsp; <a href="revisions-3eme.html">Révisions par matière</a> &nbsp;·&nbsp; <a href="etudes.html">Études juives</a></div>
   <div class="footer-copy">
     <strong>© 2026 Ton Coach Scolaire</strong> — Tous droits réservés.<br>
     Reproduction, copie ou diffusion interdites sans autorisation écrite de l'auteur.<br>
@@ -804,25 +804,44 @@ const data = {
   'term': {
     label: 'Classe de Terminale', color: '#1e3a8a',
     matieres: [
-      { id: 'philo-terminale', label: 'Philosophie', ico: '💭', cls: 'ico-philo', fiches: [],
+      { id: 'philo-terminale', label: 'Philosophie', ico: '💭', cls: 'ico-philo', fiches: [
+        { name: 'Le temps', href: 'fiche_le_temps_terminale.html' },
+        { name: 'La religion', href: 'fiche_la_religion_terminale.html' },
+        { name: 'Le langage', href: 'fiche_le_langage_terminale.html' },
+        { name: 'L\'inconscient', href: 'fiche_linconscient_terminale.html' },
+        { name: 'La conscience', href: 'fiche_la_conscience_terminale.html' },
+        { name: 'L\'art', href: 'fiche_lart_terminale.html' },
+        { name: 'La nature', href: 'fiche_la_nature_terminale.html' },
+        { name: 'La technique', href: 'fiche_la_technique_terminale.html' },
+        { name: 'La raison', href: 'fiche_la_raison_terminale.html' },
+        { name: 'La vérité', href: 'fiche_la_verite_terminale.html' },
+        { name: 'La science', href: 'fiche_la_science_terminale.html' },
+        { name: 'Le devoir', href: 'fiche_le_devoir_terminale.html' },
+        { name: 'L\'État', href: 'fiche_letat_terminale.html' },
+        { name: 'La justice', href: 'fiche_la_justice_terminale.html' },
+        { name: 'Le bonheur', href: 'fiche_le_bonheur_terminale.html' },
+        { name: 'Le travail', href: 'fiche_le_travail_terminale.html' },
+        { name: 'La liberté', href: 'fiche_la_liberte_terminale.html' },
+      ],
       qcms: [
-        { name: 'La Justice', href: 'qcm_la_justice_terminale.html', nbQuestions: 13 },
-        { name: 'La Liberté', href: 'qcm_la_liberte_terminale.html', nbQuestions: 13 },
-        { name: 'La Technique', href: 'qcm_la_technique_terminale.html', nbQuestions: 12 },
-        { name: 'L\'Art', href: 'qcm_lart_terminale.html', nbQuestions: 12 },
-        { name: 'Le Bonheur', href: 'qcm_le_bonheur_terminale.html', nbQuestions: 12 },
-        { name: 'Le Devoir', href: 'qcm_le_devoir_terminale.html', nbQuestions: 13 },
+        { name: 'Le travail', href: 'qcm_le_travail_terminale.html', nbQuestions: 15 },
+        { name: 'La Justice', href: 'qcm_la_justice_terminale.html', nbQuestions: 15 },
+        { name: 'La Liberté', href: 'qcm_la_liberte_terminale.html', nbQuestions: 15 },
+        { name: 'La Technique', href: 'qcm_la_technique_terminale.html', nbQuestions: 15 },
+        { name: 'L\'Art', href: 'qcm_lart_terminale.html', nbQuestions: 15 },
+        { name: 'Le Bonheur', href: 'qcm_le_bonheur_terminale.html', nbQuestions: 15 },
+        { name: 'Le Devoir', href: 'qcm_le_devoir_terminale.html', nbQuestions: 15 },
         { name: 'Autrui', href: 'qcm_autrui_terminale.html', nbQuestions: 13 },
-        { name: 'La Conscience', href: 'qcm_la_conscience_terminale.html', nbQuestions: 13 },
-        { name: 'La Religion', href: 'qcm_la_religion_terminale.html', nbQuestions: 13 },
-        { name: 'La Vérité', href: 'qcm_la_verite_terminale.html', nbQuestions: 13 },
-        { name: 'Le Langage', href: 'qcm_le_langage_terminale.html', nbQuestions: 13 },
-        { name: 'L\'État', href: 'qcm_letat_terminale.html', nbQuestions: 13 },
-        { name: 'L\'Inconscient', href: 'qcm_linconscient_terminale.html', nbQuestions: 13 },
-        { name: 'La Nature', href: 'qcm_la_nature_terminale.html', nbQuestions: 13 },
-        { name: 'La Raison', href: 'qcm_la_raison_terminale.html', nbQuestions: 14 },
-        { name: 'La Science', href: 'qcm_la_science_terminale.html', nbQuestions: 13 },
-        { name: 'Le Temps', href: 'qcm_le_temps_terminale.html', nbQuestions: 13 },
+        { name: 'La Conscience', href: 'qcm_la_conscience_terminale.html', nbQuestions: 15 },
+        { name: 'La Religion', href: 'qcm_la_religion_terminale.html', nbQuestions: 15 },
+        { name: 'La Vérité', href: 'qcm_la_verite_terminale.html', nbQuestions: 15 },
+        { name: 'Le Langage', href: 'qcm_le_langage_terminale.html', nbQuestions: 15 },
+        { name: 'L\'État', href: 'qcm_letat_terminale.html', nbQuestions: 15 },
+        { name: 'L\'Inconscient', href: 'qcm_linconscient_terminale.html', nbQuestions: 15 },
+        { name: 'La Nature', href: 'qcm_la_nature_terminale.html', nbQuestions: 15 },
+        { name: 'La Raison', href: 'qcm_la_raison_terminale.html', nbQuestions: 15 },
+        { name: 'La Science', href: 'qcm_la_science_terminale.html', nbQuestions: 15 },
+        { name: 'Le Temps', href: 'qcm_le_temps_terminale.html', nbQuestions: 15 },
       ]},
       { id: 'ses-terminale', label: 'SES', ico: '📊', cls: 'ico-ses', fiches: [],
       qcms: [
@@ -958,8 +977,27 @@ const controles = {
     { name: 'Civils et militaires dans la Première Guerre mondiale (sujet type brevet)', href: 'controle_premiere_guerre_mondiale_histoire_troisieme.html' },
     { name: 'La Seconde Guerre mondiale, une guerre d\'anéantissement (sujet type brevet)', href: 'controle_seconde_guerre_mondiale_histoire_troisieme.html' },
   ] },
+  'term': { 'Philosophie': [
+    { name: 'Le temps (sujet type bac)', href: 'controle_le_temps_philosophie_terminale.html' },
+    { name: 'La religion (sujet type bac)', href: 'controle_la_religion_philosophie_terminale.html' },
+    { name: 'Le langage (sujet type bac)', href: 'controle_le_langage_philosophie_terminale.html' },
+    { name: 'L\'inconscient (sujet type bac)', href: 'controle_linconscient_philosophie_terminale.html' },
+    { name: 'La conscience (sujet type bac)', href: 'controle_la_conscience_philosophie_terminale.html' },
+    { name: 'L\'art (sujet type bac)', href: 'controle_lart_philosophie_terminale.html' },
+    { name: 'La nature (sujet type bac)', href: 'controle_la_nature_philosophie_terminale.html' },
+    { name: 'La technique (sujet type bac)', href: 'controle_la_technique_philosophie_terminale.html' },
+    { name: 'La raison (sujet type bac)', href: 'controle_la_raison_philosophie_terminale.html' },
+    { name: 'La vérité (sujet type bac)', href: 'controle_la_verite_philosophie_terminale.html' },
+    { name: 'La science (sujet type bac)', href: 'controle_la_science_philosophie_terminale.html' },
+    { name: 'Le devoir (sujet type bac)', href: 'controle_le_devoir_philosophie_terminale.html' },
+    { name: 'L\'État (sujet type bac)', href: 'controle_letat_philosophie_terminale.html' },
+    { name: 'La justice (sujet type bac)', href: 'controle_la_justice_philosophie_terminale.html' },
+    { name: 'Le bonheur (sujet type bac)', href: 'controle_le_bonheur_philosophie_terminale.html' },
+    { name: 'Le travail (sujet type bac)', href: 'controle_le_travail_philosophie_terminale.html' },
+    { name: 'La liberté (sujet type bac)', href: 'controle_la_liberte_philosophie_terminale.html' },
+  ], },
 };
-const ctrlMatieres = ['Physique-Chimie', 'Maths', 'SVT', 'Français', 'Histoire-Géographie', 'Anglais', 'Technologie', 'EMC'];
+const ctrlMatieres = ['Physique-Chimie', 'Maths', 'SVT', 'Français', 'Histoire-Géographie', 'Anglais', 'Technologie', 'EMC', 'Philosophie'];
 let ctrlClasse = '3e', ctrlMat = 'Physique-Chimie';
 function ctrlRender() {
   const cl = document.getElementById('ctrl-classes');

@@ -1,11 +1,11 @@
 {
- "mis_a_jour": "2026-12-22",
+ "mis_a_jour": "2026-12-23",
  "site": "https://toncoachscolaire.fr/",
  "description": "Catalogue de toncoachscolaire.fr, généré depuis l'accueil par site_seo.py. Ne pas modifier à la main.",
  "totaux": {
-  "fiches": 189,
-  "qcms": 195,
-  "controles": 34,
+  "fiches": 206,
+  "qcms": 196,
+  "controles": 51,
   "etudes": {
    "choulhan-aroukh": 1959,
    "daf-yomi": 877,
@@ -2076,37 +2076,111 @@
      "label": "Philosophie",
      "ico": "💭",
      "page": "revisions-terminale-philosophie.html",
-     "fiches": [],
+     "fiches": [
+      {
+       "titre": "Le temps",
+       "url": "fiche_le_temps_terminale.html"
+      },
+      {
+       "titre": "La religion",
+       "url": "fiche_la_religion_terminale.html"
+      },
+      {
+       "titre": "Le langage",
+       "url": "fiche_le_langage_terminale.html"
+      },
+      {
+       "titre": "L'inconscient",
+       "url": "fiche_linconscient_terminale.html"
+      },
+      {
+       "titre": "La conscience",
+       "url": "fiche_la_conscience_terminale.html"
+      },
+      {
+       "titre": "L'art",
+       "url": "fiche_lart_terminale.html"
+      },
+      {
+       "titre": "La nature",
+       "url": "fiche_la_nature_terminale.html"
+      },
+      {
+       "titre": "La technique",
+       "url": "fiche_la_technique_terminale.html"
+      },
+      {
+       "titre": "La raison",
+       "url": "fiche_la_raison_terminale.html"
+      },
+      {
+       "titre": "La vérité",
+       "url": "fiche_la_verite_terminale.html"
+      },
+      {
+       "titre": "La science",
+       "url": "fiche_la_science_terminale.html"
+      },
+      {
+       "titre": "Le devoir",
+       "url": "fiche_le_devoir_terminale.html"
+      },
+      {
+       "titre": "L'État",
+       "url": "fiche_letat_terminale.html"
+      },
+      {
+       "titre": "La justice",
+       "url": "fiche_la_justice_terminale.html"
+      },
+      {
+       "titre": "Le bonheur",
+       "url": "fiche_le_bonheur_terminale.html"
+      },
+      {
+       "titre": "Le travail",
+       "url": "fiche_le_travail_terminale.html"
+      },
+      {
+       "titre": "La liberté",
+       "url": "fiche_la_liberte_terminale.html"
+      }
+     ],
      "qcms": [
+      {
+       "titre": "Le travail",
+       "url": "qcm_le_travail_terminale.html",
+       "nbQuestions": 15
+      },
       {
        "titre": "La Justice",
        "url": "qcm_la_justice_terminale.html",
-       "nbQuestions": 13
+       "nbQuestions": 15
       },
       {
        "titre": "La Liberté",
        "url": "qcm_la_liberte_terminale.html",
-       "nbQuestions": 13
+       "nbQuestions": 15
       },
       {
        "titre": "La Technique",
        "url": "qcm_la_technique_terminale.html",
-       "nbQuestions": 12
+       "nbQuestions": 15
       },
       {
        "titre": "L'Art",
        "url": "qcm_lart_terminale.html",
-       "nbQuestions": 12
+       "nbQuestions": 15
       },
       {
        "titre": "Le Bonheur",
        "url": "qcm_le_bonheur_terminale.html",
-       "nbQuestions": 12
+       "nbQuestions": 15
       },
       {
        "titre": "Le Devoir",
        "url": "qcm_le_devoir_terminale.html",
-       "nbQuestions": 13
+       "nbQuestions": 15
       },
       {
        "titre": "Autrui",
@@ -2116,55 +2190,175 @@
       {
        "titre": "La Conscience",
        "url": "qcm_la_conscience_terminale.html",
-       "nbQuestions": 13
+       "nbQuestions": 15
       },
       {
        "titre": "La Religion",
        "url": "qcm_la_religion_terminale.html",
-       "nbQuestions": 13
+       "nbQuestions": 15
       },
       {
        "titre": "La Vérité",
        "url": "qcm_la_verite_terminale.html",
-       "nbQuestions": 13
+       "nbQuestions": 15
       },
       {
        "titre": "Le Langage",
        "url": "qcm_le_langage_terminale.html",
-       "nbQuestions": 13
+       "nbQuestions": 15
       },
       {
        "titre": "L'État",
        "url": "qcm_letat_terminale.html",
-       "nbQuestions": 13
+       "nbQuestions": 15
       },
       {
        "titre": "L'Inconscient",
        "url": "qcm_linconscient_terminale.html",
-       "nbQuestions": 13
+       "nbQuestions": 15
       },
       {
        "titre": "La Nature",
        "url": "qcm_la_nature_terminale.html",
-       "nbQuestions": 13
+       "nbQuestions": 15
       },
       {
        "titre": "La Raison",
        "url": "qcm_la_raison_terminale.html",
-       "nbQuestions": 14
+       "nbQuestions": 15
       },
       {
        "titre": "La Science",
        "url": "qcm_la_science_terminale.html",
-       "nbQuestions": 13
+       "nbQuestions": 15
       },
       {
        "titre": "Le Temps",
        "url": "qcm_le_temps_terminale.html",
-       "nbQuestions": 13
+       "nbQuestions": 15
       }
      ],
-     "controles": []
+     "controles": [
+      {
+       "titre": "Le temps (sujet type bac)",
+       "url": "controle_le_temps_philosophie_terminale.html",
+       "type": "sujet type bac",
+       "duree": "4 heures",
+       "bareme": "20 points"
+      },
+      {
+       "titre": "La religion (sujet type bac)",
+       "url": "controle_la_religion_philosophie_terminale.html",
+       "type": "sujet type bac",
+       "duree": "4 heures",
+       "bareme": "20 points"
+      },
+      {
+       "titre": "Le langage (sujet type bac)",
+       "url": "controle_le_langage_philosophie_terminale.html",
+       "type": "sujet type bac",
+       "duree": "4 heures",
+       "bareme": "20 points"
+      },
+      {
+       "titre": "L'inconscient (sujet type bac)",
+       "url": "controle_linconscient_philosophie_terminale.html",
+       "type": "sujet type bac",
+       "duree": "4 heures",
+       "bareme": "20 points"
+      },
+      {
+       "titre": "La conscience (sujet type bac)",
+       "url": "controle_la_conscience_philosophie_terminale.html",
+       "type": "sujet type bac",
+       "duree": "4 heures",
+       "bareme": "20 points"
+      },
+      {
+       "titre": "L'art (sujet type bac)",
+       "url": "controle_lart_philosophie_terminale.html",
+       "type": "sujet type bac",
+       "duree": "4 heures",
+       "bareme": "20 points"
+      },
+      {
+       "titre": "La nature (sujet type bac)",
+       "url": "controle_la_nature_philosophie_terminale.html",
+       "type": "sujet type bac",
+       "duree": "4 heures",
+       "bareme": "20 points"
+      },
+      {
+       "titre": "La technique (sujet type bac)",
+       "url": "controle_la_technique_philosophie_terminale.html",
+       "type": "sujet type bac",
+       "duree": "4 heures",
+       "bareme": "20 points"
+      },
+      {
+       "titre": "La raison (sujet type bac)",
+       "url": "controle_la_raison_philosophie_terminale.html",
+       "type": "sujet type bac",
+       "duree": "4 heures",
+       "bareme": "20 points"
+      },
+      {
+       "titre": "La vérité (sujet type bac)",
+       "url": "controle_la_verite_philosophie_terminale.html",
+       "type": "sujet type bac",
+       "duree": "4 heures",
+       "bareme": "20 points"
+      },
+      {
+       "titre": "La science (sujet type bac)",
+       "url": "controle_la_science_philosophie_terminale.html",
+       "type": "sujet type bac",
+       "duree": "4 heures",
+       "bareme": "20 points"
+      },
+      {
+       "titre": "Le devoir (sujet type bac)",
+       "url": "controle_le_devoir_philosophie_terminale.html",
+       "type": "sujet type bac",
+       "duree": "4 heures",
+       "bareme": "20 points"
+      },
+      {
+       "titre": "L'État (sujet type bac)",
+       "url": "controle_letat_philosophie_terminale.html",
+       "type": "sujet type bac",
+       "duree": "4 heures",
+       "bareme": "20 points"
+      },
+      {
+       "titre": "La justice (sujet type bac)",
+       "url": "controle_la_justice_philosophie_terminale.html",
+       "type": "sujet type bac",
+       "duree": "4 heures",
+       "bareme": "20 points"
+      },
+      {
+       "titre": "Le bonheur (sujet type bac)",
+       "url": "controle_le_bonheur_philosophie_terminale.html",
+       "type": "sujet type bac",
+       "duree": "4 heures",
+       "bareme": "20 points"
+      },
+      {
+       "titre": "Le travail (sujet type bac)",
+       "url": "controle_le_travail_philosophie_terminale.html",
+       "type": "sujet type bac",
+       "duree": "4 heures",
+       "bareme": "20 points"
+      },
+      {
+       "titre": "La liberté (sujet type bac)",
+       "url": "controle_la_liberte_philosophie_terminale.html",
+       "type": "sujet type bac",
+       "duree": "4 heures",
+       "bareme": "20 points"
+      }
+     ]
     },
     {
      "id": "ses-terminale",
