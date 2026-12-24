@@ -1,11 +1,11 @@
 {
- "mis_a_jour": "2026-12-23",
+ "mis_a_jour": "2026-12-24",
  "site": "https://toncoachscolaire.fr/",
  "description": "Catalogue de toncoachscolaire.fr, généré depuis l'accueil par site_seo.py. Ne pas modifier à la main.",
  "totaux": {
-  "fiches": 206,
+  "fiches": 207,
   "qcms": 196,
-  "controles": 51,
+  "controles": 52,
   "etudes": {
    "choulhan-aroukh": 1959,
    "daf-yomi": 877,
@@ -2078,6 +2078,10 @@
      "page": "revisions-terminale-philosophie.html",
      "fiches": [
       {
+       "titre": "Autrui",
+       "url": "fiche_autrui_terminale.html"
+      },
+      {
        "titre": "Le temps",
        "url": "fiche_le_temps_terminale.html"
       },
@@ -2185,7 +2189,7 @@
       {
        "titre": "Autrui",
        "url": "qcm_autrui_terminale.html",
-       "nbQuestions": 13
+       "nbQuestions": 15
       },
       {
        "titre": "La Conscience",
@@ -2239,6 +2243,13 @@
       }
      ],
      "controles": [
+      {
+       "titre": "Autrui (sujet type bac)",
+       "url": "controle_autrui_philosophie_terminale.html",
+       "type": "sujet type bac",
+       "duree": "4 heures",
+       "bareme": "20 points"
+      },
       {
        "titre": "Le temps (sujet type bac)",
        "url": "controle_le_temps_philosophie_terminale.html",
