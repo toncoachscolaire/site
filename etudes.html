@@ -3,13 +3,13 @@
 <head>
   <meta charset="UTF-8">
 <!-- seo:debut -->
-<meta name="description" content="Études juives : Choulhan Aroukh, Daf Yomi et Tanakh, en hébreu et en français, avec commentaires, synthèses et QCM.">
+<meta name="description" content="Études juives : Choulhan Aroukh, Daf Yomi, Tanakh, calendrier juif et halakha des fêtes, avec sources, synthèses et QCM.">
 <link rel="canonical" href="https://toncoachscolaire.fr/etudes.html">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Ton Coach Scolaire">
 <meta property="og:locale" content="fr_FR">
 <meta property="og:title" content="Études">
-<meta property="og:description" content="Études juives : Choulhan Aroukh, Daf Yomi et Tanakh, en hébreu et en français, avec commentaires, synthèses et QCM.">
+<meta property="og:description" content="Études juives : Choulhan Aroukh, Daf Yomi, Tanakh, calendrier juif et halakha des fêtes, avec sources, synthèses et QCM.">
 <meta property="og:url" content="https://toncoachscolaire.fr/etudes.html">
 <meta property="og:image" content="https://toncoachscolaire.fr/og-etudes.png">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
@@ -128,6 +128,8 @@
     .projet-daf-yomi { background: linear-gradient(135deg, #f0fdfa 0%, #d9f5f2 100%); }
     .projet-tanakh   { background: linear-gradient(135deg, #f5f3ff 0%, #ede9fe 100%); }
     .projet-mb       { background: linear-gradient(135deg, #fff7ed 0%, #ffedd5 100%); }
+    .projet-fetes    { background: linear-gradient(135deg, #101c3d 0%, #1d2f66 100%); color: #fff; border-bottom: 4px solid #c9a227; }
+    .projet-fetes .projet-nom-heb, .projet-fetes .projet-desc { color: #f0dca0; }
     .projet-avenir   { background: var(--surface2); }
     [data-theme="dark"] .projet-daf-yomi { background: linear-gradient(135deg, #0e2b28 0%, #16303e 100%); }
     [data-theme="dark"] .projet-tanakh   { background: linear-gradient(135deg, #2e1065 0%, #2c1e3a 100%); }
@@ -207,7 +209,7 @@ fetch('pub.html').then(r => r.ok ? r.text() : '').then(html => {
 
 <div class="hero">
   <h1>Espace <span class="accent">Études</span></h1>
-  <p class="hero-sub">Daf Yomi, Tanakh, Choulhan Aroukh — apprends les textes source, à ton rythme</p>
+  <p class="hero-sub">Daf Yomi, Tanakh, Choulhan Aroukh, fêtes et calendrier — apprends les textes source, à ton rythme</p>
 </div>
 
 <div class="projets-section">
@@ -234,6 +236,22 @@ fetch('pub.html').then(r => r.ok ? r.text() : '').then(html => {
       <div class="projet-nom">Choulhan Aroukh</div>
       <div class="projet-nom-heb">שולחן ערוך</div>
       <div class="projet-desc">Étudie toute la Halakha siman par siman — Orah 'Haïm (avec la Michna Beroura), Yoré Dé'a, Even Ha'ezer et 'Hochen Michpat, avec texte vocalisé, traduction et lois pratiques.</div>
+    </a>
+
+    <a href="halakha-moment/index.html" class="projet-card projet-fetes">
+      <div class="projet-badge" data-compteur="halakha-moment">1 fiche</div>
+      <div class="projet-emoji">🕯️</div>
+      <div class="projet-nom">Halakha du moment</div>
+      <div class="projet-nom-heb">הלכה בזמנה</div>
+      <div class="projet-desc">Se préparer à chaque fête : les simanim réunis, les échéances, les bénédictions et les cas fréquents.</div>
+    </a>
+
+    <a href="calendrier-juif/index.html" class="projet-card projet-fetes">
+      <div class="projet-badge" data-compteur="calendrier-juif">1 fiche</div>
+      <div class="projet-emoji">🗓️</div>
+      <div class="projet-nom">Calendrier juif</div>
+      <div class="projet-nom-heb">לוח השנה</div>
+      <div class="projet-desc">Fêtes, jeûnes, hiloulot et dates de l'histoire juive, avec leurs sources et un QCM.</div>
     </a>
   </div>
 </div>

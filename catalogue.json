@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-24",
+ "mis_a_jour": "2026-12-25",
  "site": "https://toncoachscolaire.fr/",
  "description": "Catalogue de toncoachscolaire.fr, généré depuis l'accueil par site_seo.py. Ne pas modifier à la main.",
  "totaux": {
@@ -9,8 +9,36 @@
   "etudes": {
    "choulhan-aroukh": 1959,
    "daf-yomi": 877,
-   "tanakh": 1595
+   "tanakh": 1595,
+   "calendrier-juif": 2,
+   "halakha-moment": 2
   }
+ },
+ "calendrier-juif": {
+  "fiches": 1,
+  "liste": [
+   {
+    "titre": "La hiloula de Baba Sali",
+    "url": "calendrier-juif/baba-sali.html",
+    "date_hebraique": "4 Chevat",
+    "date_civile": "mardi 12 janvier 2027",
+    "mots": 2988,
+    "questions": 14
+   }
+  ]
+ },
+ "halakha-moment": {
+  "fiches": 1,
+  "liste": [
+   {
+    "titre": "Tou Bichevat : les fruits et leurs bénédictions",
+    "url": "halakha-moment/tou-bichevat.html",
+    "date_hebraique": "15 Chevat",
+    "date_civile": "Chabbat 23 janvier 2027",
+    "mots": 4040,
+    "questions": 15
+   }
+  ]
  },
  "niveaux": [
   {
