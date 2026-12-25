@@ -10,12 +10,12 @@
    "choulhan-aroukh": 1959,
    "daf-yomi": 877,
    "tanakh": 1595,
-   "calendrier-juif": 5,
-   "halakha-moment": 2
+   "calendrier-juif": 9,
+   "halakha-moment": 4
   }
  },
  "calendrier-juif": {
-  "fiches": 4,
+  "fiches": 8,
   "liste": [
    {
     "titre": "La hiloula de Baba Sali",
@@ -48,11 +48,43 @@
     "date_civile": "mardi 2 février 2027",
     "mots": 2583,
     "questions": 14
+   },
+   {
+    "titre": "Pourquoi deux Adar ?",
+    "url": "calendrier-juif/deux-adar.html",
+    "date_hebraique": "1er Adar I",
+    "date_civile": "lundi 8 février 2027",
+    "mots": 2471,
+    "questions": 14
+   },
+   {
+    "titre": "Le Rogatchover : la mémoire et l'idée",
+    "url": "calendrier-juif/rogatchover.html",
+    "date_hebraique": "11 Adar I",
+    "date_civile": "jeudi 18 février 2027",
+    "mots": 2475,
+    "questions": 14
+   },
+   {
+    "titre": "Rabbi Chlomo Zalman Auerbach : la loi avec un sourire",
+    "url": "calendrier-juif/shlomo-zalman-auerbach.html",
+    "date_hebraique": "20 Adar I",
+    "date_civile": "Chabbat 27 février 2027",
+    "mots": 2482,
+    "questions": 14
+   },
+   {
+    "titre": "Chabbat Chekalim et les quatre parachiot",
+    "url": "calendrier-juif/chekalim.html",
+    "date_hebraique": "27 Adar I 5787",
+    "date_civile": "samedi 6 mars 2027",
+    "mots": 2560,
+    "questions": 14
    }
   ]
  },
  "halakha-moment": {
-  "fiches": 1,
+  "fiches": 3,
   "liste": [
    {
     "titre": "Tou Bichevat : les fruits et leurs bénédictions",
@@ -60,6 +92,22 @@
     "date_hebraique": "15 Chevat",
     "date_civile": "Chabbat 23 janvier 2027",
     "mots": 4040,
+    "questions": 15
+   },
+   {
+    "titre": "Les quatre parachiot : Chekalim, Zakhor, Para, HaHodech",
+    "url": "halakha-moment/quatre-parachiot.html",
+    "date_hebraique": "27 Adar I au 25 Adar II",
+    "date_civile": "du 6 mars au 3 avril 2027",
+    "mots": 3226,
+    "questions": 15
+   },
+   {
+    "titre": "Pourim : le guide complet de la journée",
+    "url": "halakha-moment/pourim.html",
+    "date_hebraique": "13 et 14 Adar II",
+    "date_civile": "22 et 23 mars 2027",
+    "mots": 3241,
     "questions": 15
    }
   ]
