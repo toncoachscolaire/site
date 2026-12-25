@@ -10,12 +10,12 @@
    "choulhan-aroukh": 1959,
    "daf-yomi": 877,
    "tanakh": 1595,
-   "calendrier-juif": 17,
-   "halakha-moment": 5
+   "calendrier-juif": 18,
+   "halakha-moment": 6
   }
  },
  "calendrier-juif": {
-  "fiches": 16,
+  "fiches": 17,
   "liste": [
    {
     "titre": "La hiloula de Baba Sali",
@@ -130,6 +130,14 @@
     "questions": 14
    },
    {
+    "titre": "Pessah : de la nuit d'Égypte à la table du Seder",
+    "url": "calendrier-juif/pessah.html",
+    "date_hebraique": "15 au 22 Nissan",
+    "date_civile": "21 au 29 avril 2027",
+    "mots": 2507,
+    "questions": 14
+   },
+   {
     "titre": "Yom HaShoah : un nom pour chacun",
     "url": "calendrier-juif/yom-hashoah.html",
     "date_hebraique": "27 Nissan",
@@ -148,7 +156,7 @@
   ]
  },
  "halakha-moment": {
-  "fiches": 4,
+  "fiches": 5,
   "liste": [
    {
     "titre": "Tou Bichevat : les fruits et leurs bénédictions",
@@ -180,6 +188,14 @@
     "date_hebraique": "13 et 14 Nissan",
     "date_civile": "20 et 21 avril 2027",
     "mots": 3588,
+    "questions": 15
+   },
+   {
+    "titre": "Pessah 2 : le Seder pas à pas",
+    "url": "halakha-moment/pessah-seder.html",
+    "date_hebraique": "15 et 16 Nissan",
+    "date_civile": "21 et 22 avril 2027, au soir",
+    "mots": 3516,
     "questions": 15
    }
   ]
