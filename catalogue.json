@@ -10,12 +10,12 @@
    "choulhan-aroukh": 1959,
    "daf-yomi": 877,
    "tanakh": 1595,
-   "calendrier-juif": 2,
+   "calendrier-juif": 5,
    "halakha-moment": 2
   }
  },
  "calendrier-juif": {
-  "fiches": 1,
+  "fiches": 4,
   "liste": [
    {
     "titre": "La hiloula de Baba Sali",
@@ -23,6 +23,30 @@
     "date_hebraique": "4 Chevat",
     "date_civile": "mardi 12 janvier 2027",
     "mots": 2988,
+    "questions": 14
+   },
+   {
+    "titre": "Yud Chevat : la perte et la reprise",
+    "url": "calendrier-juif/yud-chevat.html",
+    "date_hebraique": "10 Chevat",
+    "date_civile": "lundi 18 janvier 2027",
+    "mots": 2801,
+    "questions": 14
+   },
+   {
+    "titre": "Tou Bichevat : le nouvel an de l'arbre",
+    "url": "calendrier-juif/tou-bichevat.html",
+    "date_hebraique": "15 Chevat",
+    "date_civile": "Chabbat 23 janvier 2027",
+    "mots": 2507,
+    "questions": 14
+   },
+   {
+    "titre": "Rabbi Israël Salanter : apprendre à devenir meilleur",
+    "url": "calendrier-juif/israel-salanter.html",
+    "date_hebraique": "25 Chevat",
+    "date_civile": "mardi 2 février 2027",
+    "mots": 2583,
     "questions": 14
    }
   ]
