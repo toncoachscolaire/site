@@ -283,7 +283,7 @@ window.onload=()=>showTab('t1');
     </div>
   </div>
 </header>
-<div class="ctp-nav" id="ctp-nav"><a href="qcm_Thales_reciproque_troisieme.html">📝 Faire le QCM</a><a class="ctrl" href="controle_theoreme_thales_maths_troisieme.html">🧪 Faire le contrôle</a></div>
+<div class="ctp-nav" id="ctp-nav"><a href="qcm_thales_reciproque_troisieme.html">📝 Faire le QCM</a><a class="ctrl" href="controle_theoreme_thales_maths_troisieme.html">🧪 Faire le contrôle</a></div>
 
 
 <div class="cs">
@@ -418,10 +418,12 @@ h = (1,5 x 12)/2 = 9 m : l arbre mesure 9 metres</div>
   <div class="cours c2">
     <div class="clbl">📖 Deux exemples résolus</div>
     <div class="ex"><b>Cas 1 — les droites sont parallèles</b>
-AB=6, AD=9, AC=8, AE=12
-AB/AD = 6/9 = 2/3
-AC/AE = 8/12 = 2/3
-Les rapports sont egaux -&gt; (BC) // (DE) d apres la reciproque</div>
+D est sur le segment [AB] et E est sur le segment [AC].
+AD=6, AB=9, AE=8, AC=12
+AD/AB = 6/9 = 2/3
+AE/AC = 8/12 = 2/3
+Les rapports sont égaux et les points A, D, B et A, E, C sont alignés dans le même ordre -&gt; (DE) // (BC) d'après la réciproque du théorème de Thalès</div>
+    <div class="tip"><b>Méthode</b>D est sur le segment AB, donc AD est plus petit que AB : le rapport se lit petit segment sur grand segment.</div>
   </div>
 
   <div class="pr"><div class="pb"><div class="pf pf2" id="pb-t2"></div></div><div class="pt2" id="pt-t2">0 / 0</div></div>
@@ -440,14 +442,14 @@ Les rapports sont egaux -&gt; (BC) // (DE) d apres la reciproque</div>
 <div class="div">⭐⭐ Intermédiaire</div>
 <div class="exo">
     <div class="exo-hd">Q2 <span class="lvl lm">Intermédiaire</span></div>
-    <div class="ctx">Avec les memes secantes en A : AB=4, AD=6, AC=5, AE=8.</div>
-    <p>Les droites (BC) et (DE) sont-elles parallèles ? Justifie ta réponse en calculant les deux rapports.</p>
+    <div class="ctx">Dans un triangle ABC, D est sur [AB] et E est sur [AC]. On donne : AD=4, AB=6, AE=5, AC=8.</div>
+    <p>Les droites (DE) et (BC) sont-elles parallèles ? Justifie ta réponse en calculant les deux rapports.</p>
     <button class="bg btn" onclick="toggle('q22')">📋 Correction</button>
     <div class="corr" id="q22">
-      <div class="s">On calcule AB/AD = 4/6 = 2/3 (environ 0,667)</div>
-      <div class="s">On calcule AC/AE = 5/8 = 0,625</div>
+      <div class="s">On calcule AD/AB = 4/6 = 2/3 (environ 0,667)</div>
+      <div class="s">On calcule AE/AC = 5/8 = 0,625</div>
       <div class="s">Comme 2/3 est different de 5/8 (0,667 ≠ 0,625), les rapports ne sont pas egaux.</div>
-      <div class="s"><span class="hi">Les droites (BC) et (DE) ne sont donc PAS paralleles</span>, d apres la contraposee de la reciproque de Thales.</div>
+      <div class="s"><span class="hi">Les droites (DE) et (BC) ne sont donc PAS parallèles</span>, d'après la contraposée du théorème de Thalès.</div>
     </div>
   </div>
 </div>
@@ -464,7 +466,7 @@ Les rapports sont egaux -&gt; (BC) // (DE) d apres la reciproque</div>
     <button class="bg btn" onclick="toggle('pb1')">📋 Correction</button>
     <div class="corr" id="pb1">
       <div class="s">Les droites (BM) et (PC) sont secantes en A. Comme (BP) est parallele a (MC), on peut appliquer le theoreme de Thales dans la configuration papillon, en ecrivant les rapports depuis le sommet commun A.</div>
-      <div class="s">Le theoreme de Thales donne : AB/AM = AP/AC (on associe chaque cote du petit triangle au cote correspondant du grand triangle, tous deux passant par A).</div>
+      <div class="s">Le theoreme de Thales donne : AB/AM = AP/AC (on associe chaque côté du triangle ABP au côté correspondant du triangle AMC, tous deux partant de A ; ici ABP est le plus grand des deux, donc ces rapports sont supérieurs à 1).</div>
       <div class="s">On remplace par les valeurs connues : 7/4 = 6/AC</div>
       <div class="s">On resout par produit en croix : AC = (6 x 4)/7</div>
       <div class="s"><span class="hi">AC = 24/7 ≈ 3,43 cm</span> (on peut arrondir au centieme, ou laisser la fraction exacte 24/7 cm selon la consigne du professeur).</div>
@@ -531,7 +533,7 @@ Les rapports sont egaux -&gt; (BC) // (DE) d apres la reciproque</div>
     <div class="cehd"><div class="cen cen2">Exercice 1 — Calcul direct</div><div class="cpts cpts2">5 pts</div></div>
     
     <div class="csub">
-      <b> — 5 pts</b>Dans un triangle ABC, D sur [AB] et E sur [AC], avec (DE)//(BC). On donne AD=2cm, DB=3cm, AE=4cm, DE=3,5cm, BC=7cm. Calcule la longueur EC.
+      <b> — 5 pts</b>Dans un triangle ABC, D sur [AB] et E sur [AC], avec (DE)//(BC). On donne AD=2cm, DB=3cm, AE=4cm, DE=2,8cm, BC=7cm. Calcule la longueur EC.
       <div class="ans xt">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc1')">📋 Correction </button>
@@ -563,15 +565,15 @@ Les rapports sont egaux -&gt; (BC) // (DE) d apres la reciproque</div>
     <div class="cehd"><div class="cen cen2">Exercice 3 — Utiliser la réciproque</div><div class="cpts cpts2">6 pts</div></div>
     
     <div class="csub">
-      <b> — 6 pts</b>Deux droites sécantes en A. On donne : AB=3cm, AD=4,5cm, AC=5cm, AE=7,5cm. Les points sont alignés dans le même ordre. Les droites (BC) et (DE) sont-elles parallèles ? Justifie.
+      <b> — 6 pts</b>Dans un triangle ABC, D est sur [AB] et E est sur [AC]. On donne : AD=3cm, AB=4,5cm, AE=5cm, AC=7,5cm. Les droites (DE) et (BC) sont-elles parallèles ? Justifie.
       <div class="ans xt">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc3')">📋 Correction </button>
     <div class="cco" id="cc3"><div class="ccoh">✔ Correction — Barème : 6 points : 2 pts par rapport calculé, 2 pts conclusion</div><div class="ccob">
-      <span class="l">On calcule AB/AD = 3/4,5 = 2/3</span>
-      <span class="l">On calcule AC/AE = 5/7,5 = 2/3</span>
-      <span class="l">Les deux rapports sont egaux (2/3 = 2/3), et les points sont alignes dans le meme ordre.</span>
-      <span class="l"><span class="hi">D apres la reciproque du theoreme de Thales, les droites (BC) et (DE) sont paralleles.</span></span>
+      <span class="l">On calcule AD/AB = 3/4,5 = 2/3</span>
+      <span class="l">On calcule AE/AC = 5/7,5 = 2/3</span>
+      <span class="l">Les deux rapports sont egaux (2/3 = 2/3), et les points A, D, B et A, E, C sont alignés dans le même ordre.</span>
+      <span class="l"><span class="hi">D'après la réciproque du théorème de Thalès, les droites (DE) et (BC) sont parallèles.</span></span>
     </div></div>
   </div>
 
@@ -617,6 +619,6 @@ Les rapports sont egaux -&gt; (BC) // (DE) d apres la reciproque</div>
     <strong>© 2025 Ton Coach Scolaire</strong> — Tous droits réservés · Reproduction interdite · L.111-1 CPI<br>Sources : <a href="https://www.excellence-maths.fr/ressource/reciproque-theoreme-thales/" target="_blank">Excellence Maths</a> · <a href="https://cours-et-fiches.com/college/maths/theoreme-de-thales/" target="_blank">Cours et Fiches</a> · <a href="https://groupe-reussite.fr/ressources/cours-en-ligne-exercices-corriges-theoreme-de-thales/" target="_blank">Groupe Réussite</a>
   </div>
 </footer>
-<div class="ctp-nav" id="ctp-nav"><a href="qcm_Thales_reciproque_troisieme.html">📝 Faire le QCM</a><a class="ctrl" href="controle_theoreme_thales_maths_troisieme.html">🧪 Faire le contrôle</a></div>
+<div class="ctp-nav" id="ctp-nav"><a href="qcm_thales_reciproque_troisieme.html">📝 Faire le QCM</a><a class="ctrl" href="controle_theoreme_thales_maths_troisieme.html">🧪 Faire le contrôle</a></div>
 </body>
 </html>
