@@ -10,13 +10,21 @@
    "choulhan-aroukh": 1959,
    "daf-yomi": 877,
    "tanakh": 1595,
-   "calendrier-juif": 18,
+   "calendrier-juif": 21,
    "halakha-moment": 6
   }
  },
  "calendrier-juif": {
-  "fiches": 17,
+  "fiches": 20,
   "liste": [
+   {
+    "titre": "Le Rambam (Maïmonide) : le médecin qui mit la Torah en ordre",
+    "url": "calendrier-juif/rambam.html",
+    "date_hebraique": "20 Tevet",
+    "date_civile": "19 janvier 2028",
+    "mots": 2459,
+    "questions": 14
+   },
    {
     "titre": "La hiloula de Baba Sali",
     "url": "calendrier-juif/baba-sali.html",
@@ -151,6 +159,22 @@
     "date_hebraique": "4 et 5 Iyar",
     "date_civile": "11 et 12 mai 2027",
     "mots": 2486,
+    "questions": 14
+   },
+   {
+    "titre": "Lag BaOmer et Rabbi Chimon bar Yohaï : le secret du 33e jour",
+    "url": "calendrier-juif/lag-baomer.html",
+    "date_hebraique": "18 Iyar",
+    "date_civile": "25 mai 2027",
+    "mots": 2526,
+    "questions": 14
+   },
+   {
+    "titre": "Yom Yerushalayim : la ville coupée en deux",
+    "url": "calendrier-juif/yom-yerushalayim.html",
+    "date_hebraique": "28 Iyar",
+    "date_civile": "4 juin 2027",
+    "mots": 2501,
     "questions": 14
    }
   ]
