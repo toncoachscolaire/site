@@ -10,12 +10,12 @@
    "choulhan-aroukh": 1959,
    "daf-yomi": 877,
    "tanakh": 1595,
-   "calendrier-juif": 14,
-   "halakha-moment": 4
+   "calendrier-juif": 17,
+   "halakha-moment": 5
   }
  },
  "calendrier-juif": {
-  "fiches": 13,
+  "fiches": 16,
   "liste": [
    {
     "titre": "La hiloula de Baba Sali",
@@ -120,11 +120,35 @@
     "date_civile": "samedi 3 et jeudi 8 avril 2027",
     "mots": 2454,
     "questions": 14
+   },
+   {
+    "titre": "Chabbat HaGadol : l'agneau au pied du lit",
+    "url": "calendrier-juif/chabbat-hagadol.html",
+    "date_hebraique": "10 Nissan",
+    "date_civile": "17 avril 2027",
+    "mots": 2731,
+    "questions": 14
+   },
+   {
+    "titre": "Yom HaShoah : un nom pour chacun",
+    "url": "calendrier-juif/yom-hashoah.html",
+    "date_hebraique": "27 Nissan",
+    "date_civile": "4 mai 2027",
+    "mots": 2678,
+    "questions": 14
+   },
+   {
+    "titre": "Yom Hazikaron et Yom Haatsmaout : des larmes à la joie",
+    "url": "calendrier-juif/yom-hazikaron-haatsmaout.html",
+    "date_hebraique": "4 et 5 Iyar",
+    "date_civile": "11 et 12 mai 2027",
+    "mots": 2486,
+    "questions": 14
    }
   ]
  },
  "halakha-moment": {
-  "fiches": 3,
+  "fiches": 4,
   "liste": [
    {
     "titre": "Tou Bichevat : les fruits et leurs bénédictions",
@@ -148,6 +172,14 @@
     "date_hebraique": "13 et 14 Adar II",
     "date_civile": "22 et 23 mars 2027",
     "mots": 3241,
+    "questions": 15
+   },
+   {
+    "titre": "Pessah 1 : préparer la maison",
+    "url": "halakha-moment/pessah-maison.html",
+    "date_hebraique": "13 et 14 Nissan",
+    "date_civile": "20 et 21 avril 2027",
+    "mots": 3588,
     "questions": 15
    }
   ]
