@@ -10,12 +10,12 @@
    "choulhan-aroukh": 1959,
    "daf-yomi": 877,
    "tanakh": 1595,
-   "calendrier-juif": 9,
+   "calendrier-juif": 14,
    "halakha-moment": 4
   }
  },
  "calendrier-juif": {
-  "fiches": 8,
+  "fiches": 13,
   "liste": [
    {
     "titre": "La hiloula de Baba Sali",
@@ -79,6 +79,46 @@
     "date_hebraique": "27 Adar I 5787",
     "date_civile": "samedi 6 mars 2027",
     "mots": 2560,
+    "questions": 14
+   },
+   {
+    "titre": "Le 7 Adar : Moché, l'homme sans tombeau",
+    "url": "calendrier-juif/7-adar.html",
+    "date_hebraique": "7 Adar II 5787",
+    "date_civile": "mardi 16 mars 2027",
+    "mots": 2480,
+    "questions": 14
+   },
+   {
+    "titre": "Chabbat Zakhor : se souvenir d'Amalek",
+    "url": "calendrier-juif/zakhor.html",
+    "date_hebraique": "11 Adar II 5787",
+    "date_civile": "samedi 20 mars 2027",
+    "mots": 2406,
+    "questions": 14
+   },
+   {
+    "titre": "Le jeûne d'Esther et Pourim",
+    "url": "calendrier-juif/esther-pourim.html",
+    "date_hebraique": "13 et 14 Adar II 5787",
+    "date_civile": "lundi 22 et mardi 23 mars 2027",
+    "mots": 2470,
+    "questions": 14
+   },
+   {
+    "titre": "1492 : le décret de l'Alhambra et l'Inquisition",
+    "url": "calendrier-juif/alhambra.html",
+    "date_hebraique": "22 Adar II 5787",
+    "date_civile": "mercredi 31 mars 2027",
+    "mots": 2530,
+    "questions": 14
+   },
+   {
+    "titre": "Chabbat HaHodech et Roch Hodech Nissan",
+    "url": "calendrier-juif/hahodech.html",
+    "date_hebraique": "25 Adar II et 1er Nissan 5787",
+    "date_civile": "samedi 3 et jeudi 8 avril 2027",
+    "mots": 2454,
     "questions": 14
    }
   ]
