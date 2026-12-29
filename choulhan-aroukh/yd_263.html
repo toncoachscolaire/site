@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yoré Dé&#x27;a 263 – Quand la santé de l&#x27;enfant est en jeu — Ton Coach Scolaire</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Frank+Ruhl+Libre:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+
+:root{
+  --primaire:#b45309; --primaire-clair:#fff7ed; --texte-primaire:#7c2d12;
+  --secondaire:#0f766e; --secondaire-clair:#f0fdfa;
+  --ink:#0f172a; --ink2:#475569; --card:#fff; --surface2:#f8fafc;
+  --shadow-card:0 1px 3px rgba(0,0,0,.08);
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:'Plus Jakarta Sans',sans-serif;background:#f8fafc;color:var(--ink)}
+header{background:linear-gradient(135deg,#2b1405 0%,#7c2d12 50%,#b45309 100%);padding:28px 16px;color:#fff}
+.hi{max-width:980px;margin:auto}
+.hi img{height:40px;margin-bottom:10px}
+.hbdg{display:inline-block;background:rgba(255,255,255,.15);padding:4px 12px;border-radius:20px;font-size:.72rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;margin-bottom:10px}
+.hi h1{margin:6px 0;font-size:1.6rem;font-weight:800}
+.hi p{margin:0;opacity:.85;font-size:.95rem}
+.tw{background:#fff;border-bottom:1px solid #e2e8f0;position:sticky;top:0;z-index:10}
+.tabs{max-width:980px;margin:auto;display:flex;gap:4px;padding:8px 16px;overflow-x:auto}
+.tab{border:none;background:transparent;padding:10px 16px;border-radius:10px;font-weight:700;font-size:.88rem;cursor:pointer;color:var(--ink2);white-space:nowrap}
+.tab.active{background:var(--primaire-clair);color:var(--texte-primaire)}
+main{max-width:980px;margin:auto;padding:20px 16px 40px}
+.sec{display:none}
+.sec.active{display:block}
+.bloc-texte{background:var(--card);border-radius:16px;box-shadow:var(--shadow-card);overflow:hidden;margin-bottom:16px}
+.bloc-hd{padding:14px 18px;background:var(--primaire-clair);color:var(--texte-primaire);font-weight:800;font-size:.9rem;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.toggle-btn{background:#fff;border:1px solid var(--primaire);color:var(--primaire);border-radius:20px;padding:5px 14px;font-size:.75rem;font-weight:700;cursor:pointer;margin-left:4px}
+.bloc-corps{padding:18px}
+.texte-heb{font-family:'Frank Ruhl Libre','Times New Roman',serif;direction:rtl;text-align:right;font-size:1.2rem;line-height:1.9;color:var(--ink)}
+.texte-heb p,.texte-fr p{margin:0 0 14px}
+.texte-heb p:last-child,.texte-fr p:last-child{margin-bottom:0}
+.texte-fr{font-size:1rem;line-height:1.75;color:var(--ink);margin-top:14px;padding-top:14px;border-top:1px dashed #e2e8f0}
+.texte-fr.masque,.texte-heb.masque{display:none}
+.ref-mb{color:var(--primaire);font-weight:700;font-size:.6em;margin:0 1px}
+.langue-note{font-size:.72rem;color:var(--ink2);font-style:italic;margin-top:8px}
+.synthese-bloc{background:var(--card);border-radius:16px;box-shadow:var(--shadow-card);padding:20px}
+.synthese-bloc p{margin:0 0 14px;line-height:1.75;font-size:.98rem}
+.synthese-bloc p:last-child{margin-bottom:0}
+.synthese-bloc ul,.synthese-bloc ol{margin:0 0 14px;padding-left:22px;line-height:1.7}
+.synthese-bloc b{color:var(--texte-primaire)}
+.synthese-bloc h4{font-size:.92rem;font-weight:800;color:var(--secondaire);margin:20px 0 10px;padding-top:14px;border-top:1px solid #e2e8f0}
+.synthese-bloc h4:first-child{margin-top:0;padding-top:0;border-top:none}
+.synthese-bloc table{font-family:'Plus Jakarta Sans',sans-serif;width:100%;border-collapse:collapse;margin:12px 0}
+.synthese-bloc table th,.synthese-bloc table td{padding:8px;text-align:left;border:1px solid #e2e8f0;vertical-align:top}
+.synthese-bloc table th{background:var(--surface2)}
+.halakha-bloc{background:var(--primaire-clair);border-radius:16px;padding:20px;box-shadow:var(--shadow-card)}
+.halakha-bloc p{margin:0 0 14px;line-height:1.75;font-size:.98rem}
+.halakha-bloc ul,.halakha-bloc ol{margin:0 0 14px;padding-left:22px;line-height:1.7}
+.halakha-bloc b{color:var(--texte-primaire)}
+.halakha-bloc h4{font-size:.92rem;font-weight:800;color:var(--texte-primaire);margin:18px 0 10px}
+.halakha-bloc h4:first-child{margin-top:0}
+.halakha-bloc table{width:100%;border-collapse:collapse;margin:12px 0;background:#fff}
+.halakha-bloc table th,.halakha-bloc table td{padding:8px;text-align:left;border:1px solid #e2e8f0;vertical-align:top}
+.halakha-bloc table th{background:var(--surface2)}
+.vide{color:var(--ink2);font-style:italic;font-size:.9rem;padding:20px;text-align:center}
+footer{text-align:center;padding:24px 16px;font-size:.82rem;color:var(--ink2)}
+footer a{color:var(--primaire)}
+.fc{margin-top:10px;font-size:.75rem}
+@media(max-width:600px){.hi h1{font-size:1.3rem}.texte-heb{font-size:1.05rem}}
+.hnav{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.hbtn{display:inline-block;background:rgba(255,255,255,.16);color:#fff;text-decoration:none;font-weight:700;font-size:.82rem;padding:8px 14px;border-radius:12px;border:1px solid rgba(255,255,255,.25)}
+.hbtn:hover{background:rgba(255,255,255,.28)}
+.hbtn.qcm{background:#fff;color:var(--texte-primaire);border-color:#fff}
+.modes{display:flex;gap:6px;flex-wrap:wrap}
+.mode-btn{background:#fff;border:1px solid var(--primaire);color:var(--primaire);border-radius:20px;padding:5px 14px;font-size:.75rem;font-weight:700;cursor:pointer}
+.mode-btn.on{background:var(--primaire);color:#fff}
+.seif-nav{display:flex;gap:6px;flex-wrap:wrap;padding:12px 18px;border-bottom:1px solid #eef2f7;background:#fff}
+.seif-nav a{min-width:30px;text-align:center;text-decoration:none;font-size:.75rem;font-weight:700;color:var(--ink2);background:var(--surface2);border-radius:8px;padding:4px 6px}
+.seif-nav a:hover{background:var(--primaire-clair);color:var(--texte-primaire)}
+.intro-fr{padding:14px 18px;color:var(--ink2);font-size:.95rem;line-height:1.6;border-bottom:1px solid #eef2f7}
+.seif{padding:18px;border-bottom:1px solid #eef2f7;scroll-margin-top:64px}
+.seif:last-child{border-bottom:none}
+.seif-num{display:inline-block;background:var(--primaire);color:#fff;font-weight:800;font-size:.72rem;border-radius:8px;padding:3px 10px;margin-bottom:10px;letter-spacing:.03em}
+.seif .texte-fr{margin-top:12px;padding-top:12px}
+.bil[data-mode="fr"] .seif>.texte-heb{display:none}
+.bil[data-mode="fr"] .seif>.texte-fr{margin-top:0;padding-top:0;border-top:none}
+.bil[data-mode="heb"] .seif>.texte-fr{display:none}
+.bil .heb-s{display:none}
+.bil.sans-nikud .heb-n{display:none}
+.bil.sans-nikud .heb-s{display:block}
+.notes{margin-top:12px;border:1px solid #e2e8f0;border-radius:12px;background:var(--surface2);overflow:hidden}
+.notes>summary{cursor:pointer;padding:10px 14px;font-weight:700;font-size:.84rem;color:var(--secondaire);list-style:none;display:flex;justify-content:space-between;align-items:center;gap:8px}
+.notes>summary::-webkit-details-marker{display:none}
+.notes>summary::after{content:"▾";font-size:1rem;color:var(--ink2)}
+.notes[open]>summary::after{content:"▴"}
+.notes[open]>summary{border-bottom:1px solid #e2e8f0}
+.note{padding:12px 14px;border-bottom:1px dashed #e2e8f0;font-size:.95rem;line-height:1.7;background:#fff}
+.note:last-child{border-bottom:none}
+.note-heb{display:none;margin-top:10px;padding-top:10px;border-top:1px dashed #e2e8f0;font-size:1.05rem}
+.note.heb-on .note-heb{display:block}
+.note-btn{background:none;border:none;color:var(--primaire);font-weight:700;font-size:.74rem;cursor:pointer;padding:4px 0 0;font-family:inherit}
+@media(max-width:600px){.seif{padding:14px}.seif-nav{padding:10px 14px}}
+
+.ad-banner{display:block;max-width:900px;margin:18px auto 0;padding:0 16px;text-decoration:none}
+.ad-banner-inner{display:flex;align-items:center;gap:14px;background:var(--card);border-radius:18px;padding:14px 18px;transition:transform .15s;box-shadow:var(--shadow-card)}
+.ad-banner:hover .ad-banner-inner{transform:translateY(-2px);box-shadow:0 6px 18px rgba(0,0,0,.12)}
+.ad-banner-tag{flex-shrink:0;font-size:.62rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--ink2);background:var(--surface2);border-radius:20px;padding:3px 10px}
+.ad-banner-icon{flex-shrink:0;width:46px;height:46px;object-fit:contain;background:var(--surface2);border-radius:12px;padding:4px}
+.ad-banner-text{flex:1;min-width:0}
+.ad-banner-title{font-size:.96rem;font-weight:800;color:var(--ink);margin-bottom:2px}
+.ad-banner-sub{font-size:.83rem;color:var(--ink2);font-weight:500}
+.ad-banner-cta{flex-shrink:0;font-size:.8rem;font-weight:800;color:var(--ink);background:var(--primaire-clair);padding:8px 16px;border-radius:12px;white-space:nowrap}
+@media(max-width:560px){.ad-banner-sub{display:none}.ad-banner-tag{display:none}}
+
+</style>
+<script>
+
+function showTab(id){
+  document.querySelectorAll('.sec').forEach(s=>s.classList.remove('active'));
+  document.querySelectorAll('.tab').forEach(t=>t.classList.remove('active'));
+  document.getElementById('s-'+id).classList.add('active');
+  document.getElementById('tab-'+id).classList.add('active');
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+function toggleLangue(blocId, langue){
+  ['heb','hebn','fr','src'].forEach(function(k){
+    var el=document.getElementById(blocId+'-'+k);
+    if(el) el.classList.add('masque');
+  });
+  var cible=document.getElementById(blocId+'-'+langue);
+  if(cible) cible.classList.remove('masque');
+}
+
+function setMode(m,btn){
+  var b=document.getElementById('sa-bil'); if(!b) return;
+  b.setAttribute('data-mode',m);
+  document.querySelectorAll('.mode-btn[data-m]').forEach(function(x){x.classList.toggle('on',x===btn)});
+}
+function toggleNikud(btn){
+  var b=document.getElementById('sa-bil'); if(!b) return;
+  btn.classList.toggle('on',b.classList.toggle('sans-nikud'));
+}
+function toggleNote(btn){
+  var n=btn.closest('.note'); var on=n.classList.toggle('heb-on');
+  btn.textContent=on?"Masquer l'hébreu":"Voir l'hébreu";
+}
+window.onload=function(){showTab('t1')};
+
+</script>
+</head>
+<body>
+
+<header>
+  <div class="hi">
+    <a href="index.html" style="display:inline-flex;" title="Retour au menu Choulhan Aroukh">
+      <img src="../TonCoachScolaire.png" alt="Ton Coach Scolaire" onerror="this.style.display='none'">
+    </a>
+    <div class="hbdg">Yoré Dé&#x27;a · Siman 263</div>
+    <h1>Yoré Dé&#x27;a 263 – Quand la santé de l&#x27;enfant est en jeu</h1>
+    <p>Choulhan Aroukh Yoré Dé&#x27;a, siman 263 — Circoncision (Mila)</p>
+    <div class="hnav"><a class="hbtn" href="yd_262.html">← Siman 262</a><a class="hbtn qcm" href="qcm_yd_263.html">📝 Faire le QCM</a><a class="hbtn" href="index.html">☰ Tous les simanim</a><a class="hbtn" href="yd_276.html">Siman 276 →</a></div>
+  </div>
+</header>
+
+<div id="pub-zone" style="min-height:0;"></div>
+<script>
+fetch('../pub.html').then(r => r.ok ? r.text() : '').then(html => {
+  document.getElementById('pub-zone').innerHTML = html;
+}).catch(() => {});
+</script>
+
+<div class="tw">
+  <div class="tabs">
+    <button class="tab active" id="tab-t1" onclick="showTab('t1')">📜 Texte</button><button class="tab" id="tab-t2" onclick="showTab('t2')">🧭 Synthèse</button><button class="tab" id="tab-t3" onclick="showTab('t3')">📚 Chakh et Taz</button><button class="tab" id="tab-t5" onclick="showTab('t5')">⚖️ Halakha pratique</button>
+  </div>
+</div>
+
+<main>
+
+
+<div class="sec active" id="s-t1">
+  <div class="bloc-texte bil" id="sa-bil" data-mode="bi">
+  <div class="bloc-hd"><span>📜 Choulhan Aroukh (avec le Rema)</span>
+    <span class="modes">
+      <button class="mode-btn on" data-m="bi" onclick="setMode('bi',this)">Hébreu + français</button>
+      <button class="mode-btn" data-m="fr" onclick="setMode('fr',this)">Français</button>
+      <button class="mode-btn" data-m="heb" onclick="setMode('heb',this)">עברית</button>
+      <button class="mode-btn" onclick="toggleNikud(this)">Sans voyelles</button>
+    </span></div>
+  <div class="intro-fr">Quand la santé de l'enfant est en jeu (5 se'ifim).</div>
+  
+  <div class="seif" id="seif-1">
+      <span class="seif-num">Se'if 1</span>
+      <div class="texte-heb"><div class="heb-n"><p>קָטָן שֶׁהוּא יָרֹק, סִימָן שֶׁלֹּא נָפַל בּוֹ דָּמוֹ, וְאֵין מָלִין אוֹתוֹ עַד שֶׁיִּפֹּל בּוֹ דָּמוֹ וְיַחֲזֹר מַרְאֵהוּ כְּמַרְאֵה שְׁאָר הַקְּטַנִּים. וְכֵן אִם נִמְצָא אָדֹם, סִימָן שֶׁלֹּא נִבְלַע דָּמוֹ בְּאֵבָרָיו, אֶלָּא בֵּין עוֹר לַבָּשָׂר, וְאֵין מָלִין אוֹתוֹ עַד שֶׁיִּבָּלַע בּוֹ דָּמוֹ. וְצָרִיךְ לִזָּהֵר מְאֹד בְּאֵלּוּ הַדְּבָרִים, שֶׁאֵין מֵלִין וָלָד שֶׁיֵּשׁ בּוֹ חֲשַׁשׁ חֹלִי, דְּסַכָּנַת נְפָשׁוֹת דּוֹחָה אֶת הַכֹּל, שֶׁאֶפְשָׁר לוֹ לָמוּל לְאַחַר זְמַן, וְאִי אֶפְשָׁר לְהַחֲזִיר נֶפֶשׁ אַחַת מִיִּשְׂרָאֵל, לַעוֹלָם.</p></div><div class="heb-s"><p><b>ילד שהוא אדום או ירוק ומי שבניו מתים מחמת מילה. ובו ד' סעיפים:</b><br>קטן שהוא ירוק סימן שלא נפל בו דמו ואין מלין אותו עד שיפול בו דמו ויחזור מראהו כמראה שאר הקטנים וכן אם נמצא אדום סימן שלא נבלע דמו באיבריו אלא בין עור לבשר ואין מלין אותו עד שיבלע בו דמו וצריך ליזהר מאד באלו הדברים שאין מלין ולד שיש בו חשש חולי דסכנת נפשות דוחה את הכל שאפשר לו למול לאחר זמן ואי אפשר להחזיר נפש אחת מישראל לעולם:</p></div></div>
+      <div class="texte-fr"><p>Un petit qui est jaune [ou verdâtre] : c'est le signe que son sang ne s'est pas encore formé en lui. On ne le circoncit pas avant que son sang se soit formé, et que sa couleur redevienne celle des autres petits. De même, si on le trouve rouge, c'est le signe que son sang n'a pas été absorbé dans ses membres, mais se tient entre la peau et la chair ; on ne le circoncit pas avant que son sang ait été absorbé. Il faut prendre grand soin de ces choses, et ne pas circoncire un enfant pour lequel on craint une maladie ; car le danger pour une vie repousse tout. Il est possible de le circoncire plus tard, mais il est impossible de jamais faire revenir une seule vie d'Israël.</p></div>
+      <details class="notes"><summary>📚 Chakh (Siftei Cohen) sur ce se'if (1 note)</summary><div class="note"><b>(1)</b> <b>Et ne pas circoncire un enfant, etc.</b> – Comme au siman 262, note 4.<div><button class="note-btn" onclick="toggleNote(this)">Voir l'hébreu</button></div><div class="note-heb texte-heb"><p><b>שאין מלין ולד כו'. </b>כדלעיל סימן רס"ב ס"ק ד':</p></div></div></details>
+    </div><div class="seif" id="seif-2">
+      <span class="seif-num">Se'if 2</span>
+      <div class="texte-heb"><div class="heb-n"><p>אִשָּׁה שֶׁמָּלָה בְּנָהּ רִאשׁוֹן וּמֵת מֵחֲמַת מִילָה שֶׁהִכְשִׁיל כֹּחוֹ, וּמָלָה גַּם הַשֵּׁנִי וּמֵת מֵחֲמַת מִילָה, הֲרֵי הֻחְזְקָה שֶׁבָּנֶיהָ מֵתִים מֵחֲמַת מִילָה, לֹא שְׁנָא מִבַּעַל אֶחָד אוֹ מִשְּׁנַיִם, וְלֹא תָּמוּל הַשְּׁלִישִׁי, אֶלָּא תַּמְתִּין לוֹ עַד שֶׁיַּגְדִּיל וְיִתְחַזֵּק כֹּחוֹ, וְהוּא הַדִּין אִם אִישׁ אֶחָד מָל בְּנוֹ רִאשׁוֹן וְשֵׁנִי, וּמֵתוּ מֵחֲמַת מִילָה, לֹא יָמוּל הַשְּׁלִישִׁי, בֵּין שֶׁהָיוּ לוֹ מֵאִשָּׁה אַחַת בֵּין מִשְּׁתַּיִם. <small>וְיֵשׁ חוֹלְקִין וּסְבִירָא לְהוּ דְּלֹא שַׁיָּךְ בְּאִישׁ רַק בְּאִשָּׁה <small><small>(חִדּוּשֵׁי אֲגֻדָּה פר"א דְּמִילָה)</small>,</small> וְנִרְאֶה דִּסְפֵק נְפָשׁוֹת לְהָקֵל.</small></p></div><div class="heb-s"><p>אשה שמלה בנה ראשון ומת מחמת מילה שהכשילה כחו ומלה גם השני ומת מחמת מילה הרי הוחזקה שבניה מתים מחמת מילה לא שנא מבעל אחד או משנים ולא תמול השלישי אלא תמתין לו עד שיגדל ויתחזק כחו והוא הדין אם איש אחד מל בנו ראשון ושני ומתו מחמת מילה לא ימול השלישי בין שהיו לו מאשה אחת בין משתים <small>(ויש חולקין וסבירא להו דלא שייך באיש רק באשה (חידושי אגודה פר"א דמילה ונראה) דספק נפשות להקל</small>:</p></div></div>
+      <div class="texte-fr"><p>Une femme a circoncis son premier fils, et il est mort à cause de la circoncision, qui a épuisé sa force ; elle a circoncis aussi le deuxième, et il est mort à cause de la circoncision : il est établi que ses fils meurent à cause de la circoncision, qu'ils soient d'un même mari ou de deux. Elle ne circoncira pas le troisième, mais attendra qu'il grandisse et que sa force s'affermisse. Il en est de même si un homme a circoncis son premier et son deuxième fils, et qu'ils sont morts à cause de la circoncision : il ne circoncira pas le troisième, qu'il les ait eus d'une même femme ou de deux. (Certains le contestent, et pensent que cela ne se dit pas de l'homme, mais seulement de la femme) ('Hiddouché Agouda, Chabbat) (et il semble que, dans le doute sur une vie, on soit indulgent).</p></div>
+      <details class="notes"><summary>📚 Chakh (Siftei Cohen) sur ce se'if (2 notes)</summary><div class="note"><b>(2)</b> <b>A circoncis son fils, etc.</b> – C'est-à-dire qu'elle l'a donné à circoncire.<div><button class="note-btn" onclick="toggleNote(this)">Voir l'hébreu</button></div><div class="note-heb texte-heb"><p><b>שמלה את בנה כו'. </b>כלומר שנתנה למול את בנה:</p></div></div><div class="note"><b>(3)</b> <b>Qui a épuisé sa force</b> – C'est-à-dire : il paraît que c'est la circoncision qui l'a épuisé ; contrairement à la Pericha, qui explique que la femme a affaibli sa force.<div><button class="note-btn" onclick="toggleNote(this)">Voir l'hébreu</button></div><div class="note-heb texte-heb"><p><b>שהכשילה כחו. </b>כלומר שנראה שהמילה הכשילה כחו ודלא כפרישה שפירש שהאשה הכחישה כחו:</p></div></div></details><details class="notes"><summary>🔍 Taz (Tourei Zahav) sur ce se'if (1 note)</summary><div class="note"><b>(1)</b> <b>Seulement de la femme</b> – Car le sang vient de la femme.<div><button class="note-btn" onclick="toggleNote(this)">Voir l'hébreu</button></div><div class="note-heb texte-heb"><p><b>רק באשה. </b>לפי שהדם בא מן האשה:</p></div></div></details>
+    </div><div class="seif" id="seif-3">
+      <span class="seif-num">Se'if 3</span>
+      <div class="texte-heb"><div class="heb-n"><p>וְהוּא הַדִּין אִם אִשָּׁה מָלָה בְּנָהּ וּמֵת מֵחֲמַת מִילָה, וְגַם אֲחוֹתָהּ מָלָה בְּנָהּ וּמֵת מֵחֲמַת מִילָה, שְׁאָר הָאֲחָיוֹת לֹא יָמוּלוּ בְּנֵיהֶן אֶלָּא יַמְתִּינוּ עַד שֶׁיִּגְדְּלוּ וְיִתְחַזֵּק כֹּחָם.</p></div><div class="heb-s"><p>והוא הדין אם אשה מלה בנה ומת מחמת מילה וגם אחותה מלה בנה ומת מחמת מילה גם שאר האחיות לא ימולו בניהן אלא ימתינו עד שיגדלו ויתחזק כחם:</p></div></div>
+      <div class="texte-fr"><p>Il en est de même si une femme a circoncis son fils, et qu'il est mort à cause de la circoncision, et que sa sœur aussi a circoncis son fils, et qu'il est mort à cause de la circoncision : les autres sœurs non plus ne circonciront pas leurs fils, mais attendront qu'ils grandissent et que leur force s'affermisse.</p></div>
+      
+    </div><div class="seif" id="seif-4">
+      <span class="seif-num">Se'if 4</span>
+      <div class="texte-heb"><div class="heb-n"><p>נוֹלַד כְּשֶׁהוּא מָהוּל, צָרִיךְ לְהַטִּיף מִמֶּנּוּ דַּם בְּרִית. וּמִיהוּ בְּנַחַת. וּצְרִיכָה מִלְּתָא לְמִבְדְּקֵהּ יָפֶה יָפֶה בַּיָּדַיִם וּבְמַרְאִית עֵינַיִם, וְלֹא בְּפַרְזְלָא, דְּלֹא לְעַיֵּק לֵיהּ, וְרוֹאִים וְנִזְהָרִים הֵיאָךְ מָלִין אוֹתוֹ. וּמַמְתִּינִים לוֹ הַרְבֵּה וְאֵין חוֹשְׁשִׁין לְיוֹם שְׁמִינִי, שֶׁלֹּא יְבִיאוּהוּ לִידֵי סַכָּנָה.</p></div><div class="heb-s"><p>נולד כשהוא מהול צריך להטיף ממנו דם ברית ומיהו בנחת וצריכ' מילתא למבדקה יפה יפה בידים ובמראית עינים ולא בפרזלא דלא לעייק ליה ורואים ונזהרים היאך מלין אותו וממתינים לו הרבה ואין חוששין ליום שמיני שלא יביאוהו לידי סכנה:</p></div></div>
+      <div class="texte-fr"><p>S'il est né circoncis, il faut faire couler de lui une goutte du sang de l'alliance, mais avec douceur. Il faut l'examiner très bien, avec les mains et du regard, et non avec du fer, pour ne pas lui faire mal. On regarde et l'on prend garde à la manière de le circoncire ; on attend longtemps pour lui, et l'on ne craint pas [de manquer] le huitième jour, afin de ne pas l'amener au danger.</p></div>
+      <details class="notes"><summary>📚 Chakh (Siftei Cohen) sur ce se'if (2 notes)</summary><div class="note"><b>(4)</b> <b>Il faut faire couler, etc.</b> – On ne dit pas de bénédiction sur la circoncision, sauf s'il lui paraît avoir un prépuce collé (Tour). Le Ba'h : s'il en avait un certain, elle repousserait le Chabbat. Ici, ce n'est pas certain, mais presque ; elle ne repousse donc pas le Chabbat, mais on dit la bénédiction. Voir le siman 262, note 7.<div><button class="note-btn" onclick="toggleNote(this)">Voir l'hébreu</button></div><div class="note-heb texte-heb"><p><b>צריך להטיף וכו'. </b>ואין מברכין על המילה אא"כ נראית לו ערלה כבושה. טור. וכתב הב"ח דהא אם היה ודאי ערלה כבושה היה דוחה שבת א"כ עכשיו דאינו ודאי אלא נראית לו וקרוב לודאי שהיא ערלה כבושה אע"ג דאינה דוחה שבת מ"מ צריך לברך על הטפת דם ברית ע"כ וע"ל סי' רס"ב ס"ק ז':</p></div></div><div class="note"><b>(5)</b> <b>Et non avec du fer, etc.</b> – Cela porte sur l'examen : on examine l'enfant né circoncis, pour voir s'il n'a pas de peau collée ou quelque chose de plus. Cet examen se fait doucement, avec les mains et du regard, et non avec du fer. Ensuite, le texte ajoute que l'on prend garde à la manière de le circoncire (Pericha).<div><button class="note-btn" onclick="toggleNote(this)">Voir l'hébreu</button></div><div class="note-heb texte-heb"><p><b>ולא בפרזלא כו'. </b>אבדיקה קאי שיש שנולד מהול בודקין אותו אם לא נמצא ערלה כבושה או שאר שום יתר ועז"א דהאי בדיקה תהיה בנחת בידים במראית עינים ולא בפרזלא גם ע"ז מסיים אח"כ ורואין היאך מלין כו'. פרישה:</p></div></div></details><details class="notes"><summary>🔍 Taz (Tourei Zahav) sur ce se'if (1 note)</summary><div class="note"><b>(2)</b> <b>L'examiner très bien</b> – Il y a peut-être là un prépuce collé, c'est-à-dire une peau très serrée contre la chair. « Et non avec du fer » porte sur l'examen, selon la Pericha, et non, comme certains l'expliquent, sur la circoncision, que l'on ferait avec l'ongle.<div><button class="note-btn" onclick="toggleNote(this)">Voir l'hébreu</button></div><div class="note-heb texte-heb"><p><b>למבדקה יפה. </b>פי' שמא יש שם ערלה כבושה דהיינו שהעור נדבק מאד בבשר: <br><b>ומ"ש </b>ולא בפרזלא כתוב בפרישה אבדיקה קאי שלא תהיה בברזל ולא כי"מ שאמילה קאי שיעשה חריץ בצפורן:</p></div></div></details>
+    </div><div class="seif" id="seif-5">
+      <span class="seif-num">Se'if 5</span>
+      <div class="texte-heb"><div class="heb-n"><p>תִּינוֹק שֶׁמֵּת קֹדֶם שֶׁיַּגִּיעַ לִהְיוֹת בֶּן שְׁמוֹנָה, מָלִין אוֹתוֹ עַל קִבְרוֹ בְּצֹר אוֹ בְּקָנֶה, וְאֵין מְבָרְכִין עַל הַמִּילָה. אֲבָל מְשִׂימִים לוֹ שֵׁם, לְזֵכֶר שֶׁיְּרַחֲמוּהוּ מִן הַשָּׁמַיִם וְיִחְיֶה בִּתְחִיַּת הַמֵּתִים. <small>הַגָּה: וְאֵין עוֹשִׂין כֵּן אֲפִלּוּ בְּיוֹם טוֹב שֵׁנִי שֶׁל גָּלֻיּוֹת, דְּאָסוּר לִקְבֹּר בְּיוֹם טוֹב הַנְּפָלִים, דַּאֲפִילוּ לְטַלְטְלוֹ אָסוּר. <small><small>(הַגָּהוֹת מָרְדְּכַי פר"א דְּמִילָה וְהג"א פֶּרֶק א')</small>.</small> וְאָסוּר לָמוּל עוֹבֵד כּוֹכָבִים שֶׁלֹּא לְשֵׁם גֵּרוּת, אֲפִלּוּ בְּחֹל. <small><small>(בֵּית יוֹסֵף בְּשֵׁם רַבֵּנוּ יְרוּחָם סוֹף סִימָן רס"ו)</small>.</small> </small></p></div><div class="heb-s"><p>תינוק שמת קודם שיגיע להיות בן ח' מלין אותו על קברו בצור או בקנה ואין מברכין על המילה אבל משימים לו שם לזכר שירחמוהו מן השמים ויחיה בתחיית המתים: <small>הגה  ואין עושין כן אפי' בי"ט שני של גליות דאסור לקבור ביו"ט הנפלים דאפי' לטלטלו אסור (הגהות מרדכי פר"א דמילה והג"א פ"א) ואסור למול עובד כוכבים שלא לשם גרות אפי' בחול (ב"י בשם ר' ירוחם ס"ס רס"ו)</small>:</p></div></div>
+      <div class="texte-fr"><p>Un enfant qui est mort avant d'atteindre huit jours : on le circoncit sur sa tombe avec une pierre ou un roseau, et l'on ne dit pas de bénédiction sur la circoncision ; mais on lui donne un nom en souvenir, afin que l'on ait pitié de lui du Ciel, et qu'il vive à la résurrection des morts. Rema : on ne le fait pas, même le deuxième jour de fête de la diaspora, car il est interdit d'y enterrer un nouveau-né non viable ; même le déplacer est interdit (Hagahot Mordekhaï, Chabbat ; Hagahot Acheri). Il est interdit de circoncire un idolâtre autrement que pour une conversion, même un jour ordinaire (Beit Yossef, au nom de Rabbénou Yerou'ham, fin du siman 266).</p></div>
+      <details class="notes"><summary>📚 Chakh (Siftei Cohen) sur ce se'if (3 notes)</summary><div class="note"><b>(6)</b> <b>Avant d'atteindre, etc.</b> – C'est-à-dire avant d'être circoncis ; il en est de même s'il a atteint huit jours, mais n'a pas été circoncis de son vivant pour une raison quelconque.<div><button class="note-btn" onclick="toggleNote(this)">Voir l'hébreu</button></div><div class="note-heb texte-heb"><p><b>קודם שיגיע כו'. </b>כלומר קודם שנימול וה"ה הגיע לבן ח' אלא שלא נימול בחיים מחמת איזה סיבה:</p></div></div><div class="note"><b>(7)</b> <b>On ne le fait pas, etc.</b> – L'auteur l'a déjà écrit dans Orah 'Haïm 526:10.<div><button class="note-btn" onclick="toggleNote(this)">Voir l'hébreu</button></div><div class="note-heb texte-heb"><p><b>ואין עושין כו'. </b>כבר כתבו המחבר בא"ח סי' תקכ"ו ס"י:</p></div></div><div class="note"><b>(8)</b> <b>Il est interdit de circoncire un idolâtre, etc.</b> – On croirait que l'interdit vient de la circoncision elle-même ; le Levouch l'écrit : pourquoi lui donner le sceau de l'alliance ? On ne peut pas le dire. Le Talmud (Avoda Zara 26b) n'exclut que celle qui a pour but de le guérir d'un ver, et Rachi explique que c'est au sujet d'un soin gratuit ; pour un salaire, c'est permis (Tossafot, Rambam). Il n'y a donc pas d'interdit propre à la circoncision, et elle est permise même sans conversion, par exemple pour un salaire. L'auteur et le Rema l'écrivent aussi, au siman 268:9. Le Rema s'en est remis ici à ce qu'il dira là-bas ; mais les mots du Levouch ne peuvent pas s'expliquer ainsi.<div><button class="note-btn" onclick="toggleNote(this)">Voir l'hébreu</button></div><div class="note-heb texte-heb"><p><b>ואסור למול לעובד כוכבים כו'. </b>לכאורה משמע מדברי הרב דמשום איסור מילה בעובד כוכבים נגעו בה וכן משמע בב"י ס"ס רס"ו וכ"כ בעט"ז להדיא הטעם דכיון דאין כוונתו לגייר למה נסיר חרפתו ממנו ולהחתימו בחותם ברית קודש עכ"ל אבל א"א לומר כן דבש"ס פ"ב דע"א בסוגיא דמורידין ומעלין (דף כ"ו ע"ב) גרסינן ת"ר ישראל מל העובד כוכבים לשום גר לאפוקי לשום מורנא דלא ופירש"י תולעת שיש לו בערלתו דלא דאסור לרפאותו בחנם דהא אמרן לא מעלין ולא מורידין וכ"כ התוס' שם דטעמא הוא דאסור לרפאותן בחנם אבל בשכר שרי וכ"כ הרמב"ם סוף הל' מילה וז"ל עובד כוכבים שצריך לחתוך ערלתו מפני מכה או שחין שנולד בו אסור לישראל לחתוך אותו שהעובד כוכבים אין מעלין אותו מידי מיתה ולא מורידין אותו אליה אע"פ שנעשה מצוה ברפואה זו שהרי לא נתכוין למצוה עכ"ל הרי דלא אסור אלא משום רפואה הא לאו הכי ליכא איסורא משום מילה ושרי אפי' שלא לשם גירות כגון בשכר וכה"ג. וכ"כ המחבר והרב) והעט"ז גופיה לקמן סימן רס"ח ס"ט וכן משמע בר' ירוחם גופיה מדלא כתב דין זה בנתיב א' גבי דיני מילה רק בנתיב י"ז כתבו גבי דיני דהעובד כוכבים לא מעלין ולא מורידין ושאסור לרפאותן וא"כ צ"ל מ"ש הרב כאן בסתם שאסור למול עובד כוכבים שלא לשם גירות היינו משום שסמך עצמו אלקמן סי' רס"ח אבל דברי העט"ז א"א ליישב כן שהרי בפירוש כתב הטעם משום שלא להחתימו בחותם ברית קדש וזה אינו כמו שכתבתי:</p></div></div></details><details class="notes"><summary>🔍 Taz (Tourei Zahav) sur ce se'if (1 note)</summary><div class="note"><b>(3)</b> <b>Autrement que pour une conversion</b> – La raison me semble être celle-ci : on dit qu'Avraham notre père se tient à l'entrée, et reconnaît celui qui est circoncis, pour ne pas le laisser descendre au Guéhinnom. Celui qui circoncit un idolâtre efface ce signe d'Israël.<div><button class="note-btn" onclick="toggleNote(this)">Voir l'hébreu</button></div><div class="note-heb texte-heb"><p><b>שלא לשם גרות. </b>נ"ל הטעם כיון שאמרינן דאברהם אבינו עומד ומבחין מי הוא שנימול שאינו מניחו לגיהנם וזה שמל את העובד כוכבים מבטל סימן המילה בישראל:</p></div></div></details>
+    </div>
+</div>
+  
+</div>
+
+<div class="sec" id="s-t2">
+  <div class="synthese-bloc"><p>Ce siman contient l'une des phrases les plus fortes du Choulhan Aroukh : on peut circoncire plus tard, mais on ne peut jamais rendre une vie. La mitsva la plus grande, celle qui repousse le Chabbat, s'arrête devant le moindre risque pour un nourrisson.</p>
+<p>Les Sages observaient la couleur de la peau. Trop jaune ou trop rouge, l'enfant n'est pas prêt, et l'on attend qu'il ressemble aux autres. La médecine d'aujourd'hui explique ces signes autrement ; la conduite reste la même : on consulte, et l'on attend.</p>
+<p>Les deux se'ifim suivants sont remarquables. Il y a des siècles, le Talmud avait compris que certains enfants d'une même famille ne supportaient pas la perte de sang, et que ce danger passait par la mère et par ses sœurs. Deux malheurs suffisent pour que l'on ne prenne plus aucun risque, ni pour le frère, ni pour les cousins.</p>
+<p>Le siman s'achève sur l'enfant qui n'a pas vécu. On ne le laisse pas partir sans nom. Le geste et le nom disent à ses parents qu'il fait partie de la famille, et qu'on l'attend à la résurrection.</p>
+<h4>Plan du siman</h4>
+<table style="width:100%; border-collapse:collapse; margin:12px 0;">
+<tr><th style="background:var(--surface2, #eef3f9); padding:8px; border:1px solid var(--border,#e2e8f0);">Se'ifim</th><th style="background:var(--surface2, #eef3f9); padding:8px; border:1px solid var(--border,#e2e8f0);">Sujet</th><th style="background:var(--surface2, #eef3f9); padding:8px; border:1px solid var(--border,#e2e8f0);">Idée centrale</th></tr>
+<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">1</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">La couleur de l'enfant</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Jaune ou rouge : on attend</td></tr>
+<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">2–3</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Des frères ou des cousins morts</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Deux cas suffisent</td></tr>
+<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">4</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">L'enfant né circoncis</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Une goutte de sang, avec douceur</td></tr>
+<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">5</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">L'enfant qui n'a pas vécu</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Lui donner un nom</td></tr>
+<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">5 (Rema)</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Une circoncision sans conversion</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Règle et raison discutées</td></tr>
+</table>
+<h4>Les idées du siman</h4>
+<table style="width:100%; border-collapse:collapse; margin:12px 0;">
+<tr><th style="background:var(--surface2, #eef3f9); padding:8px; border:1px solid var(--border,#e2e8f0);">Idée</th><th style="background:var(--surface2, #eef3f9); padding:8px; border:1px solid var(--border,#e2e8f0);">Se'ifim</th><th style="background:var(--surface2, #eef3f9); padding:8px; border:1px solid var(--border,#e2e8f0);">Ce qu'elle enseigne</th></tr>
+<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Une vie</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">1</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Elle ne revient pas ; la mitsva peut attendre.</td></tr>
+<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">La famille</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">2–3</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Le danger passe par la mère et ses sœurs.</td></tr>
+<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">La douceur</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">4</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">On examine sans faire mal.</td></tr>
+<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Le nom</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">5</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">L'enfant garde sa place parmi les siens.</td></tr>
+</table></div>
+</div>
+
+<div class="sec" id="s-t3">
+  <div class="synthese-bloc"><p>Le Taz rappelle que, selon l'avis cité par le Rema, le danger vient de la mère ; le Rema conclut pourtant que l'on n'expose l'enfant dans aucun des deux cas. Le Chakh explique l'examen de l'enfant né circoncis, et montre longuement qu'il n'existe pas d'interdit propre à circoncire un homme d'un autre peuple : le Talmud ne parlait que d'un soin gratuit à un idolâtre.</p>
+<table style="width:100%; border-collapse:collapse; margin:12px 0;">
+<tr><th style="background:var(--surface2, #eef3f9); padding:8px; border:1px solid var(--border,#e2e8f0);">Se'if katan</th><th style="background:var(--surface2, #eef3f9); padding:8px; border:1px solid var(--border,#e2e8f0);">Précision</th></tr>
+<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Chakh 3</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">C'est la circoncision qui a épuisé l'enfant.</td></tr>
+<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Chakh 4</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Une bénédiction en cas de peau collée.</td></tr>
+<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Chakh 5</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">L'examen, sans instrument.</td></tr>
+<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Chakh 6</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">L'enfant mort après le huitième jour, sans avoir été circoncis.</td></tr>
+<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Chakh 8</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Pas d'interdit propre à la circoncision.</td></tr>
+<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Taz 1</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Le sang vient de la mère.</td></tr>
+<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Taz 2</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Ce qu'est un « prépuce collé ».</td></tr>
+<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Taz 3</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Avraham à l'entrée.</td></tr>
+</table></div>
+</div>
+
+<div class="sec" id="s-t5">
+  <div class="halakha-bloc"><h4>À retenir</h4>
+<ul>
+<li><b>Au moindre doute, on attend.</b> L'avis du médecin est nécessaire (263:1).</li>
+<li><b>Des antécédents dans la famille.</b> Un frère ou des cousins maternels morts ou malades à cause de la circoncision : on ne fait rien sans médecin ni rabbin (263:2–3).</li>
+<li><b>Né circoncis.</b> On l'examine doucement et l'on ne se presse pas (263:4).</li>
+<li><b>Un enfant mort en bas âge.</b> On lui donne un nom (263:5).</li>
+<li><b>Voir aussi.</b> <a href="yd_262.html">Yoré Dé'a 262</a>, <a href="yd_264.html">Yoré Dé'a 264</a>, <a href="oh_526.html">Orah 'Haïm 526</a>.</li>
+</ul>
+<p>Pour toute situation concrète, il faut consulter un rabbin compétent.</p></div>
+</div>
+
+</main>
+
+<footer>
+  Fait avec soin pour bien étudier 📖
+  <div class="fc"><strong>© 2026 Ton Coach Scolaire</strong> — Tous droits réservés<br>Sources : <a href="https://www.sefaria.org/Shulchan_Arukh,_Yoreh_De'ah.263" target="_blank">Sefaria</a></div>
+</footer>
+</body>
+</html>

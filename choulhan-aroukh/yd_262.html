@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yoré Dé&#x27;a 262 – Quel jour ? — Ton Coach Scolaire</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Frank+Ruhl+Libre:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+
+:root{
+  --primaire:#b45309; --primaire-clair:#fff7ed; --texte-primaire:#7c2d12;
+  --secondaire:#0f766e; --secondaire-clair:#f0fdfa;
+  --ink:#0f172a; --ink2:#475569; --card:#fff; --surface2:#f8fafc;
+  --shadow-card:0 1px 3px rgba(0,0,0,.08);
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:'Plus Jakarta Sans',sans-serif;background:#f8fafc;color:var(--ink)}
+header{background:linear-gradient(135deg,#2b1405 0%,#7c2d12 50%,#b45309 100%);padding:28px 16px;color:#fff}
+.hi{max-width:980px;margin:auto}
+.hi img{height:40px;margin-bottom:10px}
+.hbdg{display:inline-block;background:rgba(255,255,255,.15);padding:4px 12px;border-radius:20px;font-size:.72rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;margin-bottom:10px}
+.hi h1{margin:6px 0;font-size:1.6rem;font-weight:800}
+.hi p{margin:0;opacity:.85;font-size:.95rem}
+.tw{background:#fff;border-bottom:1px solid #e2e8f0;position:sticky;top:0;z-index:10}
+.tabs{max-width:980px;margin:auto;display:flex;gap:4px;padding:8px 16px;overflow-x:auto}
+.tab{border:none;background:transparent;padding:10px 16px;border-radius:10px;font-weight:700;font-size:.88rem;cursor:pointer;color:var(--ink2);white-space:nowrap}
+.tab.active{background:var(--primaire-clair);color:var(--texte-primaire)}
+main{max-width:980px;margin:auto;padding:20px 16px 40px}
+.sec{display:none}
+.sec.active{display:block}
+.bloc-texte{background:var(--card);border-radius:16px;box-shadow:var(--shadow-card);overflow:hidden;margin-bottom:16px}
+.bloc-hd{padding:14px 18px;background:var(--primaire-clair);color:var(--texte-primaire);font-weight:800;font-size:.9rem;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.toggle-btn{background:#fff;border:1px solid var(--primaire);color:var(--primaire);border-radius:20px;padding:5px 14px;font-size:.75rem;font-weight:700;cursor:pointer;margin-left:4px}
+.bloc-corps{padding:18px}
+.texte-heb{font-family:'Frank Ruhl Libre','Times New Roman',serif;direction:rtl;text-align:right;font-size:1.2rem;line-height:1.9;color:var(--ink)}
+.texte-heb p,.texte-fr p{margin:0 0 14px}
+.texte-heb p:last-child,.texte-fr p:last-child{margin-bottom:0}
+.texte-fr{font-size:1rem;line-height:1.75;color:var(--ink);margin-top:14px;padding-top:14px;border-top:1px dashed #e2e8f0}
+.texte-fr.masque,.texte-heb.masque{display:none}
+.ref-mb{color:var(--primaire);font-weight:700;font-size:.6em;margin:0 1px}
+.langue-note{font-size:.72rem;color:var(--ink2);font-style:italic;margin-top:8px}
+.synthese-bloc{background:var(--card);border-radius:16px;box-shadow:var(--shadow-card);padding:20px}
+.synthese-bloc p{margin:0 0 14px;line-height:1.75;font-size:.98rem}
+.synthese-bloc p:last-child{margin-bottom:0}
+.synthese-bloc ul,.synthese-bloc ol{margin:0 0 14px;padding-left:22px;line-height:1.7}
+.synthese-bloc b{color:var(--texte-primaire)}
+.synthese-bloc h4{font-size:.92rem;font-weight:800;color:var(--secondaire);margin:20px 0 10px;padding-top:14px;border-top:1px solid #e2e8f0}
+.synthese-bloc h4:first-child{margin-top:0;padding-top:0;border-top:none}
+.synthese-bloc table{font-family:'Plus Jakarta Sans',sans-serif;width:100%;border-collapse:collapse;margin:12px 0}
+.synthese-bloc table th,.synthese-bloc table td{padding:8px;text-align:left;border:1px solid #e2e8f0;vertical-align:top}
+.synthese-bloc table th{background:var(--surface2)}
+.halakha-bloc{background:var(--primaire-clair);border-radius:16px;padding:20px;box-shadow:var(--shadow-card)}
+.halakha-bloc p{margin:0 0 14px;line-height:1.75;font-size:.98rem}
+.halakha-bloc ul,.halakha-bloc ol{margin:0 0 14px;padding-left:22px;line-height:1.7}
+.halakha-bloc b{color:var(--texte-primaire)}
+.halakha-bloc h4{font-size:.92rem;font-weight:800;color:var(--texte-primaire);margin:18px 0 10px}
+.halakha-bloc h4:first-child{margin-top:0}
+.halakha-bloc table{width:100%;border-collapse:collapse;margin:12px 0;background:#fff}
+.halakha-bloc table th,.halakha-bloc table td{padding:8px;text-align:left;border:1px solid #e2e8f0;vertical-align:top}
+.halakha-bloc table th{background:var(--surface2)}
+.vide{color:var(--ink2);font-style:italic;font-size:.9rem;padding:20px;text-align:center}
+footer{text-align:center;padding:24px 16px;font-size:.82rem;color:var(--ink2)}
+footer a{color:var(--primaire)}
+.fc{margin-top:10px;font-size:.75rem}
+@media(max-width:600px){.hi h1{font-size:1.3rem}.texte-heb{font-size:1.05rem}}
+.hnav{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.hbtn{display:inline-block;background:rgba(255,255,255,.16);color:#fff;text-decoration:none;font-weight:700;font-size:.82rem;padding:8px 14px;border-radius:12px;border:1px solid rgba(255,255,255,.25)}
+.hbtn:hover{background:rgba(255,255,255,.28)}
+.hbtn.qcm{background:#fff;color:var(--texte-primaire);border-color:#fff}
+.modes{display:flex;gap:6px;flex-wrap:wrap}
+.mode-btn{background:#fff;border:1px solid var(--primaire);color:var(--primaire);border-radius:20px;padding:5px 14px;font-size:.75rem;font-weight:700;cursor:pointer}
+.mode-btn.on{background:var(--primaire);color:#fff}
+.seif-nav{display:flex;gap:6px;flex-wrap:wrap;padding:12px 18px;border-bottom:1px solid #eef2f7;background:#fff}
+.seif-nav a{min-width:30px;text-align:center;text-decoration:none;font-size:.75rem;font-weight:700;color:var(--ink2);background:var(--surface2);border-radius:8px;padding:4px 6px}
+.seif-nav a:hover{background:var(--primaire-clair);color:var(--texte-primaire)}
+.intro-fr{padding:14px 18px;color:var(--ink2);font-size:.95rem;line-height:1.6;border-bottom:1px solid #eef2f7}
+.seif{padding:18px;border-bottom:1px solid #eef2f7;scroll-margin-top:64px}
+.seif:last-child{border-bottom:none}
+.seif-num{display:inline-block;background:var(--primaire);color:#fff;font-weight:800;font-size:.72rem;border-radius:8px;padding:3px 10px;margin-bottom:10px;letter-spacing:.03em}
+.seif .texte-fr{margin-top:12px;padding-top:12px}
+.bil[data-mode="fr"] .seif>.texte-heb{display:none}
+.bil[data-mode="fr"] .seif>.texte-fr{margin-top:0;padding-top:0;border-top:none}
+.bil[data-mode="heb"] .seif>.texte-fr{display:none}
+.bil .heb-s{display:none}
+.bil.sans-nikud .heb-n{display:none}
+.bil.sans-nikud .heb-s{display:block}
+.notes{margin-top:12px;border:1px solid #e2e8f0;border-radius:12px;background:var(--surface2);overflow:hidden}
+.notes>summary{cursor:pointer;padding:10px 14px;font-weight:700;font-size:.84rem;color:var(--secondaire);list-style:none;display:flex;justify-content:space-between;align-items:center;gap:8px}
+.notes>summary::-webkit-details-marker{display:none}
+.notes>summary::after{content:"▾";font-size:1rem;color:var(--ink2)}
+.notes[open]>summary::after{content:"▴"}
+.notes[open]>summary{border-bottom:1px solid #e2e8f0}
+.note{padding:12px 14px;border-bottom:1px dashed #e2e8f0;font-size:.95rem;line-height:1.7;background:#fff}
+.note:last-child{border-bottom:none}
+.note-heb{display:none;margin-top:10px;padding-top:10px;border-top:1px dashed #e2e8f0;font-size:1.05rem}
+.note.heb-on .note-heb{display:block}
+.note-btn{background:none;border:none;color:var(--primaire);font-weight:700;font-size:.74rem;cursor:pointer;padding:4px 0 0;font-family:inherit}
+@media(max-width:600px){.seif{padding:14px}.seif-nav{padding:10px 14px}}
+
+.ad-banner{display:block;max-width:900px;margin:18px auto 0;padding:0 16px;text-decoration:none}
+.ad-banner-inner{display:flex;align-items:center;gap:14px;background:var(--card);border-radius:18px;padding:14px 18px;transition:transform .15s;box-shadow:var(--shadow-card)}
+.ad-banner:hover .ad-banner-inner{transform:translateY(-2px);box-shadow:0 6px 18px rgba(0,0,0,.12)}
+.ad-banner-tag{flex-shrink:0;font-size:.62rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--ink2);background:var(--surface2);border-radius:20px;padding:3px 10px}
+.ad-banner-icon{flex-shrink:0;width:46px;height:46px;object-fit:contain;background:var(--surface2);border-radius:12px;padding:4px}
+.ad-banner-text{flex:1;min-width:0}
+.ad-banner-title{font-size:.96rem;font-weight:800;color:var(--ink);margin-bottom:2px}
+.ad-banner-sub{font-size:.83rem;color:var(--ink2);font-weight:500}
+.ad-banner-cta{flex-shrink:0;font-size:.8rem;font-weight:800;color:var(--ink);background:var(--primaire-clair);padding:8px 16px;border-radius:12px;white-space:nowrap}
+@media(max-width:560px){.ad-banner-sub{display:none}.ad-banner-tag{display:none}}
+
+</style>
+<script>
+
+function showTab(id){
+  document.querySelectorAll('.sec').forEach(s=>s.classList.remove('active'));
+  document.querySelectorAll('.tab').forEach(t=>t.classList.remove('active'));
+  document.getElementById('s-'+id).classList.add('active');
+  document.getElementById('tab-'+id).classList.add('active');
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+function toggleLangue(blocId, langue){
+  ['heb','hebn','fr','src'].forEach(function(k){
+    var el=document.getElementById(blocId+'-'+k);
+    if(el) el.classList.add('masque');
+  });
+  var cible=document.getElementById(blocId+'-'+langue);
+  if(cible) cible.classList.remove('masque');
+}
+
+function setMode(m,btn){
+  var b=document.getElementById('sa-bil'); if(!b) return;
+  b.setAttribute('data-mode',m);
+  document.querySelectorAll('.mode-btn[data-m]').forEach(function(x){x.classList.toggle('on',x===btn)});
+}
+function toggleNikud(btn){
+  var b=document.getElementById('sa-bil'); if(!b) return;
+  btn.classList.toggle('on',b.classList.toggle('sans-nikud'));
+}
+function toggleNote(btn){
+  var n=btn.closest('.note'); var on=n.classList.toggle('heb-on');
+  btn.textContent=on?"Masquer l'hébreu":"Voir l'hébreu";
+}
+window.onload=function(){showTab('t1')};
+
+</script>
+</head>
+<body>
+
+<header>
+  <div class="hi">
+    <a href="index.html" style="display:inline-flex;" title="Retour au menu Choulhan Aroukh">
+      <img src="../TonCoachScolaire.png" alt="Ton Coach Scolaire" onerror="this.style.display='none'">
+    </a>
+    <div class="hbdg">Yoré Dé&#x27;a · Siman 262</div>
+    <h1>Yoré Dé&#x27;a 262 – Quel jour ?</h1>
+    <p>Choulhan Aroukh Yoré Dé&#x27;a, siman 262 — Circoncision (Mila)</p>
+    <div class="hnav"><a class="hbtn" href="yd_261.html">← Siman 261</a><a class="hbtn qcm" href="qcm_yd_262.html">📝 Faire le QCM</a><a class="hbtn" href="index.html">☰ Tous les simanim</a><a class="hbtn" href="yd_276.html">Siman 276 →</a></div>
+  </div>
+</header>
+
+<div id="pub-zone" style="min-height:0;"></div>
+<script>
+fetch('../pub.html').then(r => r.ok ? r.text() : '').then(html => {
+  document.getElementById('pub-zone').innerHTML = html;
+}).catch(() => {});
+</script>
+
+<div class="tw">
+  <div class="tabs">
+    <button class="tab active" id="tab-t1" onclick="showTab('t1')">📜 Texte</button><button class="tab" id="tab-t2" onclick="showTab('t2')">🧭 Synthèse</button><button class="tab" id="tab-t3" onclick="showTab('t3')">📚 Chakh et Taz</button><button class="tab" id="tab-t5" onclick="showTab('t5')">⚖️ Halakha pratique</button>
+  </div>
+</div>
+
+<main>
+
+
+<div class="sec active" id="s-t1">
+  <div class="bloc-texte bil" id="sa-bil" data-mode="bi">
+  <div class="bloc-hd"><span>📜 Choulhan Aroukh (avec le Rema)</span>
+    <span class="modes">
+      <button class="mode-btn on" data-m="bi" onclick="setMode('bi',this)">Hébreu + français</button>
+      <button class="mode-btn" data-m="fr" onclick="setMode('fr',this)">Français</button>
+      <button class="mode-btn" data-m="heb" onclick="setMode('heb',this)">עברית</button>
+      <button class="mode-btn" onclick="toggleNikud(this)">Sans voyelles</button>
+    </span></div>
+  <div class="intro-fr">Quel jour ? (7 se'ifim).</div>
+  <div class="seif-nav"><a href="#seif-1">1</a><a href="#seif-2">2</a><a href="#seif-3">3</a><a href="#seif-4">4</a><a href="#seif-5">5</a><a href="#seif-6">6</a><a href="#seif-7">7</a></div>
+  <div class="seif" id="seif-1">
+      <span class="seif-num">Se'if 1</span>
+      <div class="texte-heb"><div class="heb-n"><p>אֵין מָלִין עַד שֶׁתָּנֵץ הַחַמָּה בַּיּוֹם הַשְּׁמִינִי לְלֵדָתוֹ. <small>וּמִשֶּׁעָלָה עַמּוּד הַשַּׁחַר יָצָא. <small><small>(בֵּית יוֹסֵף מִמִּשְׁנָה פ"ב דִּמְגִלָּה)</small>.</small> </small> וְכָל הַיּוֹם כָּשֵׁר לְמִילָה, אֶלָּא שֶׁזְּרִיזִין מַקְדִּימִים לְמִצְוֹת וּמָלִין מִיָּד בַּבֹּקֶר. וַאֲפִלּוּ מִילָה שֶׁלֹּא בִּזְמַנָּהּ אֵינָהּ אֶלָּא בַּיּוֹם. <small>הַגָּה: עָבַר וּמָל בַּלַּיְלָה, צָרִיךְ לַחֲזֹר וּלְהַטִּיף מִמֶּנּוּ דַּם בְּרִית. <small><small>(בֵּית יוֹסֵף מִמִּשְׁנָה שָׁם וְהַגָּה' מיי')</small>.</small> מָלוֹ תּוֹךְ ח' וּבַיּוֹם, יָצָא. <small><small>(הָרֹא"שׁ בְּפ' ר"א דְּמִילָה ושכ"נ מִתְּשׁוּבַת הָרַשְׁבָּ"א)</small>.</small> וְעַיֵּן לְקַמָּן סִימָן רס"ד.</small></p></div><div class="heb-s"><p><b>זמן מילה לבריא ולחולה ולאנדרוגינוס. ובו ז' סעיפים:</b><br>אין מלין עד שתנץ החמה ביום השמיני ללידתו <small>(ומשעלה עמוד השחר יצא) (ב"י ממשנה פ"ב דמגילה) </small>וכל היום כשר למילה אלא שזריזין מקדימין למצוה ומלין מיד בבקר ואפי' מילה שלא בזמנה אינה אלא ביום: <small>הגה עבר ומל בלילה צריך לחזור ולהטיף ממנו דם ברית (ב"י ממשנה שם והגה' מיי') מלו תוך ח' וביום יצא (הרא"ש בפ' ר"א דמילה ושכ"נ מתשו' הרשב"א) ועיין לקמן סי' רס"ד</small>:</p></div></div>
+      <div class="texte-fr"><p>On ne circoncit pas avant le lever du soleil, le huitième jour de la naissance (mais, dès que l'aube s'est levée, on est quitte) (Beit Yossef, d'après la Michna, Meguila, chapitre 2). Tout le jour convient à la circoncision ; seulement, les gens empressés devancent les mitsvot, et l'on circoncit aussitôt, le matin. Même une circoncision qui n'est pas faite en son temps ne se fait que le jour. Rema : si l'on a passé outre et circoncis la nuit, il faut faire couler de nouveau de lui une goutte du sang de l'alliance (Beit Yossef, d'après la Michna là-bas ; Hagahot Maïmoniyot). Si on l'a circoncis avant le huitième jour, et de jour, on est quitte (le Roch, Chabbat, chapitre « Rabbi Eliézer » ; cela ressort aussi d'une réponse du Rachba). Voir plus loin, siman 264.</p></div>
+      <details class="notes"><summary>📚 Chakh (Siftei Cohen) sur ce se'if (2 notes)</summary><div class="note"><b>(1)</b> <b>Même une circoncision qui n'est pas faite en son temps</b> – Par exemple celle d'un malade, et les autres cas expliqués plus loin.<div><button class="note-btn" onclick="toggleNote(this)">Voir l'hébreu</button></div><div class="note-heb texte-heb"><p><b>ואפילו מילה שלא בזמנה. </b>כגון חולה ושאר דברים שיתבארו לקמן:</p></div></div><div class="note"><b>(2)</b> <b>Si l'on a passé outre et circoncis la nuit, etc. ; avant le huitième jour, etc.</b> – Le Rema suit son Darké Moché, qui accorde les deux avis : avant le huitième jour serait peut-être mieux que la nuit. À mon avis, on ne peut pas le dire. D'un passage de Mena'hot (72), on apprend ceci : si une circoncision faite autrement qu'en son temps était valable, pourquoi celle du huitième jour repousserait-elle le Chabbat ? On la ferait la veille ! Les paroles du Roch et d'autres, qui la valident après coup, ne s'accordent pas avec ce texte. La preuve du Roch, d'un enfant circoncis par erreur la veille du Chabbat, n'est pas décisive : le Chabbat est repoussé par la circoncision elle-même, non par la goutte de sang. // Le Rambam, au sujet de l'omer coupé de jour, demande aussi examen. En pratique, dans les deux cas, la nuit ou avant le huitième jour, on n'est pas quitte, et il faut faire couler de nouveau une goutte du sang de l'alliance. Le Ba'h le tranche aussi, par rigueur ; d'après ce que j'ai écrit, c'est la règle même.<div><button class="note-btn" onclick="toggleNote(this)">Voir l'hébreu</button></div><div class="note-heb texte-heb"><p><b>עבר ומל כו' ומלו תוך ח' כו'. </b>היינו ע"פ מ"ש בד"מ דהגהמי"י והרא"ש לא פליגי דאפשר דעדיף תוך ח' מאלו נימול בלילה עכ"ל אבל לדעתי א"א לומר כן כדמוכח להדיא במנחו' ס"פ רבי ישמעאל (מנחות דף ע"ב ע"א) גבי הא דקאמר התם ר"א בר' שמעון בשטת ר"ע רבו אמרה כו' עד ואי ס"ד נקצר שלא כמנותו כשר אמאי דחי שבת כו' ע"ש בש"ס ורש"י גם מ"ש מהרש"ל והב"ח והפרישה דנימול בלילה בדיעבד כשר וגם מ"ש הרא"ש פ' ר"א דמילה בשם ר"ש דנימול תוך ח' כשר וא"צ להטיף דם ברית קשיא עלייהו הך ש"ס דהתם דמוכח דלא יצא דאם איתא דכשר אמאי דחי מילה שבת לימה ליה מע"ש ע"ש (ויש ליישב בדוחק) והראיה שהביא שם הר"ש מדקאמר פרק רבי אליעזר דמילה (שבת דף קל"ז ע"א) דהיכא דקדם ומל של שבת בע"ש דלא ניתנה שבת לדחות אלמא דא"צ להטיף ממנו דם ברית כיון דלא נתנה שבת לדחות לאו ראיה היא לפע"ד די"ל דנהי דלא יצא מ"מ לא ניתנה שבת לדחות אלא על מצות מילה ממש ולא על הטפת דם ברית אבל באמת נימול בלילה לא יצא אפי' דיעבד כדאיתא בש"ס התם דמדדחי שבת אלמא אפילו דיעבד פסול (גם מ"ש הב"י וד"מ דמדברי תשובת הרשב"א דלקמן סי' רס"ד משמע כהרא"ש ליתא דלא משמע שם מידי ע"ש וע"ל סי' רס"ד ס"ק ו') וגם מ"ש הרמב"ם פרק ז' מהל' תמידין ומוספין דין ו' גבי עומר מצותו להקצר בליל ששה עשר בין בחול בין בשבת וכל הלילה כשר לקצירת עומר ואם קצרוהו ביום כשר עכ"ל הוא תמוה כדאיתא להדיא בש"ס דמנחות שם דדחי שבת נקצר ביום שלא כמצותו פסול ורבי דאית ליה התם נקצר ביום כשר סבירא ליה דלא דחי שבת ומבואר כך להדיא בכולה סוגיא וצ"ע ולענין דינא נראה מתוך מ"ש דבין נימול בלילה ובין נימול ביום תוך ח' לא יצא וצריך לחזור ולהטיף ממנו דם ברית וכ"פ הב"ח אלא שכתב כן מפני שיש לתפוס לחומרא ולפי מ"ש כן הוא עיקר ע"פ הדין:</p></div></div></details><details class="notes"><summary>🔍 Taz (Tourei Zahav) sur ce se'if (2 notes)</summary><div class="note"><b>(1)</b> <b>Le lever du soleil</b> – La raison est qu'alors on est certainement sorti du doute de la nuit. Le Tour ne parle pas du lever du soleil. On l'apprend du verset : « et le huitième jour », non la nuit, c'est-à-dire quand il fait clairement jour.<div><button class="note-btn" onclick="toggleNote(this)">Voir l'hébreu</button></div><div class="note-heb texte-heb"><p><b>שתנץ החמה. </b>הטעם שאז יצא ודאי מספק לילה ובטור לא זכר הנץ החמה והוא מטעם דכתיב וביום ולא בלילה כלומר בשעה שהוא בבירור יום ולא לילה:</p></div></div><div class="note"><b>(2)</b> <b>Il faut faire couler de nouveau, etc.</b> – Cette glose m'étonne pour deux raisons. On comprend que c'est une obligation, donc même un Chabbat ; or seules les Hagahot Maïmoniyot l'exigent, et les autres décisionnaires ne le pensent pas. Ce n'est donc qu'une rigueur, que l'on ne fera pas un Chabbat. De plus, le Rema écrit ensuite que, si on l'a circoncis avant le huitième jour, on est quitte. En quoi est-ce différent ? Avant le huitième jour ne vaut pas mieux que la nuit ; le siman 264 montre que ce n'est pas du tout une circoncision.<div><button class="note-btn" onclick="toggleNote(this)">Voir l'hébreu</button></div><div class="note-heb texte-heb"><p><b>צריך לחזור ולהטיף כו'. </b>תמוה הג"ה זאת בתרתי חדא דמשמע דחיוב הוא ואם כן אפילו בשבת יחזור ויטיף כו' וזה אינו דלא מצינו שסובר שיחזור ויטיף כו' אלא הגה' מיימוני' ושאר פוסקים לא ס"ל הכי כמ"ש הב"י וא"כ פשוט שאין כאן אלא חומרא ובשבת לא יעשה כן ותו במ"ש כאן בסיפא מל תוך ח' וביום יצא משמע שאין צריך לחזור ולהטיף כו' מאי שנא מרישא דודאי לא עדיף תוך ח' מבלילה וכן מוכח בסי' רס"ד דתוך ח' לא הוה מילה כלל:</p></div></div></details>
+    </div><div class="seif" id="seif-2">
+      <span class="seif-num">Se'if 2</span>
+      <div class="texte-heb"><div class="heb-n"><p>חוֹלֶה אֵין מָלִין אוֹתוֹ עַד שֶׁיַּבְרִיא, וּמַמְתִּינִים לוֹ מֵעֵת שֶׁנִּתְרַפֵּא מֵחָלְיוֹ שִׁבְעָה יָמִים מֵעֵת לְעֵת, וְאָז מָלִין אוֹתוֹ. בַּמֶּה דְּבָרִים אֲמוּרִים, שֶׁחֲלַצְתּוֹ חַמָּה וְכַיּוֹצֵא בוֹ, שֶׁהוּא חֹלִי שֶׁבְּכָל הַגּוּף, אֲבָל אִם חָלָה בְּאֶחָד מֵאֵבָרָיו, כְּגוֹן שֶׁכָּאֲבוּ לוֹ עֵינָיו כְּאֵב מוּעָט וְכַיּוֹצֵא בָּזֶה, מַמְתִּינִים לוֹ עַד שֶׁיַּבְרִיא, וּלְאַחַר שֶׁיַּבְרִיא, מָלִין אוֹתוֹ מִיָּד. <small>אֲבָל כָּאֲבוּ לוֹ עֵינָיו כְּאֵב גָּדוֹל, הָוֵי כְּחֹלִי שֶׁבְּכָל הַגּוּף. <small><small>(נ"י פ' הֶעָרֵל)</small>.</small> </small></p></div><div class="heb-s"><p>חולה אין מלין אותו עד שיבריא וממתינים לו מעת שנתרפא מחליו שבעה ימים מעת לעת ואז מלין אותו במה דברים אמורים שחלצתו חמה וכיוצא בו שהוא חולי שבכל הגוף אבל אם חלה באחד מאיבריו כגון שכאבו לו עיניו כאב מועט וכיוצא בזה ממתינים לו עד שיבריא ולאחר שיבריא מלין אותו מיד <small>(אבל כאבו לו עיניו כאב גדול הוי כחולי שבכל הגוף) (נ"י פ' הערל)</small>:</p></div></div>
+      <div class="texte-fr"><p>Un malade, on ne le circoncit pas avant qu'il guérisse ; à partir du moment où il est guéri de sa maladie, on attend sept jours entiers, d'heure à heure, et alors on le circoncit. De quoi parle-t-on ? S'il a eu la fièvre, ou un mal semblable, qui est une maladie de tout le corps. Mais s'il est malade d'un de ses membres, par exemple il a eu un peu mal aux yeux, ou un cas semblable, on attend qu'il guérisse, et une fois guéri, on le circoncit aussitôt (mais un grand mal aux yeux est comme une maladie de tout le corps) (Nimoukei Yossef, Yevamot, chapitre « HaArel »).</p></div>
+      <details class="notes"><summary>📚 Chakh (Siftei Cohen) sur ce se'if (2 notes)</summary><div class="note"><b>(3)</b> <b>On attend qu'il guérisse</b> – Pour la moindre peine ou maladie, on retarde la circoncision jusqu'à la guérison, pour qu'il ne soit pas en danger. Un Gaon écrit : tout enfant qui souffre, d'une maladie ou d'autre chose, n'est pas circoncis avant d'être guéri (Nimoukei Yossef).<div><button class="note-btn" onclick="toggleNote(this)">Voir l'hébreu</button></div><div class="note-heb texte-heb"><p><b>ממתינים לו עד שיבריא. </b>דמשום צער וחולי כל שהוא משהין אותו למול עד שיבריא כדי שלא יבא לידי סכנה וכ"כ הגאון דכל תינוק שהוא מצטער בין מחמת חולי בין מחמת ד"א אין מוהלין אותו עד שיבריא עכ"ל נ"י והביאו ב"י וד"מ:</p></div></div><div class="note"><b>(4)</b> <b>Un grand mal, etc.</b> – Il semble que ce soit celui que décrit Orah 'Haïm 328:9.<div><button class="note-btn" onclick="toggleNote(this)">Voir l'hébreu</button></div><div class="note-heb texte-heb"><p><b>כאב גדול כו'. </b>נראה דהיינו באופן שנתבאר בא"ח סימן שכ"ח ס"ט וכן משמע בנ"י ע"ש ובראיה שהביא ודוק:</p></div></div></details><details class="notes"><summary>🔍 Taz (Tourei Zahav) sur ce se'if (1 note)</summary><div class="note"><b>(3)</b> <b>Jusqu'à ce qu'il guérisse</b> – J'ai vu dans le Bedek haBayit du Beit Yossef, au nom du Rachba : on ne le circoncit pas un jeudi, car le troisième jour, l'enfant souffre, et l'on ne doit pas causer de peine le Chabbat. Il semble qu'à plus forte raison on ne le fait pas un vendredi, où la peine est plus grande, comme au siman 266, au nom du Rachba et du Ramban.<div><button class="note-btn" onclick="toggleNote(this)">Voir l'hébreu</button></div><div class="note-heb texte-heb"><p><b>עד שיבריא. </b>ראיתי בספר בדק הבית שחיבר הב"י שכתב בשם הרשב"א דמ"מ אין מלין אותו ביום ה' לפי שביום הג' יש צער לנימול ואין לגרום צער ביום השבת ולפי"ז נראה כ"ש שאין למולו ביום ו' דאיכא צער טפי כמו שכתוב בסי' רס"ו בשם הרשב"א והרמב"ן:</p></div></div></details>
+    </div><div class="seif" id="seif-3">
+      <span class="seif-num">Se'if 3</span>
+      <div class="texte-heb"><div class="heb-n"><p>אַנְדְּרוֹגִינוּס וּמִי שֶׁיֵּשׁ לוֹ שְׁתֵּי עָרְלוֹת וְיוֹצֵא דֹּפֶן, נִמּוֹלִים לִשְׁמוֹנָה.</p></div><div class="heb-s"><p>אנדרוגינוס ומי שיש לו שתי ערלות ויוצא דופן נימולים לשמונה:</p></div></div>
+      <div class="texte-fr"><p>Un androgyne, celui qui a deux prépuces et celui qui est né par césarienne sont circoncis le huitième jour.</p></div>
+      <details class="notes"><summary>📚 Chakh (Siftei Cohen) sur ce se'if (2 notes)</summary><div class="note"><b>(5)</b> <b>Un androgyne, etc.</b> – Voir le siman 266:10.<div><button class="note-btn" onclick="toggleNote(this)">Voir l'hébreu</button></div><div class="note-heb texte-heb"><p>אנדרוגינוס כו'. ע"ל סימן רס"ו סעיף י':</p></div></div><div class="note"><b>(6)</b> <b>Deux prépuces</b> – L'un sur l'autre ; certains disent : deux membres (Rachi).<div><button class="note-btn" onclick="toggleNote(this)">Voir l'hébreu</button></div><div class="note-heb texte-heb"><p><b>שתי ערלות. </b>זה על זה וי"א ב' גידין. רש"י:</p></div></div></details><details class="notes"><summary>🔍 Taz (Tourei Zahav) sur ce se'if (1 note)</summary><div class="note"><b>(4)</b> <b>Deux prépuces</b> – Rachi : deux peaux, l'une sur l'autre ; certains disent : deux membres.<div><button class="note-btn" onclick="toggleNote(this)">Voir l'hébreu</button></div><div class="note-heb texte-heb"><p><b>שתי ערלות. </b>פירש"י שני עורות זה ע"ז ואמרי לה ב' גידים:</p></div></div></details>
+    </div><div class="seif" id="seif-4">
+      <span class="seif-num">Se'if 4</span>
+      <div class="texte-heb"><div class="heb-n"><p>נוֹלַד בֵּין הַשְּׁמָשׁוֹת, מוֹנִים לוֹ מֵהַלַּיְלָה, וְנִמּוֹל לַתְּשִׁיעִי, שֶׁהוּא סְפֵק שְׁמִינִי. וְאִם הוֹצִיא רֹאשׁוֹ חוּץ לַפְּרוֹזְדוֹר מִבְּעוֹד יוֹם, אוֹ שֶׁשָּׁמְעוּ אוֹתוֹ בּוֹכֶה, אֲפִלּוּ נוֹלַד אַחַר כַּמָּה יָמִים, מוֹנֶה לוֹ ח' יָמִים מִיּוֹם שֶׁיָּצָא רֹאשׁוֹ, אוֹ מִיּוֹם שֶׁשָּׁמְעוּ אוֹתוֹ בּוֹכֶה. <small>הַגָּה: וְיֵשׁ אוֹמְרִים דַּוְקָא בִּסְתָם, אֲבָל אִם אִמּוֹ אוֹמֶרֶת דְּהַתִּינוֹק הָיָה מֻנָּח בְּבִטְנָהּ כְּמוֹ בִּשְׁאָר פְּעָמִים, וְלֹא הָיָה לָהּ חֶבְלֵי לֵדָה כְּלָל, אַף עַל פִּי שֶׁשָּׁמְעוּ בּוֹכֶה מוֹנִין לוֹ מִיּוֹם הַלֵּדָה, דְּאַף עַל גַּב דְּלֹא שָׁכִיחַ שֶׁיִּבְכֶּה בְּלֹא הוֹצָאַת הָרֹאשׁ חוּץ לַפְּרוֹזְדוֹר, מִכָּל מָקוֹם הָאֵם נֶאֱמֶנֶת לוֹמַר שֶׁהָיָה מֻנָּח כְּמוֹ בִּשְׁאָר פְּעָמִים וּבָכָה, <small><small>(בְּאוֹר זָרוּעַ בְּשֵׁם תְּשׁוּבַת רַבִּי יוֹאֵל הַלֵּוִי וְהוּא במהרי"ו סי' כ"ה)</small>.</small> </small></p></div><div class="heb-s"><p>נולד בין השמשות מונים לו מהלילה ונימול לתשיעי שהוא ספק שמיני ואם הוציא ראשו חוץ לפרוזדור מבעוד יום או ששמעו אותו בוכה אפילו נולד אחר כמה ימים מונה לו ח' ימים מיום שיצא ראשו או מיום ששמעו אותו בוכה: <small>הגה וי"א דוקא בסתם אבל אם אמו אומרת דהתינוק היה מונח בבטנה כמו בשאר פעמים ולא היה לה חבלי לידה כלל אע"פ ששמעו בוכה מונין לו מיום הלידה דאע"ג דלא שכיח שיבכה בלא הוצאת הראש חוץ לפרוזדור מ"מ האם נאמנת לומר שהיה מונח כמו בשאר פעמים ובכה (בא"ז בשם תשו' ר' יואל הלוי והוא במהרי"ו סי' כ"ה)</small>:</p></div></div>
+      <div class="texte-fr"><p>S'il est né au crépuscule, on compte à partir de la nuit, et il est circoncis le neuvième jour, qui est peut-être le huitième. S'il a sorti la tête hors du passage quand il faisait encore jour, ou si on l'a entendu pleurer, même s'il est né plusieurs jours après, on lui compte huit jours à partir du jour où sa tête est sortie, ou du jour où on l'a entendu pleurer. Rema : certains disent que c'est seulement quand on ne sait rien de plus. Mais si sa mère dit que l'enfant était placé dans son ventre comme les autres fois, et qu'elle n'avait aucune douleur d'accouchement, on lui compte à partir de la naissance, même si on l'a entendu pleurer. Il est rare qu'il pleure sans avoir sorti la tête, mais on croit la mère quand elle dit qu'il était placé comme les autres fois, et qu'il a pleuré (Or Zaroua, au nom d'une réponse de Rabbi Yoël haLévi ; Mahariv, 25).</p></div>
+      <details class="notes"><summary>📚 Chakh (Siftei Cohen) sur ce se'if (2 notes)</summary><div class="note"><b>(7)</b> <b>Au crépuscule, etc.</b> – Voir le siman 266:9.<div><button class="note-btn" onclick="toggleNote(this)">Voir l'hébreu</button></div><div class="note-heb texte-heb"><p><b>בין השמשות כו'. </b>ע"ל סי' רס"ו ס"ט:</p></div></div><div class="note"><b>(8)</b> <b>On croit la mère, etc.</b> – Car, si la tête était sortie du passage, elle aurait aussitôt eu de la peine à accoucher (là-bas).<div><button class="note-btn" onclick="toggleNote(this)">Voir l'hébreu</button></div><div class="note-heb texte-heb"><p><b>האם נאמנת כו'. </b>דאי היה חוץ לפרוזדור היתה מקשה לילד מיד. שם:</p></div></div></details>
+    </div><div class="seif" id="seif-5">
+      <span class="seif-num">Se'if 5</span>
+      <div class="texte-heb"><div class="heb-n"><p>אִם נוֹלַד כְּשֶׁהָיוּ נִרְאִים בָּרָקִיעַ כּוֹכָבִים קְטַנִּים מְאֹד, יֵשׁ לִסְמֹךְ עַל הַכּוֹכָבִים לְסָפֵק לָמוּל לְמָחֳרָת, כֵּיוָן שֶׁלֹּא הָיָה לֹא שַׁבָּת וְלֹא יוֹם טוֹב, וְאַף עַל פִּי שֶׁהָיָה הָרָקִיעַ מַזְהִיר כְּעֵין אוֹרָהּ שֶׁל יוֹם.</p></div><div class="heb-s"><p>אם נולד כשהיו נראים ברקיע כוכבים קטנים מאד יש לסמוך על הכוכבים לספק למול למחרת כיון שלא היה לא שבת ולא יום טוב ואע"פ שהיה הרקיע מזהיר כעין אורה של יום:</p></div></div>
+      <div class="texte-fr"><p>S'il est né quand on voyait dans le ciel de très petites étoiles, on peut s'appuyer sur elles, dans le doute, pour le circoncire le lendemain [du huitième jour], puisque ce n'était ni Chabbat, ni jour de fête, même si le ciel brillait encore comme de la lumière du jour.</p></div>
+      <details class="notes"><summary>📚 Chakh (Siftei Cohen) sur ce se'if (1 note)</summary><div class="note"><b>(9)</b> <b>De très petites étoiles, etc.</b> – C'est parce qu'elles sont très petites que l'on ne s'appuie pas sur elles pour le circoncire un Chabbat ; mais sur les étoiles moyennes, au se'if suivant, on s'appuie même pour un Chabbat.<div><button class="note-btn" onclick="toggleNote(this)">Voir l'hébreu</button></div><div class="note-heb texte-heb"><p><b>כוכבים קטנים מאד כו'. </b>דוקא משום שהם קטנים מאד אין לסמוך עליהם למול בשבת אבל בכוכבים בינונים בסעיף שאח"ז יש לסמוך עליהם למול אפי' בשבת:</p></div></div></details>
+    </div><div class="seif" id="seif-6">
+      <span class="seif-num">Se'if 6</span>
+      <div class="texte-heb"><div class="heb-n"><p>אִם לְאַלְתַּר כְּשֶׁהוֹצִיא הַוָּלָד רֹאשׁוֹ חוּץ לַפְּרוֹזְדוֹר נִרְאוּ ג' כּוֹכָבִים בֵּינוֹנִים, יֵשׁ לִסְמֹךְ עֲלֵיהֶם שֶׁהוּא לַיְלָה, אֲפִלּוּ הוּא לְמָחָר שַׁבָּת. אֲבָל אִם שָׁהוּ אַחַר כָּךְ, אִם לְפִי הַשִּׁהוּי נִרְאֶה לָהֶם שֶׁהָיָה יוֹם בְּהוֹצָאַת הָרֹאשׁ, אֵין לָהֶם אֶלָּא מַה שֶּׁעֵינֵיהֶם רוֹאוֹת וִיהֵא נִמּוֹל לִשְׁמוֹנָה, אֲפִלּוּ אִם יְאֵרַע בְּשַׁבָּת.</p></div><div class="heb-s"><p>אם לאלתר כשהוציא הולד ראשו חוץ לפרוזדור נראו ג' כוכבים בינונים יש לסמוך עליהם שהוא לילה אפילו הוא למחר שבת אבל אם שהו אחר כך אם לפי השיהוי נראה להם שהיה יום בהוצאת הראש אין להם אלא מה שעיניהם רואות ויהא נימול לח' אפילו אם יארע בשבת:</p></div></div>
+      <div class="texte-fr"><p>Si, aussitôt que l'enfant a sorti la tête hors du passage, on a vu trois étoiles moyennes, on peut s'appuyer sur elles pour dire qu'il fait nuit, même si le lendemain est un Chabbat. Mais s'il s'est passé du temps ensuite, et que, d'après ce temps, il leur paraît qu'il faisait jour à la sortie de la tête, ils n'ont que ce que leurs yeux voient ; il sera circoncis le huitième jour, même s'il tombe un Chabbat.</p></div>
+      
+    </div><div class="seif" id="seif-7">
+      <span class="seif-num">Se'if 7</span>
+      <div class="texte-heb"><div class="heb-n"><p>אֵין דָּבָר זֶה תָּלוּי בַּתְּפִלָּה, אִם הִתְפַּלְּלוּ מִבְּעוֹד יוֹם, לֹא לְהָקֵל וְלֹא לְהַחְמִיר.</p></div><div class="heb-s"><p>אין דבר זה תלוי בתפלה אם התפללו מבעוד יום לא להקל ולא להחמיר:</p></div></div>
+      <div class="texte-fr"><p>Cela ne dépend pas de la prière : si l'on a prié [celle du soir] quand il faisait encore jour, on n'en tire ni indulgence, ni rigueur.</p></div>
+      
+    </div>
+</div>
+  
+</div>
+
+<div class="sec" id="s-t2">
+  <div class="synthese-bloc"><p>La Torah dit : « le huitième jour ». Il reste à savoir quand ce jour commence, à quelle heure on agit, et ce que l'on fait quand la naissance a eu lieu à la limite de deux jours, ou que l'enfant ne va pas bien.</p>
+<p>L'heure d'abord. On attend que le soleil soit levé, puis on ne perd pas de temps : on se presse pour une mitsva. La nuit ne convient jamais, même quand la date est déjà passée. Que faire si l'on s'est trompé ? Le Rema distingue la nuit et les jours qui précèdent le huitième ; le Chakh et le Taz ne voient pas de différence entre les deux.</p>
+<p>La santé ensuite. Elle passe avant la date, sans discussion. Après une vraie maladie, on compte sept jours entiers à partir de la guérison ; après un mal léger, on attend seulement qu'il soit passé. Le Chakh élargit : la moindre peine de l'enfant suffit pour attendre.</p>
+<p>Les derniers se'ifim règlent le cas de la naissance au crépuscule. Comme on ignore si c'était encore le jour, on compte à partir de la nuit. On regarde les étoiles, et non l'heure de la prière : que la communauté ait déjà prié ne change rien au ciel.</p>
+<h4>Plan du siman</h4>
+<table style="width:100%; border-collapse:collapse; margin:12px 0;">
+<tr><th style="background:var(--surface2, #eef3f9); padding:8px; border:1px solid var(--border,#e2e8f0);">Se'ifim</th><th style="background:var(--surface2, #eef3f9); padding:8px; border:1px solid var(--border,#e2e8f0);">Sujet</th><th style="background:var(--surface2, #eef3f9); padding:8px; border:1px solid var(--border,#e2e8f0);">Idée centrale</th></tr>
+<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">1</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">L'heure</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">De jour, après le lever du soleil, sans tarder</td></tr>
+<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">2</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">L'enfant malade</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Sept jours après la guérison, ou aussitôt guéri</td></tr>
+<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">3</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Trois cas particuliers</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Le huitième jour aussi</td></tr>
+<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">4</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">La naissance au crépuscule</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">On compte à partir de la nuit</td></tr>
+<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">5–7</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Les étoiles</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Petites ou moyennes ; non la prière</td></tr>
+</table>
+<h4>Les idées du siman</h4>
+<table style="width:100%; border-collapse:collapse; margin:12px 0;">
+<tr><th style="background:var(--surface2, #eef3f9); padding:8px; border:1px solid var(--border,#e2e8f0);">Idée</th><th style="background:var(--surface2, #eef3f9); padding:8px; border:1px solid var(--border,#e2e8f0);">Se'ifim</th><th style="background:var(--surface2, #eef3f9); padding:8px; border:1px solid var(--border,#e2e8f0);">Ce qu'elle enseigne</th></tr>
+<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Se presser</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">1</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">On accomplit la mitsva dès le matin.</td></tr>
+<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">La santé</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">2</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Elle passe avant la date.</td></tr>
+<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Le doute</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">4</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Le crépuscule n'est ni jour ni nuit.</td></tr>
+<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Ce que l'on voit</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">6–7</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">On juge d'après le ciel.</td></tr>
+</table></div>
+</div>
+
+<div class="sec" id="s-t3">
+  <div class="synthese-bloc"><p>Le Chakh tire d'un passage de Mena'hot une règle ferme : une circoncision faite la nuit, ou avant le huitième jour, demande toujours une goutte de sang de plus. Le Taz n'y voit qu'une rigueur, que l'on ne suit pas un Chabbat, mais relève la même contradiction dans la glose. Il rapporte aussi que, pour un enfant guéri, on évite le jeudi et le vendredi.</p>
+<table style="width:100%; border-collapse:collapse; margin:12px 0;">
+<tr><th style="background:var(--surface2, #eef3f9); padding:8px; border:1px solid var(--border,#e2e8f0);">Se'if katan</th><th style="background:var(--surface2, #eef3f9); padding:8px; border:1px solid var(--border,#e2e8f0);">Précision</th></tr>
+<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Chakh 2</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">La nuit et avant le huitième jour : même règle.</td></tr>
+<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Chakh 3</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">La moindre peine suffit pour attendre.</td></tr>
+<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Chakh 4</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Le grand mal d'yeux d'Orah 'Haïm 328.</td></tr>
+<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Chakh 8</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Pourquoi l'on croit la mère.</td></tr>
+<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Chakh 9</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Petites et moyennes étoiles.</td></tr>
+<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Taz 1</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Le verset : le jour, non la nuit.</td></tr>
+<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Taz 2</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Une rigueur, et non une obligation.</td></tr>
+<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Taz 3</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Ni jeudi ni vendredi, quand la date est passée.</td></tr>
+</table></div>
+</div>
+
+<div class="sec" id="s-t5">
+  <div class="halakha-bloc"><h4>À retenir</h4>
+<ul>
+<li><b>Le huitième jour, de jour.</b> On agit tôt le matin (262:1).</li>
+<li><b>Un enfant malade.</b> On attend sa guérison, et sept jours entiers après une maladie de tout le corps (262:2). On suit l'avis du médecin.</li>
+<li><b>Né au crépuscule.</b> On compte à partir de la nuit (262:4).</li>
+<li><b>Un cas douteux.</b> La date se fixe avec un rabbin et un mohel compétents.</li>
+<li><b>Voir aussi.</b> <a href="yd_260.html">Yoré Dé'a 260</a>, <a href="yd_263.html">Yoré Dé'a 263</a>, <a href="yd_264.html">Yoré Dé'a 264</a>, <a href="oh_331.html">Orah 'Haïm 331</a>.</li>
+</ul>
+<p>Pour toute situation concrète, il faut consulter un rabbin compétent.</p></div>
+</div>
+
+</main>
+
+<footer>
+  Fait avec soin pour bien étudier 📖
+  <div class="fc"><strong>© 2026 Ton Coach Scolaire</strong> — Tous droits réservés<br>Sources : <a href="https://www.sefaria.org/Shulchan_Arukh,_Yoreh_De'ah.262" target="_blank">Sefaria</a></div>
+</footer>
+</body>
+</html>
