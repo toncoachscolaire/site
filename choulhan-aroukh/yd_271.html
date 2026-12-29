@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yoré Dé&#x27;a 271 – La peau, les lignes et l&#x27;encre — Ton Coach Scolaire</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Frank+Ruhl+Libre:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+
+:root{
+  --primaire:#b45309; --primaire-clair:#fff7ed; --texte-primaire:#7c2d12;
+  --secondaire:#0f766e; --secondaire-clair:#f0fdfa;
+  --ink:#0f172a; --ink2:#475569; --card:#fff; --surface2:#f8fafc;
+  --shadow-card:0 1px 3px rgba(0,0,0,.08);
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:'Plus Jakarta Sans',sans-serif;background:#f8fafc;color:var(--ink)}
+header{background:linear-gradient(135deg,#2b1405 0%,#7c2d12 50%,#b45309 100%);padding:28px 16px;color:#fff}
+.hi{max-width:980px;margin:auto}
+.hi img{height:40px;margin-bottom:10px}
+.hbdg{display:inline-block;background:rgba(255,255,255,.15);padding:4px 12px;border-radius:20px;font-size:.72rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;margin-bottom:10px}
+.hi h1{margin:6px 0;font-size:1.6rem;font-weight:800}
+.hi p{margin:0;opacity:.85;font-size:.95rem}
+.tw{background:#fff;border-bottom:1px solid #e2e8f0;position:sticky;top:0;z-index:10}
+.tabs{max-width:980px;margin:auto;display:flex;gap:4px;padding:8px 16px;overflow-x:auto}
+.tab{border:none;background:transparent;padding:10px 16px;border-radius:10px;font-weight:700;font-size:.88rem;cursor:pointer;color:var(--ink2);white-space:nowrap}
+.tab.active{background:var(--primaire-clair);color:var(--texte-primaire)}
+main{max-width:980px;margin:auto;padding:20px 16px 40px}
+.sec{display:none}
+.sec.active{display:block}
+.bloc-texte{background:var(--card);border-radius:16px;box-shadow:var(--shadow-card);overflow:hidden;margin-bottom:16px}
+.bloc-hd{padding:14px 18px;background:var(--primaire-clair);color:var(--texte-primaire);font-weight:800;font-size:.9rem;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.toggle-btn{background:#fff;border:1px solid var(--primaire);color:var(--primaire);border-radius:20px;padding:5px 14px;font-size:.75rem;font-weight:700;cursor:pointer;margin-left:4px}
+.bloc-corps{padding:18px}
+.texte-heb{font-family:'Frank Ruhl Libre','Times New Roman',serif;direction:rtl;text-align:right;font-size:1.2rem;line-height:1.9;color:var(--ink)}
+.texte-heb p,.texte-fr p{margin:0 0 14px}
+.texte-heb p:last-child,.texte-fr p:last-child{margin-bottom:0}
+.texte-fr{font-size:1rem;line-height:1.75;color:var(--ink);margin-top:14px;padding-top:14px;border-top:1px dashed #e2e8f0}
+.texte-fr.masque,.texte-heb.masque{display:none}
+.ref-mb{color:var(--primaire);font-weight:700;font-size:.6em;margin:0 1px}
+.langue-note{font-size:.72rem;color:var(--ink2);font-style:italic;margin-top:8px}
+.synthese-bloc{background:var(--card);border-radius:16px;box-shadow:var(--shadow-card);padding:20px}
+.synthese-bloc p{margin:0 0 14px;line-height:1.75;font-size:.98rem}
+.synthese-bloc p:last-child{margin-bottom:0}
+.synthese-bloc ul,.synthese-bloc ol{margin:0 0 14px;padding-left:22px;line-height:1.7}
+.synthese-bloc b{color:var(--texte-primaire)}
+.synthese-bloc h4{font-size:.92rem;font-weight:800;color:var(--secondaire);margin:20px 0 10px;padding-top:14px;border-top:1px solid #e2e8f0}
+.synthese-bloc h4:first-child{margin-top:0;padding-top:0;border-top:none}
+.synthese-bloc table{font-family:'Plus Jakarta Sans',sans-serif;width:100%;border-collapse:collapse;margin:12px 0}
+.synthese-bloc table th,.synthese-bloc table td{padding:8px;text-align:left;border:1px solid #e2e8f0;vertical-align:top}
+.synthese-bloc table th{background:var(--surface2)}
+.halakha-bloc{background:var(--primaire-clair);border-radius:16px;padding:20px;box-shadow:var(--shadow-card)}
+.halakha-bloc p{margin:0 0 14px;line-height:1.75;font-size:.98rem}
+.halakha-bloc ul,.halakha-bloc ol{margin:0 0 14px;padding-left:22px;line-height:1.7}
+.halakha-bloc b{color:var(--texte-primaire)}
+.halakha-bloc h4{font-size:.92rem;font-weight:800;color:var(--texte-primaire);margin:18px 0 10px}
+.halakha-bloc h4:first-child{margin-top:0}
+.halakha-bloc table{width:100%;border-collapse:collapse;margin:12px 0;background:#fff}
+.halakha-bloc table th,.halakha-bloc table td{padding:8px;text-align:left;border:1px solid #e2e8f0;vertical-align:top}
+.halakha-bloc table th{background:var(--surface2)}
+.vide{color:var(--ink2);font-style:italic;font-size:.9rem;padding:20px;text-align:center}
+footer{text-align:center;padding:24px 16px;font-size:.82rem;color:var(--ink2)}
+footer a{color:var(--primaire)}
+.fc{margin-top:10px;font-size:.75rem}
+@media(max-width:600px){.hi h1{font-size:1.3rem}.texte-heb{font-size:1.05rem}}
+.hnav{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.hbtn{display:inline-block;background:rgba(255,255,255,.16);color:#fff;text-decoration:none;font-weight:700;font-size:.82rem;padding:8px 14px;border-radius:12px;border:1px solid rgba(255,255,255,.25)}
+.hbtn:hover{background:rgba(255,255,255,.28)}
+.hbtn.qcm{background:#fff;color:var(--texte-primaire);border-color:#fff}
+.modes{display:flex;gap:6px;flex-wrap:wrap}
+.mode-btn{background:#fff;border:1px solid var(--primaire);color:var(--primaire);border-radius:20px;padding:5px 14px;font-size:.75rem;font-weight:700;cursor:pointer}
+.mode-btn.on{background:var(--primaire);color:#fff}
+.seif-nav{display:flex;gap:6px;flex-wrap:wrap;padding:12px 18px;border-bottom:1px solid #eef2f7;background:#fff}
+.seif-nav a{min-width:30px;text-align:center;text-decoration:none;font-size:.75rem;font-weight:700;color:var(--ink2);background:var(--surface2);border-radius:8px;padding:4px 6px}
+.seif-nav a:hover{background:var(--primaire-clair);color:var(--texte-primaire)}
+.intro-fr{padding:14px 18px;color:var(--ink2);font-size:.95rem;line-height:1.6;border-bottom:1px solid #eef2f7}
+.seif{padding:18px;border-bottom:1px solid #eef2f7;scroll-margin-top:64px}
+.seif:last-child{border-bottom:none}
+.seif-num{display:inline-block;background:var(--primaire);color:#fff;font-weight:800;font-size:.72rem;border-radius:8px;padding:3px 10px;margin-bottom:10px;letter-spacing:.03em}
+.seif .texte-fr{margin-top:12px;padding-top:12px}
+.bil[data-mode="fr"] .seif>.texte-heb{display:none}
+.bil[data-mode="fr"] .seif>.texte-fr{margin-top:0;padding-top:0;border-top:none}
+.bil[data-mode="heb"] .seif>.texte-fr{display:none}
+.bil .heb-s{display:none}
+.bil.sans-nikud .heb-n{display:none}
+.bil.sans-nikud .heb-s{display:block}
+.notes{margin-top:12px;border:1px solid #e2e8f0;border-radius:12px;background:var(--surface2);overflow:hidden}
+.notes>summary{cursor:pointer;padding:10px 14px;font-weight:700;font-size:.84rem;color:var(--secondaire);list-style:none;display:flex;justify-content:space-between;align-items:center;gap:8px}
+.notes>summary::-webkit-details-marker{display:none}
+.notes>summary::after{content:"▾";font-size:1rem;color:var(--ink2)}
+.notes[open]>summary::after{content:"▴"}
+.notes[open]>summary{border-bottom:1px solid #e2e8f0}
+.note{padding:12px 14px;border-bottom:1px dashed #e2e8f0;font-size:.95rem;line-height:1.7;background:#fff}
+.note:last-child{border-bottom:none}
+.note-heb{display:none;margin-top:10px;padding-top:10px;border-top:1px dashed #e2e8f0;font-size:1.05rem}
+.note.heb-on .note-heb{display:block}
+.note-btn{background:none;border:none;color:var(--primaire);font-weight:700;font-size:.74rem;cursor:pointer;padding:4px 0 0;font-family:inherit}
+@media(max-width:600px){.seif{padding:14px}.seif-nav{padding:10px 14px}}
+
+.ad-banner{display:block;max-width:900px;margin:18px auto 0;padding:0 16px;text-decoration:none}
+.ad-banner-inner{display:flex;align-items:center;gap:14px;background:var(--card);border-radius:18px;padding:14px 18px;transition:transform .15s;box-shadow:var(--shadow-card)}
+.ad-banner:hover .ad-banner-inner{transform:translateY(-2px);box-shadow:0 6px 18px rgba(0,0,0,.12)}
+.ad-banner-tag{flex-shrink:0;font-size:.62rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--ink2);background:var(--surface2);border-radius:20px;padding:3px 10px}
+.ad-banner-icon{flex-shrink:0;width:46px;height:46px;object-fit:contain;background:var(--surface2);border-radius:12px;padding:4px}
+.ad-banner-text{flex:1;min-width:0}
+.ad-banner-title{font-size:.96rem;font-weight:800;color:var(--ink);margin-bottom:2px}
+.ad-banner-sub{font-size:.83rem;color:var(--ink2);font-weight:500}
+.ad-banner-cta{flex-shrink:0;font-size:.8rem;font-weight:800;color:var(--ink);background:var(--primaire-clair);padding:8px 16px;border-radius:12px;white-space:nowrap}
+@media(max-width:560px){.ad-banner-sub{display:none}.ad-banner-tag{display:none}}
+
+</style>
+<script>
+
+function showTab(id){
+  document.querySelectorAll('.sec').forEach(s=>s.classList.remove('active'));
+  document.querySelectorAll('.tab').forEach(t=>t.classList.remove('active'));
+  document.getElementById('s-'+id).classList.add('active');
+  document.getElementById('tab-'+id).classList.add('active');
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+function toggleLangue(blocId, langue){
+  ['heb','hebn','fr','src'].forEach(function(k){
+    var el=document.getElementById(blocId+'-'+k);
+    if(el) el.classList.add('masque');
+  });
+  var cible=document.getElementById(blocId+'-'+langue);
+  if(cible) cible.classList.remove('masque');
+}
+
+function setMode(m,btn){
+  var b=document.getElementById('sa-bil'); if(!b) return;
+  b.setAttribute('data-mode',m);
+  document.querySelectorAll('.mode-btn[data-m]').forEach(function(x){x.classList.toggle('on',x===btn)});
+}
+function toggleNikud(btn){
+  var b=document.getElementById('sa-bil'); if(!b) return;
+  btn.classList.toggle('on',b.classList.toggle('sans-nikud'));
+}
+function toggleNote(btn){
+  var n=btn.closest('.note'); var on=n.classList.toggle('heb-on');
+  btn.textContent=on?"Masquer l'hébreu":"Voir l'hébreu";
+}
+window.onload=function(){showTab('t1')};
+
+</script>
+</head>
+<body>
+
+<header>
+  <div class="hi">
+    <a href="index.html" style="display:inline-flex;" title="Retour au menu Choulhan Aroukh">
+      <img src="../TonCoachScolaire.png" alt="Ton Coach Scolaire" onerror="this.style.display='none'">
+    </a>
+    <div class="hbdg">Yoré Dé&#x27;a · Siman 271</div>
+    <h1>Yoré Dé&#x27;a 271 – La peau, les lignes et l&#x27;encre</h1>
+    <p>Choulhan Aroukh Yoré Dé&#x27;a, siman 271 — Rouleau de la Torah</p>
+    <div class="hnav"><a class="hbtn" href="yd_270.html">← Siman 270</a><a class="hbtn qcm" href="qcm_yd_271.html">📝 Faire le QCM</a><a class="hbtn" href="index.html">☰ Tous les simanim</a><a class="hbtn" href="yd_276.html">Siman 276 →</a></div>
+  </div>
+</header>
+
+<div id="pub-zone" style="min-height:0;"></div>
+<script>
+fetch('../pub.html').then(r => r.ok ? r.text() : '').then(html => {
+  document.getElementById('pub-zone').innerHTML = html;
+}).catch(() => {});
+</script>
+
+<div class="tw">
+  <div class="tabs">
+    <button class="tab active" id="tab-t1" onclick="showTab('t1')">📜 Texte</button><button class="tab" id="tab-t2" onclick="showTab('t2')">🧭 Synthèse</button><button class="tab" id="tab-t3" onclick="showTab('t3')">📚 Chakh et Taz</button><button class="tab" id="tab-t5" onclick="showTab('t5')">⚖️ Halakha pratique</button>
+  </div>
+</div>
+
+<main>
+
+
+<div class="sec active" id="s-t1">
+  <div class="bloc-texte bil" id="sa-bil" data-mode="bi">
+  <div class="bloc-hd"><span>📜 Choulhan Aroukh (avec le Rema)</span>
+    <span class="modes">
+      <button class="mode-btn on" data-m="bi" onclick="setMode('bi',this)">Hébreu + français</button>
+      <button class="mode-btn" data-m="fr" onclick="setMode('fr',this)">Français</button>
+      <button class="mode-btn" data-m="heb" onclick="setMode('heb',this)">עברית</button>
+      <button class="mode-btn" onclick="toggleNikud(this)">Sans voyelles</button>
+    </span></div>
+  <div class="intro-fr">La peau, les lignes et l'encre (7 se'ifim).</div>
+  <div class="seif-nav"><a href="#seif-1">1</a><a href="#seif-2">2</a><a href="#seif-3">3</a><a href="#seif-4">4</a><a href="#seif-5">5</a><a href="#seif-6">6</a><a href="#seif-7">7</a></div>
+  <div class="seif" id="seif-1">
+      <span class="seif-num">Se'if 1</span>
+      <div class="texte-heb"><div class="heb-n"><p>אֵין כּוֹתְבִין סֵפֶר תּוֹרָה עַל עוֹר בְּהֵמָה, חַיָּה וְעוֹף הַטְּמֵאִים; וְלֹא עַל עוֹר דָּג, אֲפִלּוּ טָהוֹר. אֲבָל כּוֹתְבִין עַל עוֹר בְּהֵמָה, חַיָּה וְעוֹף הַטְּהוֹרִים, וַאֲפִלּוּ עוֹר נְבֵלוֹת וּטְרֵפוֹת שֶׁלָּהֶן. וְצָרִיךְ שֶׁיְּהוּ הָעוֹרוֹת מְעֻבָּדִין עַל יְדֵי יִשְׂרָאֵל לְשֵׁם סֵפֶר תּוֹרָה, שֶׁיֹּאמַר בִּתְחִלַּת הָעִבּוּד כְּשֶׁמֵּשִׂים אוֹתָם לְתוֹךְ הַסִיד: עוֹרוֹת אֵלּוּ אֲנִי מְעַבֵּד לְשֵׁם סֵפֶר תּוֹרָה. <small>הַגָּה: וְאִם מְעַבְּדָן עוֹבֵד כּוֹכָבִים, יְסַיַּע הַיִּשְׂרָאֵל מְעַט <small><small>(טוּר בְּשֵׁם ר"ב)</small>, </small> בִּתְחִלָּה כְּשֶׁנּוֹתְנוֹ לַסִּיד, וְיֹאמַר שֶׁהוּא עוֹשֶׂה לְשֵׁם קְדֻשַּׁת סֵפֶר תּוֹרָה <small><small>(בֵּית יוֹסֵף)</small>,</small> וִיסַמֵּן אוֹתָן עוֹרוֹת שֶׁלֹּא יַחֲלִיפֵן הָעוֹבֵד כּוֹכָבִים, וְלֹא חַיְשִׁינָן אַחַר כָּךְ שֶׁמָּא הֶחֱלִיפָן הָעוֹבֵד כּוֹכָבִים וְזִיֵּף סִימָנָיו אַחֲרָיו <small><small>(הַגָּהוֹת מַיְמוֹנִי פֶּרֶק א' מהל' סֵפֶר תּוֹרָה)</small>.</small> וְעַיֵּן בְּאֹרַח חַיִּים סִימָן ל"ב.</small></p></div><div class="heb-s"><p><b>העור שנכתבה עליו ושרטוטה ודין הדיו. ובו ז' סעיפים:</b><br>אין כותבין ספר תורה על עור בהמה חיה ועוף הטמאים ולא על עור דג אפי' טהור אבל כותבין על עור בהמה חיה ועוף הטהורים ואפי' עור נבילות וטריפות שלהן וצריך שיהו העורות מעובדין על על ידי ישראל לשם ס"ת שיאמר בתחילת העיבוד כשמשים אותם לתוך הסיד עורות אלו אני מעבד לשם ספר תורה: <small>הגה ואם מעבדן עובד כוכבים יסייע הישראל מעט (טור בשם ר"ב) בתחלה כשנותנו לסיד ויאמר שהוא עושה לשם קדושת ספר תורה (ב"י) ויסמן אותן עורות שלא יחליפן העובד כוכבים ולא חיישינן אח"כ שמא החליפן העובד כוכבים וזייף סימניו אחריו (הגהות מיימוני פ"א מהס"ת) ועיין בא"ח סימן ל"ב</small>:</p></div></div>
+      <div class="texte-fr"><p>On n'écrit pas un rouleau de la Torah sur la peau d'une bête, d'un animal sauvage ou d'un oiseau impurs, ni sur la peau d'un poisson, même pur. Mais on l'écrit sur la peau d'une bête, d'un animal sauvage ou d'un oiseau purs, et même sur la peau de ceux qui sont morts sans abattage ou qui étaient atteints d'une lésion mortelle. Les peaux doivent avoir été travaillées par un Israélite, en vue d'un rouleau de la Torah. Il dira au début du travail, quand il les met dans la chaux : « Ces peaux, je les travaille en vue d'un rouleau de la Torah. » Rema : si un idolâtre les travaille, l'Israélite aidera un peu (Tour, au nom de Rabbénou Baroukh), au début, quand on les met dans la chaux, et il dira qu'il le fait en vue de la sainteté du rouleau de la Torah (Beit Yossef). Il marquera ces peaux, pour que l'idolâtre ne les échange pas ; et l'on ne craint pas ensuite que l'idolâtre les ait échangées et ait imité ses marques (Hagahot Maïmoniot, chapitre 1 des lois du rouleau de la Torah). Voir Orah 'Haïm, siman 32.</p></div>
+      <details class="notes"><summary>📚 Chakh (Siftei Cohen) sur ce se'if (6 notes)</summary><div class="note"><b>(1)</b> <b>Les peaux doivent, etc.</b> – Travaillées en vue du rouleau. Cela laisse entendre que, travaillées sans cette intention, elles sont invalides même après coup : on n'y écrit pas un rouleau, et, si on l'a écrit, il est invalide. C'est ce qui ressort du Talmud (« Hanizakin ») et des décisionnaires. Le Roch et le Tour rapportent toutefois une réponse d'un Gaon, d'après laquelle Rav Moché Gaon n'est pas d'accord. Donc, si l'on peut tendre de nouveau les feuilles de parchemin et y repasser de la chaux avec l'intention voulue, on s'est acquitté. Si on ne le peut pas, et qu'il n'y a là ni autre rouleau valable, ni autres parchemins, on écrit dessus, bien qu'ils n'aient pas été travaillés avec cette intention, et l'on y lit en public.<div><button class="note-btn" onclick="toggleNote(this)">Voir l'hébreu</button></div><div class="note-heb texte-heb"><p><b>וצריך שיהו. </b>מעובדים לשמה משמע אם עבדו שלא לשמה אפילו בדיעבד פסול ואין לכתוב עליו ס"ת ומשמע דאפילו אם כתב עליו ס"ת פסול וכן משמע בש"ס פרק הנזקין גבי ההוא דאתא לקמיה דר' אבא כו' וכן משמע בפוסקים אבל הרא"ש וטור הביאו תשובת הגאון שר' משה גאון פליג כו' הלכך אם יש להם יכולת להחזיר יריעות הקלף לידי מתוח ולהעביר עליו סיד לשמה הרי יצא ידי עיבוד לשמה ואם אין יכולת לעשות כן ואין להם ס"ת אחרת ולא קלפים אחרים לכתוב עליו ס"ת כשרה יכתבו בו אע"פ שאין מעובד לשמה ויקראו בה בצבור. ע"כ:</p></div></div><div class="note"><b>(2)</b> <b>Travaillées, etc.</b> – Mais la mise en état du parchemin et le tracé des lignes n'ont pas besoin d'être faits avec cette intention (Tour).<div><button class="note-btn" onclick="toggleNote(this)">Voir l'hébreu</button></div><div class="note-heb texte-heb"><p><b>מעובדים כו'. </b>אבל תקון הקלף והשרטוט אין צריך שיהא לשמה. טור:</p></div></div><div class="note"><b>(3)</b> <b>Il dira, etc.</b> – Clairement, et non en pensée seulement, comme il est écrit dans Orah 'Haïm 32:8.<div><button class="note-btn" onclick="toggleNote(this)">Voir l'hébreu</button></div><div class="note-heb texte-heb"><p><b>שיאמר כו'. </b>כן בפירוש ולא במחשבה לחוד כמ"ש בא"ח סימן ל"ב סעיף ח':</p></div></div><div class="note"><b>(4)</b> <b>En vue d'un rouleau de la Torah</b> – Le Beit Yossef (Orah 'Haïm 32) : une peau travaillée en vue d'une mezouza est invalide pour des tefillin, plus saintes que la mezouza. De même, une peau travaillée en vue de tefillin est invalide pour un rouleau de la Torah, plus saint que les tefillin (Darkei Moché).<div><button class="note-btn" onclick="toggleNote(this)">Voir l'hébreu</button></div><div class="note-heb texte-heb"><p><b>לשם ס"ת. </b>כתב ב"י בא"ח סימן ל"ב אם מעובד לשם מזוזה פסול לתפילין דתפילין חמורה ממזוזה ודאי דה"ה אם מעובד לתפילין פסול לס"ת דקדושת ס"ת חמורה מתפילין עכ"ל ד"מ:</p></div></div><div class="note"><b>(5)</b> <b>Aidera, etc.</b> – Il semble que cette aide ne soit demandée que d'emblée, pour mieux faire. Après coup, même s'il n'a pas aidé du tout, mais a dit à l'idolâtre de travailler dans cette intention, cela suffit, contrairement au Beit Yossef (Ba'h).<div><button class="note-btn" onclick="toggleNote(this)">Voir l'hébreu</button></div><div class="note-heb texte-heb"><p><b>יסייע כו'. </b>נראה דהאי מסייע דהצריכוהו אינו אלא לכתחלה על צד היותר טוב אבל בדיעבד אפילו לא סייעו כלל אלא שאומר לעובד כוכבים שיעבדנו לשמו סגי בכך ודלא כב"י. ב"ח:</p></div></div><div class="note"><b>(6)</b> <b>Et l'on ne craint pas, etc.</b> – L'idolâtre a peur : l'Israélite reconnaîtra peut-être d'un coup d'œil ses propres marques, ou verra que les trous sont plus récents que les siens (Hagahot Maïmoniot ; de même l'auteur, Orah 'Haïm 32:10). Il faut dire qu'il s'agit d'un cas où l'idolâtre gagnerait à l'échange ; sinon, on ne craint pas qu'il ait voulu faire trébucher l'Israélite, puisqu'il n'en tire rien, comme au siman 118:10.<div><button class="note-btn" onclick="toggleNote(this)">Voir l'hébreu</button></div><div class="note-heb texte-heb"><p><b>ולא חיישינן כו'. </b>דמירתת עובד כוכבים פן יכיר הישראל בטביעת עין שיש לו בסימנים או מפני שאלו הנקבים נעשו מחדש יותר משלו כן הוא בהגמ"יי וכן כתב המחבר בא"ח סי' ל"ב סעיף י' וצ"ל דמיירי שיש להעובד כוכבים ריוח בחליפין דאל"כ לא חיישינן שכוון להכשילו כיון דאין לו הנאה בדבר כדלעיל סימן קי"ח סעיף י':</p></div></div></details><details class="notes"><summary>🔍 Taz (Tourei Zahav) sur ce se'if (3 notes)</summary><div class="note"><b>(1)</b> <b>D'une bête, d'un animal sauvage ou d'un oiseau impurs</b> – Il est dit : « Afin que la Torah de l'Éternel soit dans ta bouche » : de ce qui est permis à ta bouche. Même un animal mort sans abattage ou atteint d'une lésion mortelle convient : celui que le Ciel a tué ne vaut pas moins que celui qu'un homme a tué.<div><button class="note-btn" onclick="toggleNote(this)">Voir l'hébreu</button></div><div class="note-heb texte-heb"><p><b>בהמה חיה ועוף הטמאים. </b>דכתיב למען תהיה תורת ה' בפיך מן המותר בפיך ואפילו מנבילות וטריפות דלא גרע נהרג בידי שמים מנהרג בידי אדם:</p></div></div><div class="note"><b>(2)</b> <b>Ni sur la peau d'un poisson</b> – Parce que sa puanteur est forte.<div><button class="note-btn" onclick="toggleNote(this)">Voir l'hébreu</button></div><div class="note-heb texte-heb"><p><b>ולא על עור דג. </b>משום דנפיש זוהמיה:</p></div></div><div class="note"><b>(3)</b> <b>Il dira au début du travail</b> – C'est la conclusion du Roch. Il rapporte d'abord que Rabbénou Baroukh hésitait : faut-il une parole, ou la pensée suffit-elle ? Pour l'offrande invalidée par une intention, il est écrit « pensé », et il faut une parole ; pour la terouma, on la prélève sans parole. On peut s'étonner de l'exemple qu'il tire du gardien qui pense à prendre le dépôt, car, selon l'école de Hillel, celui-ci n'est responsable qu'après un acte. Il me semble qu'il voulait seulement montrer que le mot « penser » reçoit, selon les endroits, un sens ou l'autre ; ailleurs, le doute demeure. // « Au début du travail » : cela ne veut pas exclure la fin. Au contraire, un acte porte partout le nom de celui qui l'achève. Il veut dire qu'il n'est pas besoin d'aider du début à la fin : le début seul suffit. On peut dire aussi que, si l'idolâtre commence seul, une partie est faite sans intention ; si l'Israélite aide au début, tout le travail de l'idolâtre suit. Du Tour, au nom de Rav Natronaï, il ressort que repasser de la chaux avec intention suffit ; à plus forte raison l'aide donnée au moment de la première chaux. // Il me semble toutefois que l'on n'appelle « aide » que ce qui touche au travail même de la peau, et non l'aide donnée pour noircir le cuir des tefillin, qui n'en fait pas partie. Celui qui est indulgent en cela fait fauter la foule.<div><button class="note-btn" onclick="toggleNote(this)">Voir l'hébreu</button></div><div class="note-heb texte-heb"><p><b>שיאמר בתחילת העיבוד. </b>זהו כמסקנת הרא"ש שהביא תחילה שנסתפק רבינו ברוך בזה אי בעינן אמירה דוקא או סגי במחשבה דבפיגול כתיב לא יחשב ובעי דיבור ותרומה ניטלת בלא דיבור ובשליחות יד דכתיב על כל דבר פשע והחושב לשלוח יד בפקדון חייב עכ"ל ויש לתמוה הא לבית הילל אינו חייב בשליחות יד עד שיעשה בו מעשה כדאיתא סוף פרק המפקיד ותו הקשה בדרישה דאפי' לבית שמאי דמחייבי התם בחושב היינו באומר כדפירש רש"י ותוס' וזה נוכל ליישב דרבינו לא ס"ל כרש"י ותוס' בזה ונראה לי דהצעת דבריו הוא דבפיגול כתיב לא יחשב ומצינו בו שהוא בעי דבור נמצא יש לנו ספק בכאן מאיזה דין נלמוד וכן גבי שליחות יד דכתיב על כל דבר פשע ומצינו בו ג"כ לשון מחשבה במשנה שאמרה החושב לשלוח יד בפקדון חייב לב"ש והתם סמך התנא עצמו על הפסוק אבל בשאר מקומות נשאר הספק במקומו ומ"ש בתחילת עיבוד נראה דלא בא למעט בסוף העיבוד דאדרבה מצינו בכ"מ שאין המעשה נקרא אלא על שם הגומר ואם כן כי מסייע בגמר ודאי מהני אלא בא למעט שא"צ לסייע מתחילה ועד סוף אלא די אפילו בתחילה לחוד אלא די"ל כיון דמתחילה עשה העובד כוכבים לבדו הרי נעשית מקצתה שלא לשמה משא"כ כשעושה ישראל תחילה סיוע איכא למימר דאחר זה גריר כל מעשה העובד כוכבים עד גמר כולה דקי"ל כדעת רא"ש דכי עשה עובד כוכבים אדעתיה דישראל מותר אלא דמדברי הטור כאן בשם רב נטרונאי כתוב וז"ל אבל אם יש להם יכולת להחזיר הדק לידי מתוח ולהעביר עליהם סיד לשמה הרי יצאתם ידי עיבוד לשמה עכ"ל אם כן כ"ש כשמסייע בתחלה בשעה שיש עליה סיד הראשון דמהני וכן משמע מסמ"ג שמביא ב"י באו"ח סימן ל"ב וצריך שיתן העורות בעיבוד לשמן או יסייע לעובד כוכבים בשעת עבוד לשמן עכ"ל. ומ"מ נ"ל שלא נקרא סיוע בעיבוד אלא במעשה העיבוד עצמו אבל לא במה שמסייע להשחיר את העורות של תפילין כי זה לאו מעיבוד הוא וכל הנוהג קולא בזה הוא מחטיא רבים:</p></div></div></details>
+    </div><div class="seif" id="seif-2">
+      <span class="seif-num">Se'if 2</span>
+      <div class="texte-heb"><div class="heb-n"><p>צָרִיךְ שֶׁיְּהוּ מְעֻבָּדִים בְּעַפְצָא אוֹ בְּסִיד וְכַיּוֹצֵא בוֹ, מִדְּבָרִים שֶׁמְּכַוְּצִים הָעוֹר וּמַחְזִיקִין אוֹתוֹ <small><small>(רַמְבַּ"ם ספ"א מהל' סֵפֶר תּוֹרָה ד"ו)</small>.</small></p></div><div class="heb-s"><p>צריך שיהו מעובדים בעפצא או בסיד וכיוצא בו מדברים שמכווצים העור ומחזיקין אותו <small>(רמב"ם ספ"א מהל' ס"ת ד"ו):</small></p></div></div>
+      <div class="texte-fr"><p>Elles doivent être travaillées avec de la noix de galle, de la chaux, ou une autre chose semblable, qui contracte la peau et la rend résistante (Rambam, fin du chapitre 1 des lois du rouleau de la Torah).</p></div>
+      
+    </div><div class="seif" id="seif-3">
+      <span class="seif-num">Se'if 3</span>
+      <div class="texte-heb"><div class="heb-n"><p>כּוֹתְבִין סֵפֶר תּוֹרָה עַל הַגְּוִיל, וְהוּא הָעוֹר שֶׁלֹּא נֶחְלַק, וְכוֹתְבִין בּוֹ בִּמְקוֹם שֵׂעָר. וְאִם כָּתַב סֵפֶר תּוֹרָה עַל הַקְּלָף, כָּשֵׁר, וְהוּא שֶׁיִּהְיֶה כָּתוּב בַּצַּד הַפְּנִימִי שֶׁכְּלַפֵּי הַבָּשָׂר. <small>הַגָּה: וּקְלָפִים שֶׁלָּנוּ הֵם יוֹתֵר מֻבְחָרִים מִגְּוִיל, וְכוֹתְבִין עֲלֵיהֶם לְכַתְּחִלָּה לְצַד בָּשָׂר. וְאֵין כּוֹתְבִין עַכְשָׁו עַל הַגְּוִיל <small><small>(ר"י מִינְץ סי' ס"ו)</small>.</small> וְאִם שִׁנָּה וְכָתַב עַל קְלָפִים שֶׁלָּנוּ בִּמְקוֹם שֵׂעָר, פָּסוּל <small><small>(אוֹר זָרוּעַ הִלְכוֹת תְּפִלִּין)</small>.</small> מִיהוּ יֵשׁ מְקִלִּין בָּזֶה <small><small>(טוּר וְעוֹד פּוֹסְקִים עַיֵּן בֵּית יוֹסֵף)</small>.</small> </small></p></div><div class="heb-s"><p>כותבין ספר תורה על הגויל והוא העור שלא נחלק וכותבין בו במקום שער ואם כתבו ס"ת על הקלף כשר והוא שיהיה כתוב בצד הפנימי שכלפי הבשר: <small>הגה וקלפים שלנו הם יותר מובחרים מגויל וכותבין עליהם לכתחלה לצד בשר ואין כותבין עכשיו על הגויל (ר"י מינץ סי' ס"ו) ואם שינה וכתב על קלפים שלנו במקום שער פסול (א"ז הלכות תפילין) מיהו יש מקילין בזה (טור וע"פ עב"י)</small>:</p></div></div>
+      <div class="texte-fr"><p>On écrit un rouleau de la Torah sur le « guevil », qui est la peau non divisée, et l'on y écrit du côté du poil. Si l'on a écrit le rouleau sur le « klaf », il est valable, à condition d'être écrit sur la face intérieure, tournée vers la chair. Rema : nos parchemins sont préférables au guevil ; on y écrit d'emblée, du côté de la chair, et l'on n'écrit plus maintenant sur le guevil (Rabbi Yehouda Mintz, siman 66). Si l'on a changé, et écrit sur nos parchemins du côté du poil, c'est invalide (Or Zaroua, lois des tefillin). Certains sont toutefois indulgents en cela (Tour, d'après le Beit Yossef).</p></div>
+      <details class="notes"><summary>📚 Chakh (Siftei Cohen) sur ce se'if (4 notes)</summary><div class="note"><b>(7)</b> <b>Le klaf, etc.</b> – La peau divisée en deux : la partie extérieure, du côté du poil, s'appelle klaf, et l'on écrit sur sa face intérieure, tournée vers la chair (Tour).<div><button class="note-btn" onclick="toggleNote(this)">Voir l'hébreu</button></div><div class="note-heb texte-heb"><p><b>הקלף כו'. </b>הוא עור הנחלק לשנים וחלק החיצון של צד השיער נקרא קלף וכותבין בצד הפנימי שכלפי הבשר. טור:</p></div></div><div class="note"><b>(8)</b> <b>Nos parchemins, etc.</b> – On n'enlève de leur pelure supérieure que ce qu'il faut pour les lisser ; même si l'on divisait la peau en deux, il faudrait en racler autant. Du côté de la chair, on racle beaucoup, jusqu'à ce qu'il ne reste que le klaf seul (décisionnaires).<div><button class="note-btn" onclick="toggleNote(this)">Voir l'hébreu</button></div><div class="note-heb texte-heb"><p><b>וקלפים שלנו כו'. </b>שמה שמגרדים קליפתו העליונה אינו אלא כדי מה שצריך לתקנו להחליקו ואפילו אם היו חולקים העור לשנים היה צריך לגרד ממנו כך ומצד הבשר הם גורדים הרבה עד שאין נשאר אלא הקלף בלבד. כ"כ הפוסקים:</p></div></div><div class="note"><b>(9)</b> <b>Préférables, etc.</b> – Le klaf est beau. Du guevil, on n'a ôté que le poil, et rien de l'autre côté ; il serait aussi trop lourd. C'est pourquoi l'usage est d'écrire le rouleau sur du klaf (d'après la même réponse).<div><button class="note-btn" onclick="toggleNote(this)">Voir l'hébreu</button></div><div class="note-heb texte-heb"><p><b>יותר מובחרים כו'. </b>כי הקלף הוא נאה כי הגויל לא הוסר ממנו כי אם השיער ובצד השני לא הוסר כלום גם על הגויל היתה כבידה יותר מדאי לכך המנהג לכתוב ס"ת על הקלף. מהרי"ח שם:</p></div></div><div class="note"><b>(10)</b> <b>Si l'on a changé, et écrit sur nos parchemins du côté du poil, etc.</b> – C'est ainsi qu'il faut lire. // Les Tossafot (Chabbat 79) écrivent que les livres s'écrivent sur un papier qui n'est pas effacé ; le Beit Yossef et le Darkei Moché les citent. Mais il ressort du Sefer haTerouma et des autres décisionnaires qu'il faut écrire précisément sur la peau d'une bête pure. C'est expliqué clairement dans les Tossafot de Mena'hot (31b).<div><button class="note-btn" onclick="toggleNote(this)">Voir l'hébreu</button></div><div class="note-heb texte-heb"><p><b>ואם שינה וכתב על הקלפים במקום שיער כו'. </b>כצ"ל:</p> <p>התוס' פרק המוציא יין סוף (שבת דף ע"ט) שהספרים נכתבים על הנייר שאינו מחוק ומביאם ב"י וד"מ אבל מדברי סה"ת ושאר פוסקים נראה שנריך לכתוב דוקא על עור בהמה טהורה וכן מבואר להדיא בתוספות דמנחות דף ל"א ע"ב ד"ה הא דעפצן כו':</p></div></div></details><details class="notes"><summary>🔍 Taz (Tourei Zahav) sur ce se'if (2 notes)</summary><div class="note"><b>(4)</b> <b>Sur le guevil</b> – Il y a trois noms. Le guevil : la peau raclée et mise en état du côté du poil, mais non du côté de la chair ; on y écrit du côté du poil. Le klaf et le « doukhsoustos » viennent d'une peau divisée en deux. La partie extérieure, du côté du poil, est le klaf : on y écrit sur la face intérieure, vers la chair. La partie du côté de la chair est le doukhsoustos, mot qui veut dire « place de la chair » : on y écrit sur la face extérieure, vers le poil. // Nos parchemins, raclés et mis en état des deux côtés, suivent la règle du klaf du Talmud : on écrit du côté de la chair. Le Rema dit qu'ils sont préférables, parce qu'ils sont plus beaux que le guevil, et plus légers (réponse de Rabbi Yehouda Mintz).<div><button class="note-btn" onclick="toggleNote(this)">Voir l'hébreu</button></div><div class="note-heb texte-heb"><p><b>על הגויל. </b>ג' שמות יש בזה גויל קלף דוכסוסטוס פירוש גויל עור שנגרד ותקנו במקום השער ובמקום הבשר לא תקנו וכותבין בו במקום שער. קלף ודוכסוסטוס הוא עור הנחלק לשנים חלק החיצון של צד השער נקרא קלף וכותבין בצד הפנימי של צד הבשר וחלק הפנימי שבצד הבשר נקרא דוכסוסטוס שפירושו דוך בלשון גמרא מקום סטוס בלשון יוני בשר וכותבין בו בצד החיצון שכלפי השער וקלפים שלנו היינו שמגרדין ומתקנין את העור מב' צדדין יש בו דין קלף של התלמוד שכותבין בו לצד הבשר וכתב על זה רמ"א שהם יותר מובחרים כי הם יותר נאים מגויל גם מפני שהם קלים יותר מגויל. כ"כ בתשובת ר"י מינץ:</p></div></div><div class="note"><b>(5)</b> <b>Si l'on a changé</b> – « Et écrit sur nos parchemins du côté du poil » : c'est ainsi qu'il faut lire.<div><button class="note-btn" onclick="toggleNote(this)">Voir l'hébreu</button></div><div class="note-heb texte-heb"><p><b>ואם שינה. </b>וכתב על קלפים שלנו במקום שער כו' כצ"ל:</p></div></div></details>
+    </div><div class="seif" id="seif-4">
+      <span class="seif-num">Se'if 4</span>
+      <div class="texte-heb"><div class="heb-n"><p>כָּתַב מִקְּצָתוֹ עַל הַגְּוִיל וּמִקְּצָתוֹ עַל הַקְּלָף, פָּסוּל. אֲבָל אִם עָשָׂה חֶצְיוֹ גְּוִיל וְחֶצְיוֹ צְבָאִים, אַף עַל פִּי שֶׁאֵינָהּ מִצְוָה מִן הַמֻּבְחָר, כָּשֵׁר. <small>וְעַיֵּן לְקַמָּן סִימָן ר"ץ.</small></p></div><div class="heb-s"><p>כתב מקצתו על הגויל ומקצתו על הקלף פסול אם עשה חציו גויל וחציו צבאים אע"פ שאינה מצוה מן המובחר כשר. <small>(ועיין לקמן סימן ר"ץ)</small>:</p></div></div>
+      <div class="texte-fr"><p>S'il en a écrit une partie sur du guevil et une partie sur du klaf, c'est invalide. S'il l'a fait moitié en guevil, moitié en peaux de cerf, bien que ce ne soit pas la meilleure façon d'accomplir la mitsva, c'est valable. (Voir plus loin, siman 290.)</p></div>
+      <details class="notes"><summary>🔍 Taz (Tourei Zahav) sur ce se'if (2 notes)</summary><div class="note"><b>(6)</b> <b>C'est invalide</b> – Parce que c'est comme deux livres.<div><button class="note-btn" onclick="toggleNote(this)">Voir l'hébreu</button></div><div class="note-heb texte-heb"><p><b>פסול. </b>לפי שהוא כשני ספרים:</p></div></div><div class="note"><b>(7)</b> <b>Moitié en peaux de cerf</b> – C'est-à-dire que tout est du guevil, mais une moitié vient d'une bête domestique pure, et l'autre d'un animal sauvage pur.<div><button class="note-btn" onclick="toggleNote(this)">Voir l'hébreu</button></div><div class="note-heb texte-heb"><p><b>וחציו צבאים. </b>פירוש שהכל גויל אלא שחציו של בהמה טהורה וחציו של חיה טהורה:</p></div></div></details>
+    </div><div class="seif" id="seif-5">
+      <span class="seif-num">Se'if 5</span>
+      <div class="texte-heb"><div class="heb-n"><p>סֵפֶר תּוֹרָה צָרִיךְ שִׂרְטוּט. וְאִם כְּתָבוֹ בְּלֹא שִׂרְטוּט, פָּסוּל. וְלֹא יְשַׂרְטֵט בְּעוֹפֶרֶת וְכַיּוֹצֵא בוֹ, שֶׁצּוֹבֵעַ.</p></div><div class="heb-s"><p>ספר תורה צריך שרטוט ואם כתבו בלא שרטוט פסול ולא ישרטט בעופרת וכיוצא בו שצובע:</p></div></div>
+      <div class="texte-fr"><p>Un rouleau de la Torah doit être réglé ; si on l'a écrit sans lignes tracées, il est invalide. On ne tracera pas les lignes avec du plomb ou une matière semblable, qui colore.</p></div>
+      
+    </div><div class="seif" id="seif-6">
+      <span class="seif-num">Se'if 6</span>
+      <div class="texte-heb"><div class="heb-n"><p>סֵפֶר תּוֹרָה צָרִיךְ שֶׁיִּכְתְּבֶנּוּ בִּדְיוֹ הֶעָשׂוּי מֵעֶשֶׁן הַשְּׁמָנִים שָׁרוּי בְּמֵי עֲפָצִים. <small>וּלְכַתְּחִלָּה טוֹב לִזָּהֵר שֶׁלֹּא לַעֲשׂוֹת הַדְּיוֹ כִּי אִם מִדְּבָרִים הַבָּאִים מִן הָעֵץ <small><small>(כֵּן מַשְׁמָע בַּזֹּהַר פ' תְּרוּמָה דַּף ע"ב ע"א)</small>.</small> </small> וְאִם כְּתָבוֹ בְּמֵי עַפְצָא וְקַנְקַנְתּוּם, כָּשֵׁר. אֲבָל לֹא בִּשְׁאָר מִינֵי צִבְעוֹנִים, כְּגוֹן הָאָדֹם וְהַיָּרֹק וְכַיּוֹצֵא בָהֶם, שֶׁאִם כָּתַב אֲפִלּוּ אוֹת אַחַת בִּשְׁאָר מִינֵי צִבְעוֹנִים אוֹ בְּזָהָב, פָּסוּל. <small>הַגָּה: וְכֵן אָסוּר לִכְתֹּב שׁוּם שֵׁם מִסֵּפֶר עֶשְׂרִים וְאַרְבַּע סְפָרִים, שֶׁלֹּא בִּדְיוֹ <small><small>(ר' יְרוּחָם בְּשֵׁם אֶבֶן יַרְחִי)</small>.</small> וְיֵשׁ אוֹמְרִים דְּלֹא בָּעֵינָן דְּיוֹ רַק בְּסֵפֶר תּוֹרָה <small><small>(בְּמָרְדְּכַי ה"ק)</small>.</small> </small></p></div><div class="heb-s"><p>ספר תורה צריך שיכתבנו בדיו העשוי מעשן השמנים שרוי במי עפצים: <small>(ולכתחלה טוב ליזהר שלא לעשות הדיו כי אם מדברים הבאים מן העץ) (כן משמע בזוהר פ' תרומה דף ע"ב ע"א) </small>ואם כתבו במי עפצא וקנקנתום כשר אבל לא בשאר מיני צבעונים כגון האדום והירוק וכיוצא בהם שאם כתב אפילו אות אחת בשאר מיני צבעונים או בזהב פסול: <small>הגה וכן אסור לכתוב שום שם מספר עשרים וארבע ספרים שלא בדיו (ר' ירוחם בשם אבן ירחי) ויש אומרים דלא בעינן דיו רק בס"ת (במרדכי ה"ק)</small>:</p></div></div>
+      <div class="texte-fr"><p>Un rouleau de la Torah doit être écrit avec l'encre faite de la fumée des huiles, trempée dans l'eau de noix de galle. (D'emblée, il est bon de veiller à ne faire l'encre qu'avec des choses qui viennent de l'arbre) (c'est ce qui ressort du Zohar, paracha Terouma). Si on l'a écrit avec de l'eau de noix de galle et du vitriol, il est valable. Mais non avec les autres sortes de couleurs, comme le rouge, le vert et leurs semblables : si l'on a écrit même une seule lettre avec une autre couleur, ou avec de l'or, il est invalide. Rema : de même, il est interdit d'écrire un Nom, dans l'un des vingt-quatre livres, autrement qu'à l'encre (Rabbénou Yerou'ham, au nom d'Ibn Yar'hi). Certains disent que l'encre n'est exigée que pour un rouleau de la Torah (Mordekhaï, petites lois).</p></div>
+      <details class="notes"><summary>📚 Chakh (Siftei Cohen) sur ce se'if (1 note)</summary><div class="note"><b>(11)</b> <b>Il est valable</b> – Parce que cette encre est noire ; mais non avec les autres couleurs.<div><button class="note-btn" onclick="toggleNote(this)">Voir l'hébreu</button></div><div class="note-heb texte-heb"><p><b>כשר. </b>מפני שהוא שחור אבל לא בשאר מיני צבעונים כו':</p></div></div></details>
+    </div><div class="seif" id="seif-7">
+      <span class="seif-num">Se'if 7</span>
+      <div class="texte-heb"><div class="heb-n"><p>סֵפֶר תּוֹרָה צָרִיךְ לְכָתְבוֹ בְּיָמִין. <small>יֵשׁ אוֹמְרִים שֶׁיֵּשׁ לִכְתֹּב בְּקֻלְמוֹס שֶׁל קָנֶה וְלֹא בְּנוֹצָה <small><small>(מָרְדְּכַי פ"ק דְּגִטִּין)</small>.</small> </small></p></div><div class="heb-s"><p>ספר תורה צריך לכתבו בימין <small>(י"א שיש לכתוב בקולמוס של קנה ולא בנוצה) . (מרדכי פ"ק דגיטין) </small>:</p></div></div>
+      <div class="texte-fr"><p>Un rouleau de la Torah doit être écrit de la main droite. (Certains disent qu'il faut écrire avec un calame de roseau, et non avec une plume) (Mordekhaï, premier chapitre de Guittin).</p></div>
+      <details class="notes"><summary>📚 Chakh (Siftei Cohen) sur ce se'if (2 notes)</summary><div class="note"><b>(12)</b> <b>De la main droite</b> – Comme pour les tefillin, Orah 'Haïm 32. Voir là-bas : pour un gaucher, la main gauche est sa main droite.<div><button class="note-btn" onclick="toggleNote(this)">Voir l'hébreu</button></div><div class="note-heb texte-heb"><p><b>בימין. </b>כמו בתפילין בא"ח סימן ל"ב ס"ח וע"ש דאיטר יד שמאל דידיה הוא ימין:</p></div></div><div class="note"><b>(13)</b> <b>Certains disent, etc.</b> – Le Levouch écrit que l'on n'a pas cet usage.<div><button class="note-btn" onclick="toggleNote(this)">Voir l'hébreu</button></div><div class="note-heb texte-heb"><p><b>י"א כו'. </b>כתב העט"ז ואין נוהגין כן:</p></div></div></details><details class="notes"><summary>🔍 Taz (Tourei Zahav) sur ce se'if (1 note)</summary><div class="note"><b>(8)</b> <b>De la main droite</b> – On rapproche « tu les attacheras » et « tu les écriras » : comme on attache de la main droite, on écrit de la main droite (fin de « Hakomets »). // « Et non avec une plume » : le Mordekhaï l'écrit, mais je n'en connais pas la raison. Peut-être est-ce comme dans l'ordre des actes de divorce de Rabbi Yaakov Margaliot : on n'écrit pas avec un roseau de fer, car c'est comme graver ; mieux vaut éviter toute gravure. Il en est peut-être de même d'une plume, qui est fine. Le Levouch donne cette raison, et ajoute que l'on n'a pas cet usage. // Puisque nous parlons de gravure : j'ai entendu dire que les livres imprimés n'ont pas la même sainteté que les livres écrits à la main. Il me semble qu'il n'y a pas de différence. Même si imprimer était graver, ce serait encore écrire, puisqu'un acte de divorce gravé est valable (Even haEzer 125), alors qu'il est dit : « il écrira ». J'ai aussi une preuve claire dans Sota (48) : les pierres de l'éphod et du pectoral devaient être gravées sans rien perdre ; on se servait du chamir, si rare. Si l'impression était une gravure, on aurait pu les imprimer ! C'est donc que l'impression est une véritable écriture. // J'ai vu ensuite, dans les réponses de Rabbi Binyamin, que l'imprimé est saint comme l'écrit, parce que la gravure aussi est sainte. À mon avis, il n'en est pas besoin : que l'on presse la plume sur le papier ou le papier sur les lettres de plomb, c'est écrire. Pour un acte de divorce, on n'imprimera pas, puisque cela ressemble un peu à une gravure. Mais, pour la sainteté des livres, celui qui est indulgent devra en rendre compte.<div><button class="note-btn" onclick="toggleNote(this)">Voir l'hébreu</button></div><div class="note-heb texte-heb"><p><b>לכתבו בימין. </b>דדרשינן וקשרתם וכתבתם מה קשירה בימין אף כתיבה בימין סוף פרק הקומץ: <br><b>ומ"ש </b>ולא בנוצה. אמת שבמרדכי פ"ק דגיטין כתוב כן בהג"הבשם הר"ש אבל איני יודע טעם לדבר ואולי הוא כמו שמצינו בסדר גטין של מהר"י מרגליות שכתב שאין לכתוב בקנה של ברזל דהוה כמו חקיקה ואע"ג דחק ירכות כשר מכל מקום כל כמה שאפשר לעשות בלא שום חקיקה עדיף כו' ואפשר שכן הוא גם בשל נוצה שהיא דקה וכן כתוב הטעם בלבוש וכתוב שאין נוהגין כן: <br><b>וחקיקה </b>הואיל ואתא לידן נימא ביה מילתא לפי ששמעתי אומרים שאין בספרים הנדפסים קדושה כמו הנכתבים בכתב ולי נראה שאין חילוק בזה דאפילו אם נאמר דהוה חקיקה מ"מ הוה כמו כתב דהא גם גבי גט אשה כשר בחקיקות ירכות כמו שכתוב בא"ע סי' קכ"ה אע"ג דכתיב אצלה וכתב ולא וחקק: <br><b>ועוד </b>נראה לי ראיה ברורה מפרק עגלה ערופה (סוטה דף מ"ח) אבנים הללו של אפוד וחושן אין כותבין אותם בדיו שנאמר פתוחי חותם משמע חקיקה ואין מסרטין עליהן באיזמל שנאמר במלואתם שיהיו שלמות שלא יחסור מהם כלום אלא כותב עליהם בדיו ומראה להם שמיר מבחוץ על פני הדיו בחריץ האות והן נבקעות מאליהם ואם איתא דמעשה הדפוס הוה חקיקה קשה מנא לן דהיה על ידי שמיר שהוא דבר שאינו מצוי דילמא היה על ידי הדפוס ובדיו כדפוס שלנו ונמצא שפיר מתקיים פתוחי חותם אלא ברור הוא דמעשה הדפוס מקרי כתיבה ממש ולא חקיקה כלל: <br><b>ושוב </b>ראיתי בתשובת שאלות למה"ר בנימין ז"ל שכתב ג"כ שמעשה הדפוס הוא קודש ככתב מטעם דגם חקיקה היא קודש והביא ראיה ג"כ מאפוד אבל לפי עניות דעתי אין צריכין לזה כי הוה כתיבה ממש ואין כאן חקיקה דמה לי שדוחק את העט על הנייר או הנייר על האותיות של עופרת אידי ואידי כתיבה היא ומ"מ לענין גט ודאי אין לעשות בדפוס כיון שקצת דומה לחקיקה אבל לענין קדושת הספרים כל המיקל עתיד ליתן את הדין:</p></div></div></details>
+    </div>
+</div>
+  
+</div>
+
+<div class="sec" id="s-t2">
+  <div class="synthese-bloc"><p>Un rouleau de la Torah est d'abord un objet : de la peau, des lignes, de l'encre. Ce siman explique comment la matière devient digne de porter le texte. Première règle : la peau vient d'une espèce permise. Le Taz cite le verset : la Torah doit être « dans ta bouche », donc sur ce que ta bouche a le droit de manger.</p>
+<p>Deuxième règle : l'intention. Celui qui met les peaux dans la chaux dit à voix haute pourquoi il le fait. Dès ce moment, avant qu'une seule lettre soit écrite, la peau a une destination. Si un artisan non-juif fait le travail, l'Israélite y prend part au début.</p>
+<p>Vient ensuite la technique : quel côté de la peau, quel parchemin. Le guevil est la peau entière ; le klaf, sa couche extérieure. Nos parchemins, raclés des deux côtés, sont assimilés au klaf, et l'on écrit du côté de la chair. Mélanger les deux sortes ferait comme deux livres cousus ensemble.</p>
+<p>Enfin, les lignes et l'encre. On trace des lignes sans couleur, puis on écrit en noir. Une seule lettre d'or suffit à invalider le rouleau : le texte ne doit pas chercher à briller. Le Taz ajoute une remarque qui nous concerne tous : un livre imprimé est saint, comme un livre écrit à la main.</p>
+<h4>Plan du siman</h4>
+<table style="width:100%; border-collapse:collapse; margin:12px 0;">
+<tr><th style="background:var(--surface2, #eef3f9); padding:8px; border:1px solid var(--border,#e2e8f0);">Se'ifim</th><th style="background:var(--surface2, #eef3f9); padding:8px; border:1px solid var(--border,#e2e8f0);">Sujet</th><th style="background:var(--surface2, #eef3f9); padding:8px; border:1px solid var(--border,#e2e8f0);">Idée centrale</th></tr>
+<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">1</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Les peaux permises</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">D'espèces pures, travaillées avec intention</td></tr>
+<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">2</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Le travail de la peau</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Noix de galle ou chaux</td></tr>
+<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">3–4</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Guevil et klaf</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Le bon côté, sans mélange</td></tr>
+<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">5</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Les lignes</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Obligatoires, sans couleur</td></tr>
+<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">6</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">L'encre</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Noire ; ni couleur ni or</td></tr>
+<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">7</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">La main droite</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Le calame et la plume</td></tr>
+</table>
+<h4>Les idées du siman</h4>
+<table style="width:100%; border-collapse:collapse; margin:12px 0;">
+<tr><th style="background:var(--surface2, #eef3f9); padding:8px; border:1px solid var(--border,#e2e8f0);">Idée</th><th style="background:var(--surface2, #eef3f9); padding:8px; border:1px solid var(--border,#e2e8f0);">Se'ifim</th><th style="background:var(--surface2, #eef3f9); padding:8px; border:1px solid var(--border,#e2e8f0);">Ce qu'elle enseigne</th></tr>
+<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">L'intention dite</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">1</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">La peau est destinée au rouleau dès la chaux.</td></tr>
+<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Guevil et klaf</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">3</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">La peau entière et sa couche extérieure.</td></tr>
+<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Un seul livre</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">4</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">On ne mélange pas les deux sortes.</td></tr>
+<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Le noir de l'encre</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">6</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Une lettre en couleur invalide tout.</td></tr>
+</table></div>
+</div>
+
+<div class="sec" id="s-t3">
+  <div class="synthese-bloc"><p>Le Chakh précise ce qui invalide même après coup et ce qui n'est demandé que d'emblée. Le Taz définit les trois sortes de peaux, puis s'étend sur une question de son époque, encore proche de l'invention de l'imprimerie : les livres imprimés sont-ils saints ? Il répond oui, et le prouve.</p>
+<table style="width:100%; border-collapse:collapse; margin:12px 0;">
+<tr><th style="background:var(--surface2, #eef3f9); padding:8px; border:1px solid var(--border,#e2e8f0);">Se'if katan</th><th style="background:var(--surface2, #eef3f9); padding:8px; border:1px solid var(--border,#e2e8f0);">Précision</th></tr>
+<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Chakh 1</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Sans l'intention, invalide ; mais un Gaon admet un remède.</td></tr>
+<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Chakh 4</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Une peau destinée à moins saint ne sert pas à plus saint.</td></tr>
+<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Chakh 5</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">L'aide n'est demandée que d'emblée, selon le Ba'h.</td></tr>
+<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Chakh 8</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Comment sont faits nos parchemins.</td></tr>
+<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Chakh 12</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Pour un gaucher, la gauche est sa droite.</td></tr>
+<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Taz 1</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">De ce qui est permis à ta bouche.</td></tr>
+<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Taz 3</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Noircir le cuir n'est pas « travailler la peau ».</td></tr>
+<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Taz 4</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Guevil, klaf, doukhsoustos.</td></tr>
+<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Taz 8</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Un livre imprimé est saint.</td></tr>
+</table></div>
+</div>
+
+<div class="sec" id="s-t5">
+  <div class="halakha-bloc"><h4>À retenir</h4>
+<ul>
+<li><b>Le parchemin.</b> D'une espèce permise, travaillé en vue d'un rouleau de la Torah (271:1).</li>
+<li><b>L'écriture.</b> Lignes tracées sans couleur, encre noire, main droite (271:5–7).</li>
+<li><b>L'or et les couleurs.</b> Une seule lettre suffit à invalider (271:6).</li>
+<li><b>Nos livres imprimés.</b> Ils sont saints et se traitent avec respect (Taz 8).</li>
+<li><b>Voir aussi.</b> <a href="oh_32.html">Orah 'Haïm 32</a>, <a href="yd_270.html">Yoré Dé'a 270</a>, <a href="yd_272.html">Yoré Dé'a 272</a>, <a href="yd_273.html">Yoré Dé'a 273</a>.</li>
+</ul>
+<p>Pour toute situation concrète, il faut consulter un rabbin compétent.</p></div>
+</div>
+
+</main>
+
+<footer>
+  Fait avec soin pour bien étudier 📖
+  <div class="fc"><strong>© 2026 Ton Coach Scolaire</strong> — Tous droits réservés<br>Sources : <a href="https://www.sefaria.org/Shulchan_Arukh,_Yoreh_De'ah.271" target="_blank">Sefaria</a></div>
+</footer>
+</body>
+</html>

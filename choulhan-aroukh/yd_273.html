@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yoré Dé&#x27;a 273 – Les marges et les mots en bout de ligne — Ton Coach Scolaire</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Frank+Ruhl+Libre:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+
+:root{
+  --primaire:#b45309; --primaire-clair:#fff7ed; --texte-primaire:#7c2d12;
+  --secondaire:#0f766e; --secondaire-clair:#f0fdfa;
+  --ink:#0f172a; --ink2:#475569; --card:#fff; --surface2:#f8fafc;
+  --shadow-card:0 1px 3px rgba(0,0,0,.08);
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:'Plus Jakarta Sans',sans-serif;background:#f8fafc;color:var(--ink)}
+header{background:linear-gradient(135deg,#2b1405 0%,#7c2d12 50%,#b45309 100%);padding:28px 16px;color:#fff}
+.hi{max-width:980px;margin:auto}
+.hi img{height:40px;margin-bottom:10px}
+.hbdg{display:inline-block;background:rgba(255,255,255,.15);padding:4px 12px;border-radius:20px;font-size:.72rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;margin-bottom:10px}
+.hi h1{margin:6px 0;font-size:1.6rem;font-weight:800}
+.hi p{margin:0;opacity:.85;font-size:.95rem}
+.tw{background:#fff;border-bottom:1px solid #e2e8f0;position:sticky;top:0;z-index:10}
+.tabs{max-width:980px;margin:auto;display:flex;gap:4px;padding:8px 16px;overflow-x:auto}
+.tab{border:none;background:transparent;padding:10px 16px;border-radius:10px;font-weight:700;font-size:.88rem;cursor:pointer;color:var(--ink2);white-space:nowrap}
+.tab.active{background:var(--primaire-clair);color:var(--texte-primaire)}
+main{max-width:980px;margin:auto;padding:20px 16px 40px}
+.sec{display:none}
+.sec.active{display:block}
+.bloc-texte{background:var(--card);border-radius:16px;box-shadow:var(--shadow-card);overflow:hidden;margin-bottom:16px}
+.bloc-hd{padding:14px 18px;background:var(--primaire-clair);color:var(--texte-primaire);font-weight:800;font-size:.9rem;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.toggle-btn{background:#fff;border:1px solid var(--primaire);color:var(--primaire);border-radius:20px;padding:5px 14px;font-size:.75rem;font-weight:700;cursor:pointer;margin-left:4px}
+.bloc-corps{padding:18px}
+.texte-heb{font-family:'Frank Ruhl Libre','Times New Roman',serif;direction:rtl;text-align:right;font-size:1.2rem;line-height:1.9;color:var(--ink)}
+.texte-heb p,.texte-fr p{margin:0 0 14px}
+.texte-heb p:last-child,.texte-fr p:last-child{margin-bottom:0}
+.texte-fr{font-size:1rem;line-height:1.75;color:var(--ink);margin-top:14px;padding-top:14px;border-top:1px dashed #e2e8f0}
+.texte-fr.masque,.texte-heb.masque{display:none}
+.ref-mb{color:var(--primaire);font-weight:700;font-size:.6em;margin:0 1px}
+.langue-note{font-size:.72rem;color:var(--ink2);font-style:italic;margin-top:8px}
+.synthese-bloc{background:var(--card);border-radius:16px;box-shadow:var(--shadow-card);padding:20px}
+.synthese-bloc p{margin:0 0 14px;line-height:1.75;font-size:.98rem}
+.synthese-bloc p:last-child{margin-bottom:0}
+.synthese-bloc ul,.synthese-bloc ol{margin:0 0 14px;padding-left:22px;line-height:1.7}
+.synthese-bloc b{color:var(--texte-primaire)}
+.synthese-bloc h4{font-size:.92rem;font-weight:800;color:var(--secondaire);margin:20px 0 10px;padding-top:14px;border-top:1px solid #e2e8f0}
+.synthese-bloc h4:first-child{margin-top:0;padding-top:0;border-top:none}
+.synthese-bloc table{font-family:'Plus Jakarta Sans',sans-serif;width:100%;border-collapse:collapse;margin:12px 0}
+.synthese-bloc table th,.synthese-bloc table td{padding:8px;text-align:left;border:1px solid #e2e8f0;vertical-align:top}
+.synthese-bloc table th{background:var(--surface2)}
+.halakha-bloc{background:var(--primaire-clair);border-radius:16px;padding:20px;box-shadow:var(--shadow-card)}
+.halakha-bloc p{margin:0 0 14px;line-height:1.75;font-size:.98rem}
+.halakha-bloc ul,.halakha-bloc ol{margin:0 0 14px;padding-left:22px;line-height:1.7}
+.halakha-bloc b{color:var(--texte-primaire)}
+.halakha-bloc h4{font-size:.92rem;font-weight:800;color:var(--texte-primaire);margin:18px 0 10px}
+.halakha-bloc h4:first-child{margin-top:0}
+.halakha-bloc table{width:100%;border-collapse:collapse;margin:12px 0;background:#fff}
+.halakha-bloc table th,.halakha-bloc table td{padding:8px;text-align:left;border:1px solid #e2e8f0;vertical-align:top}
+.halakha-bloc table th{background:var(--surface2)}
+.vide{color:var(--ink2);font-style:italic;font-size:.9rem;padding:20px;text-align:center}
+footer{text-align:center;padding:24px 16px;font-size:.82rem;color:var(--ink2)}
+footer a{color:var(--primaire)}
+.fc{margin-top:10px;font-size:.75rem}
+@media(max-width:600px){.hi h1{font-size:1.3rem}.texte-heb{font-size:1.05rem}}
+.hnav{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.hbtn{display:inline-block;background:rgba(255,255,255,.16);color:#fff;text-decoration:none;font-weight:700;font-size:.82rem;padding:8px 14px;border-radius:12px;border:1px solid rgba(255,255,255,.25)}
+.hbtn:hover{background:rgba(255,255,255,.28)}
+.hbtn.qcm{background:#fff;color:var(--texte-primaire);border-color:#fff}
+.modes{display:flex;gap:6px;flex-wrap:wrap}
+.mode-btn{background:#fff;border:1px solid var(--primaire);color:var(--primaire);border-radius:20px;padding:5px 14px;font-size:.75rem;font-weight:700;cursor:pointer}
+.mode-btn.on{background:var(--primaire);color:#fff}
+.seif-nav{display:flex;gap:6px;flex-wrap:wrap;padding:12px 18px;border-bottom:1px solid #eef2f7;background:#fff}
+.seif-nav a{min-width:30px;text-align:center;text-decoration:none;font-size:.75rem;font-weight:700;color:var(--ink2);background:var(--surface2);border-radius:8px;padding:4px 6px}
+.seif-nav a:hover{background:var(--primaire-clair);color:var(--texte-primaire)}
+.intro-fr{padding:14px 18px;color:var(--ink2);font-size:.95rem;line-height:1.6;border-bottom:1px solid #eef2f7}
+.seif{padding:18px;border-bottom:1px solid #eef2f7;scroll-margin-top:64px}
+.seif:last-child{border-bottom:none}
+.seif-num{display:inline-block;background:var(--primaire);color:#fff;font-weight:800;font-size:.72rem;border-radius:8px;padding:3px 10px;margin-bottom:10px;letter-spacing:.03em}
+.seif .texte-fr{margin-top:12px;padding-top:12px}
+.bil[data-mode="fr"] .seif>.texte-heb{display:none}
+.bil[data-mode="fr"] .seif>.texte-fr{margin-top:0;padding-top:0;border-top:none}
+.bil[data-mode="heb"] .seif>.texte-fr{display:none}
+.bil .heb-s{display:none}
+.bil.sans-nikud .heb-n{display:none}
+.bil.sans-nikud .heb-s{display:block}
+.notes{margin-top:12px;border:1px solid #e2e8f0;border-radius:12px;background:var(--surface2);overflow:hidden}
+.notes>summary{cursor:pointer;padding:10px 14px;font-weight:700;font-size:.84rem;color:var(--secondaire);list-style:none;display:flex;justify-content:space-between;align-items:center;gap:8px}
+.notes>summary::-webkit-details-marker{display:none}
+.notes>summary::after{content:"▾";font-size:1rem;color:var(--ink2)}
+.notes[open]>summary::after{content:"▴"}
+.notes[open]>summary{border-bottom:1px solid #e2e8f0}
+.note{padding:12px 14px;border-bottom:1px dashed #e2e8f0;font-size:.95rem;line-height:1.7;background:#fff}
+.note:last-child{border-bottom:none}
+.note-heb{display:none;margin-top:10px;padding-top:10px;border-top:1px dashed #e2e8f0;font-size:1.05rem}
+.note.heb-on .note-heb{display:block}
+.note-btn{background:none;border:none;color:var(--primaire);font-weight:700;font-size:.74rem;cursor:pointer;padding:4px 0 0;font-family:inherit}
+@media(max-width:600px){.seif{padding:14px}.seif-nav{padding:10px 14px}}
+
+.ad-banner{display:block;max-width:900px;margin:18px auto 0;padding:0 16px;text-decoration:none}
+.ad-banner-inner{display:flex;align-items:center;gap:14px;background:var(--card);border-radius:18px;padding:14px 18px;transition:transform .15s;box-shadow:var(--shadow-card)}
+.ad-banner:hover .ad-banner-inner{transform:translateY(-2px);box-shadow:0 6px 18px rgba(0,0,0,.12)}
+.ad-banner-tag{flex-shrink:0;font-size:.62rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--ink2);background:var(--surface2);border-radius:20px;padding:3px 10px}
+.ad-banner-icon{flex-shrink:0;width:46px;height:46px;object-fit:contain;background:var(--surface2);border-radius:12px;padding:4px}
+.ad-banner-text{flex:1;min-width:0}
+.ad-banner-title{font-size:.96rem;font-weight:800;color:var(--ink);margin-bottom:2px}
+.ad-banner-sub{font-size:.83rem;color:var(--ink2);font-weight:500}
+.ad-banner-cta{flex-shrink:0;font-size:.8rem;font-weight:800;color:var(--ink);background:var(--primaire-clair);padding:8px 16px;border-radius:12px;white-space:nowrap}
+@media(max-width:560px){.ad-banner-sub{display:none}.ad-banner-tag{display:none}}
+
+</style>
+<script>
+
+function showTab(id){
+  document.querySelectorAll('.sec').forEach(s=>s.classList.remove('active'));
+  document.querySelectorAll('.tab').forEach(t=>t.classList.remove('active'));
+  document.getElementById('s-'+id).classList.add('active');
+  document.getElementById('tab-'+id).classList.add('active');
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+function toggleLangue(blocId, langue){
+  ['heb','hebn','fr','src'].forEach(function(k){
+    var el=document.getElementById(blocId+'-'+k);
+    if(el) el.classList.add('masque');
+  });
+  var cible=document.getElementById(blocId+'-'+langue);
+  if(cible) cible.classList.remove('masque');
+}
+
+function setMode(m,btn){
+  var b=document.getElementById('sa-bil'); if(!b) return;
+  b.setAttribute('data-mode',m);
+  document.querySelectorAll('.mode-btn[data-m]').forEach(function(x){x.classList.toggle('on',x===btn)});
+}
+function toggleNikud(btn){
+  var b=document.getElementById('sa-bil'); if(!b) return;
+  btn.classList.toggle('on',b.classList.toggle('sans-nikud'));
+}
+function toggleNote(btn){
+  var n=btn.closest('.note'); var on=n.classList.toggle('heb-on');
+  btn.textContent=on?"Masquer l'hébreu":"Voir l'hébreu";
+}
+window.onload=function(){showTab('t1')};
+
+</script>
+</head>
+<body>
+
+<header>
+  <div class="hi">
+    <a href="index.html" style="display:inline-flex;" title="Retour au menu Choulhan Aroukh">
+      <img src="../TonCoachScolaire.png" alt="Ton Coach Scolaire" onerror="this.style.display='none'">
+    </a>
+    <div class="hbdg">Yoré Dé&#x27;a · Siman 273</div>
+    <h1>Yoré Dé&#x27;a 273 – Les marges et les mots en bout de ligne</h1>
+    <p>Choulhan Aroukh Yoré Dé&#x27;a, siman 273 — Rouleau de la Torah</p>
+    <div class="hnav"><a class="hbtn" href="yd_272.html">← Siman 272</a><a class="hbtn qcm" href="qcm_yd_273.html">📝 Faire le QCM</a><a class="hbtn" href="index.html">☰ Tous les simanim</a><a class="hbtn" href="yd_276.html">Siman 276 →</a></div>
+  </div>
+</header>
+
+<div id="pub-zone" style="min-height:0;"></div>
+<script>
+fetch('../pub.html').then(r => r.ok ? r.text() : '').then(html => {
+  document.getElementById('pub-zone').innerHTML = html;
+}).catch(() => {});
+</script>
+
+<div class="tw">
+  <div class="tabs">
+    <button class="tab active" id="tab-t1" onclick="showTab('t1')">📜 Texte</button><button class="tab" id="tab-t2" onclick="showTab('t2')">🧭 Synthèse</button><button class="tab" id="tab-t3" onclick="showTab('t3')">📚 Chakh et Taz</button><button class="tab" id="tab-t5" onclick="showTab('t5')">⚖️ Halakha pratique</button>
+  </div>
+</div>
+
+<main>
+
+
+<div class="sec active" id="s-t1">
+  <div class="bloc-texte bil" id="sa-bil" data-mode="bi">
+  <div class="bloc-hd"><span>📜 Choulhan Aroukh (avec le Rema)</span>
+    <span class="modes">
+      <button class="mode-btn on" data-m="bi" onclick="setMode('bi',this)">Hébreu + français</button>
+      <button class="mode-btn" data-m="fr" onclick="setMode('fr',this)">Français</button>
+      <button class="mode-btn" data-m="heb" onclick="setMode('heb',this)">עברית</button>
+      <button class="mode-btn" onclick="toggleNikud(this)">Sans voyelles</button>
+    </span></div>
+  <div class="intro-fr">Les marges, les espaces et les mots en bout de ligne (6 se'ifim).</div>
+  
+  <div class="seif" id="seif-1">
+      <span class="seif-num">Se'if 1</span>
+      <div class="texte-heb"><div class="heb-n"><p>שִׁעוּר הַגִּלָּיוֹן לְמַטָּה, ד' אֶצְבָּעוֹת בְּגוּדָל. וּלְמַעְלָה, ג'. וּבֵין כָּל דַּף וְדַף, שְׁנַיִם. לְפִיכָךְ צָרִיךְ לְהַנִּיחַ בִּתְחִלַּת כָּל יְרִיעָה וְסוֹפָהּ כְּרֹחַב אֶצְבַּע, וּכְדֵי תְּפִירָה, וְנִמְצָא כְּשֶׁתּוֹפֵר הַיְרִיעוֹת בְּיַחַד יִהְיֶה בֵּין כָּל דַּף וְדַף בְּכָל הַסֵפֶר רֹחַב שְׁתֵּי אֶצְבָּעוֹת. וּבֵין שִׁיטָה לְשִׁיטָה, כִּמְלֹא רֹחַב שִׁיטָה. וּבֵין כָּל חֻמָּשׁ וְחֻמָּשׁ, ד' שִׁיטִין פְּנוּיוֹת בְּלֹא כְּתָב, וְיַתְחִיל הַחֻמָּשׁ מִתְּחִלַּת שִׁיטָה חֲמִישִׁית. וְיַנִּיחַ בִּתְחִלָּתוֹ וּבְסוֹפוֹ כְּדֵי לִגְלֹל עַל הָעַמּוּד, וְעוֹד שְׁתֵּי אֶצְבָּעוֹת שֶׁיִּשָּׁאֲרוּ בֵּין הָעַמּוּד וְהַדַּף.</p></div><div class="heb-s"><p><b>שיעור הגליון וריוח בין שיטה לשיטה ובין דף לדף. ובו ו' סעיפים:</b><br>שיעור הגליון למטה ד' אצבעות בגודל ולמעלה ג' ובין כל דף ודף שנים לפיכך צריך להניח בתחילת כל יריעה וסופה כרוחב אצבע וכדי תפירה ונמצא כשתופר היריעות ביחד יהיה בין כל דף ודף בכל הספר רוחב שתי אצבעות ובין שיטה לשיטה כמלא רוחב שיטה ובין כל חומש וחומש ד' שיטין פנויות בלא כתב ויתחיל החומש מתחילת שיטה חמישית ויניח בתחלתו ובסופו כדי לגלול על העמוד ועוד שתי אצבעות שישארו בין העמוד והדף:</p></div></div>
+      <div class="texte-fr"><p>La mesure de la marge est, en bas, de quatre doigts à la largeur du pouce, en haut, de trois, et, entre une colonne et l'autre, de deux. C'est pourquoi il faut laisser, au début et à la fin de chaque feuille, la largeur d'un doigt et de quoi coudre ; quand il coudra les feuilles, il y aura, entre toutes les colonnes du livre, la largeur de deux doigts. Entre une ligne et l'autre, il y a la largeur d'une ligne. Entre un livre de la Torah et l'autre, il y a quatre lignes vides, sans écriture, et le livre commence au début de la cinquième ligne. On laissera, au début et à la fin du rouleau, de quoi l'enrouler sur la colonne de bois, et encore deux doigts, qui resteront entre la colonne de bois et la page.</p></div>
+      <details class="notes"><summary>🔍 Taz (Tourei Zahav) sur ce se'if (1 note)</summary><div class="note"><b>(1)</b> <b>Et en haut, de trois</b> – Parce que la main ne se pose pas d'ordinaire en haut comme en bas (Nimoukei Yossef).<div><button class="note-btn" onclick="toggleNote(this)">Voir l'hébreu</button></div><div class="note-heb texte-heb"><p><b>ולמעלה שלשה. </b>לפי שאין דרך משמוש יד למעלה כמו למטה. נ"י:</p></div></div></details>
+    </div><div class="seif" id="seif-2">
+      <span class="seif-num">Se'if 2</span>
+      <div class="texte-heb"><div class="heb-n"><p>לֹא יְמַעֵט הַכְּתָב מִפְּנֵי רֶוַח שֶׁלְּמַטָּה וּלְמַעְלָה, וְלֹא מִפְּנֵי רֶוַח שֶׁבֵּין פָּרָשָׁה לְפָרָשָׁה.</p></div><div class="heb-s"><p>לא ימעט הכתב מפני ריוח שלמטה ולמעלה ולא מפני ריוח שבין פרשה לפרשה:</p></div></div>
+      <div class="texte-fr"><p>On ne réduira pas l'écriture à cause de l'espace du bas et du haut, ni à cause de l'espace entre une paracha et l'autre.</p></div>
+      <details class="notes"><summary>📚 Chakh (Siftei Cohen) sur ce se'if (1 note)</summary><div class="note"><b>(1)</b> <b>On ne réduira pas, etc.</b> – Il ne fera pas de petites lettres à la ligne du haut et à celle du bas, pour qu'il reste la mesure de la marge. Ni à cause de l'espace entre deux parachiot : par exemple une paracha fermée, qui doit être ouverte au milieu et écrite des deux côtés ; on ne réduira pas l'écriture pour commencer au bout de la ligne (Tour).<div><button class="note-btn" onclick="toggleNote(this)">Voir l'hébreu</button></div><div class="note-heb texte-heb"><p><b>לא ימעט כו'. </b>פירוש שלא יעשה אותיות קטנות בשיטה העליונה ותחתונה כדי שישאר שיעור גליון ולא מפני ריוח שבין פרשה לפרשה כגון פרשה סתומה שצריכה להיות פתוחה באמצע וכתובה משני הצדדין לא ימעט הכתב כדי להתחיל בסוף. טור:</p></div></div></details><details class="notes"><summary>🔍 Taz (Tourei Zahav) sur ce se'if (2 notes)</summary><div class="note"><b>(2)</b> <b>On ne réduira pas l'écriture</b> – S'il a tracé des lignes sur toute la page, et n'a pas laissé assez de place au-dessus de la première pour la marge, une fois qu'il aura écrit de son écriture habituelle, et qu'il ne peut plus effacer toutes les lignes, on aurait pensé qu'il peut réduire l'écriture de la ligne du haut, afin de garder une marge. Il ne le fera pas, pour que l'écriture ne paraisse pas inégale. Il ne s'inquiétera pas, après coup, du manque de marge. C'est le sens du Nimoukei Yossef, et de la fin de ce siman : tout cela n'est que pour la meilleure façon de faire.<div><button class="note-btn" onclick="toggleNote(this)">Voir l'hébreu</button></div><div class="note-heb texte-heb"><p><b>לא ימעט הכתב. </b>פירוש שאם עשה שרטוטין בכל הדף ולא הניח משרטוט העליון ולמעלה כשיעור שיוכל להשתייר למעלה ממנו כדי ארבע אצבעות אחר שיכתוב כתב שלו כפי מה שהוא רגיל בשאר היריעות ואי אפשר לו לקלקל כל השרטוטין שעשה הוה אמינא שימעט בכתב השורה העליונה כדי שיהא נשאר גליון למעלה כראוי זה לא יעשה שלא יהיה נראה ככתב מנומר אלא לא יקפיד על שלא יהיה נשאר למעלה כראוי בדיעבד וכן משמעות לשון נימוקי יוסף שכ' בזה אע"פ שאמרנו דבעינן בין שיטה לשיטה כמלא שיטה אעפ"כ אין למעט הכתב בשביל זה כו' עכ"ל משמע דדיעבד אין להקפיד בשביל זה וכמו שסיים כאן בסוף הסי' שכל זה אינו אלא למצוה מן המובחר:</p></div></div><div class="note"><b>(3)</b> <b>Entre une paracha et l'autre</b> – Le Tour : par exemple une paracha fermée, qui doit être ouverte au milieu et écrite des deux côtés ; on ne réduira pas l'écriture pour commencer au bout. Cela demande examen : il semble que l'on ne s'inquiète pas et que l'on écrive aussi gros qu'ailleurs ; or ce sera invalide si la paracha n'est plus fermée, comme il est écrit plus loin ! Le Nimoukei Yossef écrit : « il se hâtera de ne pas en venir là ». Donc, s'il a déjà écrit la fin de la paracha sur cette ligne, et ne peut pas faire autrement, il réduira un peu l'écriture, pour ne pas rendre le rouleau invalide. Le Rema écrit de même au siman 275:1 qu'il est permis de corriger, à condition de ne pas toucher à un Nom. La fin de la règle n'est donc pas comme le début, qui est valable après coup.<div><button class="note-btn" onclick="toggleNote(this)">Voir l'hébreu</button></div><div class="note-heb texte-heb"><p><b>שבין פרשה לפרשה. </b>פירש בטור כגון פרשה סתומה שצריכה להיות פתוחה באמצע וכתובה מב' צדדים לא ימעט הכתב כדי להתחיל בסוף עכ"ל וצריך עיון דמשמע שלא יקפיד ויכתוב כתב גדול כמו שאר ס"ת והא יהיה פסול אם לא יהיה שם סתומה כמ"ש בסי' שאחר זה ובנימוקי יוסף כ' בזה אלא יזרז עצמו שלא יבוא לידי כך עכ"ל משמע שאם כבר כתב בשורה זו גמר הפרשה וא"א לו בענין אחר ימעט קצת בכתב שלא יעשה בפסול וכמו שכ' רמ"א בסי' ער"ה סעיף א' שמותר לתקן ובלבד שלא יפגום בשם וא"כ לא הוה סיפא דומיא דרישא שזכרנו בסמוך דכשר בדיעבד:</p></div></div></details>
+    </div><div class="seif" id="seif-3">
+      <span class="seif-num">Se'if 3</span>
+      <div class="texte-heb"><div class="heb-n"><p>נִזְדַּמְּנָה לוֹ תֵּבָה בַּת ה' אוֹתִיּוֹת, לֹא יִכְתֹּב שְׁתַּיִם בְּתוֹךְ הַדַּף וג' חוּץ לַדַּף, אֶלָּא כּוֹתֵב ג' בְּתוֹךְ הַדַּף וּשְׁתַּיִם חוּץ לַדַּף. וְאִם אֵין מָקוֹם כְּדֵי לִכְתֹּב ג' בְּתוֹךְ הַדַּף, יַנִּיחַ הַמָּקוֹם חָלָק וְלֹא יִמְשֹׁךְ הָאוֹתִיּוֹת לַעֲשׂוֹתָן גְּדוֹלוֹת מֵחֲבֶרְתָּן כְּדֵי לְמַלְּאוֹת עַד סוֹף הַדַּף <small><small>(הגהמי"י בְּשֵׁם הרמ" <small>ךָ)</small>.</small> </small> וְתֵבָה בַּת ג' אוֹתִיּוֹת, יָכוֹל לִכְתֹּב מִמֶּנָּהּ שְׁתַּיִם חוּץ לַדַּף, אַף עַל פִּי שֶׁמִּעוּטָהּ בִּפְנִים. אֲבָל אִם אֵין בָּהּ אֶלָּא שְׁתֵּי אוֹתִיּוֹת, לֹא יִכְתְּבֶנָּה חוּץ לַדַּף. <small>הַגָּה: וַאֲפִלּוּ אִם ב' אוֹתִיּוֹת הֵם מִתֵּבָה גְּדוֹלָה וְנִרְאִים כְּמוֹ תֵּבָה בִּפְנֵי עַצְמָהּ, לֹא יִכְתְּבֵם עַל הַגִּלָּיוֹן <small><small>(בֵּית יוֹסֵף בְּשֵׁם מָרְדְּכַי שכ"כ בְּשֵׁם סמ"ק)</small>.</small> </small></p></div><div class="heb-s"><p>נזדמנה לו תיבה בת ה' אותיות לא יכתוב שתים בתוך הדף וג' חוץ לדף אלא כותב ג' בתוך הדף ושתים חוץ לדף ואם אין מקום כדי לכתוב ג' בתוך הדף יניח המקום חלק ולא ימשוך האותיות לעשותן גדולות מחבירתן כדי למלאות עד סוף הדף <small>(הגהמי"י בשם הרמ"ך) </small>ותיבה בת ג' אותיות יכול לכתוב ממנה שתים חוץ לדף אע"פ שמיעוטה בפנים אבל אם אין בה אלא שתי אותיות לא יכתבנה חוץ לדף: <small>הגה ואפי' אם ב' אותיות הם מתיבה גדולה ונראים כמו תיבה בפני עצמה לא יכתבם על הגליון (ב"י בשם מרדכי שכ"כ בשם סמ"ק)</small>:</p></div></div>
+      <div class="texte-fr"><p>S'il s'est trouvé un mot de cinq lettres, on n'en écrira pas deux dans la colonne et trois hors de la colonne, mais trois dans la colonne et deux au-dehors. S'il n'y a pas de place pour en écrire trois dans la colonne, on laissera la place vide ; on n'étirera pas les lettres, en les faisant plus grandes que les autres, pour remplir jusqu'au bout de la colonne (Hagahot Maïmoniot, au nom du Ramakh). D'un mot de trois lettres, on peut en écrire deux hors de la colonne, bien que la plus petite partie soit au-dedans. Mais si le mot n'a que deux lettres, on ne l'écrira pas hors de la colonne. Rema : même si les deux lettres font partie d'un grand mot, mais ressemblent à un mot à part, on ne les écrira pas dans la marge (Beit Yossef, au nom du Mordekhaï, qui l'écrit au nom du Semak).</p></div>
+      <details class="notes"><summary>📚 Chakh (Siftei Cohen) sur ce se'if (2 notes)</summary><div class="note"><b>(2)</b> <b>Mais si le mot n'a, etc.</b> – On ne l'écrira pas hors de la colonne. Le Levouch : même une lettre au-dedans et une au-dehors, c'est interdit. Ce n'est pas ce qui ressort du Roch et des décisionnaires ; le Maadanei Mélekh aussi écrit que seul le mot entier hors de la colonne est interdit.<div><button class="note-btn" onclick="toggleNote(this)">Voir l'hébreu</button></div><div class="note-heb texte-heb"><p><b>אבל אם אין כו'. </b>לא יכתבנה חוץ לדף. כ' העט"ז אפילו אות אחת בפנים ואחת בחוץ אסור ולא משמע כן מדברי הרא"ש ופוסקים וכ"כ בספר מעדני מלך דף ע"ח ע"ב דדוקא כולה חוץ לדף אסור:</p></div></div><div class="note"><b>(3)</b> <b>Même si, etc.</b> – Des mots du Tour, de l'auteur et des autres décisionnaires, il semble que l'on ne veille qu'à ne pas écrire un mot hors de la colonne, et non deux lettres d'un grand mot, qui forment comme un mot. C'est ce qui ressort clairement de Rachi, du Beit Yossef et du Roch : bien qu'il soit permis d'écrire hors de la colonne deux lettres d'un mot de cinq, un mot entier n'a pas été permis. Donc deux lettres d'un mot plus long, même si elles ont l'air d'un mot, sont permises.<div><button class="note-btn" onclick="toggleNote(this)">Voir l'hébreu</button></div><div class="note-heb texte-heb"><p><b>ואפילו כו'. </b>ומדברי הט"ו ושאר פוסקים נראה דאין קפידא אלא לכתוב תיבה אחת חוץ לדף אבל לא ב' אותיות מתיבה גדולה שהם כתיבה וכן משמע להדיא מדברי רש"י וב"י והרא"ש שכתבו גבי נזדמנה לו תיבה בת ב' אותיות לא יזרקנה לבין הדפים לא יכתבנו חוץ לגליון השרטוט של דף אע"פ שמותר לו לכתוב שתי אותיות חוץ לדף מתיבה בת חמש תיבה שלימה לא הותרה ע"כ משמע דב' אותיות מתיבה שלימה שהם תיבה מותר:</p></div></div></details>
+    </div><div class="seif" id="seif-4">
+      <span class="seif-num">Se'if 4</span>
+      <div class="texte-heb"><div class="heb-n"><p>נִזְדַּמְּנָה לוֹ תֵּבָה בַּת עֶשֶׂר אוֹתִיּוֹת, אוֹ פָּחוֹת אוֹ יוֹתֵר, וְלֹא נִשְׁאַר מֵהַשִּׁיטָה כְּדֵי לִכְתֹּב אֶת כֻּלָּהּ בְּתוֹךְ הַדַּף, אִם יָכוֹל לִכְתֹּב חֶצְיָהּ בְּתוֹךְ הַדַּף וְחֶצְיָהּ חוּץ לַדַּף, כּוֹתֵב. וְאִם לָאו, מַנִּיחַ הַמָּקוֹם פָּנוּי וּמַתְחִיל מִתְּחִלַּת הַשִּׁיטָה.</p></div><div class="heb-s"><p>נזדמנה לו תיבה בת עשר אותיות או פחות או יותר ולא נשאר מהשיטה כדי לכתוב את כולה בתוך הדף אם יכול לכתוב חציה בתוך הדף וחציה חוץ לדף כותב ואם לאו מניח המקום פנוי ומתחיל מתחלת השיטה:</p></div></div>
+      <div class="texte-fr"><p>S'il s'est trouvé un mot de dix lettres, ou moins, ou plus, et qu'il ne reste pas, dans la ligne, de quoi l'écrire entier dans la colonne : si l'on peut en écrire la moitié dans la colonne et la moitié au-dehors, on l'écrit ; sinon, on laisse la place libre, et l'on commence au début de la ligne suivante.</p></div>
+      <details class="notes"><summary>📚 Chakh (Siftei Cohen) sur ce se'if (1 note)</summary><div class="note"><b>(4)</b> <b>Si l'on peut en écrire la moitié, etc.</b> – On comprend : même plus de trois lettres peuvent sortir de la colonne, puisque ce n'est pas la plus grande partie du mot ; de même le Ba'h. Mais il me semble que l'essentiel est d'être strict, comme le Roch et le Tour : seul un mot de quatre lettres peut avoir sa moitié au-dehors ; trois lettres hors de la colonne, même si la plus grande partie est au-dedans, on ne le fera pas. C'est aussi l'avis du Semak et des Hagahot Maïmoniot, qui l'écrivent pour les tefillin et l'apprennent du rouleau de la Torah. Le Tour et l'auteur l'écrivent aussi dans Orah 'Haïm 32:33. Il est étonnant que les mots de l'auteur paraissent se contredire ; cela demande examen.<div><button class="note-btn" onclick="toggleNote(this)">Voir l'hébreu</button></div><div class="note-heb texte-heb"><p><b>אם יכול לכתוב חציה כו'. </b>משמע דאפי' יותר מג' אותיות יכול לכתוב חוץ לדף כיון שאינה רוב התיבה וכ"פ הב"ח אבל לפעד"נ עיקר להחמיר כהרא"ש וטור דדוקא תיבה של ד' אותיות יכול לכתוב חציה חוץ לדף אבל ג' אותיות חוץ לדף אע"ג שרוב התיבה תוך הדף לא יעשה כן וכן דעת הסמ"ק והגהת מיימוני שכתבו גבי תפילין שלא יכתוב שלשה אותיות חוץ לשיטה ולמדו כן מספר תורה ומביאם ב"י בא"ח סי' ל"ב וכ"כ הטור והמחבר שם סעיף ל"ג ותימה שנראה שדברי המחבר סותרים זא"ז וצ"ע:</p></div></div></details>
+    </div><div class="seif" id="seif-5">
+      <span class="seif-num">Se'if 5</span>
+      <div class="texte-heb"><div class="heb-n"><p>כָּל אֵלּוּ הַדְּבָרִים אֵינָם אֶלָּא לְמִצְוָה מִן הַמֻּבְחָר, וְאִם שִׁנָּה כָּשֵׁר.</p></div><div class="heb-s"><p>כל אלו הדברים אינם אלא למצוה מן המובחר ואם שינה כשר:</p></div></div>
+      <div class="texte-fr"><p>Toutes ces choses ne sont que pour la meilleure façon d'accomplir la mitsva ; si l'on a changé, c'est valable.</p></div>
+      
+    </div><div class="seif" id="seif-6">
+      <span class="seif-num">Se'if 6</span>
+      <div class="texte-heb"><div class="heb-n"><p>שָׁכַח לִכְתֹּב אֶת הַשֵּׁם כֻּלּוֹ, תּוֹלֶה אוֹתוֹ בֵּין הַשִּׁיטוֹת. אֲבָל מִקְצָת הַשֵּׁם בַּשִּׁיטָה וּמִקְּצָתוֹ תָּלוּי, פָּסוּל. וּבִשְׁאָר תֵּבוֹת, אִם שָׁכַח, כּוֹתֵב מִקְצָת הַתֵּבָה בַּשִּׁיטָה וּמִקְצָתָהּ לְמַעְלָה. <small>הַגָּה: יֵשׁ סוֹפְרִים מְדַקְדְּקִים לִכְתֹּב <small><small>(אוֹתִיּוֹת)</small> </small> בי"ה שמ"ו בְּרֹאשׁ הָעַמּוּדִים, וְכֵן קְצָת מְדַקְדְּקִים לִכְתֹּב בְּרֹאשׁ כָּל עַמּוּד ו' וְקוֹרִין אוֹתוֹ וָוֵי הָעַמּוּדִים, וְאֵין לְדַקְדֵּק בְּכָל זֶה, וַאֲפִלּוּ הַמְדַקְדֵּק יִזָּהֵר שֶׁלֹּא יְמַעֵט אוֹ יַרְחִיב הַכְּתָב לִפְעָמִים מִשּׁוּם זֶה <small><small>(הַגָּהוֹת מַיְמוֹנִי פ"ז)</small>,</small> כִּי כָּל דְּבָרִים אֵלּוּ אֵין לָהֶם שֹׁרֶשׁ עַל מַה שֶּׁיִּסְמְכוּ <small><small>(בֵּית יוֹסֵף)</small>.</small> </small></p></div><div class="heb-s"><p>שכח לכתוב את השם כולו תולה אותו בין השיטות אבל מקצת השם בשיטה ומקצתו תלוי פסול ובשאר תיבות אם שכח כותב מקצת התיבה בשיטה ומקצתה למעלה: <small>הגה יש סופרים מדקדקים לכתוב [אותיות] בי"ה שמ"ו בראש העמודים וכן קצת המדקדקים לכתוב בראש כל עמוד ו' וקורין אותו ווי העמודים. ואין לדקדק בכל זה ואפילו המדקדק יותר שלא ימעט או ירחיב הכתב לפעמים משום זה (הגהות מיי' פ"ז) כי כל דברים אלו אין להם שורש על מה שיסמכו (ב"י) </small>:</p></div></div>
+      <div class="texte-fr"><p>S'il a oublié d'écrire le Nom en entier, il le suspend entre les lignes ; mais une partie du Nom dans la ligne, et une partie suspendue, c'est invalide. Pour les autres mots, s'il a oublié, il écrit une partie du mot dans la ligne et une partie au-dessus. Rema : il y a des scribes qui veillent à écrire les lettres « BYaH CheMO » en tête des colonnes ; et quelques-uns veillent à écrire un vav en tête de chaque colonne, et appellent cela « les crochets des colonnes ». On n'a pas à être pointilleux en tout cela. Même celui qui est le plus pointilleux ne doit pas réduire ou élargir parfois l'écriture à cause de cela (Hagahot Maïmoniot, chapitre 7), car toutes ces choses n'ont pas de racine sur quoi s'appuyer (Beit Yossef).</p></div>
+      <details class="notes"><summary>📚 Chakh (Siftei Cohen) sur ce se'if (2 notes)</summary><div class="note"><b>(5)</b> <b>« BYaH CheMO »</b> – Le beit de « Beréchit » ; le yod de « Yehouda, tes frères te loueront » ; le hé de « Haba'im a'hareihem », dans Bechala'h, avant le Cantique ; le chin de « Chemor lekha » (d'autres prennent celui de « Chofetim vechoterim ») ; le mem de « Ma tovou » ; le vav de « Veaïda bam ». Ainsi dans la glose du Semak et les Hagahot Maïmoniot. D'après le Mordekhaï cité plus loin, le vav de cette formule serait un autre que celui de « Veaïda ».<div><button class="note-btn" onclick="toggleNote(this)">Voir l'hébreu</button></div><div class="note-heb texte-heb"><p><b>בי"ה שמ"ו. </b>והם ב' דבראשית. יו"ד יודוך אחיך. ה' הבאים אחריהם בפ' בשלח קודם השירה. ש' שמר לך ויש עושים ש' שופטים ושוטרים. מ' מה טובו. ו' ואעידה בם. כן הוא בהגהת סמ"ק סי' קנ"ה ובהגהת מיימוני אבל מדברי המרדכי דלקמן נראה מבואר דוי"ו של בי"ה שמ"ו היא וי"ו אחרת חוץ מוי"ו ואעידה:</p></div></div><div class="note"><b>(6)</b> <b>On n'a pas à être pointilleux en tout cela, etc.</b> – La glose du Mordekhaï : le Maharam écrit, sur l'usage des scribes de faire « les crochets des colonnes » : « Si j'en avais la force, je l'abolirais. » On ne commencera aucune colonne par un vav, sauf les lettres « BYaH CheMO » et le vav de « Veaïda bam » ; car on en vient à élargir et à rétrécir les lettres contre la règle, pour amener un vav en tête de colonne. « Mais j'ai trouvé que “BYaH CheMO”, même après coup, est invalide si ce n'est pas écrit en tête de colonne ; pour les vav, c'est valable. » Le Beit Yossef le cite. Il en ressort qu'il faut veiller à « BYaH CheMO ».<div><button class="note-btn" onclick="toggleNote(this)">Voir l'hébreu</button></div><div class="note-heb texte-heb"><p><b>ואין לדקדק בכל זה כו'. </b>ובהגהת מרדכי בהלכות קטנות כתב שהר"מ כ' מה שנהגו הסופרים לכתוב ווי העמודים במגלה וספר תורה אי איישר חילי אבטלינוהו ואין להתחיל שום עמוד בוי"ו רק אותיות בי"ה שמ"ו וכן וי"ו של ואעידה בם דמתוך כך באים לידי קלקול שמרחיבין ומקצרין אותיות שלא כדת כדי לצמצם וי"ו בראש העמוד עכ"ל ומיהו מצאתי דבי"ה שמ"ו אפילו בדיעבד פסול אם לא נכתב בראש העמוד אבל ווי אם לא נכתב למעלה כשר דדוקא לכתחלה בעינן עכ"ל ומביאו ב"י (ובמעדני מלך ריש דף ע"ט הבין דהאי ומיהו מ"כ מלשון ב"י הוא שכ' כן ע"ש) מבואר דבי"ה שמ"ו יש לדקדק:</p></div></div></details><details class="notes"><summary>🔍 Taz (Tourei Zahav) sur ce se'if (1 note)</summary><div class="note"><b>(4)</b> <b>« BYaH CheMO »</b> – On fait en sorte que ces lettres soient toujours en tête de colonne : le beit de « Beréchit » ; le yod de « Yehouda, tes frères te loueront » ; le hé de « Haba'im », dans la mer ; le chin de « Chemor lekha » ; le mem de « Ma tovou » ; le vav de « Veaïda bam ». Ainsi dans les Hagahot Maïmoniot, qui écrivent qu'il y a là une certaine cause d'invalidité. Sur l'usage de commencer par des vav, le Mordekhaï et le Semak ont écrit : « Si j'en avais la force, je l'abolirais » ; les Hagahot Maïmoniot traitent ces scribes d'ignorants. // J'ai vu une autre faute de beaucoup de scribes ignorants. Quand un kaf final arrive au bout de la ligne, et qu'il reste un peu de place, ils étirent la lettre en largeur. C'est une cause d'invalidité complète, car cela devient un dalet, et non un kaf. Le Maharil aussi (siman 98) met en garde et dit que ces ignorants invalident des rouleaux. La jambe du kaf final doit être deux fois plus longue que son toit : le kaf courbé et le kaf final ont la même mesure, et, si l'on redresse le premier, on obtient le second (Hagahot Maïmoniot, au nom du Reem). // Cette faute est fréquente dans beaucoup de rouleaux. Tout maître doit donc avertir les scribes et faire corriger ce qui a été fait. Un tel rouleau est invalide pour la lecture. Pour corriger ce kaf, il faut l'effacer tout entier, puis l'écrire de nouveau : n'effacer qu'une partie du toit serait former la lettre en creusant autour d'elle, comme nous l'avons écrit dans Orah 'Haïm 32:17.<div><button class="note-btn" onclick="toggleNote(this)">Voir l'hébreu</button></div><div class="note-heb texte-heb"><p><b>בי"ה שמ"ו. </b>פי' אותיות אלו מכוונים שיתחילו תמיד בראש העמוד. פי' ב' דבראשית. יו"ד יודוך אחיך. ה' הבאים ביבשה. שי"ן שמר לך. מ"ם מה טובו. וי"ו ואעידה בם. כן כתוב בהגהות מיימוני פרק ז' דהלכות תפילין וכתב שם שיש קצת פיסול בזה ועל מ"ש שמתחילין בווי"ן כתבו המרדכי וסמ"ק ע"ז אי איישר חילי אבטליניה ובהגה' מיימונית קרא לאותם סופרים בורים. ואני ראיתי עוד מעשה סופרים בורים הרבה שכשאירע להם אות כ"ף פשוטה בסוף השיטה ויש עוד מקום פנוי קצת שא"א לכתוב תיבה אחרת הם מושכים הכ"ף פשוטה כזה <br><b>ד </b>וזהו פיסול גמור שהוא דלי"ת ולא ך' וכן ראיתי שמזהיר על זה בתשובת מהרי"ל סי' צ"ח וקורא אותם בורים פוסלים ספרי תורה בשביל זה אלא הכ"ף פשוטה צריכה להיות רגל שלה פי שנים מן הגג וכן הוא בהגה' מיימון פרק א' דהל' תפילין בשם רא"ם דכ"ף כפופה ופשוטה שיעור אחד להם דהיינו אם תפשוט הכפופה תהיה פשוטה הרי מוכח דהפשוטה צריכה כפל ברגל מן הגג דומיא דכפופה שיש לה ג' חלקים וטעות זה הוא מצוי בהרבה ספרי תורה על כן ראוי לכל מורה שיזהיר הסופרים על זה ולתקן מה שעשו כבר וס"ת כזאת פסולה לקרות בה כלל וכשמתקן כ"ף פשוטה הזאת צריך למחוק אותה כולה ואח"כ לכתוב מחדש כראוי דאם לא ימחוק רק קצת מגגה יהיה כחק תוכות וכמו שכתבנו באורח חיים סי' ל"ב סעיף י"ז באות שנכתב כולו בפעם אחת עיין שם:</p></div></div></details>
+    </div>
+</div>
+  
+</div>
+
+<div class="sec" id="s-t2">
+  <div class="synthese-bloc"><p>Une page de la Torah respire. Quatre doigts en bas, trois en haut, deux entre les colonnes : le blanc a ses mesures, comme l'écriture. Entre deux des cinq livres, quatre lignes restent vides. Le Taz explique la marge du bas : c'est là que la main se pose.</p>
+<p>Le scribe rencontre un problème très concret : un mot n'entre pas dans la ligne. Il peut déborder un peu, à condition que la plus grande partie reste dans la colonne. Un mot court ne sort jamais tout entier. Plutôt que d'étirer les lettres, il laisse un blanc.</p>
+<p>Ces règles sont de beauté. « Si l'on a changé, c'est valable », dit le texte. Mais une lettre déformée est une autre affaire. Le Taz raconte que des scribes élargissaient le kaf final pour remplir la ligne ; or un kaf trop large devient un dalet. Le rouleau est invalide.</p>
+<p>Le dernier se'if corrige un excès inverse. Certains voulaient une même lettre en tête de chaque colonne. Pour y arriver, ils serraient ou élargissaient l'écriture. Le Rema les reprend : une élégance sans racine ne doit pas abîmer le texte.</p>
+<h4>Plan du siman</h4>
+<table style="width:100%; border-collapse:collapse; margin:12px 0;">
+<tr><th style="background:var(--surface2, #eef3f9); padding:8px; border:1px solid var(--border,#e2e8f0);">Se'ifim</th><th style="background:var(--surface2, #eef3f9); padding:8px; border:1px solid var(--border,#e2e8f0);">Sujet</th><th style="background:var(--surface2, #eef3f9); padding:8px; border:1px solid var(--border,#e2e8f0);">Idée centrale</th></tr>
+<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">1</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Les marges et les blancs</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Quatre doigts, trois, deux</td></tr>
+<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">2</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">La taille de l'écriture</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">On ne la réduit pas pour gagner de la place</td></tr>
+<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">3–4</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Le mot qui dépasse</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">La moitié au plus au-dehors</td></tr>
+<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">5</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Après coup</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Valable</td></tr>
+<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">6</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Un Nom oublié ; les têtes de colonne</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Suspendre le Nom entier ; ne rien forcer</td></tr>
+</table>
+<h4>Les idées du siman</h4>
+<table style="width:100%; border-collapse:collapse; margin:12px 0;">
+<tr><th style="background:var(--surface2, #eef3f9); padding:8px; border:1px solid var(--border,#e2e8f0);">Idée</th><th style="background:var(--surface2, #eef3f9); padding:8px; border:1px solid var(--border,#e2e8f0);">Se'ifim</th><th style="background:var(--surface2, #eef3f9); padding:8px; border:1px solid var(--border,#e2e8f0);">Ce qu'elle enseigne</th></tr>
+<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Le blanc</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">1</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Il a ses mesures, comme l'écriture.</td></tr>
+<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Une écriture égale</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">2–3</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Ni réduite, ni étirée.</td></tr>
+<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Le Nom entier</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">6</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">On ne le partage pas entre deux lignes.</td></tr>
+<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Beauté sans racine</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">6</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Elle ne justifie pas de déformer le texte.</td></tr>
+</table></div>
+</div>
+
+<div class="sec" id="s-t3">
+  <div class="synthese-bloc"><p>Le Chakh discute le nombre exact de lettres qui peuvent sortir de la colonne, et trouve que l'auteur n'est pas d'accord avec ce qu'il écrit pour les tefillin. Le Taz avertit les scribes d'une faute fréquente, le kaf final trop large, et donne la façon de la corriger.</p>
+<table style="width:100%; border-collapse:collapse; margin:12px 0;">
+<tr><th style="background:var(--surface2, #eef3f9); padding:8px; border:1px solid var(--border,#e2e8f0);">Se'if katan</th><th style="background:var(--surface2, #eef3f9); padding:8px; border:1px solid var(--border,#e2e8f0);">Précision</th></tr>
+<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Chakh 2</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Un mot de deux lettres peut-il être coupé ?</td></tr>
+<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Chakh 4</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Pas plus de deux lettres au-dehors, selon lui.</td></tr>
+<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Chakh 5</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Les six lettres en tête de colonne.</td></tr>
+<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Chakh 6</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">« Si j'en avais la force, je l'abolirais. »</td></tr>
+<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Taz 1</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">La marge du bas, où se pose la main.</td></tr>
+<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Taz 2</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Une écriture qui ne paraisse pas inégale.</td></tr>
+<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Taz 3</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Quand la forme de la paracha est en jeu.</td></tr>
+<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Taz 4</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Le kaf final devenu dalet.</td></tr>
+</table></div>
+</div>
+
+<div class="sec" id="s-t5">
+  <div class="halakha-bloc"><h4>À retenir</h4>
+<ul>
+<li><b>Les marges.</b> Quatre doigts en bas, trois en haut, deux entre les colonnes (273:1).</li>
+<li><b>Ne pas étirer les lettres.</b> On laisse plutôt un blanc (273:3).</li>
+<li><b>Un Nom oublié.</b> On l'écrit en entier entre les lignes, jamais en partie (273:6).</li>
+<li><b>Un doute sur une lettre.</b> On le montre à un scribe compétent (Taz 4).</li>
+<li><b>Voir aussi.</b> <a href="oh_32.html">Orah 'Haïm 32</a>, <a href="yd_276.html">Yoré Dé'a 276</a>, <a href="yd_271.html">Yoré Dé'a 271</a>, <a href="yd_272.html">Yoré Dé'a 272</a>.</li>
+</ul>
+<p>Pour toute situation concrète, il faut consulter un rabbin compétent.</p></div>
+</div>
+
+</main>
+
+<footer>
+  Fait avec soin pour bien étudier 📖
+  <div class="fc"><strong>© 2026 Ton Coach Scolaire</strong> — Tous droits réservés<br>Sources : <a href="https://www.sefaria.org/Shulchan_Arukh,_Yoreh_De'ah.273" target="_blank">Sefaria</a></div>
+</footer>
+</body>
+</html>
