@@ -228,7 +228,7 @@ function check(id,cor,ex,s){
   const ch=document.getElementsByName(id);let sel=null;
   for(let c of ch)if(c.checked)sel=c.value;
   const r=document.getElementById(id+'-r');
-  if(!sel){r.innerHTML="<span class='bad-l'>&#9888; Choisis une reponse !</span>";r.className='res bad';r.style.display='block';return;}
+  if(!sel){r.innerHTML="<span class='bad-l'>&#9888; Choisis une réponse !</span>";r.className='res bad';r.style.display='block';return;}
   if(ans[id])return;ans[id]=true;tot[s]++;ta++;
   if(sel===cor){sc[s]++;tc2++;r.innerHTML="<span class='ok-l'>&#10004; Correct !</span><div class='expl'>"+ex+"</div>";r.className='res ok';}
   else{r.innerHTML="<span class='bad-l'>&#10008; Incorrect. Consulte la correction.</span><div class='expl'>"+ex+"</div>";r.className='res bad';}
@@ -238,7 +238,7 @@ function checkF(id,cor,ex,s){
   const inp=document.getElementById(id+'-i'),r=document.getElementById(id+'-r');
   const val=inp.value.trim().toLowerCase().replace(/\s+/g,'').replace(/,/g,'.');
   const a=cor.split('|').map(v=>v.trim().toLowerCase().replace(/\s+/g,'').replace(/,/g,'.'));
-  if(!val){r.innerHTML="<span class='bad-l'>&#9888; Ecris ta reponse !</span>";r.className='res bad';r.style.display='block';return;}
+  if(!val){r.innerHTML="<span class='bad-l'>&#9888; Écris ta réponse !</span>";r.className='res bad';r.style.display='block';return;}
   if(ans[id])return;ans[id]=true;tot[s]++;ta++;
   if(a.includes(val)){sc[s]++;tc2++;r.innerHTML="<span class='ok-l'>&#10004; Correct !</span><div class='expl'>"+ex+"</div>";r.className='res ok';}
   else{r.innerHTML="<span class='bad-l'>&#10008; Incorrect. Consulte la correction ci-dessous.</span><div class='expl'>"+ex+"</div>";r.className='res bad';}
@@ -308,29 +308,29 @@ window.onload=()=>showTab('t1');
 
   <div class="cours c1">
     <div class="clbl">📖 Le nombre de chromosomes chez l'être humain</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Chaque cellule du corps humain (sauf les cellules reproductrices) contient 46 chromosomes, organises en 23 paires. Ces chromosomes portent l information genetique de l individu, sous forme de gènes. Pour qu un enfant recoive un nombre normal de 46 chromosomes de ses deux parents, il faut que les cellules reproductrices (les gametes) n en contiennent que la moitie chacune.</p>
+    <p style="font-size:.89rem;margin-bottom:8px">Chaque cellule du corps humain (sauf les cellules reproductrices) contient 46 chromosomes, organisés en 23 paires. Ces chromosomes portent l'information génétique de l'individu, sous forme de gènes. Pour qu'un enfant reçoive un nombre normal de 46 chromosomes de ses deux parents, il faut que les cellules reproductrices (les gamètes) n'en contiennent que la moitié chacune.</p>
     <span class="form f1">Cellules du corps humain : 46 chromosomes (23 paires)</span>
-    <span class="form f1">Cellules reproductrices (gametes) : 23 chromosomes (un seul de chaque paire)</span>
-    <div class="tip"><b>Pourquoi diviser par deux avant la fécondation</b>Si les cellules reproductrices contenaient 46 chromosomes chacune comme les autres cellules, l enfant obtenu par fecondation aurait 92 chromosomes, ce qui n est pas viable. La reduction par deux operee par la meiose est donc indispensable pour maintenir un nombre constant de chromosomes d une generation a l autre.</div>
+    <span class="form f1">Cellules reproductrices (gamètes) : 23 chromosomes (un seul de chaque paire)</span>
+    <div class="tip"><b>Pourquoi diviser par deux avant la fécondation</b>Si les cellules reproductrices contenaient 46 chromosomes chacune comme les autres cellules, l'enfant obtenu par fécondation aurait 92 chromosomes, ce qui n'est pas viable. La réduction par deux opérée par la méiose est donc indispensable pour maintenir un nombre constant de chromosomes d'une génération à l'autre.</div>
   </div>
 
   <div class="cours c1">
     <div class="clbl">📖 Le déroulement de la méiose</div>
-    <p style="font-size:.89rem;margin-bottom:8px">La meiose est le mecanisme de division cellulaire qui permet de former les cellules reproductrices (spermatozoides chez l homme, ovules chez la femme). Elle comporte deux divisions successives, qui aboutissent a la formation de cellules contenant deux fois moins de chromosomes que la cellule de depart.</p>
+    <p style="font-size:.89rem;margin-bottom:8px">La méiose est le mécanisme de division cellulaire qui permet de former les cellules reproductrices (spermatozoïdes chez l'homme, ovules chez la femme). Elle comporte deux divisions successives, qui aboutissent à la formation de cellules contenant deux fois moins de chromosomes que la cellule de départ.</p>
     <div class="methode">
       <div class="mlbl">🔢 Étapes simplifiées de la méiose</div>
       <ul class="steps">
-        <li>La cellule de depart possede 46 chromosomes, organises en 23 paires (un chromosome d origine maternelle et un d origine paternelle dans chaque paire).</li>
-        <li>Lors de la premiere division, les deux chromosomes de chaque paire se separent, ce qui donne deux cellules a 23 chromosomes.</li>
-        <li>Lors de la seconde division, chaque chromosome se divise a son tour, ce qui aboutit finalement a quatre cellules reproductrices, chacune avec 23 chromosomes.</li>
-        <li>Cette separation des chromosomes de chaque paire se fait de facon aleatoire, ce qui cree une grande diversite entre les cellules reproductrices produites.</li>
+        <li>La cellule de départ possède 46 chromosomes, organisés en 23 paires (un chromosome d'origine maternelle et un d'origine paternelle dans chaque paire).</li>
+        <li>Lors de la première division, les deux chromosomes de chaque paire se séparent, ce qui donne deux cellules à 23 chromosomes.</li>
+        <li>Lors de la seconde division, chaque chromosome se divise à son tour, ce qui aboutit finalement à quatre cellules reproductrices, chacune avec 23 chromosomes.</li>
+        <li>Cette séparation des chromosomes de chaque paire se fait de façon aléatoire, ce qui crée une grande diversité entre les cellules reproductrices produites.</li>
       </ul>
     </div>
     <table class="ctbl">
       <tr><th>Étape</th><th>Nombre de chromosomes</th></tr>
-      <tr><td class="lab">Cellule de depart</td><td>46 chromosomes (23 paires)</td></tr>
-      <tr><td class="lab">Apres la 1ere division</td><td>23 chromosomes par cellule</td></tr>
-      <tr><td class="lab">Apres la 2eme division (gametes)</td><td>23 chromosomes par gamete</td></tr>
+      <tr><td class="lab">Cellule de départ</td><td>46 chromosomes (23 paires)</td></tr>
+      <tr><td class="lab">Après la 1ère division</td><td>23 chromosomes par cellule</td></tr>
+      <tr><td class="lab">Après la 2ème division (gamètes)</td><td>23 chromosomes par gamète</td></tr>
     </table>
   <!-- schema:debut:meiose --><div class="schema-bloc"><div class="schema-titre">🔍 Schéma : La méiose, avec 2 paires de chromosomes</div><div class="schema-corps"><div class="schema-svg" style="width:100%;max-width:520px;padding:6px;margin:0 auto;box-sizing:border-box"><svg style="width:100%" viewBox="0 0 480 420" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Une cellule avec deux paires de chromosomes doubles donne deux cellules, puis quatre gamètes qui ont un seul chromosome de chaque paire."><rect x="0" y="0" width="480" height="420" rx="10" fill="#f8fafc" stroke="none" stroke-width="2" opacity="1"/><ellipse cx="240" cy="62" rx="82" ry="50" fill="#fef9c3" stroke="#ca8a04" stroke-width="2"/><path d="M183 38 Q193 62 183 86 M197 38 Q187 62 197 86" fill="none" stroke="#2563eb" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" /><path d="M211 38 Q221 62 211 86 M225 38 Q215 62 225 86" fill="none" stroke="#dc2626" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" /><path d="M251 48 Q261 62 251 76 M265 48 Q255 62 265 76" fill="none" stroke="#2563eb" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" /><path d="M279 48 Q289 62 279 76 M293 48 Q283 62 293 76" fill="none" stroke="#dc2626" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" /><path d="M195 114 L153 144" fill="none" stroke="#1e293b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><polygon points="145,150 159,148 152,138" fill="#1e293b"/><path d="M285 114 L327 144" fill="none" stroke="#1e293b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><polygon points="335,150 328,138 321,148" fill="#1e293b"/><text x="240" y="146" font-size="14" font-weight="700" fill="#1e293b" text-anchor="middle" font-family="Outfit,sans-serif">1re division</text><ellipse cx="125" cy="200" rx="60" ry="44" fill="#fef9c3" stroke="#ca8a04" stroke-width="2"/><path d="M98 176 Q108 200 98 224 M112 176 Q102 200 112 224" fill="none" stroke="#2563eb" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" /><path d="M138 186 Q148 200 138 214 M152 186 Q142 200 152 214" fill="none" stroke="#dc2626" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" /><ellipse cx="355" cy="200" rx="60" ry="44" fill="#fef9c3" stroke="#ca8a04" stroke-width="2"/><path d="M328 176 Q338 200 328 224 M342 176 Q332 200 342 224" fill="none" stroke="#dc2626" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" /><path d="M368 186 Q378 200 368 214 M382 186 Q372 200 382 214" fill="none" stroke="#2563eb" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" /><path d="M105 246 L78 278" fill="none" stroke="#1e293b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><polygon points="72,286 85,280 75,272" fill="#1e293b"/><path d="M145 246 L172 278" fill="none" stroke="#1e293b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><polygon points="178,286 175,272 165,280" fill="#1e293b"/><path d="M335 246 L308 278" fill="none" stroke="#1e293b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><polygon points="302,286 315,280 305,272" fill="#1e293b"/><path d="M375 246 L402 278" fill="none" stroke="#1e293b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><polygon points="408,286 405,272 395,280" fill="#1e293b"/><text x="240" y="272" font-size="14" font-weight="700" fill="#1e293b" text-anchor="middle" font-family="Outfit,sans-serif">2e division</text><circle cx="62" cy="330" r="38" fill="#fef9c3" stroke="#ca8a04" stroke-width="2"/><path d="M50 308 V352" fill="none" stroke="#2563eb" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" /><path d="M74 318 V342" fill="none" stroke="#dc2626" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" /><circle cx="180" cy="330" r="38" fill="#fef9c3" stroke="#ca8a04" stroke-width="2"/><path d="M168 308 V352" fill="none" stroke="#2563eb" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" /><path d="M192 318 V342" fill="none" stroke="#dc2626" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" /><circle cx="300" cy="330" r="38" fill="#fef9c3" stroke="#ca8a04" stroke-width="2"/><path d="M288 308 V352" fill="none" stroke="#dc2626" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" /><path d="M312 318 V342" fill="none" stroke="#2563eb" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" /><circle cx="418" cy="330" r="38" fill="#fef9c3" stroke="#ca8a04" stroke-width="2"/><path d="M406 308 V352" fill="none" stroke="#dc2626" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" /><path d="M430 318 V342" fill="none" stroke="#2563eb" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" /><text x="240" y="398" font-size="17" font-weight="700" fill="#1e293b" text-anchor="middle" font-family="Outfit,sans-serif">4 gamètes</text></svg></div><div class="schema-legendes" style="flex-basis:100%"><div class="schema-legende"><span class="schema-num" style="background:#1e293b">•</span><span><b>Au départ :</b> les chromosomes vont par paires. En bleu, ceux d'un parent ; en rouge, ceux de l'autre. Chacun est double.</span></div>
 <div class="schema-legende"><span class="schema-num" style="background:#1e293b">•</span><span><b>1re division :</b> les deux chromosomes de chaque paire se séparent.</span></div>
@@ -348,14 +348,14 @@ window.onload=()=>showTab('t1');
       <label><input type="radio" name="q11" value="B"> 46</label>
       <label><input type="radio" name="q11" value="C"> 92</label>
     </div>
-    <button class="btn b1" onclick="check('q11','A','Les cellules reproductrices (gametes) contiennent 23 chromosomes, soit la moitie du nombre present dans les autres cellules du corps (46), grace a la meiose.','t1')">Vérifier</button>
+    <button class="btn b1" onclick="check('q11','A','Les cellules reproductrices (gamètes) contiennent 23 chromosomes, soit la moitié du nombre présent dans les autres cellules du corps (46), grâce à la méiose.','t1')">Vérifier</button>
     <div class="res" id="q11-r"></div>
   </div>
 <div class="exo">
     <div class="exo-hd">Q2 <span class="lvl le">Facile</span></div>
     <p>Combien de chromosomes possède une cellule normale du corps humain (autre qu'un gamète) ?</p>
     <input class="fi" id="q12-i" placeholder="Ta réponse…">
-    <button class="btn b1" onclick="checkF('q12','46','Une cellule normale du corps humain possede 46 chromosomes, organises en 23 paires.','t1')">Vérifier</button>
+    <button class="btn b1" onclick="checkF('q12','46','Une cellule normale du corps humain possède 46 chromosomes, organisés en 23 paires.','t1')">Vérifier</button>
     <div class="res" id="q12-r"></div>
   </div>
 <div class="div">⭐⭐ Intermédiaire</div>
@@ -364,9 +364,9 @@ window.onload=()=>showTab('t1');
     <p>Explique pourquoi le nombre de chromosomes doit obligatoirement être divisé par deux dans les cellules reproductrices, avant la fécondation.</p>
     <button class="bg btn" onclick="toggle('q13')">📋 Correction</button>
     <div class="corr" id="q13">
-      <div class="s">Chaque cellule du corps humain possede 46 chromosomes. Lors de la fecondation, un gamete male et un gamete femelle fusionnent pour former une cellule-oeuf.</div>
-      <div class="s">Si chaque gamete contenait 46 chromosomes, la cellule-oeuf obtenue apres fusion contiendrait 92 chromosomes, ce qui ne correspond pas au nombre normal de l espece humaine.</div>
-      <div class="s"><span class="hi">C est pourquoi la meiose reduit le nombre de chromosomes de moitie dans les gametes (23 chromosomes chacun), afin que leur fusion lors de la fecondation redonne bien 46 chromosomes dans la cellule-oeuf, comme chez les parents.</span></div>
+      <div class="s">Chaque cellule du corps humain possède 46 chromosomes. Lors de la fécondation, un gamète mâle et un gamète femelle fusionnent pour former une cellule-œuf.</div>
+      <div class="s">Si chaque gamète contenait 46 chromosomes, la cellule-œuf obtenue après fusion contiendrait 92 chromosomes, ce qui ne correspond pas au nombre normal de l'espèce humaine.</div>
+      <div class="s"><span class="hi">C'est pourquoi la méiose réduit le nombre de chromosomes de moitié dans les gamètes (23 chromosomes chacun), afin que leur fusion lors de la fécondation redonne bien 46 chromosomes dans la cellule-œuf, comme chez les parents.</span></div>
     </div>
   </div>
 </div>
@@ -378,23 +378,23 @@ window.onload=()=>showTab('t1');
 
   <div class="cours c2">
     <div class="clbl">📖 La fécondation</div>
-    <p style="font-size:.89rem;margin-bottom:8px">La fecondation est la fusion d un gamete male (spermatozoide) et d un gamete femelle (ovule), chacun contenant 23 chromosomes. Cette fusion forme une cellule-oeuf qui contient a nouveau 46 chromosomes : 23 provenant du pere, et 23 provenant de la mere.</p>
-    <span class="form f2">23 chromosomes (gamete male) + 23 chromosomes (gamete femelle) = 46 chromosomes (cellule-oeuf)</span>
-    <div class="pt">"Lors de la fecondation, la fusion du gamete male et du gamete femelle forme une cellule-oeuf possedant 46 chromosomes, dont la moitie d origine paternelle et la moitie d origine maternelle."</div>
+    <p style="font-size:.89rem;margin-bottom:8px">La fécondation est la fusion d'un gamète mâle (spermatozoïde) et d'un gamète femelle (ovule), chacun contenant 23 chromosomes. Cette fusion forme une cellule-œuf qui contient à nouveau 46 chromosomes : 23 provenant du père, et 23 provenant de la mère.</p>
+    <span class="form f2">23 chromosomes (gamète mâle) + 23 chromosomes (gamète femelle) = 46 chromosomes (cellule-œuf)</span>
+    <div class="pt">"Lors de la fécondation, la fusion du gamète mâle et du gamète femelle forme une cellule-œuf possédant 46 chromosomes, dont la moitié d'origine paternelle et la moitié d'origine maternelle."</div>
   </div>
 
   <div class="cours c2">
     <div class="clbl">📖 Le brassage génétique, source de diversité</div>
-    <p style="font-size:.89rem;margin-bottom:8px">La separation aleatoire des chromosomes lors de la meiose, associee au choix aleatoire des gametes lors de la fecondation, cree un brassage genetique qui explique pourquoi deux enfants d une meme fratrie (hors jumeaux vrais) ne sont jamais genetiquement identiques, meme s ils ont les memes parents.</p>
+    <p style="font-size:.89rem;margin-bottom:8px">La séparation aléatoire des chromosomes lors de la méiose, associée au choix aléatoire des gamètes lors de la fécondation, crée un brassage génétique qui explique pourquoi deux enfants d'une même fratrie (hors jumeaux vrais) ne sont jamais génétiquement identiques, même s'ils ont les mêmes parents.</p>
     <div class="methode">
       <div class="mlbl">🔢 Les deux sources du brassage génétique</div>
       <ul class="steps">
-        <li>Lors de la meiose, chaque paire de chromosomes se separe de facon independante et aleatoire, ce qui cree une grande diversite de gametes possibles pour chaque parent.</li>
-        <li>Lors de la fecondation, le gamete male et le gamete femelle qui fusionnent sont choisis au hasard parmi tous les gametes possibles.</li>
-        <li>La combinaison de ces deux etapes aleatoires (meiose puis fecondation) explique pourquoi chaque enfant recoit une combinaison genetique unique, differente de celle de ses freres et soeurs.</li>
+        <li>Lors de la méiose, chaque paire de chromosomes se sépare de façon indépendante et aléatoire, ce qui crée une grande diversité de gamètes possibles pour chaque parent.</li>
+        <li>Lors de la fécondation, le gamète mâle et le gamète femelle qui fusionnent sont choisis au hasard parmi tous les gamètes possibles.</li>
+        <li>La combinaison de ces deux étapes aléatoires (méiose puis fécondation) explique pourquoi chaque enfant reçoit une combinaison génétique unique, différente de celle de ses frères et sœurs.</li>
       </ul>
     </div>
-    <div class="tip"><b>Cas particulier : les vrais jumeaux</b>Les vrais jumeaux (jumeaux monozygotes) sont une exception : ils proviennent d une seule cellule-oeuf qui s est divisee en deux tres tot dans le developpement, ils possedent donc exactement le meme patrimoine genetique. Les faux jumeaux (jumeaux dizygotes), eux, proviennent de deux cellules-oeufs differentes issues de deux fecondations distinctes, et ne sont pas plus genetiquement proches que des freres et soeurs ordinaires.</div>
+    <div class="tip"><b>Cas particulier : les vrais jumeaux</b>Les vrais jumeaux (jumeaux monozygotes) sont une exception : ils proviennent d'une seule cellule-œuf qui s'est divisée en deux très tôt dans le développement, ils possèdent donc exactement le même patrimoine génétique. Les faux jumeaux (jumeaux dizygotes), eux, proviennent de deux cellules-œufs différentes issues de deux fécondations distinctes, et ne sont pas plus génétiquement proches que des frères et sœurs ordinaires.</div>
   </div>
 
   <div class="pr"><div class="pb"><div class="pf pf2" id="pb-t2"></div></div><div class="pt2" id="pt-t2">0 / 0</div></div>
@@ -403,11 +403,11 @@ window.onload=()=>showTab('t1');
     <div class="exo-hd">Q1 <span class="lvl le">Facile</span></div>
     <p>Que se passe-t-il lors de la fécondation ?</p>
     <div class="opts">
-      <label><input type="radio" name="q21" value="A"> La fusion d un gamete male et d un gamete femelle</label>
-      <label><input type="radio" name="q21" value="B"> La division d une cellule en quatre cellules filles</label>
-      <label><input type="radio" name="q21" value="C"> La duplication d un chromosome</label>
+      <label><input type="radio" name="q21" value="A"> La fusion d'un gamète mâle et d'un gamète femelle</label>
+      <label><input type="radio" name="q21" value="B"> La division d'une cellule en quatre cellules filles</label>
+      <label><input type="radio" name="q21" value="C"> La duplication d'un chromosome</label>
     </div>
-    <button class="btn b2" onclick="check('q21','A','La fecondation correspond a la fusion d un gamete male (spermatozoide) et d un gamete femelle (ovule), ce qui forme une cellule-oeuf avec 46 chromosomes.','t2')">Vérifier</button>
+    <button class="btn b2" onclick="check('q21','A','La fécondation correspond à la fusion d’un gamète mâle (spermatozoïde) et d’un gamète femelle (ovule), ce qui forme une cellule-œuf avec 46 chromosomes.','t2')">Vérifier</button>
     <div class="res" id="q21-r"></div>
   </div>
 <div class="div">⭐⭐ Intermédiaire</div>
@@ -416,9 +416,9 @@ window.onload=()=>showTab('t1');
     <p>Explique pourquoi deux enfants issus des mêmes parents (hors jumeaux vrais) ne sont jamais génétiquement identiques.</p>
     <button class="bg btn" onclick="toggle('q22')">📋 Correction</button>
     <div class="corr" id="q22">
-      <div class="s">Lors de la meiose chez chacun des deux parents, la separation aleatoire des chromosomes de chaque paire cree une grande diversite de gametes possibles.</div>
-      <div class="s">Lors de la fecondation, le gamete male et le gamete femelle qui fusionnent pour former chaque enfant sont choisis au hasard parmi tous ces gametes possibles.</div>
-      <div class="s"><span class="hi">Comme ce double processus aleatoire (meiose puis fecondation) se reproduit independamment a chaque naissance, deux enfants issus des memes parents recoivent des combinaisons genetiques differentes, ce qui explique qu ils ne soient jamais genetiquement identiques (sauf les vrais jumeaux, issus d une seule cellule-oeuf).</span></div>
+      <div class="s">Lors de la méiose chez chacun des deux parents, la séparation aléatoire des chromosomes de chaque paire crée une grande diversité de gamètes possibles.</div>
+      <div class="s">Lors de la fécondation, le gamète mâle et le gamète femelle qui fusionnent pour former chaque enfant sont choisis au hasard parmi tous ces gamètes possibles.</div>
+      <div class="s"><span class="hi">Comme ce double processus aléatoire (méiose puis fécondation) se reproduit indépendamment à chaque naissance, deux enfants issus des mêmes parents reçoivent des combinaisons génétiques différentes, ce qui explique qu'ils ne soient jamais génétiquement identiques (sauf les vrais jumeaux, issus d'une seule cellule-œuf).</span></div>
     </div>
   </div>
 </div>
@@ -431,34 +431,34 @@ window.onload=()=>showTab('t1');
   <div class="div">Étude 1 — Caryotype d'un gamète</div>
 <div class="exo">
     <div class="exo-hd"> <span class="lvl lm">Intermédiaire</span></div>
-    <p>On observe au microscope le caryotype (la carte des chromosomes) d une cellule reproductrice humaine. Combien de chromosomes ce caryotype devrait-il normalement contenir ? Justifie ta réponse.</p>
+    <p>On observe au microscope le caryotype (la carte des chromosomes) d'une cellule reproductrice humaine. Combien de chromosomes ce caryotype devrait-il normalement contenir ? Justifie ta réponse.</p>
     <button class="bg btn" onclick="toggle('pb1')">📋 Correction</button>
     <div class="corr" id="pb1">
-      <div class="s">Une cellule reproductrice (gamete) est issue de la meiose, qui divise par deux le nombre de chromosomes present dans les cellules normales du corps.</div>
-      <div class="s">Les cellules normales du corps humain possedent 46 chromosomes.</div>
-      <div class="s"><span class="hi">Le caryotype d une cellule reproductrice devrait donc normalement contenir 23 chromosomes, soit la moitie du nombre habituel.</span></div>
+      <div class="s">Une cellule reproductrice (gamète) est issue de la méiose, qui divise par deux le nombre de chromosomes présent dans les cellules normales du corps.</div>
+      <div class="s">Les cellules normales du corps humain possèdent 46 chromosomes.</div>
+      <div class="s"><span class="hi">Le caryotype d'une cellule reproductrice devrait donc normalement contenir 23 chromosomes, soit la moitié du nombre habituel.</span></div>
     </div>
   </div>
 <div class="div">Étude 2 — Vrais jumeaux ou faux jumeaux ?</div>
 <div class="exo">
     <div class="exo-hd"> <span class="lvl lm">Intermédiaire</span></div>
-    <p>Deux frères jumeaux ont exactement le même groupe sanguin, la même couleur d yeux et sont physiquement quasiment impossibles à distinguer. Une analyse génétique montre qu ils possèdent exactement le même patrimoine génétique. S agit-il de vrais jumeaux (monozygotes) ou de faux jumeaux (dizygotes) ? Justifie.</p>
+    <p>Deux frères jumeaux ont exactement le même groupe sanguin, la même couleur d'yeux et sont physiquement quasiment impossibles à distinguer. Une analyse génétique montre qu'ils possèdent exactement le même patrimoine génétique. S'agit-il de vrais jumeaux (monozygotes) ou de faux jumeaux (dizygotes) ? Justifie.</p>
     <button class="bg btn" onclick="toggle('pb2')">📋 Correction</button>
     <div class="corr" id="pb2">
-      <div class="s">Les vrais jumeaux (monozygotes) proviennent d une seule cellule-oeuf, issue d une seule fecondation, qui s est divisee en deux tres tot dans le developpement : ils possedent donc exactement le meme patrimoine genetique.</div>
-      <div class="s">Les faux jumeaux (dizygotes), eux, proviennent de deux fecondations distinctes (deux cellules-oeufs differentes), et ont donc un patrimoine genetique aussi different que des freres et soeurs ordinaires.</div>
-      <div class="s"><span class="hi">Comme les deux freres possedent exactement le meme patrimoine genetique, il s agit de vrais jumeaux (monozygotes).</span></div>
+      <div class="s">Les vrais jumeaux (monozygotes) proviennent d'une seule cellule-œuf, issue d'une seule fécondation, qui s'est divisée en deux très tôt dans le développement : ils possèdent donc exactement le même patrimoine génétique.</div>
+      <div class="s">Les faux jumeaux (dizygotes), eux, proviennent de deux fécondations distinctes (deux cellules-œufs différentes), et ont donc un patrimoine génétique aussi différent que des frères et sœurs ordinaires.</div>
+      <div class="s"><span class="hi">Comme les deux frères possèdent exactement le même patrimoine génétique, il s'agit de vrais jumeaux (monozygotes).</span></div>
     </div>
   </div>
 <div class="div">Étude 3 — Anomalie du nombre de chromosomes</div>
 <div class="exo">
     <div class="exo-hd"> <span class="lvl lh">Avancé</span></div>
-    <p>Lors d une méiose, une erreur rare fait qu un gamète reçoit accidentellement 24 chromosomes au lieu de 23. Si ce gamète fusionne avec un gamète normal (23 chromosomes) lors de la fécondation, combien de chromosomes contiendra la cellule-œuf obtenue ?</p>
+    <p>Lors d'une méiose, une erreur rare fait qu'un gamète reçoit accidentellement 24 chromosomes au lieu de 23. Si ce gamète fusionne avec un gamète normal (23 chromosomes) lors de la fécondation, combien de chromosomes contiendra la cellule-œuf obtenue ?</p>
     <button class="bg btn" onclick="toggle('pb3')">📋 Correction</button>
     <div class="corr" id="pb3">
-      <div class="s">Normalement, la fecondation additionne les chromosomes des deux gametes : 23 + 23 = 46 chromosomes.</div>
-      <div class="s">Ici, un des deux gametes contient un chromosome de trop (24 au lieu de 23) suite a une erreur de meiose.</div>
-      <div class="s"><span class="hi">La cellule-oeuf obtenue contiendra donc 24 + 23 = 47 chromosomes, soit un chromosome de plus que la normale. C est le mecanisme a l origine de certaines anomalies chromosomiques.</span></div>
+      <div class="s">Normalement, la fécondation additionne les chromosomes des deux gamètes : 23 + 23 = 46 chromosomes.</div>
+      <div class="s">Ici, un des deux gamètes contient un chromosome de trop (24 au lieu de 23) suite à une erreur de méiose.</div>
+      <div class="s"><span class="hi">La cellule-œuf obtenue contiendra donc 24 + 23 = 47 chromosomes, soit un chromosome de plus que la normale. C'est le mécanisme à l'origine de certaines anomalies chromosomiques.</span></div>
     </div>
   </div>
 <div class="div">Étude 4 — Comparer deux fratries</div>
@@ -467,9 +467,9 @@ window.onload=()=>showTab('t1');
     <p>Une famille a trois enfants nés de fécondations différentes (pas de jumeaux). Ces trois enfants se ressemblent tous un peu à leurs parents, mais aucun ne leur ressemble parfaitement, ni ne se ressemble parfaitement entre eux. Explique ce phénomène en utilisant les notions de méiose et de fécondation.</p>
     <button class="bg btn" onclick="toggle('pb4')">📋 Correction</button>
     <div class="corr" id="pb4">
-      <div class="s">Chaque enfant est issu d une fecondation independante entre un gamete du pere et un gamete de la mere.</div>
-      <div class="s">A chaque meiose, la separation aleatoire des chromosomes cree des gametes differents a chaque fois, meme chez le meme parent.</div>
-      <div class="s"><span class="hi">Comme chaque enfant recoit une combinaison unique de chromosomes issue de gametes differents (produits par des meioses independantes), tous les enfants d une meme fratrie possedent une combinaison genetique differente : ils ressemblent chacun un peu a leurs parents (dont ils tiennent la moitie du patrimoine genetique), mais aucun n est identique a un autre membre de la fratrie ni parfaitement identique a un parent.</span></div>
+      <div class="s">Chaque enfant est issu d'une fécondation indépendante entre un gamète du père et un gamète de la mère.</div>
+      <div class="s">À chaque méiose, la séparation aléatoire des chromosomes crée des gamètes différents à chaque fois, même chez le même parent.</div>
+      <div class="s"><span class="hi">Comme chaque enfant reçoit une combinaison unique de chromosomes issue de gamètes différents (produits par des méioses indépendantes), tous les enfants d'une même fratrie possèdent une combinaison génétique différente : ils ressemblent chacun un peu à leurs parents (dont ils tiennent la moitié du patrimoine génétique), mais aucun n'est identique à un autre membre de la fratrie ni parfaitement identique à un parent.</span></div>
     </div>
   </div>
 </div>
@@ -495,14 +495,14 @@ window.onload=()=>showTab('t1');
     <div class="cehd"><div class="cen cen2">Exercice 1 — Nombre de chromosomes</div><div class="cpts cpts2">4 pts</div></div>
     
     <div class="csub">
-      <b> — 4 pts</b>Indique le nombre de chromosomes present dans : a) une cellule normale du corps humain b) une cellule reproductrice (gamete)
+      <b> — 4 pts</b>Indique le nombre de chromosomes présent dans : a) une cellule normale du corps humain b) une cellule reproductrice (gamète)
       <div class="ans tall">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc1')">📋 Correction </button>
-    <div class="cco" id="cc1"><div class="ccoh">✔ Correction — Barème : 2 pts par reponse juste</div><div class="ccob">
-      <span class="l">a) Une cellule normale du corps humain possede 46 chromosomes.</span>
-      <span class="l">b) Une cellule reproductrice (gamete) possede 23 chromosomes, soit la moitie, grace a la meiose.</span>
-      <span class="l"><span class="hi">Reponses : a) 46 chromosomes   b) 23 chromosomes</span></span>
+    <div class="cco" id="cc1"><div class="ccoh">✔ Correction — Barème : 2 pts par réponse juste</div><div class="ccob">
+      <span class="l">a) Une cellule normale du corps humain possède 46 chromosomes.</span>
+      <span class="l">b) Une cellule reproductrice (gamète) possède 23 chromosomes, soit la moitié, grâce à la méiose.</span>
+      <span class="l"><span class="hi">Réponses : a) 46 chromosomes   b) 23 chromosomes</span></span>
     </div></div>
   </div>
 
@@ -510,13 +510,13 @@ window.onload=()=>showTab('t1');
     <div class="cehd"><div class="cen cen2">Exercice 2 — La méiose</div><div class="cpts cpts2">5 pts</div></div>
     
     <div class="csub">
-      <b> — 5 pts</b>Explique en une phrase le role de la meiose, en precisant l effet sur le nombre de chromosomes.
+      <b> — 5 pts</b>Explique en une phrase le rôle de la méiose, en précisant l'effet sur le nombre de chromosomes.
       <div class="ans tall">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc2')">📋 Correction </button>
-    <div class="cco" id="cc2"><div class="ccoh">✔ Correction — Barème : 3 pts explication du role, 2 pts precision sur le nombre</div><div class="ccob">
-      <span class="l">La meiose est le mecanisme de division cellulaire qui permet de former les cellules reproductrices (gametes).</span>
-      <span class="l"><span class="hi">Elle divise par deux le nombre de chromosomes, passant de 46 chromosomes dans la cellule de depart a 23 chromosomes dans chaque gamete produit.</span></span>
+    <div class="cco" id="cc2"><div class="ccoh">✔ Correction — Barème : 3 pts explication du rôle, 2 pts précision sur le nombre</div><div class="ccob">
+      <span class="l">La méiose est le mécanisme de division cellulaire qui permet de former les cellules reproductrices (gamètes).</span>
+      <span class="l"><span class="hi">Elle divise par deux le nombre de chromosomes, passant de 46 chromosomes dans la cellule de départ à 23 chromosomes dans chaque gamète produit.</span></span>
     </div></div>
   </div>
 
@@ -524,13 +524,13 @@ window.onload=()=>showTab('t1');
     <div class="cehd"><div class="cen cen2">Exercice 3 — La fécondation</div><div class="cpts cpts2">5 pts</div></div>
     
     <div class="csub">
-      <b> — 5 pts</b>Un gamete male contient 23 chromosomes et un gamete femelle contient 23 chromosomes. Calcule le nombre de chromosomes de la cellule-oeuf obtenue apres fecondation, et precise l origine (paternelle ou maternelle) de ces chromosomes.
+      <b> — 5 pts</b>Un gamète mâle contient 23 chromosomes et un gamète femelle contient 23 chromosomes. Calcule le nombre de chromosomes de la cellule-œuf obtenue après fécondation, et précise l'origine (paternelle ou maternelle) de ces chromosomes.
       <div class="ans tall">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc3')">📋 Correction </button>
-    <div class="cco" id="cc3"><div class="ccoh">✔ Correction — Barème : 2 pts calcul, 3 pts precision sur l origine</div><div class="ccob">
-      <span class="l">On additionne les chromosomes des deux gametes : 23 + 23 = 46 chromosomes.</span>
-      <span class="l"><span class="hi">La cellule-oeuf contient 46 chromosomes : 23 d origine paternelle (provenant du spermatozoide) et 23 d origine maternelle (provenant de l ovule).</span></span>
+    <div class="cco" id="cc3"><div class="ccoh">✔ Correction — Barème : 2 pts calcul, 3 pts précision sur l'origine</div><div class="ccob">
+      <span class="l">On additionne les chromosomes des deux gamètes : 23 + 23 = 46 chromosomes.</span>
+      <span class="l"><span class="hi">La cellule-œuf contient 46 chromosomes : 23 d'origine paternelle (provenant du spermatozoïde) et 23 d'origine maternelle (provenant de l'ovule).</span></span>
     </div></div>
   </div>
 
@@ -538,13 +538,13 @@ window.onload=()=>showTab('t1');
     <div class="cehd"><div class="cen cen2">Exercice 4 — Problème sur le brassage génétique</div><div class="cpts cpts2">6 pts</div></div>
     
     <div class="csub">
-      <b> — 6 pts</b>Deux sœurs, nées de fécondations différentes, ont des couleurs d yeux différentes bien qu elles aient les mêmes parents. Explique ce phénomène en citant les deux étapes responsables du brassage génétique.
+      <b> — 6 pts</b>Deux sœurs, nées de fécondations différentes, ont des couleurs d'yeux différentes bien qu'elles aient les mêmes parents. Explique ce phénomène en citant les deux étapes responsables du brassage génétique.
       <div class="ans xt">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc4')">📋 Correction </button>
-    <div class="cco" id="cc4"><div class="ccoh">✔ Correction — Barème : 3 pts par etape citee et expliquee</div><div class="ccob">
-      <span class="l">La premiere etape responsable du brassage genetique est la meiose : lors de la production des gametes chez chacun des parents, la separation aleatoire des chromosomes de chaque paire cree une grande diversite de gametes possibles.</span>
-      <span class="l"><span class="hi">La seconde etape est la fecondation : le gamete male et le gamete femelle qui fusionnent pour former chaque enfant sont choisis au hasard parmi tous les gametes possibles, ce qui explique que deux soeurs issues de fecondations differentes recoivent des combinaisons genetiques differentes, meme avec les memes parents.</span></span>
+    <div class="cco" id="cc4"><div class="ccoh">✔ Correction — Barème : 3 pts par étape citée et expliquée</div><div class="ccob">
+      <span class="l">La première étape responsable du brassage génétique est la méiose : lors de la production des gamètes chez chacun des parents, la séparation aléatoire des chromosomes de chaque paire crée une grande diversité de gamètes possibles.</span>
+      <span class="l"><span class="hi">La seconde étape est la fécondation : le gamète mâle et le gamète femelle qui fusionnent pour former chaque enfant sont choisis au hasard parmi tous les gamètes possibles, ce qui explique que deux sœurs issues de fécondations différentes reçoivent des combinaisons génétiques différentes, même avec les mêmes parents.</span></span>
     </div></div>
   </div>
 </div>

@@ -228,7 +228,7 @@ function check(id,cor,ex,s){
   const ch=document.getElementsByName(id);let sel=null;
   for(let c of ch)if(c.checked)sel=c.value;
   const r=document.getElementById(id+'-r');
-  if(!sel){r.innerHTML="<span class='bad-l'>&#9888; Choisis une reponse !</span>";r.className='res bad';r.style.display='block';return;}
+  if(!sel){r.innerHTML="<span class='bad-l'>&#9888; Choisis une réponse !</span>";r.className='res bad';r.style.display='block';return;}
   if(ans[id])return;ans[id]=true;tot[s]++;ta++;
   if(sel===cor){sc[s]++;tc2++;r.innerHTML="<span class='ok-l'>&#10004; Correct !</span><div class='expl'>"+ex+"</div>";r.className='res ok';}
   else{r.innerHTML="<span class='bad-l'>&#10008; Incorrect. Consulte la correction.</span><div class='expl'>"+ex+"</div>";r.className='res bad';}
@@ -238,7 +238,7 @@ function checkF(id,cor,ex,s){
   const inp=document.getElementById(id+'-i'),r=document.getElementById(id+'-r');
   const val=inp.value.trim().toLowerCase().replace(/\s+/g,'').replace(/,/g,'.');
   const a=cor.split('|').map(v=>v.trim().toLowerCase().replace(/\s+/g,'').replace(/,/g,'.'));
-  if(!val){r.innerHTML="<span class='bad-l'>&#9888; Ecris ta reponse !</span>";r.className='res bad';r.style.display='block';return;}
+  if(!val){r.innerHTML="<span class='bad-l'>&#9888; Écris ta réponse !</span>";r.className='res bad';r.style.display='block';return;}
   if(ans[id])return;ans[id]=true;tot[s]++;ta++;
   if(a.includes(val)){sc[s]++;tc2++;r.innerHTML="<span class='ok-l'>&#10004; Correct !</span><div class='expl'>"+ex+"</div>";r.className='res ok';}
   else{r.innerHTML="<span class='bad-l'>&#10008; Incorrect. Consulte la correction ci-dessous.</span><div class='expl'>"+ex+"</div>";r.className='res bad';}
@@ -308,30 +308,30 @@ window.onload=()=>showTab('t1');
 
   <div class="cours c1">
     <div class="clbl">📖 Les deux parties du système nerveux</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Le systeme nerveux se divise en deux grandes parties : le systeme nerveux central, forme du cerveau et de la moelle epiniere, et le systeme nerveux peripherique, forme des nerfs qui relient le systeme nerveux central aux organes (muscles, organes sensoriels).</p>
-    <span class="form f1">Systeme nerveux central = cerveau + moelle epiniere</span>
-    <span class="form f1">Systeme nerveux peripherique = nerfs sensitifs + nerfs moteurs</span>
+    <p style="font-size:.89rem;margin-bottom:8px">Le système nerveux se divise en deux grandes parties : le système nerveux central, formé du cerveau et de la moelle épinière, et le système nerveux périphérique, formé des nerfs qui relient le système nerveux central aux organes (muscles, organes sensoriels).</p>
+    <span class="form f1">Système nerveux central = cerveau + moelle épinière</span>
+    <span class="form f1">Système nerveux périphérique = nerfs sensitifs + nerfs moteurs</span>
     <table class="ctbl">
       <tr><th>Type de nerf</th><th>Direction du message</th><th>Fonction</th></tr>
-      <tr><td class="lab">Nerf sensitif</td><td>Organe des sens → centre nerveux</td><td>Transmet une information percue (douleur, etirement...)</td></tr>
-      <tr><td class="lab">Nerf moteur</td><td>Centre nerveux → muscle</td><td>Transmet l ordre de se contracter</td></tr>
+      <tr><td class="lab">Nerf sensitif</td><td>Organe des sens → centre nerveux</td><td>Transmet une information perçue (douleur, étirement...)</td></tr>
+      <tr><td class="lab">Nerf moteur</td><td>Centre nerveux → muscle</td><td>Transmet l'ordre de se contracter</td></tr>
     </table>
     <div class="tip"><b>Bien distinguer sensitif et moteur</b>Un nerf sensitif TRANSPORTE une information VERS le centre nerveux (comme une alerte). Un nerf moteur TRANSPORTE un ordre DEPUIS le centre nerveux VERS un muscle (comme une commande). Ne jamais confondre le sens de circulation du message selon le type de nerf.</div>
   </div>
 
   <div class="cours c1">
     <div class="clbl">📖 Le neurone et la synapse</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Le neurone est la cellule specialisee du systeme nerveux qui transmet les messages nerveux. Le message circule sous forme electrique le long du neurone. Quand le message doit passer d un neurone a un autre (ou du neurone au muscle), il traverse une zone de connexion appelee synapse, ou il devient un message chimique grace a des molecules appelees neurotransmetteurs.</p>
+    <p style="font-size:.89rem;margin-bottom:8px">Le neurone est la cellule spécialisée du système nerveux qui transmet les messages nerveux. Le message circule sous forme électrique le long du neurone. Quand le message doit passer d'un neurone à un autre (ou du neurone au muscle), il traverse une zone de connexion appelée synapse, où il devient un message chimique grâce à des molécules appelées neurotransmetteurs.</p>
     <div class="methode">
       <div class="mlbl">🔢 Trajet du message nerveux dans une synapse</div>
       <ul class="steps">
-        <li>Le message electrique arrive a l extremite du premier neurone (neurone presynaptique).</li>
-        <li>Des neurotransmetteurs (molecules chimiques) sont liberes dans l espace entre les deux neurones (la fente synaptique).</li>
+        <li>Le message électrique arrive à l'extrémité du premier neurone (neurone présynaptique).</li>
+        <li>Des neurotransmetteurs (molécules chimiques) sont libérés dans l'espace entre les deux neurones (la fente synaptique).</li>
         <li>Ces neurotransmetteurs traversent cet espace et se fixent sur le neurone suivant (neurone postsynaptique).</li>
-        <li>Cette fixation declenche un nouveau message electrique dans le second neurone, qui continue son trajet.</li>
+        <li>Cette fixation déclenche un nouveau message électrique dans le second neurone, qui continue son trajet.</li>
       </ul>
     </div>
-    <div class="pt">"Au niveau de la synapse, le message nerveux electrique est transforme en message chimique grace a la liberation de neurotransmetteurs, avant de redevenir un message electrique dans le neurone suivant."</div>
+    <div class="pt">"Au niveau de la synapse, le message nerveux électrique est transformé en message chimique grâce à la libération de neurotransmetteurs, avant de redevenir un message électrique dans le neurone suivant."</div>
   </div>
 
   <div class="pr"><div class="pb"><div class="pf pf1" id="pb-t1"></div></div><div class="pt2" id="pt-t1">0 / 0</div></div>
@@ -344,14 +344,14 @@ window.onload=()=>showTab('t1');
       <label><input type="radio" name="q11" value="B"> Uniquement le cerveau</label>
       <label><input type="radio" name="q11" value="C"> Les nerfs sensitifs et moteurs</label>
     </div>
-    <button class="btn b1" onclick="check('q11','A','Le systeme nerveux central est compose du cerveau et de la moelle epiniere. Les nerfs, eux, font partie du systeme nerveux peripherique.','t1')">Vérifier</button>
+    <button class="btn b1" onclick="check('q11','A','Le système nerveux central est composé du cerveau et de la moelle épinière. Les nerfs, eux, font partie du système nerveux périphérique.','t1')">Vérifier</button>
     <div class="res" id="q11-r"></div>
   </div>
 <div class="exo">
     <div class="exo-hd">Q2 <span class="lvl le">Facile</span></div>
     <p>Comment appelle-t-on la zone de connexion entre deux neurones ?</p>
     <input class="fi" id="q12-i" placeholder="Ta réponse…">
-    <button class="btn b1" onclick="checkF('q12','synapse|une synapse|la synapse','La zone de connexion entre deux neurones s appelle une synapse. C est la que le message electrique devient chimique grace aux neurotransmetteurs.','t1')">Vérifier</button>
+    <button class="btn b1" onclick="checkF('q12','synapse|une synapse|la synapse','La zone de connexion entre deux neurones s’appelle une synapse. C’est là que le message électrique devient chimique grâce aux neurotransmetteurs.','t1')">Vérifier</button>
     <div class="res" id="q12-r"></div>
   </div>
 <div class="div">⭐⭐ Intermédiaire</div>
@@ -360,9 +360,9 @@ window.onload=()=>showTab('t1');
     <p>Explique la différence entre un nerf sensitif et un nerf moteur, en précisant le sens de circulation du message dans chaque cas.</p>
     <button class="bg btn" onclick="toggle('q13')">📋 Correction</button>
     <div class="corr" id="q13">
-      <div class="s">Un nerf sensitif transporte un message nerveux depuis un organe des sens (ou un recepteur, comme dans la peau ou un muscle) vers le centre nerveux (cerveau ou moelle epiniere). Il transmet une information percue.</div>
+      <div class="s">Un nerf sensitif transporte un message nerveux depuis un organe des sens (ou un récepteur, comme dans la peau ou un muscle) vers le centre nerveux (cerveau ou moelle épinière). Il transmet une information perçue.</div>
       <div class="s">Un nerf moteur transporte un message nerveux dans le sens inverse : depuis le centre nerveux vers un muscle. Il transmet un ordre de contraction.</div>
-      <div class="s"><span class="hi">La difference essentielle est donc le sens de circulation du message : le nerf sensitif l apporte AU centre nerveux, tandis que le nerf moteur le transporte DEPUIS le centre nerveux JUSQU AU muscle.</span></div>
+      <div class="s"><span class="hi">La différence essentielle est donc le sens de circulation du message : le nerf sensitif l'apporte AU centre nerveux, tandis que le nerf moteur le transporte DEPUIS le centre nerveux JUSQU AU muscle.</span></div>
     </div>
   </div>
 </div>
@@ -374,13 +374,13 @@ window.onload=()=>showTab('t1');
 
   <div class="cours c2">
     <div class="clbl">📖 Qu'est-ce qu'un réflexe ?</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Un reflexe est une reponse motrice automatique et involontaire, declenchee par un stimulus (comme un etirement ou une douleur). Contrairement a un mouvement volontaire, le reflexe ne fait pas intervenir le cerveau : c est la moelle epiniere qui joue le role de centre nerveux, ce qui rend la reponse beaucoup plus rapide.</p>
-    <span class="form f2">Trajet du reflexe : recepteur -&gt; nerf sensitif -&gt; moelle epiniere (centre nerveux) -&gt; nerf moteur -&gt; muscle</span>
+    <p style="font-size:.89rem;margin-bottom:8px">Un réflexe est une réponse motrice automatique et involontaire, déclenchée par un stimulus (comme un étirement ou une douleur). Contrairement à un mouvement volontaire, le réflexe ne fait pas intervenir le cerveau : c'est la moelle épinière qui joue le rôle de centre nerveux, ce qui rend la réponse beaucoup plus rapide.</p>
+    <span class="form f2">Trajet du réflexe : récepteur -&gt; nerf sensitif -&gt; moelle épinière (centre nerveux) -&gt; nerf moteur -&gt; muscle</span>
     <div class="ex"><b>Exemple du réflexe rotulien</b>
-Un medecin percute le tendon situe juste sous la rotule avec un petit marteau.
-Cet etirement est detecte par un recepteur dans le muscle de la cuisse.
-Un nerf sensitif transporte ce message jusqu a la moelle epiniere.
-Dans la moelle epiniere, le message est directement transmis a un nerf moteur, sans passer par le cerveau.
+Un médecin percute le tendon situé juste sous la rotule avec un petit marteau.
+Cet étirement est détecte par un récepteur dans le muscle de la cuisse.
+Un nerf sensitif transporte ce message jusqu'à la moelle épinière.
+Dans la moelle épinière, le message est directement transmis à un nerf moteur, sans passer par le cerveau.
 Le nerf moteur ordonne au muscle de la cuisse de se contracter, ce qui fait bouger la jambe.</div>
   <!-- schema:debut:reflexe --><div class="schema-bloc"><div class="schema-titre">🔍 Schéma : Le trajet du message dans le réflexe rotulien</div><div class="schema-corps"><div class="schema-svg" style="width:100%;max-width:520px;padding:6px;margin:0 auto;box-sizing:border-box"><svg style="width:100%" viewBox="0 0 480 390" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Le marteau frappe sous la rotule ; le récepteur du muscle est étiré ; le nerf sensitif porte le message à la moelle épinière ; le nerf moteur porte l'ordre au muscle, qui se contracte et la jambe se lève."><rect x="0" y="0" width="480" height="390" rx="10" fill="#f8fafc" stroke="none" stroke-width="2" opacity="1"/><path d="M440 262 H150 Q122 262 122 292 V372" fill="none" stroke="#f2c6a5" stroke-width="58" stroke-linecap="round" stroke-linejoin="round" /><path d="M116 372 H84" fill="none" stroke="#f2c6a5" stroke-width="30" stroke-linecap="round" stroke-linejoin="round" /><path d="M430 262 H176" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" /><path d="M122 306 V366" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" /><circle cx="134" cy="250" r="11" fill="#fff" stroke="#94a3b8" stroke-width="2"/><path d="M400 240 C340 218 240 218 176 238 C240 256 340 256 400 240Z" fill="#ef4444" stroke="#991b1b" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M176 238 L134 246 L112 296" fill="none" stroke="#fbbf24" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" /><path d="M22 214 L72 268" fill="none" stroke="#78350f" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" /><rect x="56" y="262" width="46" height="22" rx="6" fill="#475569" stroke="#1e293b" stroke-width="2" opacity="1"/><ellipse cx="372" cy="86" rx="84" ry="58" fill="#fde68a" stroke="#b45309" stroke-width="3"/><path d="M372 86 C350 52 322 52 330 74 C340 92 340 92 332 108 C330 124 352 118 372 94 C392 118 414 124 412 108 C404 92 404 92 414 74 C422 52 394 52 372 86Z" fill="#a8a29e" stroke="#57534e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><text x="372" y="20" font-size="15" font-weight="700" fill="#1e293b" text-anchor="middle" font-family="Outfit,sans-serif">Moelle épinière (coupe)</text><path d="M250 232 C220 190 214 110 262 72 C290 52 310 58 336 70" fill="none" stroke="#2563eb" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" /><path d="M222 150 L223 141" fill="none" stroke="#2563eb" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" /><polygon points="224,128 215,143 230,145" fill="#2563eb"/><path d="M338 72 L340 108" fill="none" stroke="#7c3aed" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" /><path d="M338 112 L300 140 L305 213" fill="none" stroke="#dc2626" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" /><polygon points="306,226 313,209 297,210" fill="#dc2626"/><path d="M66 356 L37 329" fill="none" stroke="#1e293b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><polygon points="30,322 35,335 43,326" fill="#1e293b"/><circle cx="30" cy="290" r="13" fill="#1e293b" stroke="#fff" stroke-width="2"/><text x="30" y="290" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" font-family="Outfit,sans-serif">1</text><circle cx="262" cy="212" r="13" fill="#1e293b" stroke="#fff" stroke-width="2"/><text x="262" y="212" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" font-family="Outfit,sans-serif">2</text><circle cx="200" cy="104" r="13" fill="#1e293b" stroke="#fff" stroke-width="2"/><text x="200" y="104" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" font-family="Outfit,sans-serif">3</text><circle cx="408" cy="92" r="13" fill="#1e293b" stroke="#fff" stroke-width="2"/><text x="408" y="92" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" font-family="Outfit,sans-serif">4</text><circle cx="328" cy="178" r="13" fill="#1e293b" stroke="#fff" stroke-width="2"/><text x="328" y="178" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" font-family="Outfit,sans-serif">5</text><circle cx="384" cy="214" r="13" fill="#1e293b" stroke="#fff" stroke-width="2"/><text x="384" y="214" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" font-family="Outfit,sans-serif">6</text></svg></div><div class="schema-legendes" style="flex-basis:100%"><div class="schema-legende"><span class="schema-num" style="background:#1e293b">1</span><span><b>Le choc</b> du marteau, sous la rotule, étire le muscle de la cuisse.</span></div>
 <div class="schema-legende"><span class="schema-num" style="background:#1e293b">2</span><span><b>Le récepteur</b> du muscle détecte l'étirement.</span></div>
@@ -392,16 +392,16 @@ Le nerf moteur ordonne au muscle de la cuisse de se contracter, ce qui fait boug
 
   <div class="cours c2">
     <div class="clbl">📖 Pourquoi le réflexe est-il si rapide ?</div>
-    <p style="font-size:.89rem;margin-bottom:8px">La rapidite du reflexe s explique par le trajet court du message nerveux : contrairement a un mouvement volontaire qui necessite un aller-retour jusqu au cerveau (analyse, decision, puis ordre), le reflexe se limite a un circuit passant uniquement par la moelle epiniere. Ce trajet raccourci permet une reaction quasi immediate, utile par exemple pour proteger le corps d un danger (retirer la main d une surface brulante).</p>
+    <p style="font-size:.89rem;margin-bottom:8px">La rapidité du réflexe s'explique par le trajet court du message nerveux : contrairement à un mouvement volontaire qui nécessite un aller-retour jusqu'au cerveau (analyse, décision, puis ordre), le réflexe se limite à un circuit passant uniquement par la moelle épinière. Ce trajet raccourci permet une réaction quasi immédiate, utile par exemple pour protéger le corps d'un danger (retirer la main d'une surface brûlante).</p>
     <div class="methode">
       <div class="mlbl">🔢 Méthode pour reconnaître un réflexe dans un exercice</div>
       <ul class="steps">
-        <li>Verifier que la reponse motrice est immediate et involontaire (la personne ne peut pas choisir de ne pas reagir).</li>
-        <li>Verifier que le trajet decrit passe par la moelle epiniere sans mention du cerveau comme centre de decision.</li>
-        <li>Confirmer que le mouvement est toujours le meme pour un stimulus donne (pas de variation selon la volonte de la personne).</li>
+        <li>Vérifier que la réponse motrice est immédiate et involontaire (la personne ne peut pas choisir de ne pas réagir).</li>
+        <li>Vérifier que le trajet décrit passe par la moelle épinière sans mention du cerveau comme centre de décision.</li>
+        <li>Confirmer que le mouvement est toujours le même pour un stimulus donné (pas de variation selon la volonté de la personne).</li>
       </ul>
     </div>
-    <div class="tip"><b>Réflexe versus mouvement volontaire</b>Un mouvement volontaire (comme lever le bras pour repondre en classe) implique le cerveau, qui analyse la situation et prend une decision consciente. Un reflexe, lui, ne necessite aucune decision consciente et se produit toujours de la meme facon face au meme stimulus.</div>
+    <div class="tip"><b>Réflexe versus mouvement volontaire</b>Un mouvement volontaire (comme lever le bras pour répondre en classe) implique le cerveau, qui analyse la situation et prend une décision consciente. Un réflexe, lui, ne nécessite aucune décision consciente et se produit toujours de la même façon face au même stimulus.</div>
   </div>
 
   <div class="pr"><div class="pb"><div class="pf pf2" id="pb-t2"></div></div><div class="pt2" id="pt-t2">0 / 0</div></div>
@@ -414,7 +414,7 @@ Le nerf moteur ordonne au muscle de la cuisse de se contracter, ce qui fait boug
       <label><input type="radio" name="q21" value="B"> Le cerveau</label>
       <label><input type="radio" name="q21" value="C"> Le muscle lui-même</label>
     </div>
-    <button class="btn b2" onclick="check('q21','A','Le centre nerveux du reflexe myotatique est la moelle epiniere, pas le cerveau. C est ce qui explique la rapidite de la reponse reflexe.','t2')">Vérifier</button>
+    <button class="btn b2" onclick="check('q21','A','Le centre nerveux du réflexe myotatique est la moelle épinière, pas le cerveau. C’est ce qui explique la rapidité de la réponse réflexe.','t2')">Vérifier</button>
     <div class="res" id="q21-r"></div>
   </div>
 <div class="div">⭐⭐ Intermédiaire</div>
@@ -423,10 +423,10 @@ Le nerf moteur ordonne au muscle de la cuisse de se contracter, ce qui fait boug
     <p>Décris, dans l'ordre, le trajet complet du message nerveux lors d'un réflexe rotulien, depuis le coup de marteau jusqu'au mouvement de la jambe.</p>
     <button class="bg btn" onclick="toggle('q22')">📋 Correction</button>
     <div class="corr" id="q22">
-      <div class="s">Le coup de marteau sur le tendon provoque un etirement du muscle de la cuisse, detecte par un recepteur sensoriel.</div>
-      <div class="s">Un nerf sensitif transporte ce message d etirement jusqu a la moelle epiniere.</div>
-      <div class="s">Dans la moelle epiniere (le centre nerveux), le message est directement transmis a un nerf moteur, sans passer par le cerveau.</div>
-      <div class="s"><span class="hi">Le nerf moteur transporte l ordre jusqu au muscle de la cuisse, qui se contracte, ce qui provoque le mouvement reflexe de la jambe.</span></div>
+      <div class="s">Le coup de marteau sur le tendon provoque un étirement du muscle de la cuisse, détecte par un récepteur sensoriel.</div>
+      <div class="s">Un nerf sensitif transporte ce message d'étirement jusqu'à la moelle épinière.</div>
+      <div class="s">Dans la moelle épinière (le centre nerveux), le message est directement transmis à un nerf moteur, sans passer par le cerveau.</div>
+      <div class="s"><span class="hi">Le nerf moteur transporte l'ordre jusqu'au muscle de la cuisse, qui se contracte, ce qui provoque le mouvement réflexe de la jambe.</span></div>
     </div>
   </div>
 </div>
@@ -439,12 +439,12 @@ Le nerf moteur ordonne au muscle de la cuisse de se contracter, ce qui fait boug
   <div class="div">Étude 1 — Une main qui touche une surface brûlante</div>
 <div class="exo">
     <div class="exo-hd"> <span class="lvl lm">Intermédiaire</span></div>
-    <p>Une personne touche accidentellement une plaque de cuisson brûlante et retire immédiatement sa main, avant même d avoir eu conscience de la douleur. Explique ce phénomène en identifiant le type de réponse nerveuse en jeu, et le trajet du message nerveux.</p>
+    <p>Une personne touche accidentellement une plaque de cuisson brûlante et retire immédiatement sa main, avant même d'avoir eu conscience de la douleur. Explique ce phénomène en identifiant le type de réponse nerveuse en jeu, et le trajet du message nerveux.</p>
     <button class="bg btn" onclick="toggle('pb1')">📋 Correction</button>
     <div class="corr" id="pb1">
-      <div class="s">Ce comportement correspond a un reflexe : une reponse motrice automatique et involontaire, plus rapide qu un mouvement volontaire car elle ne passe pas par le cerveau.</div>
-      <div class="s">Le recepteur de la peau detecte la chaleur excessive et un nerf sensitif transporte ce message jusqu a la moelle epiniere.</div>
-      <div class="s"><span class="hi">Dans la moelle epiniere, le message est directement transmis a un nerf moteur qui ordonne aux muscles du bras de se contracter pour retirer la main, sans attendre que le cerveau analyse consciemment la situation, ce qui explique la tres grande rapidite de cette reaction protectrice.</span></div>
+      <div class="s">Ce comportement correspond à un réflexe : une réponse motrice automatique et involontaire, plus rapide qu'un mouvement volontaire car elle ne passe pas par le cerveau.</div>
+      <div class="s">Le récepteur de la peau détecte la chaleur excessive et un nerf sensitif transporte ce message jusqu'à la moelle épinière.</div>
+      <div class="s"><span class="hi">Dans la moelle épinière, le message est directement transmis à un nerf moteur qui ordonne aux muscles du bras de se contracter pour retirer la main, sans attendre que le cerveau analyse consciemment la situation, ce qui explique la très grande rapidité de cette réaction protectrice.</span></div>
     </div>
   </div>
 <div class="div">Étude 2 — Lésion de la moelle épinière</div>
@@ -453,20 +453,20 @@ Le nerf moteur ordonne au muscle de la cuisse de se contracter, ce qui fait boug
     <p>Un patient a subi une lésion accidentelle de sa moelle épinière au niveau du bas du dos. Les médecins constatent que ses réflexes rotuliens (jambes) ne fonctionnent plus, alors que son cerveau et ses fonctions cognitives sont intacts. Explique pourquoi cette lésion peut supprimer le réflexe rotulien, même si le cerveau fonctionne normalement.</p>
     <button class="bg btn" onclick="toggle('pb2')">📋 Correction</button>
     <div class="corr" id="pb2">
-      <div class="s">Le reflexe rotulien ne fait pas intervenir le cerveau comme centre nerveux : c est la moelle epiniere qui joue ce role, en recevant le message sensitif et en le retransmettant directement vers le nerf moteur.</div>
-      <div class="s">Si la moelle epiniere est lesee a l endroit precis ou passe ce circuit reflexe, le message nerveux ne peut plus circuler correctement entre le nerf sensitif et le nerf moteur.</div>
-      <div class="s"><span class="hi">Meme si le cerveau du patient fonctionne parfaitement, il n intervient pas dans ce reflexe : la lesion de la moelle epiniere suffit donc a elle seule a interrompre le circuit reflexe et a supprimer la reponse, independamment de l etat du cerveau.</span></div>
+      <div class="s">Le réflexe rotulien ne fait pas intervenir le cerveau comme centre nerveux : c'est la moelle épinière qui joue ce rôle, en recevant le message sensitif et en le retransmettant directement vers le nerf moteur.</div>
+      <div class="s">Si la moelle épinière est lésée à l'endroit précis où passe ce circuit réflexe, le message nerveux ne peut plus circuler correctement entre le nerf sensitif et le nerf moteur.</div>
+      <div class="s"><span class="hi">Même si le cerveau du patient fonctionne parfaitement, il n'intervient pas dans ce réflexe : la lésion de la moelle épinière suffit donc à elle seule à interrompre le circuit réflexe et à supprimer la réponse, indépendamment de l'état du cerveau.</span></div>
     </div>
   </div>
 <div class="div">Étude 3 — Effet d'une substance sur la synapse</div>
 <div class="exo">
     <div class="exo-hd"> <span class="lvl lh">Avancé</span></div>
-    <p>Certaines substances chimiques peuvent bloquer la fixation des neurotransmetteurs sur le neurone suivant, au niveau d une synapse. Quel serait l effet probable d une telle substance sur la transmission du message nerveux ?</p>
+    <p>Certaines substances chimiques peuvent bloquer la fixation des neurotransmetteurs sur le neurone suivant, au niveau d'une synapse. Quel serait l'effet probable d'une telle substance sur la transmission du message nerveux ?</p>
     <button class="bg btn" onclick="toggle('pb3')">📋 Correction</button>
     <div class="corr" id="pb3">
-      <div class="s">Le passage du message nerveux d un neurone a l autre au niveau d une synapse necessite la liberation de neurotransmetteurs, qui doivent se fixer sur le neurone suivant pour declencher un nouveau message electrique.</div>
-      <div class="s">Si une substance bloque cette fixation, les neurotransmetteurs ne peuvent plus transmettre efficacement l information au neurone suivant.</div>
-      <div class="s"><span class="hi">Cette substance interromprait donc la transmission du message nerveux au niveau de cette synapse, ce qui pourrait bloquer completement la reponse nerveuse normalement attendue (par exemple un reflexe ou un mouvement volontaire selon la synapse touchee).</span></div>
+      <div class="s">Le passage du message nerveux d'un neurone à l'autre au niveau d'une synapse nécessite la libération de neurotransmetteurs, qui doivent se fixer sur le neurone suivant pour déclencher un nouveau message électrique.</div>
+      <div class="s">Si une substance bloque cette fixation, les neurotransmetteurs ne peuvent plus transmettre efficacement l'information au neurone suivant.</div>
+      <div class="s"><span class="hi">Cette substance interromprait donc la transmission du message nerveux au niveau de cette synapse, ce qui pourrait bloquer complètement la réponse nerveuse normalement attendue (par exemple un réflexe ou un mouvement volontaire selon la synapse touchée).</span></div>
     </div>
   </div>
 <div class="div">Étude 4 — Comparer réflexe et mouvement volontaire</div>
@@ -475,9 +475,9 @@ Le nerf moteur ordonne au muscle de la cuisse de se contracter, ce qui fait boug
     <p>Un joueur de tennis effectue un service (mouvement volontaire et préparé), puis, plus tard dans le match, retire brusquement sa main après avoir été piqué par un insecte (réflexe). Compare ces deux situations en identifiant, pour chacune, si le cerveau intervient et pourquoi la vitesse de réponse diffère.</p>
     <button class="bg btn" onclick="toggle('pb4')">📋 Correction</button>
     <div class="corr" id="pb4">
-      <div class="s">Le service au tennis est un mouvement volontaire : le cerveau analyse la situation, prend une decision consciente, et envoie un ordre moteur prepare a l avance. Ce trajet, plus long (cerveau puis nerfs moteurs), permet un mouvement precis et controle mais demande plus de temps de reaction.</div>
-      <div class="s">Le retrait de la main apres la piqure est un reflexe : la moelle epiniere agit seule comme centre nerveux, sans intervention du cerveau, ce qui rend la reponse beaucoup plus rapide mais moins precise (un mouvement automatique, toujours identique).</div>
-      <div class="s"><span class="hi">La difference de vitesse s explique par la longueur du trajet nerveux : le reflexe emprunte un circuit court limite a la moelle epiniere, alors que le mouvement volontaire necessite un trajet plus long impliquant le cerveau pour l analyse et la decision.</span></div>
+      <div class="s">Le service au tennis est un mouvement volontaire : le cerveau analyse la situation, prend une décision consciente, et envoie un ordre moteur préparé à l'avance. Ce trajet, plus long (cerveau puis nerfs moteurs), permet un mouvement précis et contrôle mais demande plus de temps de réaction.</div>
+      <div class="s">Le retrait de la main après la piqûre est un réflexe : la moelle épinière agit seule comme centre nerveux, sans intervention du cerveau, ce qui rend la réponse beaucoup plus rapide mais moins précise (un mouvement automatique, toujours identique).</div>
+      <div class="s"><span class="hi">La différence de vitesse s'explique par la longueur du trajet nerveux : le réflexe emprunte un circuit court limite à la moelle épinière, alors que le mouvement volontaire nécessite un trajet plus long impliquant le cerveau pour l'analyse et la décision.</span></div>
     </div>
   </div>
 </div>
@@ -503,13 +503,13 @@ Le nerf moteur ordonne au muscle de la cuisse de se contracter, ce qui fait boug
     <div class="cehd"><div class="cen cen2">Exercice 1 — Organisation du système nerveux</div><div class="cpts cpts2">4 pts</div></div>
     
     <div class="csub">
-      <b> — 4 pts</b>Cite les deux organes qui composent le systeme nerveux central, et precise le role d un nerf sensitif.
+      <b> — 4 pts</b>Cite les deux organes qui composent le système nerveux central, et précise le rôle d'un nerf sensitif.
       <div class="ans tall">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc1')">📋 Correction </button>
-    <div class="cco" id="cc1"><div class="ccoh">✔ Correction — Barème : 2 pts organes, 2 pts role du nerf sensitif</div><div class="ccob">
-      <span class="l">Le systeme nerveux central est compose du cerveau et de la moelle epiniere.</span>
-      <span class="l"><span class="hi">Un nerf sensitif transporte un message nerveux depuis un organe des sens (ou un recepteur) vers le centre nerveux, transmettant une information percue.</span></span>
+    <div class="cco" id="cc1"><div class="ccoh">✔ Correction — Barème : 2 pts organes, 2 pts rôle du nerf sensitif</div><div class="ccob">
+      <span class="l">Le système nerveux central est composé du cerveau et de la moelle épinière.</span>
+      <span class="l"><span class="hi">Un nerf sensitif transporte un message nerveux depuis un organe des sens (ou un récepteur) vers le centre nerveux, transmettant une information perçue.</span></span>
     </div></div>
   </div>
 
@@ -517,13 +517,13 @@ Le nerf moteur ordonne au muscle de la cuisse de se contracter, ce qui fait boug
     <div class="cehd"><div class="cen cen2">Exercice 2 — La synapse</div><div class="cpts cpts2">5 pts</div></div>
     
     <div class="csub">
-      <b> — 5 pts</b>Explique comment le message nerveux traverse une synapse, en precisant le role des neurotransmetteurs.
+      <b> — 5 pts</b>Explique comment le message nerveux traverse une synapse, en précisant le rôle des neurotransmetteurs.
       <div class="ans tall">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc2')">📋 Correction </button>
-    <div class="cco" id="cc2"><div class="ccoh">✔ Correction — Barème : 3 pts description du mecanisme, 2 pts role des neurotransmetteurs</div><div class="ccob">
-      <span class="l">Le message electrique arrive a l extremite du premier neurone, ce qui declenche la liberation de neurotransmetteurs dans l espace entre les deux neurones (la fente synaptique).</span>
-      <span class="l"><span class="hi">Ces neurotransmetteurs se fixent sur le neurone suivant et declenchent un nouveau message electrique, permettant ainsi la transmission du message d un neurone a l autre malgre l absence de contact direct entre eux.</span></span>
+    <div class="cco" id="cc2"><div class="ccoh">✔ Correction — Barème : 3 pts description du mécanisme, 2 pts rôle des neurotransmetteurs</div><div class="ccob">
+      <span class="l">Le message électrique arrive à l'extrémité du premier neurone, ce qui déclenche la libération de neurotransmetteurs dans l'espace entre les deux neurones (la fente synaptique).</span>
+      <span class="l"><span class="hi">Ces neurotransmetteurs se fixent sur le neurone suivant et déclenchent un nouveau message électrique, permettant ainsi la transmission du message d'un neurone à l'autre malgré l'absence de contact direct entre eux.</span></span>
     </div></div>
   </div>
 
@@ -531,16 +531,16 @@ Le nerf moteur ordonne au muscle de la cuisse de se contracter, ce qui fait boug
     <div class="cehd"><div class="cen cen2">Exercice 3 — Le trajet du réflexe</div><div class="cpts cpts2">6 pts</div></div>
     
     <div class="csub">
-      <b> — 6 pts</b>Decris, dans l ordre, les 5 etapes du trajet du message nerveux lors d un reflexe myotatique (comme le reflexe rotulien).
+      <b> — 6 pts</b>Décris, dans l'ordre, les 5 étapes du trajet du message nerveux lors d'un réflexe myotatique (comme le réflexe rotulien).
       <div class="ans xt">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc3')">📋 Correction </button>
-    <div class="cco" id="cc3"><div class="ccoh">✔ Correction — Barème : 1 pt par etape correctement situee dans l ordre</div><div class="ccob">
-      <span class="l">1) Un recepteur detecte un etirement du muscle.</span>
-      <span class="l">2) Un nerf sensitif transporte ce message vers la moelle epiniere.</span>
-      <span class="l">3) La moelle epiniere (centre nerveux) recoit le message.</span>
-      <span class="l">4) Le message est transmis a un nerf moteur, sans passer par le cerveau.</span>
-      <span class="l"><span class="hi">5) Le nerf moteur transporte l ordre jusqu au muscle, qui se contracte, provoquant le mouvement reflexe.</span></span>
+    <div class="cco" id="cc3"><div class="ccoh">✔ Correction — Barème : 1 pt par étape correctement située dans l'ordre</div><div class="ccob">
+      <span class="l">1) Un récepteur détecte un étirement du muscle.</span>
+      <span class="l">2) Un nerf sensitif transporte ce message vers la moelle épinière.</span>
+      <span class="l">3) La moelle épinière (centre nerveux) reçoit le message.</span>
+      <span class="l">4) Le message est transmis à un nerf moteur, sans passer par le cerveau.</span>
+      <span class="l"><span class="hi">5) Le nerf moteur transporte l'ordre jusqu'au muscle, qui se contracte, provoquant le mouvement réflexe.</span></span>
     </div></div>
   </div>
 
@@ -548,13 +548,13 @@ Le nerf moteur ordonne au muscle de la cuisse de se contracter, ce qui fait boug
     <div class="cehd"><div class="cen cen2">Exercice 4 — Réflexe ou mouvement volontaire</div><div class="cpts cpts2">5 pts</div></div>
     
     <div class="csub">
-      <b> — 5 pts</b>Une personne cligne des yeux automatiquement quand un objet s approche brusquement de son visage, sans pouvoir s en empecher. Cette reaction est-elle un reflexe ou un mouvement volontaire ? Justifie en expliquant le role (ou l absence de role) du cerveau dans cette reponse.
+      <b> — 5 pts</b>Une personne cligne des yeux automatiquement quand un objet s'approche brusquement de son visage, sans pouvoir s'en empêcher. Cette réaction est-elle un réflexe ou un mouvement volontaire ? Justifie en expliquant le rôle (ou l'absence de rôle) du cerveau dans cette réponse.
       <div class="ans tall">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc4')">📋 Correction </button>
     <div class="cco" id="cc4"><div class="ccoh">✔ Correction — Barème : 2 pts identification, 3 pts justification</div><div class="ccob">
-      <span class="l">Cette reaction est un reflexe : elle est automatique, involontaire, et la personne ne peut pas choisir de l empecher.</span>
-      <span class="l"><span class="hi">Comme dans tout reflexe, le cerveau n intervient pas dans la decision : c est la moelle epiniere (ou un centre nerveux equivalent) qui recoit directement le message sensitif et le retransmet vers le nerf moteur commandant la fermeture des paupieres, ce qui explique la tres grande rapidite de cette reaction protectrice.</span></span>
+      <span class="l">Cette réaction est un réflexe : elle est automatique, involontaire, et la personne ne peut pas choisir de l'empêcher.</span>
+      <span class="l"><span class="hi">Comme dans tout réflexe, le cerveau n'intervient pas dans la décision : c'est la moelle épinière (ou un centre nerveux équivalent) qui reçoit directement le message sensitif et le retransmet vers le nerf moteur commandant la fermeture des paupières, ce qui explique la très grande rapidité de cette réaction protectrice.</span></span>
     </div></div>
   </div>
 </div>

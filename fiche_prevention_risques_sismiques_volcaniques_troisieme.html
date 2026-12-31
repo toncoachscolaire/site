@@ -228,7 +228,7 @@ function check(id,cor,ex,s){
   const ch=document.getElementsByName(id);let sel=null;
   for(let c of ch)if(c.checked)sel=c.value;
   const r=document.getElementById(id+'-r');
-  if(!sel){r.innerHTML="<span class='bad-l'>&#9888; Choisis une reponse !</span>";r.className='res bad';r.style.display='block';return;}
+  if(!sel){r.innerHTML="<span class='bad-l'>&#9888; Choisis une réponse !</span>";r.className='res bad';r.style.display='block';return;}
   if(ans[id])return;ans[id]=true;tot[s]++;ta++;
   if(sel===cor){sc[s]++;tc2++;r.innerHTML="<span class='ok-l'>&#10004; Correct !</span><div class='expl'>"+ex+"</div>";r.className='res ok';}
   else{r.innerHTML="<span class='bad-l'>&#10008; Incorrect. Consulte la correction.</span><div class='expl'>"+ex+"</div>";r.className='res bad';}
@@ -238,7 +238,7 @@ function checkF(id,cor,ex,s){
   const inp=document.getElementById(id+'-i'),r=document.getElementById(id+'-r');
   const val=inp.value.trim().toLowerCase().replace(/\s+/g,'').replace(/,/g,'.');
   const a=cor.split('|').map(v=>v.trim().toLowerCase().replace(/\s+/g,'').replace(/,/g,'.'));
-  if(!val){r.innerHTML="<span class='bad-l'>&#9888; Ecris ta reponse !</span>";r.className='res bad';r.style.display='block';return;}
+  if(!val){r.innerHTML="<span class='bad-l'>&#9888; Écris ta réponse !</span>";r.className='res bad';r.style.display='block';return;}
   if(ans[id])return;ans[id]=true;tot[s]++;ta++;
   if(a.includes(val)){sc[s]++;tc2++;r.innerHTML="<span class='ok-l'>&#10004; Correct !</span><div class='expl'>"+ex+"</div>";r.className='res ok';}
   else{r.innerHTML="<span class='bad-l'>&#10008; Incorrect. Consulte la correction ci-dessous.</span><div class='expl'>"+ex+"</div>";r.className='res bad';}
@@ -308,23 +308,23 @@ window.onload=()=>showTab('t1');
 
   <div class="cours c1">
     <div class="clbl">📖 Définir l'aléa</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Un alea est la probabilite qu un phenomene naturel dangereux (comme un seisme ou une eruption volcanique) se produise dans une region donnee. L alea depend uniquement des caracteristiques geologiques du lieu, pas de la presence ou non de population.</p>
-    <span class="form f1">L alea sismique est eleve dans une zone situee pres d une frontiere de plaques tectoniques</span>
+    <p style="font-size:.89rem;margin-bottom:8px">Un aléa est la probabilité qu'un phénomène naturel dangereux (comme un séisme ou une éruption volcanique) se produise dans une région donnée. L'aléa dépend uniquement des caractéristiques géologiques du lieu, pas de la présence ou non de population.</p>
+    <span class="form f1">L'aléa sismique est élevé dans une zone située près d'une frontière de plaques tectoniques</span>
     <div class="ex"><b>Exemple pour comparer deux régions</b>
-L alea sismique est tres eleve au Japon, situe sur plusieurs frontieres de plaques tectoniques actives.
-L alea sismique est tres faible en region parisienne, tres eloignee de ces zones de frontieres de plaques.</div>
+L'aléa sismique est très élevé au Japon, situé sur plusieurs frontières de plaques tectoniques actives.
+L'aléa sismique est très faible en région parisienne, très éloignée de ces zones de frontières de plaques.</div>
   </div>
 
   <div class="cours c1">
     <div class="clbl">📖 Vulnérabilité et risque</div>
-    <p style="font-size:.89rem;margin-bottom:8px">La vulnerabilite represente le degre de consequences previsibles d une catastrophe naturelle sur une zone : elle depend de la densite de population, de la resistance des batiments (constructions parasismiques ou non), et de l activite economique de la zone concernee. Le risque, lui, resulte de la combinaison de l alea et de la vulnerabilite : un alea eleve dans une zone sans aucune population entraine un risque nul, alors qu un alea eleve dans une grande ville tres peuplee entraine un risque tres important.</p>
-    <span class="form f1">Risque = Alea × Vulnerabilite (une zone a fort alea mais sans enjeu humain a un risque nul)</span>
+    <p style="font-size:.89rem;margin-bottom:8px">La vulnérabilité représente le degré de conséquences prévisibles d'une catastrophe naturelle sur une zone : elle dépend de la densité de population, de la résistance des bâtiments (constructions parasismiques ou non), et de l'activité économique de la zone concernée. Le risque, lui, résulte de la combinaison de l'aléa et de la vulnérabilité : un aléa élevé dans une zone sans aucune population entraîne un risque nul, alors qu'un aléa élevé dans une grande ville très peuplée entraîne un risque très important.</p>
+    <span class="form f1">Risque = Aléa × Vulnérabilité (une zone à fort aléa mais sans enjeu humain a un risque nul)</span>
     <table class="ctbl">
       <tr><th>Situation</th><th>Aléa</th><th>Vulnérabilité</th><th>Risque</th></tr>
       <tr><td class="lab">Désert isolé, forte activité sismique</td><td>Élevé</td><td>Très faible (pas de population)</td><td>Faible</td></tr>
       <tr><td class="lab">Grande ville, forte activité sismique</td><td>Élevé</td><td>Élevée (forte densité)</td><td>Élevé</td></tr>
     </table>
-    <div class="tip"><b>Ne pas confondre aléa et risque</b>Une region a fort alea n a pas forcement un risque eleve : si personne n y habite, le risque reste nul ou tres faible, meme si le phenomene naturel dangereux est probable. C est la presence de population et de constructions (la vulnerabilite) qui transforme un alea en un veritable risque.</div>
+    <div class="tip"><b>Ne pas confondre aléa et risque</b>Une région à fort aléa n'a pas forcément un risque élevé : si personne n'y habite, le risque reste nul ou très faible, même si le phénomène naturel dangereux est probable. C'est la présence de population et de constructions (la vulnérabilité) qui transforme un aléa en un véritable risque.</div>
   <!-- schema:debut:risque --><div class="schema-bloc"><div class="schema-titre">🔍 Schéma : Aléa, vulnérabilité, risque : trois situations</div><div class="schema-corps"><div class="schema-svg" style="width:100%;max-width:520px;padding:6px;margin:0 auto;box-sizing:border-box"><svg style="width:100%" viewBox="0 0 480 330" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Un désert avec de forts séismes : risque très faible. Une grande ville sans séisme fort : risque faible. Une grande ville avec de forts séismes : risque élevé."><rect x="0" y="0" width="480" height="330" rx="10" fill="#f8fafc" stroke="none" stroke-width="2" opacity="1"/><rect x="6" y="10" width="148" height="262" rx="8" fill="#e0f2fe" stroke="#64748b" stroke-width="2" opacity="1"/><rect x="7" y="190" width="146" height="81" rx="0" fill="#fcd34d" stroke="none" stroke-width="2" opacity="1"/><text x="50" y="172" font-size="38" text-anchor="middle" dominant-baseline="central">🌵</text><text x="112" y="178" font-size="26" text-anchor="middle" dominant-baseline="central">🌵</text><path d="M66 246 A14 11.200000000000001 0 0 1 94 246" fill="none" stroke="#dc2626" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><path d="M54 246 A26 20.8 0 0 1 106 246" fill="none" stroke="#dc2626" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><path d="M42 246 A38 30.400000000000002 0 0 1 118 246" fill="none" stroke="#dc2626" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><circle cx="80" cy="246" r="6" fill="#dc2626" stroke="none" stroke-width="2"/><rect x="166" y="10" width="148" height="262" rx="8" fill="#e0f2fe" stroke="#64748b" stroke-width="2" opacity="1"/><rect x="167" y="190" width="146" height="81" rx="0" fill="#a3b18a" stroke="none" stroke-width="2" opacity="1"/><rect x="180" y="126" width="32" height="64" rx="2" fill="#94a3b8" stroke="#334155" stroke-width="1.5" opacity="1"/><rect x="185" y="134" width="6" height="8" rx="0" fill="#fef08a" stroke="none" stroke-width="2" opacity="1"/><rect x="185" y="150" width="6" height="8" rx="0" fill="#fef08a" stroke="none" stroke-width="2" opacity="1"/><rect x="185" y="166" width="6" height="8" rx="0" fill="#fef08a" stroke="none" stroke-width="2" opacity="1"/><rect x="197" y="134" width="6" height="8" rx="0" fill="#fef08a" stroke="none" stroke-width="2" opacity="1"/><rect x="197" y="150" width="6" height="8" rx="0" fill="#fef08a" stroke="none" stroke-width="2" opacity="1"/><rect x="197" y="166" width="6" height="8" rx="0" fill="#fef08a" stroke="none" stroke-width="2" opacity="1"/><rect x="216" y="94" width="40" height="96" rx="2" fill="#64748b" stroke="#334155" stroke-width="1.5" opacity="1"/><rect x="221" y="102" width="6" height="8" rx="0" fill="#fef08a" stroke="none" stroke-width="2" opacity="1"/><rect x="221" y="118" width="6" height="8" rx="0" fill="#fef08a" stroke="none" stroke-width="2" opacity="1"/><rect x="221" y="134" width="6" height="8" rx="0" fill="#fef08a" stroke="none" stroke-width="2" opacity="1"/><rect x="221" y="150" width="6" height="8" rx="0" fill="#fef08a" stroke="none" stroke-width="2" opacity="1"/><rect x="221" y="166" width="6" height="8" rx="0" fill="#fef08a" stroke="none" stroke-width="2" opacity="1"/><rect x="233" y="102" width="6" height="8" rx="0" fill="#fef08a" stroke="none" stroke-width="2" opacity="1"/><rect x="233" y="118" width="6" height="8" rx="0" fill="#fef08a" stroke="none" stroke-width="2" opacity="1"/><rect x="233" y="134" width="6" height="8" rx="0" fill="#fef08a" stroke="none" stroke-width="2" opacity="1"/><rect x="233" y="150" width="6" height="8" rx="0" fill="#fef08a" stroke="none" stroke-width="2" opacity="1"/><rect x="233" y="166" width="6" height="8" rx="0" fill="#fef08a" stroke="none" stroke-width="2" opacity="1"/><rect x="245" y="102" width="6" height="8" rx="0" fill="#fef08a" stroke="none" stroke-width="2" opacity="1"/><rect x="245" y="118" width="6" height="8" rx="0" fill="#fef08a" stroke="none" stroke-width="2" opacity="1"/><rect x="245" y="134" width="6" height="8" rx="0" fill="#fef08a" stroke="none" stroke-width="2" opacity="1"/><rect x="245" y="150" width="6" height="8" rx="0" fill="#fef08a" stroke="none" stroke-width="2" opacity="1"/><rect x="245" y="166" width="6" height="8" rx="0" fill="#fef08a" stroke="none" stroke-width="2" opacity="1"/><rect x="260" y="116" width="36" height="74" rx="2" fill="#94a3b8" stroke="#334155" stroke-width="1.5" opacity="1"/><rect x="265" y="124" width="6" height="8" rx="0" fill="#fef08a" stroke="none" stroke-width="2" opacity="1"/><rect x="265" y="140" width="6" height="8" rx="0" fill="#fef08a" stroke="none" stroke-width="2" opacity="1"/><rect x="265" y="156" width="6" height="8" rx="0" fill="#fef08a" stroke="none" stroke-width="2" opacity="1"/><rect x="265" y="172" width="6" height="8" rx="0" fill="#fef08a" stroke="none" stroke-width="2" opacity="1"/><rect x="277" y="124" width="6" height="8" rx="0" fill="#fef08a" stroke="none" stroke-width="2" opacity="1"/><rect x="277" y="140" width="6" height="8" rx="0" fill="#fef08a" stroke="none" stroke-width="2" opacity="1"/><rect x="277" y="156" width="6" height="8" rx="0" fill="#fef08a" stroke="none" stroke-width="2" opacity="1"/><rect x="277" y="172" width="6" height="8" rx="0" fill="#fef08a" stroke="none" stroke-width="2" opacity="1"/><rect x="326" y="10" width="148" height="262" rx="8" fill="#e0f2fe" stroke="#64748b" stroke-width="2" opacity="1"/><rect x="327" y="190" width="146" height="81" rx="0" fill="#a3b18a" stroke="none" stroke-width="2" opacity="1"/><rect x="340" y="126" width="32" height="64" rx="2" fill="#94a3b8" stroke="#334155" stroke-width="1.5" opacity="1"/><rect x="345" y="134" width="6" height="8" rx="0" fill="#fef08a" stroke="none" stroke-width="2" opacity="1"/><rect x="345" y="150" width="6" height="8" rx="0" fill="#fef08a" stroke="none" stroke-width="2" opacity="1"/><rect x="345" y="166" width="6" height="8" rx="0" fill="#fef08a" stroke="none" stroke-width="2" opacity="1"/><rect x="357" y="134" width="6" height="8" rx="0" fill="#fef08a" stroke="none" stroke-width="2" opacity="1"/><rect x="357" y="150" width="6" height="8" rx="0" fill="#fef08a" stroke="none" stroke-width="2" opacity="1"/><rect x="357" y="166" width="6" height="8" rx="0" fill="#fef08a" stroke="none" stroke-width="2" opacity="1"/><rect x="376" y="94" width="40" height="96" rx="2" fill="#64748b" stroke="#334155" stroke-width="1.5" opacity="1"/><rect x="381" y="102" width="6" height="8" rx="0" fill="#fef08a" stroke="none" stroke-width="2" opacity="1"/><rect x="381" y="118" width="6" height="8" rx="0" fill="#fef08a" stroke="none" stroke-width="2" opacity="1"/><rect x="381" y="134" width="6" height="8" rx="0" fill="#fef08a" stroke="none" stroke-width="2" opacity="1"/><rect x="381" y="150" width="6" height="8" rx="0" fill="#fef08a" stroke="none" stroke-width="2" opacity="1"/><rect x="381" y="166" width="6" height="8" rx="0" fill="#fef08a" stroke="none" stroke-width="2" opacity="1"/><rect x="393" y="102" width="6" height="8" rx="0" fill="#fef08a" stroke="none" stroke-width="2" opacity="1"/><rect x="393" y="118" width="6" height="8" rx="0" fill="#fef08a" stroke="none" stroke-width="2" opacity="1"/><rect x="393" y="134" width="6" height="8" rx="0" fill="#fef08a" stroke="none" stroke-width="2" opacity="1"/><rect x="393" y="150" width="6" height="8" rx="0" fill="#fef08a" stroke="none" stroke-width="2" opacity="1"/><rect x="393" y="166" width="6" height="8" rx="0" fill="#fef08a" stroke="none" stroke-width="2" opacity="1"/><rect x="405" y="102" width="6" height="8" rx="0" fill="#fef08a" stroke="none" stroke-width="2" opacity="1"/><rect x="405" y="118" width="6" height="8" rx="0" fill="#fef08a" stroke="none" stroke-width="2" opacity="1"/><rect x="405" y="134" width="6" height="8" rx="0" fill="#fef08a" stroke="none" stroke-width="2" opacity="1"/><rect x="405" y="150" width="6" height="8" rx="0" fill="#fef08a" stroke="none" stroke-width="2" opacity="1"/><rect x="405" y="166" width="6" height="8" rx="0" fill="#fef08a" stroke="none" stroke-width="2" opacity="1"/><rect x="420" y="116" width="36" height="74" rx="2" fill="#94a3b8" stroke="#334155" stroke-width="1.5" opacity="1"/><rect x="425" y="124" width="6" height="8" rx="0" fill="#fef08a" stroke="none" stroke-width="2" opacity="1"/><rect x="425" y="140" width="6" height="8" rx="0" fill="#fef08a" stroke="none" stroke-width="2" opacity="1"/><rect x="425" y="156" width="6" height="8" rx="0" fill="#fef08a" stroke="none" stroke-width="2" opacity="1"/><rect x="425" y="172" width="6" height="8" rx="0" fill="#fef08a" stroke="none" stroke-width="2" opacity="1"/><rect x="437" y="124" width="6" height="8" rx="0" fill="#fef08a" stroke="none" stroke-width="2" opacity="1"/><rect x="437" y="140" width="6" height="8" rx="0" fill="#fef08a" stroke="none" stroke-width="2" opacity="1"/><rect x="437" y="156" width="6" height="8" rx="0" fill="#fef08a" stroke="none" stroke-width="2" opacity="1"/><rect x="437" y="172" width="6" height="8" rx="0" fill="#fef08a" stroke="none" stroke-width="2" opacity="1"/><path d="M386 246 A14 11.200000000000001 0 0 1 414 246" fill="none" stroke="#dc2626" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><path d="M374 246 A26 20.8 0 0 1 426 246" fill="none" stroke="#dc2626" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><path d="M362 246 A38 30.400000000000002 0 0 1 438 246" fill="none" stroke="#dc2626" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><circle cx="400" cy="246" r="6" fill="#dc2626" stroke="none" stroke-width="2"/><text x="80" y="36" font-size="15" font-weight="700" fill="#1e293b" text-anchor="middle" font-family="Outfit,sans-serif">Désert</text><text x="240" y="36" font-size="15" font-weight="700" fill="#1e293b" text-anchor="middle" font-family="Outfit,sans-serif">Ville, zone</text><text x="240" y="54" font-size="15" font-weight="700" fill="#1e293b" text-anchor="middle" font-family="Outfit,sans-serif">calme</text><text x="400" y="36" font-size="15" font-weight="700" fill="#1e293b" text-anchor="middle" font-family="Outfit,sans-serif">Ville, zone</text><text x="400" y="54" font-size="15" font-weight="700" fill="#1e293b" text-anchor="middle" font-family="Outfit,sans-serif">sismique</text><rect x="10" y="282" width="140" height="34" rx="17" fill="#16a34a" stroke="none" stroke-width="2" opacity="1"/><text x="80" y="305" font-size="15" font-weight="700" fill="#fff" text-anchor="middle" font-family="Outfit,sans-serif">très faible</text><rect x="170" y="282" width="140" height="34" rx="17" fill="#16a34a" stroke="none" stroke-width="2" opacity="1"/><text x="240" y="305" font-size="15" font-weight="700" fill="#fff" text-anchor="middle" font-family="Outfit,sans-serif">faible</text><rect x="330" y="282" width="140" height="34" rx="17" fill="#dc2626" stroke="none" stroke-width="2" opacity="1"/><text x="400" y="305" font-size="15" font-weight="700" fill="#fff" text-anchor="middle" font-family="Outfit,sans-serif">élevé</text></svg></div><div class="schema-legendes" style="flex-basis:100%"><div class="schema-legende"><span class="schema-num" style="background:#1e293b">•</span><span><b>Désert :</b> l'aléa est fort (ondes rouges), mais il n'y a presque personne : le risque est très faible.</span></div>
 <div class="schema-legende"><span class="schema-num" style="background:#1e293b">•</span><span><b>Ville en zone calme :</b> beaucoup d'habitants, mais un aléa faible.</span></div>
 <div class="schema-legende"><span class="schema-num" style="background:#1e293b">•</span><span><b>Ville en zone sismique :</b> aléa fort et vulnérabilité forte, donc risque élevé. Des bâtiments parasismiques diminuent la vulnérabilité.</span></div></div></div></div><!-- schema:fin:risque -->
@@ -336,29 +336,29 @@ L alea sismique est tres faible en region parisienne, tres eloignee de ces zones
     <div class="exo-hd">Q1 <span class="lvl le">Facile</span></div>
     <p>Comment appelle-t-on la probabilité qu'un phénomène naturel dangereux se produise dans une région donnée ?</p>
     <div class="opts">
-      <label><input type="radio" name="q11" value="A"> L aléa</label>
+      <label><input type="radio" name="q11" value="A"> L'aléa</label>
       <label><input type="radio" name="q11" value="B"> La vulnérabilité</label>
       <label><input type="radio" name="q11" value="C"> Le risque</label>
     </div>
-    <button class="btn b1" onclick="check('q11','A','L alea est la probabilite qu un phenomene naturel dangereux (seisme, eruption) se produise dans une region donnee, independamment de la presence de population.','t1')">Vérifier</button>
+    <button class="btn b1" onclick="check('q11','A','L’aléa est la probabilité qu’un phénomène naturel dangereux (séisme, éruption) se produise dans une région donnée, indépendamment de la présence de population.','t1')">Vérifier</button>
     <div class="res" id="q11-r"></div>
   </div>
 <div class="exo">
     <div class="exo-hd">Q2 <span class="lvl le">Facile</span></div>
     <p>De quels deux facteurs le risque géologique résulte-t-il ? Réponds en un seul mot pour chaque facteur, séparés par un espace (exemple de format: mot1 mot2).</p>
     <input class="fi" id="q12-i" placeholder="Ta réponse…">
-    <button class="btn b1" onclick="checkF('q12','alea vulnerabilite|aléa vulnérabilité','Le risque resulte de la combinaison de l alea (probabilite du phenomene) et de la vulnerabilite (consequences previsibles selon la population et les constructions presentes).','t1')">Vérifier</button>
+    <button class="btn b1" onclick="checkF('q12','alea vulnerabilite|aléa vulnérabilité','Le risque résulte de la combinaison de l’aléa (probabilité du phénomène) et de la vulnérabilité (conséquences prévisibles selon la population et les constructions présentes).','t1')">Vérifier</button>
     <div class="res" id="q12-r"></div>
   </div>
 <div class="div">⭐⭐ Intermédiaire</div>
 <div class="exo">
     <div class="exo-hd">Q3 <span class="lvl lm">Intermédiaire</span></div>
-    <p>Une petite île déserte présente un aléa volcanique très élevé (volcan actif). Une grande ville côtière, à l aléa volcanique modéré, compte 500 000 habitants. Compare le risque volcanique de ces deux zones, en expliquant ton raisonnement.</p>
+    <p>Une petite île déserte présente un aléa volcanique très élevé (volcan actif). Une grande ville côtière, à l'aléa volcanique modéré, compte 500 000 habitants. Compare le risque volcanique de ces deux zones, en expliquant ton raisonnement.</p>
     <button class="bg btn" onclick="toggle('q13')">📋 Correction</button>
     <div class="corr" id="q13">
-      <div class="s">L ile deserte a un alea volcanique tres eleve, mais comme elle n est pas habitee, sa vulnerabilite est quasiment nulle (aucune population, aucune construction a proteger).</div>
-      <div class="s">La grande ville, malgre un alea plus modere, possede une vulnerabilite tres elevee du fait de ses 500 000 habitants et de ses nombreuses constructions.</div>
-      <div class="s"><span class="hi">Comme le risque resulte de la combinaison de l alea et de la vulnerabilite, le risque volcanique est plus eleve pour la grande ville que pour l ile deserte, meme si l alea y est plus faible : c est la forte vulnerabilite (population et constructions) qui rend le risque important dans ce cas.</span></div>
+      <div class="s">L'île déserte a un aléa volcanique très élevé, mais comme elle n'est pas habitée, sa vulnérabilité est quasiment nulle (aucune population, aucune construction à protéger).</div>
+      <div class="s">La grande ville, malgré un aléa plus modéré, possède une vulnérabilité très élevée du fait de ses 500 000 habitants et de ses nombreuses constructions.</div>
+      <div class="s"><span class="hi">Comme le risque résulte de la combinaison de l'aléa et de la vulnérabilité, le risque volcanique est plus élevé pour la grande ville que pour l'île déserte, même si l'aléa y est plus faible : c'est la forte vulnérabilité (population et constructions) qui rend le risque important dans ce cas.</span></div>
     </div>
   </div>
 </div>
@@ -370,28 +370,28 @@ L alea sismique est tres faible en region parisienne, tres eloignee de ces zones
 
   <div class="cours c2">
     <div class="clbl">📖 Prévoir un séisme ou une éruption</div>
-    <p style="font-size:.89rem;margin-bottom:8px">La prevision consiste a estimer la probabilite qu un phenomene geologique survienne en un lieu et a un moment donnes. La prevision des seismes reste aujourd hui tres limitee : il n est pas possible de predire precisement la date d un seisme. En revanche, la surveillance des volcans actifs (mesures de deformation du sol, analyse des gaz emis, sismographes) permet une prevision plus efficace des eruptions volcaniques, souvent annoncees par des signes precurseurs.</p>
-    <span class="form f2">Prevision = anticiper QUAND et OU un phenomene risque de se produire</span>
-    <span class="form f2">Prevention = mesures prises pour reduire les consequences (independamment de la date exacte)</span>
-    <div class="tip"><b>Ne pas confondre prévision et prévention</b>La prevision cherche a savoir QUAND et OU un phenomene va se produire (souvent impossible pour les seismes). La prevention, elle, met en place des mesures pour reduire les degats et proteger les populations, MEME SANS savoir precisement quand le phenomene surviendra.</div>
+    <p style="font-size:.89rem;margin-bottom:8px">La prévision consiste à estimer la probabilité qu'un phénomène géologique survienne en un lieu et à un moment donnés. La prévision des séismes reste aujourd'hui très limitée : il n'est pas possible de prédire précisément la date d'un séisme. En revanche, la surveillance des volcans actifs (mesures de déformation du sol, analyse des gaz émis, sismographes) permet une prévision plus efficace des éruptions volcaniques, souvent annoncées par des signes précurseurs.</p>
+    <span class="form f2">Prévision = anticiper QUAND et OÙ un phénomène risque de se produire</span>
+    <span class="form f2">Prévention = mesures prises pour réduire les conséquences (indépendamment de la date exacte)</span>
+    <div class="tip"><b>Ne pas confondre prévision et prévention</b>La prévision cherche à savoir QUAND et OÙ un phénomène va se produire (souvent impossible pour les séismes). La prévention, elle, met en place des mesures pour réduire les dégâts et protéger les populations, MÊME SANS savoir précisément quand le phénomène surviendra.</div>
   </div>
 
   <div class="cours c2">
     <div class="clbl">📖 Les mesures de prévention</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Puisque les seismes ne peuvent generalement pas etre precisement prevus, la prevention repose surtout sur la reduction de la vulnerabilite des populations exposees a l alea.</p>
+    <p style="font-size:.89rem;margin-bottom:8px">Puisque les séismes ne peuvent généralement pas être précisément prévus, la prévention repose surtout sur la réduction de la vulnérabilité des populations exposées à l'aléa.</p>
     <div class="methode">
       <div class="mlbl">🔢 Principales mesures de prévention</div>
       <ul class="steps">
-        <li>L amenagement du territoire : limiter les constructions dans les zones les plus exposees a l alea (par exemple pres d un volcan actif).</li>
-        <li>Les normes de construction parasismique : construire des batiments capables de resister aux secousses sismiques.</li>
-        <li>L education des populations : organiser des exercices d alerte et enseigner les bons reflexes a adopter en cas de seisme ou d eruption.</li>
-        <li>Les plans d evacuation : preparer a l avance les itineraires et procedures d evacuation en cas d alerte.</li>
+        <li>L'aménagement du territoire : limiter les constructions dans les zones les plus exposées à l'aléa (par exemple près d'un volcan actif).</li>
+        <li>Les normes de construction parasismique : construire des bâtiments capables de résister aux secousses sismiques.</li>
+        <li>L'éducation des populations : organiser des exercices d'alerte et enseigner les bons réflexes à adopter en cas de séisme ou d'éruption.</li>
+        <li>Les plans d'évacuation : préparer à l'avance les itinéraires et procédures d'évacuation en cas d'alerte.</li>
       </ul>
     </div>
     <div class="ex"><b>Exemple de bons réflexes en cas de séisme</b>
-S abriter sous un meuble solide des les premieres secousses.
-S eloigner des fenetres et des objets qui pourraient tomber.
-Ne pas utiliser les ascenseurs pendant ou juste apres un seisme.</div>
+S'abriter sous un meuble solide dès les premières secousses.
+S'éloigner des fenêtres et des objets qui pourraient tomber.
+Ne pas utiliser les ascenseurs pendant ou juste après un séisme.</div>
   </div>
 
   <div class="pr"><div class="pb"><div class="pf pf2" id="pb-t2"></div></div><div class="pt2" id="pt-t2">0 / 0</div></div>
@@ -400,11 +400,11 @@ Ne pas utiliser les ascenseurs pendant ou juste apres un seisme.</div>
     <div class="exo-hd">Q1 <span class="lvl le">Facile</span></div>
     <p>Pourquoi la prévention des risques géologiques est-elle nécessaire même quand on ne peut pas prévoir précisément un séisme ?</p>
     <div class="opts">
-      <label><input type="radio" name="q21" value="A"> Car elle permet de reduire les consequences meme sans connaitre la date exacte</label>
-      <label><input type="radio" name="q21" value="B"> Car elle permet de predire exactement quand un seisme se produira</label>
-      <label><input type="radio" name="q21" value="C"> Car elle empeche completement les seismes de se produire</label>
+      <label><input type="radio" name="q21" value="A"> Car elle permet de réduire les conséquences même sans connaître la date exacte</label>
+      <label><input type="radio" name="q21" value="B"> Car elle permet de prédire exactement quand un séisme se produira</label>
+      <label><input type="radio" name="q21" value="C"> Car elle empêche complètement les séismes de se produire</label>
     </div>
-    <button class="btn b2" onclick="check('q21','A','La prevention ne cherche pas a predire la date exacte d un seisme (ce qui reste impossible), mais a reduire la vulnerabilite des populations pour limiter les consequences quand le phenomene se produira.','t2')">Vérifier</button>
+    <button class="btn b2" onclick="check('q21','A','La prévention ne cherche pas à prédire la date exacte d’un séisme (ce qui reste impossible), mais à réduire la vulnérabilité des populations pour limiter les conséquences quand le phénomène se produira.','t2')">Vérifier</button>
     <div class="res" id="q21-r"></div>
   </div>
 <div class="div">⭐⭐ Intermédiaire</div>
@@ -413,8 +413,8 @@ Ne pas utiliser les ascenseurs pendant ou juste apres un seisme.</div>
     <p>Une commune est située dans une zone à fort aléa sismique. Propose deux mesures de prévention concrètes que les autorités locales pourraient mettre en place, en expliquant leur intérêt.</p>
     <button class="bg btn" onclick="toggle('q22')">📋 Correction</button>
     <div class="corr" id="q22">
-      <div class="s">Premiere mesure : imposer des normes de construction parasismique pour tous les nouveaux batiments, ce qui reduit les risques d effondrement lors d un seisme et protege directement les habitants.</div>
-      <div class="s"><span class="hi">Deuxieme mesure : organiser regulierement des exercices d alerte et d evacuation aupres de la population, afin que chacun connaisse les bons reflexes a adopter (s abriter, evacuer) et reagisse rapidement et efficacement en cas de seisme reel, ce qui reduit le nombre de victimes.</span></div>
+      <div class="s">Première mesure : imposer des normes de construction parasismique pour tous les nouveaux bâtiments, ce qui réduit les risques d'effondrement lors d'un séisme et protège directement les habitants.</div>
+      <div class="s"><span class="hi">Deuxième mesure : organiser régulièrement des exercices d'alerte et d'évacuation auprès de la population, afin que chacun connaisse les bons réflexes à adopter (s'abriter, évacuer) et réagisse rapidement et efficacement en cas de séisme réel, ce qui réduit le nombre de victimes.</span></div>
     </div>
   </div>
 </div>
@@ -430,39 +430,39 @@ Ne pas utiliser les ascenseurs pendant ou juste apres un seisme.</div>
     <p>Deux villages, A et B, sont situés dans une même zone à aléa sismique élevé. Le village A compte 5000 habitants avec des constructions non parasismiques anciennes. Le village B compte seulement 200 habitants avec des constructions récentes et parasismiques. Compare le risque sismique de ces deux villages.</p>
     <button class="bg btn" onclick="toggle('pb1')">📋 Correction</button>
     <div class="corr" id="pb1">
-      <div class="s">Les deux villages ont le meme alea sismique (meme zone geologique), mais leur vulnerabilite differe fortement.</div>
-      <div class="s">Le village A a une vulnerabilite elevee : forte population et constructions anciennes non adaptees aux seismes.</div>
-      <div class="s"><span class="hi">Le village B a une vulnerabilite plus faible : moins d habitants et des constructions parasismiques recentes, mieux capables de resister aux secousses. Le risque sismique est donc plus eleve dans le village A que dans le village B, malgre un alea identique.</span></div>
+      <div class="s">Les deux villages ont le même aléa sismique (même zone géologique), mais leur vulnérabilité diffère fortement.</div>
+      <div class="s">Le village A a une vulnérabilité élevée : forte population et constructions anciennes non adaptées aux séismes.</div>
+      <div class="s"><span class="hi">Le village B a une vulnérabilité plus faible : moins d'habitants et des constructions parasismiques récentes, mieux capables de résister aux secousses. Le risque sismique est donc plus élevé dans le village A que dans le village B, malgré un aléa identique.</span></div>
     </div>
   </div>
 <div class="div">Étude 2 — Surveillance d'un volcan actif</div>
 <div class="exo">
     <div class="exo-hd"> <span class="lvl lh">Avancé</span></div>
-    <p>Des scientifiques observent depuis plusieurs semaines une augmentation des déformations du sol et des émissions de gaz autour d un volcan. Explique en quoi ces observations relèvent de la prévision volcanique, et quelle décision les autorités pourraient prendre en conséquence.</p>
+    <p>Des scientifiques observent depuis plusieurs semaines une augmentation des déformations du sol et des émissions de gaz autour d'un volcan. Explique en quoi ces observations relèvent de la prévision volcanique, et quelle décision les autorités pourraient prendre en conséquence.</p>
     <button class="bg btn" onclick="toggle('pb2')">📋 Correction</button>
     <div class="corr" id="pb2">
-      <div class="s">Ces observations (deformations du sol, emissions de gaz) sont des signes precurseurs qui permettent d estimer la probabilite qu une eruption survienne prochainement : c est le principe de la prevision volcanique, plus efficace que la prevision sismique.</div>
-      <div class="s"><span class="hi">Face a ces signes precurseurs, les autorites pourraient decider de declencher une phase de vigilance ou de prealerte, informer la population, et preparer un eventuel plan d evacuation des zones les plus exposees, meme sans connaitre la date exacte de l eruption.</span></div>
+      <div class="s">Ces observations (déformations du sol, émissions de gaz) sont des signes précurseurs qui permettent d'estimer la probabilité qu'une éruption survienne prochainement : c'est le principe de la prévision volcanique, plus efficace que la prévision sismique.</div>
+      <div class="s"><span class="hi">Face à ces signes précurseurs, les autorités pourraient décider de déclencher une phase de vigilance ou de préalerte, informer la population, et préparer un éventuel plan d'évacuation des zones les plus exposées, même sans connaître la date exacte de l'éruption.</span></div>
     </div>
   </div>
 <div class="div">Étude 3 — Zone à faible aléa mais forte urbanisation</div>
 <div class="exo">
     <div class="exo-hd"> <span class="lvl lh">Avancé</span></div>
-    <p>Une grande métropole est construite dans une zone où l aléa sismique est classé comme faible, mais où la densité de population est extrêmement élevée (plusieurs millions d habitants). Explique pourquoi le risque sismique dans cette métropole ne peut pas être considéré comme nul, malgré le faible aléa.</p>
+    <p>Une grande métropole est construite dans une zone où l'aléa sismique est classé comme faible, mais où la densité de population est extrêmement élevée (plusieurs millions d'habitants). Explique pourquoi le risque sismique dans cette métropole ne peut pas être considéré comme nul, malgré le faible aléa.</p>
     <button class="bg btn" onclick="toggle('pb3')">📋 Correction</button>
     <div class="corr" id="pb3">
-      <div class="s">Meme si l alea sismique est classe comme faible dans cette zone, il n est jamais totalement nul : un seisme reste possible, meme rarement.</div>
-      <div class="s"><span class="hi">Avec plusieurs millions d habitants et de nombreuses constructions, la vulnerabilite de cette metropole est tres elevee. Comme le risque resulte de la combinaison de l alea et de la vulnerabilite, meme un alea faible combine a une vulnerabilite tres importante peut aboutir a un risque non negligeable, ce qui justifie de mettre en place des mesures de prevention meme dans une zone consideree comme peu exposee.</span></div>
+      <div class="s">Même si l'aléa sismique est classé comme faible dans cette zone, il n'est jamais totalement nul : un séisme reste possible, même rarement.</div>
+      <div class="s"><span class="hi">Avec plusieurs millions d'habitants et de nombreuses constructions, la vulnérabilité de cette métropole est très élevée. Comme le risque résulte de la combinaison de l'aléa et de la vulnérabilité, même un aléa faible combiné à une vulnérabilité très importante peut aboutir à un risque non négligeable, ce qui justifie de mettre en place des mesures de prévention même dans une zone considérée comme peu exposée.</span></div>
     </div>
   </div>
 <div class="div">Étude 4 — Éducation des populations au Japon</div>
 <div class="exo">
     <div class="exo-hd"> <span class="lvl lm">Intermédiaire</span></div>
-    <p>Le Japon, pays à très fort aléa sismique, organise régulièrement des exercices d évacuation dans les écoles et les entreprises. Explique en quoi cette pratique constitue une mesure de prévention efficace, même si elle ne réduit pas l aléa lui-même.</p>
+    <p>Le Japon, pays à très fort aléa sismique, organise régulièrement des exercices d'évacuation dans les écoles et les entreprises. Explique en quoi cette pratique constitue une mesure de prévention efficace, même si elle ne réduit pas l'aléa lui-même.</p>
     <button class="bg btn" onclick="toggle('pb4')">📋 Correction</button>
     <div class="corr" id="pb4">
-      <div class="s">Ces exercices d evacuation reguliers ne changent en rien l alea sismique du Japon, qui reste eleve independamment de toute action humaine.</div>
-      <div class="s"><span class="hi">En revanche, ils reduisent directement la vulnerabilite de la population : en connaissant a l avance les bons reflexes et les itineraires d evacuation, les habitants reagissent plus rapidement et plus efficacement lors d un seisme reel, ce qui limite le nombre de victimes et de blesses, et reduit donc le risque global meme sans agir sur l alea.</span></div>
+      <div class="s">Ces exercices d'évacuation réguliers ne changent en rien l'aléa sismique du Japon, qui reste élevé indépendamment de toute action humaine.</div>
+      <div class="s"><span class="hi">En revanche, ils réduisent directement la vulnérabilité de la population : en connaissant à l'avance les bons réflexes et les itinéraires d'évacuation, les habitants réagissent plus rapidement et plus efficacement lors d'un séisme réel, ce qui limite le nombre de victimes et de blessés, et réduit donc le risque global même sans agir sur l'aléa.</span></div>
     </div>
   </div>
 </div>
@@ -488,14 +488,14 @@ Ne pas utiliser les ascenseurs pendant ou juste apres un seisme.</div>
     <div class="cehd"><div class="cen cen2">Exercice 1 — Définitions</div><div class="cpts cpts2">6 pts</div></div>
     
     <div class="csub">
-      <b> — 6 pts</b>Definis en une phrase chacun des trois termes suivants : a) alea  b) vulnerabilite  c) risque
+      <b> — 6 pts</b>Définis en une phrase chacun des trois termes suivants : a) aléa  b) vulnérabilité  c) risque
       <div class="ans xt">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc1')">📋 Correction </button>
-    <div class="cco" id="cc1"><div class="ccoh">✔ Correction — Barème : 2 pts par definition correcte</div><div class="ccob">
-      <span class="l">a) L alea est la probabilite qu un phenomene naturel dangereux se produise dans une region donnee.</span>
-      <span class="l">b) La vulnerabilite est le degre de consequences previsibles d une catastrophe sur une zone, selon sa population et ses constructions.</span>
-      <span class="l"><span class="hi">c) Le risque resulte de la combinaison de l alea et de la vulnerabilite : un alea eleve sans vulnerabilite entraine un risque faible ou nul.</span></span>
+    <div class="cco" id="cc1"><div class="ccoh">✔ Correction — Barème : 2 pts par définition correcte</div><div class="ccob">
+      <span class="l">a) L'aléa est la probabilité qu'un phénomène naturel dangereux se produise dans une région donnée.</span>
+      <span class="l">b) La vulnérabilité est le degré de conséquences prévisibles d'une catastrophe sur une zone, selon sa population et ses constructions.</span>
+      <span class="l"><span class="hi">c) Le risque résulte de la combinaison de l'aléa et de la vulnérabilité : un aléa élevé sans vulnérabilité entraîne un risque faible ou nul.</span></span>
     </div></div>
   </div>
 
@@ -503,13 +503,13 @@ Ne pas utiliser les ascenseurs pendant ou juste apres un seisme.</div>
     <div class="cehd"><div class="cen cen2">Exercice 2 — Prévision et prévention</div><div class="cpts cpts2">5 pts</div></div>
     
     <div class="csub">
-      <b> — 5 pts</b>Explique la difference entre la prevision et la prevention d un risque geologique, en donnant un exemple pour chacune.
+      <b> — 5 pts</b>Explique la différence entre la prévision et la prévention d'un risque géologique, en donnant un exemple pour chacune.
       <div class="ans tall">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc2')">📋 Correction </button>
-    <div class="cco" id="cc2"><div class="ccoh">✔ Correction — Barème : 2 pts prevision + exemple, 3 pts prevention + exemple</div><div class="ccob">
-      <span class="l">La prevision cherche a estimer quand et ou un phenomene risque de se produire (exemple : la surveillance des deformations du sol autour d un volcan).</span>
-      <span class="l"><span class="hi">La prevention met en place des mesures pour reduire les consequences, meme sans connaitre la date exacte du phenomene (exemple : construire des batiments aux normes parasismiques).</span></span>
+    <div class="cco" id="cc2"><div class="ccoh">✔ Correction — Barème : 2 pts prévision + exemple, 3 pts prévention + exemple</div><div class="ccob">
+      <span class="l">La prévision cherche à estimer quand et où un phénomène risque de se produire (exemple : la surveillance des déformations du sol autour d'un volcan).</span>
+      <span class="l"><span class="hi">La prévention met en place des mesures pour réduire les conséquences, même sans connaître la date exacte du phénomène (exemple : construire des bâtiments aux normes parasismiques).</span></span>
     </div></div>
   </div>
 
@@ -517,14 +517,14 @@ Ne pas utiliser les ascenseurs pendant ou juste apres un seisme.</div>
     <div class="cehd"><div class="cen cen2">Exercice 3 — Comparaison de zones</div><div class="cpts cpts2">6 pts</div></div>
     
     <div class="csub">
-      <b> — 6 pts</b>Une zone montagneuse isolee a un alea sismique tres eleve mais n est habitee par personne. Une ville cotiere a un alea sismique modere mais compte 2 millions d habitants. Laquelle de ces deux zones presente le risque sismique le plus eleve ? Justifie.
+      <b> — 6 pts</b>Une zone montagneuse isolée a un aléa sismique très élevé mais n'est habitée par personne. Une ville côtière a un aléa sismique modéré mais compte 2 millions d'habitants. Laquelle de ces deux zones présente le risque sismique le plus élevé ? Justifie.
       <div class="ans xt">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc3')">📋 Correction </button>
-    <div class="cco" id="cc3"><div class="ccoh">✔ Correction — Barème : 3 pts analyse de chaque zone, 3 pts conclusion justifiee</div><div class="ccob">
-      <span class="l">La zone montagneuse isolee a un alea tres eleve mais une vulnerabilite quasiment nulle (aucun habitant, aucune construction a proteger).</span>
-      <span class="l">La ville cotiere a un alea modere mais une vulnerabilite tres elevee (2 millions d habitants et de nombreuses constructions).</span>
-      <span class="l"><span class="hi">Comme le risque resulte de la combinaison de l alea et de la vulnerabilite, la ville cotiere presente un risque sismique plus eleve que la zone montagneuse isolee, malgre un alea plus faible, car sa forte vulnerabilite l emporte dans le calcul du risque global.</span></span>
+    <div class="cco" id="cc3"><div class="ccoh">✔ Correction — Barème : 3 pts analyse de chaque zone, 3 pts conclusion justifiée</div><div class="ccob">
+      <span class="l">La zone montagneuse isolée a un aléa très élevé mais une vulnérabilité quasiment nulle (aucun habitant, aucune construction à protéger).</span>
+      <span class="l">La ville côtière a un aléa modéré mais une vulnérabilité très élevée (2 millions d'habitants et de nombreuses constructions).</span>
+      <span class="l"><span class="hi">Comme le risque résulte de la combinaison de l'aléa et de la vulnérabilité, la ville côtière présente un risque sismique plus élevé que la zone montagneuse isolée, malgré un aléa plus faible, car sa forte vulnérabilité l'emporte dans le calcul du risque global.</span></span>
     </div></div>
   </div>
 
@@ -532,13 +532,13 @@ Ne pas utiliser les ascenseurs pendant ou juste apres un seisme.</div>
     <div class="cehd"><div class="cen cen2">Exercice 4 — Mesures de prévention</div><div class="cpts cpts2">3 pts</div></div>
     
     <div class="csub">
-      <b> — 3 pts</b>Cite deux mesures concretes permettant de reduire la vulnerabilite d une population face au risque sismique.
+      <b> — 3 pts</b>Cite deux mesures concrètes permettant de réduire la vulnérabilité d'une population face au risque sismique.
       <div class="ans tall">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc4')">📋 Correction </button>
     <div class="cco" id="cc4"><div class="ccoh">✔ Correction — Barème : 1,5 pt par mesure pertinente</div><div class="ccob">
-      <span class="l">Premiere mesure possible : construire des batiments aux normes parasismiques, capables de mieux resister aux secousses.</span>
-      <span class="l"><span class="hi">Deuxieme mesure possible : organiser des exercices d alerte et d evacuation reguliers pour que la population connaisse les bons reflexes a adopter en cas de seisme.</span></span>
+      <span class="l">Première mesure possible : construire des bâtiments aux normes parasismiques, capables de mieux résister aux secousses.</span>
+      <span class="l"><span class="hi">Deuxième mesure possible : organiser des exercices d'alerte et d'évacuation réguliers pour que la population connaisse les bons réflexes à adopter en cas de séisme.</span></span>
     </div></div>
   </div>
 </div>

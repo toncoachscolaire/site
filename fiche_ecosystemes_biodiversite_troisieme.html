@@ -228,7 +228,7 @@ function check(id,cor,ex,s){
   const ch=document.getElementsByName(id);let sel=null;
   for(let c of ch)if(c.checked)sel=c.value;
   const r=document.getElementById(id+'-r');
-  if(!sel){r.innerHTML="<span class='bad-l'>&#9888; Choisis une reponse !</span>";r.className='res bad';r.style.display='block';return;}
+  if(!sel){r.innerHTML="<span class='bad-l'>&#9888; Choisis une réponse !</span>";r.className='res bad';r.style.display='block';return;}
   if(ans[id])return;ans[id]=true;tot[s]++;ta++;
   if(sel===cor){sc[s]++;tc2++;r.innerHTML="<span class='ok-l'>&#10004; Correct !</span><div class='expl'>"+ex+"</div>";r.className='res ok';}
   else{r.innerHTML="<span class='bad-l'>&#10008; Incorrect. Consulte la correction.</span><div class='expl'>"+ex+"</div>";r.className='res bad';}
@@ -238,7 +238,7 @@ function checkF(id,cor,ex,s){
   const inp=document.getElementById(id+'-i'),r=document.getElementById(id+'-r');
   const val=inp.value.trim().toLowerCase().replace(/\s+/g,'').replace(/,/g,'.');
   const a=cor.split('|').map(v=>v.trim().toLowerCase().replace(/\s+/g,'').replace(/,/g,'.'));
-  if(!val){r.innerHTML="<span class='bad-l'>&#9888; Ecris ta reponse !</span>";r.className='res bad';r.style.display='block';return;}
+  if(!val){r.innerHTML="<span class='bad-l'>&#9888; Écris ta réponse !</span>";r.className='res bad';r.style.display='block';return;}
   if(ans[id])return;ans[id]=true;tot[s]++;ta++;
   if(a.includes(val)){sc[s]++;tc2++;r.innerHTML="<span class='ok-l'>&#10004; Correct !</span><div class='expl'>"+ex+"</div>";r.className='res ok';}
   else{r.innerHTML="<span class='bad-l'>&#10008; Incorrect. Consulte la correction ci-dessous.</span><div class='expl'>"+ex+"</div>";r.className='res bad';}
@@ -309,30 +309,30 @@ window.onload=()=>showTab('t1');
 
   <div class="cours c1">
     <div class="clbl">📖 Qu'est-ce qu'un écosystème ?</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Un ecosysteme est un ensemble forme par un milieu de vie (le biotope) et par tous les etres vivants qui y habitent, s y nourrissent et s y reproduisent (la biocenose). Dans un ecosysteme, les etres vivants interagissent constamment entre eux, notamment par des relations alimentaires.</p>
-    <span class="form f1">Ecosysteme = biotope (milieu) + biocenose (etres vivants qui y vivent)</span>
-    <div class="tip"><b>Exemple d'écosystème</b>Une foret, une mare, un recif corallien ou meme un simple jardin sont des exemples d ecosystemes : chacun regroupe un milieu physique particulier et l ensemble des especes vegetales et animales qui y vivent en interaction.</div>
+    <p style="font-size:.89rem;margin-bottom:8px">Un écosystème est un ensemble formé par un milieu de vie (le biotope) et par tous les êtres vivants qui y habitent, s'y nourrissent et s'y reproduisent (la biocénose). Dans un écosystème, les êtres vivants interagissent constamment entre eux, notamment par des relations alimentaires.</p>
+    <span class="form f1">Écosystème = biotope (milieu) + biocénose (êtres vivants qui y vivent)</span>
+    <div class="tip"><b>Exemple d'écosystème</b>Une forêt, une mare, un récif corallien ou même un simple jardin sont des exemples d'écosystèmes : chacun regroupe un milieu physique particulier et l'ensemble des espèces végétales et animales qui y vivent en interaction.</div>
   </div>
 
   <div class="cours c1">
     <div class="clbl">📖 La chaîne alimentaire</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Une chaine alimentaire est une suite d etres vivants dans laquelle chacun est mange par le suivant. Le premier maillon d une chaine est presque toujours un vegetal chlorophyllien (un producteur), qui fabrique sa propre matiere organique grace a la photosynthese.</p>
-    <span class="form f1">Chaine alimentaire type : Producteur -&gt; Consommateur primaire (herbivore) -&gt; Consommateur secondaire (carnivore) -&gt; Decomposeur</span>
+    <p style="font-size:.89rem;margin-bottom:8px">Une chaîne alimentaire est une suite d'êtres vivants dans laquelle chacun est mangé par le suivant. Le premier maillon d'une chaîne est presque toujours un végétal chlorophyllien (un producteur), qui fabrique sa propre matière organique grâce à la photosynthèse.</p>
+    <span class="form f1">Chaîne alimentaire type : Producteur -&gt; Consommateur primaire (herbivore) -&gt; Consommateur secondaire (carnivore) -&gt; Décomposeur</span>
     <div class="methode">
       <div class="mlbl">🔢 Méthode pour construire une chaîne alimentaire</div>
       <ul class="steps">
-        <li>Identifier le producteur (un vegetal chlorophyllien), toujours place en premier dans la chaine.</li>
-        <li>Identifier l espece qui se nourrit de ce producteur : c est le consommateur primaire (herbivore).</li>
-        <li>Identifier l espece qui se nourrit du consommateur primaire : c est le consommateur secondaire (carnivore ou omnivore).</li>
-        <li>Placer les fleches de la chaine dans le sens ou circule la matiere, c est-a-dire de la proie mangee vers le predateur qui la mange.</li>
+        <li>Identifier le producteur (un végétal chlorophyllien), toujours place en premier dans la chaîne.</li>
+        <li>Identifier l'espèce qui se nourrit de ce producteur : c'est le consommateur primaire (herbivore).</li>
+        <li>Identifier l'espèce qui se nourrit du consommateur primaire : c'est le consommateur secondaire (carnivore ou omnivore).</li>
+        <li>Placer les flèches de la chaîne dans le sens où circule la matière, c'est-à-dire de la proie mangée vers le prédateur qui la mange.</li>
       </ul>
     </div>
     <div class="ex"><b>Exemple résolu : chaîne alimentaire d'un écosystème forestier</b>
-On dispose des elements suivants : herbe, renard, lapin, champignon decomposeur.
-L herbe est le producteur (vegetal chlorophyllien).
-Le lapin se nourrit de l herbe : c est le consommateur primaire.
-Le renard se nourrit du lapin : c est le consommateur secondaire.
-Chaine : herbe -&gt; lapin -&gt; renard -&gt; champignon decomposeur (qui degrade les matieres mortes).</div>
+On dispose des éléments suivants : herbe, renard, lapin, champignon décomposeur.
+L'herbe est le producteur (végétal chlorophyllien).
+Le lapin se nourrit de l'herbe : c'est le consommateur primaire.
+Le renard se nourrit du lapin : c'est le consommateur secondaire.
+Chaîne : herbe -&gt; lapin -&gt; renard -&gt; champignon décomposeur (qui dégrade les matières mortes).</div>
   <!-- schema:debut:chaine --><div class="schema-bloc"><div class="schema-titre">🔍 Schéma : Une chaîne alimentaire en forêt</div><div class="schema-corps"><div class="schema-svg" style="width:100%;max-width:520px;padding:6px;margin:0 auto;box-sizing:border-box"><svg style="width:100%" viewBox="0 0 480 320" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="L'herbe est mangée par le lapin, qui est mangé par le renard ; les décomposeurs transforment les restes en sels minéraux, utilisés par l'herbe."><rect x="0" y="0" width="480" height="320" rx="10" fill="#f8fafc" stroke="none" stroke-width="2" opacity="1"/><rect x="8" y="20" width="124" height="118" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="2" opacity="1"/><text x="70" y="62" font-size="46" text-anchor="middle" dominant-baseline="central">🌿</text><text x="70" y="108" font-size="15" font-weight="700" fill="#1e293b" text-anchor="middle" font-family="Outfit,sans-serif">Herbe</text><text x="70" y="128" font-size="13" font-weight="500" fill="#1e293b" text-anchor="middle" font-family="Outfit,sans-serif">producteur</text><rect x="178" y="20" width="124" height="118" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="2" opacity="1"/><text x="240" y="62" font-size="46" text-anchor="middle" dominant-baseline="central">🐇</text><text x="240" y="108" font-size="15" font-weight="700" fill="#1e293b" text-anchor="middle" font-family="Outfit,sans-serif">Lapin</text><text x="240" y="128" font-size="13" font-weight="500" fill="#1e293b" text-anchor="middle" font-family="Outfit,sans-serif">herbivore</text><rect x="348" y="20" width="124" height="118" rx="10" fill="#fee2e2" stroke="#dc2626" stroke-width="2" opacity="1"/><text x="410" y="62" font-size="46" text-anchor="middle" dominant-baseline="central">🦊</text><text x="410" y="108" font-size="15" font-weight="700" fill="#1e293b" text-anchor="middle" font-family="Outfit,sans-serif">Renard</text><text x="410" y="128" font-size="13" font-weight="500" fill="#1e293b" text-anchor="middle" font-family="Outfit,sans-serif">carnivore</text><path d="M134 78 L165 78" fill="none" stroke="#1e293b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" /><polygon points="176,78 162,71 162,85" fill="#1e293b"/><path d="M304 78 L335 78" fill="none" stroke="#1e293b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" /><polygon points="346,78 332,71 332,85" fill="#1e293b"/><path d="M240 142 L240 204" fill="none" stroke="#92400e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6,5"/><polygon points="240,212 245,201 235,201" fill="#92400e"/><path d="M400 142 L324 207" fill="none" stroke="#92400e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6,5"/><polygon points="318,212 330,209 323,201" fill="#92400e"/><rect x="150" y="216" width="180" height="90" rx="10" fill="#f5e6d3" stroke="#92400e" stroke-width="2" opacity="1"/><text x="188" y="250" font-size="34" text-anchor="middle" dominant-baseline="central">🍄</text><text x="240" y="250" font-size="34" text-anchor="middle" dominant-baseline="central">🪱</text><text x="290" y="250" font-size="34" text-anchor="middle" dominant-baseline="central">🐛</text><text x="240" y="294" font-size="15" font-weight="700" fill="#1e293b" text-anchor="middle" font-family="Outfit,sans-serif">Décomposeurs</text><path d="M148 262 L70 262 L70 156" fill="none" stroke="#0891b2" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><polygon points="70,146 64,159 76,159" fill="#0891b2"/><text x="78" y="284" font-size="14" font-weight="700" fill="#0e7490" text-anchor="middle" font-family="Outfit,sans-serif">sels minéraux</text></svg></div><div class="schema-legendes" style="flex-basis:100%"><div class="schema-legende"><span class="schema-num" style="background:#1e293b">•</span><span><b>Les flèches noires</b> veulent dire « est mangé par » : elles suivent la matière.</span></div>
 <div class="schema-legende"><span class="schema-num" style="background:#1e293b">•</span><span><b>Les flèches brunes :</b> les restes et les êtres vivants morts nourrissent les décomposeurs.</span></div>
 <div class="schema-legende"><span class="schema-num" style="background:#1e293b">•</span><span><b>La flèche bleue :</b> les décomposeurs rendent au sol des sels minéraux, que les plantes utilisent.</span></div></div></div></div><!-- schema:fin:chaine -->
@@ -340,8 +340,8 @@ Chaine : herbe -&gt; lapin -&gt; renard -&gt; champignon decomposeur (qui degrad
 
   <div class="cours c1">
     <div class="clbl">📖 Le réseau trophique</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Dans la realite, un etre vivant se nourrit rarement d une seule espece, et est rarement mange par une seule autre espece. Un ensemble de chaines alimentaires ayant un ou plusieurs maillons en commun forme un reseau alimentaire, aussi appele reseau trophique. Ce reseau represente de facon plus realiste les relations alimentaires complexes d un ecosysteme.</p>
-    <div class="tip"><b>Chaîne vs réseau</b>Une chaine alimentaire est une simplification lineaire (une seule suite). Un reseau trophique montre l ensemble des interactions alimentaires reelles d un ecosysteme, avec plusieurs chaines qui s entrecroisent au niveau de certaines especes communes.</div>
+    <p style="font-size:.89rem;margin-bottom:8px">Dans la réalité, un être vivant se nourrit rarement d'une seule espèce, et est rarement mangé par une seule autre espèce. Un ensemble de chaînes alimentaires ayant un ou plusieurs maillons en commun forme un réseau alimentaire, aussi appelé réseau trophique. Ce réseau représente de façon plus réaliste les relations alimentaires complexes d'un écosystème.</p>
+    <div class="tip"><b>Chaîne vs réseau</b>Une chaîne alimentaire est une simplification linéaire (une seule suite). Un réseau trophique montre l'ensemble des interactions alimentaires réelles d'un écosystème, avec plusieurs chaînes qui s'entrecroisent au niveau de certaines espèces communes.</div>
   </div>
 
   <div class="pr"><div class="pb"><div class="pf pf1" id="pb-t1"></div></div><div class="pt2" id="pt-t1">0 / 0</div></div>
@@ -354,14 +354,14 @@ Chaine : herbe -&gt; lapin -&gt; renard -&gt; champignon decomposeur (qui degrad
       <label><input type="radio" name="q11" value="B"> Un animal carnivore</label>
       <label><input type="radio" name="q11" value="C"> Un décomposeur</label>
     </div>
-    <button class="btn b1" onclick="check('q11','A','Le producteur est presque toujours un vegetal chlorophyllien, qui fabrique sa propre matiere organique par photosynthese et se trouve au debut de la chaine alimentaire.','t1')">Vérifier</button>
+    <button class="btn b1" onclick="check('q11','A','Le producteur est presque toujours un végétal chlorophyllien, qui fabrique sa propre matière organique par photosynthèse et se trouve au début de la chaîne alimentaire.','t1')">Vérifier</button>
     <div class="res" id="q11-r"></div>
   </div>
 <div class="exo">
     <div class="exo-hd">Q2 <span class="lvl le">Facile</span></div>
     <p>Comment appelle-t-on l'ensemble des chaînes alimentaires interconnectées d'un écosystème ?</p>
     <input class="fi" id="q12-i" placeholder="Ta réponse…">
-    <button class="btn b1" onclick="checkF('q12','reseau trophique|un reseau trophique|reseau alimentaire|un reseau alimentaire','L ensemble des chaines alimentaires interconnectees d un ecosysteme s appelle un reseau trophique, ou reseau alimentaire.','t1')">Vérifier</button>
+    <button class="btn b1" onclick="checkF('q12','reseau trophique|un reseau trophique|reseau alimentaire|un reseau alimentaire','L’ensemble des chaînes alimentaires interconnectées d’un écosystème s’appelle un réseau trophique, ou réseau alimentaire.','t1')">Vérifier</button>
     <div class="res" id="q12-r"></div>
   </div>
 <div class="div">⭐⭐ Intermédiaire</div>
@@ -370,10 +370,10 @@ Chaine : herbe -&gt; lapin -&gt; renard -&gt; champignon decomposeur (qui degrad
     <p>On donne les éléments suivants d'un écosystème marin : algue, sardine, thon, bactérie décomposeuse. Construis la chaîne alimentaire correspondante, en identifiant le rôle de chaque élément.</p>
     <button class="bg btn" onclick="toggle('q13')">📋 Correction</button>
     <div class="corr" id="q13">
-      <div class="s">L algue est le producteur, car c est un vegetal chlorophyllien capable de photosynthese.</div>
-      <div class="s">La sardine se nourrit des algues : c est le consommateur primaire (herbivore).</div>
-      <div class="s">Le thon se nourrit des sardines : c est le consommateur secondaire (carnivore).</div>
-      <div class="s"><span class="hi">La chaine alimentaire est : algue -> sardine -> thon -> bacterie decomposeuse (qui degrade les matieres organiques mortes en fin de chaine).</span></div>
+      <div class="s">L'algue est le producteur, car c'est un végétal chlorophyllien capable de photosynthèse.</div>
+      <div class="s">La sardine se nourrit des algues : c'est le consommateur primaire (herbivore).</div>
+      <div class="s">Le thon se nourrit des sardines : c'est le consommateur secondaire (carnivore).</div>
+      <div class="s"><span class="hi">La chaîne alimentaire est : algue -> sardine -> thon -> bactérie décomposeuse (qui dégrade les matières organiques mortes en fin de chaîne).</span></div>
     </div>
   </div>
 </div>
@@ -385,33 +385,33 @@ Chaine : herbe -&gt; lapin -&gt; renard -&gt; champignon decomposeur (qui degrad
 
   <div class="cours c2">
     <div class="clbl">📖 Les trois niveaux de la biodiversité</div>
-    <p style="font-size:.89rem;margin-bottom:8px">La biodiversite designe l ensemble des etres vivants presents dans un milieu donne, ainsi que toutes les relations qu ils entretiennent entre eux et avec leur environnement. Elle s observe a trois echelles differentes.</p>
+    <p style="font-size:.89rem;margin-bottom:8px">La biodiversité désigne l'ensemble des êtres vivants présents dans un milieu donné, ainsi que toutes les relations qu'ils entretiennent entre eux et avec leur environnement. Elle s'observe à trois échelles différentes.</p>
     <table class="ctbl">
       <tr><th>Niveau</th><th>Description</th></tr>
-      <tr><td class="lab">Diversite des ecosystemes</td><td>Variete des milieux de vie (forets, oceans, deserts...)</td></tr>
-      <tr><td class="lab">Diversite des especes</td><td>Nombre d especes differentes presentes dans un milieu</td></tr>
-      <tr><td class="lab">Diversite genetique</td><td>Variabilite genetique au sein d une meme espece (differences entre individus)</td></tr>
+      <tr><td class="lab">Diversité des écosystèmes</td><td>Variété des milieux de vie (forêts, océans, déserts...)</td></tr>
+      <tr><td class="lab">Diversité des espèces</td><td>Nombre d'espèces différentes présentes dans un milieu</td></tr>
+      <tr><td class="lab">Diversité génétique</td><td>Variabilité génétique au sein d'une même espèce (différences entre individus)</td></tr>
     </table>
-    <div class="pt">"La biodiversite se manifeste a trois niveaux : la diversite des ecosystemes, la diversite des especes, et la diversite genetique au sein de chaque espece."</div>
+    <div class="pt">"La biodiversité se manifeste à trois niveaux : la diversité des écosystèmes, la diversité des espèces, et la diversité génétique au sein de chaque espèce."</div>
   </div>
 
   <div class="cours c2">
     <div class="clbl">📖 L'impact des activités humaines sur les écosystèmes</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Les activites humaines modifient profondement les ecosystemes naturels et la biodiversite. L etre humain amenage des agrosystemes (systemes de production agricole geres par l Homme) pour repondre a ses besoins alimentaires croissants, ce qui remplace souvent des ecosystemes naturels riches en biodiversite par des cultures avec peu d especes.</p>
+    <p style="font-size:.89rem;margin-bottom:8px">Les activités humaines modifient profondément les écosystèmes naturels et la biodiversité. L'être humain aménage des agrosystèmes (systèmes de production agricole gérés par l'Homme) pour répondre à ses besoins alimentaires croissants, ce qui remplace souvent des écosystèmes naturels riches en biodiversité par des cultures avec peu d'espèces.</p>
     <div class="methode">
       <div class="mlbl">🔢 Méthode pour analyser un effet en cascade dans un réseau trophique</div>
       <ul class="steps">
-        <li>Identifier l espece qui disparait ou qui est fortement impactee par une activite humaine.</li>
-        <li>Rechercher toutes les especes qui dependaient de cette espece pour se nourrir (ses consommateurs).</li>
-        <li>Analyser l effet sur ces consommateurs : diminution de nourriture disponible, donc probable diminution de leur population aussi.</li>
-        <li>Poursuivre le raisonnement en cascade jusqu aux especes situees plus haut dans le reseau trophique.</li>
+        <li>Identifier l'espèce qui disparaît ou qui est fortement impactée par une activité humaine.</li>
+        <li>Rechercher toutes les espèces qui dépendaient de cette espèce pour se nourrir (ses consommateurs).</li>
+        <li>Analyser l'effet sur ces consommateurs : diminution de nourriture disponible, donc probable diminution de leur population aussi.</li>
+        <li>Poursuivre le raisonnement en cascade jusqu'aux espèces situées plus haut dans le réseau trophique.</li>
       </ul>
     </div>
     <div class="ex"><b>Exemple résolu : disparition des abeilles pollinisatrices</b>
-Les abeilles jouent un role essentiel dans la pollinisation de nombreuses plantes a fleurs.
-Leur disparition entrainerait une diminution de la pollinisation, donc une baisse de la production de fruits et de graines chez ces plantes.
-Les herbivores qui se nourrissent de ces plantes seraient a leur tour affectes, puis les carnivores qui se nourrissent de ces herbivores : c est un effet en cascade sur tout le reseau trophique.</div>
-    <div class="tip"><b>Mesures de protection de la biodiversité</b>Pour limiter la perte de biodiversite, certains espaces naturels riches en especes obtiennent le statut de parc naturel ou de reserve naturelle, ce qui les rend tres reglementes et proteges, afin de constituer de veritables reserves de biodiversite.</div>
+Les abeilles jouent un rôle essentiel dans la pollinisation de nombreuses plantes à fleurs.
+Leur disparition entraînerait une diminution de la pollinisation, donc une baisse de la production de fruits et de graines chez ces plantes.
+Les herbivores qui se nourrissent de ces plantes seraient à leur tour affectés, puis les carnivores qui se nourrissent de ces herbivores : c'est un effet en cascade sur tout le réseau trophique.</div>
+    <div class="tip"><b>Mesures de protection de la biodiversité</b>Pour limiter la perte de biodiversité, certains espaces naturels riches en espèces obtiennent le statut de parc naturel ou de réserve naturelle, ce qui les rend très réglementés et protégés, afin de constituer de véritables réserves de biodiversité.</div>
   </div>
 
   <div class="pr"><div class="pb"><div class="pf pf2" id="pb-t2"></div></div><div class="pt2" id="pt-t2">0 / 0</div></div>
@@ -422,20 +422,20 @@ Les herbivores qui se nourrissent de ces plantes seraient a leur tour affectes, 
     <div class="opts">
       <label><input type="radio" name="q21" value="A"> Diversité des écosystèmes, des espèces, et génétique</label>
       <label><input type="radio" name="q21" value="B"> Diversité des plantes, des animaux, et des champignons</label>
-      <label><input type="radio" name="q21" value="C"> Diversité des continents, des océans, et de l atmosphère</label>
+      <label><input type="radio" name="q21" value="C"> Diversité des continents, des océans, et de l'atmosphère</label>
     </div>
-    <button class="btn b2" onclick="check('q21','A','La biodiversite s observe a trois niveaux : la diversite des ecosystemes (variete des milieux), la diversite des especes (nombre d especes), et la diversite genetique (variabilite au sein d une meme espece).','t2')">Vérifier</button>
+    <button class="btn b2" onclick="check('q21','A','La biodiversité s’observe à trois niveaux : la diversité des écosystèmes (variété des milieux), la diversité des espèces (nombre d’espèces), et la diversité génétique (variabilité au sein d’une même espèce).','t2')">Vérifier</button>
     <div class="res" id="q21-r"></div>
   </div>
 <div class="div">⭐⭐ Intermédiaire</div>
 <div class="exo">
     <div class="exo-hd">Q2 <span class="lvl lm">Intermédiaire</span></div>
-    <p>Dans un écosystème marin, une pêche excessive fait fortement diminuer la population de sardines. Explique, en raisonnant sur le réseau trophique, quel pourrait être l effet en cascade de cette diminution sur les thons (qui se nourrissent de sardines) et sur les algues (dont se nourrissent les sardines).</p>
+    <p>Dans un écosystème marin, une pêche excessive fait fortement diminuer la population de sardines. Explique, en raisonnant sur le réseau trophique, quel pourrait être l'effet en cascade de cette diminution sur les thons (qui se nourrissent de sardines) et sur les algues (dont se nourrissent les sardines).</p>
     <button class="bg btn" onclick="toggle('q22')">📋 Correction</button>
     <div class="corr" id="q22">
-      <div class="s">Les sardines sont les consommateurs primaires qui se nourrissent des algues (producteurs), et sont elles-memes la proie des thons (consommateurs secondaires).</div>
-      <div class="s">Si la population de sardines diminue fortement a cause de la peche excessive, les thons auront moins de nourriture disponible, ce qui devrait entrainer une diminution de leur propre population a terme.</div>
-      <div class="s"><span class="hi">A l inverse, les algues, moins consommees par une population reduite de sardines, pourraient se developper de facon plus importante, ce qui illustre bien comment la modification d un seul maillon du reseau trophique (ici les sardines) provoque des effets en cascade sur les autres maillons, aussi bien vers le haut (thons) que vers le bas (algues) de la chaine.</span></div>
+      <div class="s">Les sardines sont les consommateurs primaires qui se nourrissent des algues (producteurs), et sont elles-mêmes la proie des thons (consommateurs secondaires).</div>
+      <div class="s">Si la population de sardines diminue fortement à cause de la pêche excessive, les thons auront moins de nourriture disponible, ce qui devrait entraîner une diminution de leur propre population à terme.</div>
+      <div class="s"><span class="hi">À l'inverse, les algues, moins consommées par une population réduite de sardines, pourraient se développer de façon plus importante, ce qui illustre bien comment la modification d'un seul maillon du réseau trophique (ici les sardines) provoque des effets en cascade sur les autres maillons, aussi bien vers le haut (thons) que vers le bas (algues) de la chaîne.</span></div>
     </div>
   </div>
 </div>
@@ -448,45 +448,45 @@ Les herbivores qui se nourrissent de ces plantes seraient a leur tour affectes, 
   <div class="div">Étude 1 — Construction d'un réseau trophique</div>
 <div class="exo">
     <div class="exo-hd"> <span class="lvl lm">Intermédiaire</span></div>
-    <p>Dans une mare, on observe les espèces suivantes : algue verte, larve d insecte (se nourrissant d algues), grenouille (se nourrissant de larves d insectes), héron (se nourrissant de grenouilles). Construis la chaîne alimentaire correspondante.</p>
+    <p>Dans une mare, on observe les espèces suivantes : algue verte, larve d'insecte (se nourrissant d'algues), grenouille (se nourrissant de larves d'insectes), héron (se nourrissant de grenouilles). Construis la chaîne alimentaire correspondante.</p>
     <button class="bg btn" onclick="toggle('pb1')">📋 Correction</button>
     <div class="corr" id="pb1">
-      <div class="s">L algue verte est le producteur (vegetal chlorophyllien).</div>
-      <div class="s">La larve d insecte se nourrit de l algue : c est le consommateur primaire.</div>
-      <div class="s">La grenouille se nourrit de la larve d insecte : c est le consommateur secondaire.</div>
-      <div class="s"><span class="hi">La chaine alimentaire est : algue verte -> larve d insecte -> grenouille -> heron (consommateur tertiaire, qui se nourrit de la grenouille).</span></div>
+      <div class="s">L'algue verte est le producteur (végétal chlorophyllien).</div>
+      <div class="s">La larve d'insecte se nourrit de l'algue : c'est le consommateur primaire.</div>
+      <div class="s">La grenouille se nourrit de la larve d'insecte : c'est le consommateur secondaire.</div>
+      <div class="s"><span class="hi">La chaîne alimentaire est : algue verte -> larve d'insecte -> grenouille -> héron (consommateur tertiaire, qui se nourrit de la grenouille).</span></div>
     </div>
   </div>
 <div class="div">Étude 2 — Transformation d'une forêt en champ agricole</div>
 <div class="exo">
     <div class="exo-hd"> <span class="lvl lh">Avancé</span></div>
-    <p>Une forêt riche en biodiversité (plusieurs centaines d espèces végétales et animales) est défrichée pour être remplacée par un champ de maïs (une seule espèce cultivée). Explique l effet de cette transformation sur la biodiversité de ce lieu, en identifiant le niveau de biodiversité le plus directement touché.</p>
+    <p>Une forêt riche en biodiversité (plusieurs centaines d'espèces végétales et animales) est défrichée pour être remplacée par un champ de maïs (une seule espèce cultivée). Explique l'effet de cette transformation sur la biodiversité de ce lieu, en identifiant le niveau de biodiversité le plus directement touché.</p>
     <button class="bg btn" onclick="toggle('pb2')">📋 Correction</button>
     <div class="corr" id="pb2">
-      <div class="s">La foret abritait une grande diversite d especes vegetales et animales, interagissant dans un ecosysteme complexe.</div>
-      <div class="s">En remplacant cette foret par un champ de mais (une seule espece cultivee), on reduit considerablement le nombre d especes presentes sur ce lieu.</div>
-      <div class="s"><span class="hi">C est principalement la diversite des especes qui est directement touchee par cette transformation, avec la disparition de nombreuses especes vegetales et animales qui dependaient de l ecosysteme forestier d origine, remplace par un agrosysteme beaucoup plus pauvre en biodiversite.</span></div>
+      <div class="s">La forêt abritait une grande diversité d'espèces végétales et animales, interagissant dans un écosystème complexe.</div>
+      <div class="s">En remplaçant cette forêt par un champ de mais (une seule espèce cultivée), on réduit considérablement le nombre d'espèces présentes sur ce lieu.</div>
+      <div class="s"><span class="hi">C'est principalement la diversité des espèces qui est directement touchée par cette transformation, avec la disparition de nombreuses espèces végétales et animales qui dépendaient de l'écosystème forestier d'origine, remplacé par un agrosystème beaucoup plus pauvre en biodiversité.</span></div>
     </div>
   </div>
 <div class="div">Étude 3 — Espèce invasive dans un lac</div>
 <div class="exo">
     <div class="exo-hd"> <span class="lvl lh">Avancé</span></div>
-    <p>Un poisson prédateur non originaire d une région est introduit accidentellement dans un lac. Ce poisson se nourrit massivement des petits poissons herbivores locaux, qui eux-mêmes limitaient naturellement la prolifération des algues du lac. Décris l effet en cascade probable de cette introduction sur l écosystème du lac.</p>
+    <p>Un poisson prédateur non originaire d'une région est introduit accidentellement dans un lac. Ce poisson se nourrit massivement des petits poissons herbivores locaux, qui eux-mêmes limitaient naturellement la prolifération des algues du lac. Décris l'effet en cascade probable de cette introduction sur l'écosystème du lac.</p>
     <button class="bg btn" onclick="toggle('pb3')">📋 Correction</button>
     <div class="corr" id="pb3">
-      <div class="s">Le nouveau predateur consomme massivement les petits poissons herbivores, ce qui fait diminuer fortement leur population.</div>
-      <div class="s">Ces petits poissons herbivores limitaient naturellement la proliferation des algues en les consommant regulierement.</div>
-      <div class="s"><span class="hi">Avec une population reduite de poissons herbivores, les algues ne sont plus suffisamment consommees et peuvent proliferer de facon excessive dans le lac, ce qui illustre un effet en cascade provoque par l introduction d une seule espece etrangere dans cet ecosysteme.</span></div>
+      <div class="s">Le nouveau prédateur consomme massivement les petits poissons herbivores, ce qui fait diminuer fortement leur population.</div>
+      <div class="s">Ces petits poissons herbivores limitaient naturellement la prolifération des algues en les consommant régulièrement.</div>
+      <div class="s"><span class="hi">Avec une population réduite de poissons herbivores, les algues ne sont plus suffisamment consommées et peuvent proliférer de façon excessive dans le lac, ce qui illustre un effet en cascade provoqué par l'introduction d'une seule espèce étrangère dans cet écosystème.</span></div>
     </div>
   </div>
 <div class="div">Étude 4 — Réserve naturelle et protection</div>
 <div class="exo">
     <div class="exo-hd"> <span class="lvl lm">Intermédiaire</span></div>
-    <p>Une zone humide abritant de nombreuses espèces d oiseaux migrateurs rares est menacée par un projet de construction immobilière. Des associations demandent son classement en réserve naturelle. Explique en quoi ce statut permettrait de protéger la biodiversité de ce lieu.</p>
+    <p>Une zone humide abritant de nombreuses espèces d'oiseaux migrateurs rares est menacée par un projet de construction immobilière. Des associations demandent son classement en réserve naturelle. Explique en quoi ce statut permettrait de protéger la biodiversité de ce lieu.</p>
     <button class="bg btn" onclick="toggle('pb4')">📋 Correction</button>
     <div class="corr" id="pb4">
-      <div class="s">Une reserve naturelle est un espace tres reglemente et protege, cree specifiquement pour preserver les especes et les milieux qui s y trouvent.</div>
-      <div class="s"><span class="hi">En obtenant ce statut, la zone humide serait proteges des activites destructrices comme la construction immobiliere, ce qui permettrait de preserver l habitat des oiseaux migrateurs rares et de maintenir la biodiversite de ce lieu, qui constituerait alors une veritable reserve de biodiversite.</span></div>
+      <div class="s">Une réserve naturelle est un espace très réglementé et protégé, créé spécifiquement pour préserver les espèces et les milieux qui s'y trouvent.</div>
+      <div class="s"><span class="hi">En obtenant ce statut, la zone humide serait protégés des activités destructrices comme la construction immobilière, ce qui permettrait de préserver l'habitat des oiseaux migrateurs rares et de maintenir la biodiversité de ce lieu, qui constituerait alors une véritable réserve de biodiversité.</span></div>
     </div>
   </div>
 </div>
@@ -512,15 +512,15 @@ Les herbivores qui se nourrissent de ces plantes seraient a leur tour affectes, 
     <div class="cehd"><div class="cen cen2">Exercice 1 — Chaîne alimentaire</div><div class="cpts cpts2">5 pts</div></div>
     
     <div class="csub">
-      <b> — 5 pts</b>On donne les elements suivants : ble, souris, hibou, champignon decomposeur. Construis la chaine alimentaire correspondante, en identifiant le role de chaque element.
+      <b> — 5 pts</b>On donne les éléments suivants : blé, souris, hibou, champignon décomposeur. Construis la chaîne alimentaire correspondante, en identifiant le rôle de chaque élément.
       <div class="ans xt">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc1')">📋 Correction </button>
-    <div class="cco" id="cc1"><div class="ccoh">✔ Correction — Barème : 1 pt par element correctement identifie et place</div><div class="ccob">
-      <span class="l">Le ble est le producteur (vegetal chlorophyllien).</span>
-      <span class="l">La souris se nourrit du ble : c est le consommateur primaire.</span>
-      <span class="l">Le hibou se nourrit de la souris : c est le consommateur secondaire.</span>
-      <span class="l"><span class="hi">La chaine alimentaire est : ble -> souris -> hibou -> champignon decomposeur.</span></span>
+    <div class="cco" id="cc1"><div class="ccoh">✔ Correction — Barème : 1 pt par élément correctement identifié et placé</div><div class="ccob">
+      <span class="l">Le blé est le producteur (végétal chlorophyllien).</span>
+      <span class="l">La souris se nourrit du blé : c'est le consommateur primaire.</span>
+      <span class="l">Le hibou se nourrit de la souris : c'est le consommateur secondaire.</span>
+      <span class="l"><span class="hi">La chaîne alimentaire est : blé -> souris -> hibou -> champignon décomposeur.</span></span>
     </div></div>
   </div>
 
@@ -528,13 +528,13 @@ Les herbivores qui se nourrissent de ces plantes seraient a leur tour affectes, 
     <div class="cehd"><div class="cen cen2">Exercice 2 — Réseau trophique</div><div class="cpts cpts2">4 pts</div></div>
     
     <div class="csub">
-      <b> — 4 pts</b>Explique la difference entre une chaine alimentaire et un reseau trophique.
+      <b> — 4 pts</b>Explique la différence entre une chaîne alimentaire et un réseau trophique.
       <div class="ans tall">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc2')">📋 Correction </button>
-    <div class="cco" id="cc2"><div class="ccoh">✔ Correction — Barème : 2 pts par definition correcte</div><div class="ccob">
-      <span class="l">Une chaine alimentaire est une suite lineaire simple d etres vivants, ou chacun est mange par le suivant.</span>
-      <span class="l"><span class="hi">Un reseau trophique est l ensemble de plusieurs chaines alimentaires interconnectees ayant un ou plusieurs maillons en commun, ce qui represente de facon plus realiste les relations alimentaires complexes d un ecosysteme.</span></span>
+    <div class="cco" id="cc2"><div class="ccoh">✔ Correction — Barème : 2 pts par définition correcte</div><div class="ccob">
+      <span class="l">Une chaîne alimentaire est une suite linéaire simple d'êtres vivants, où chacun est mangé par le suivant.</span>
+      <span class="l"><span class="hi">Un réseau trophique est l'ensemble de plusieurs chaînes alimentaires interconnectées ayant un ou plusieurs maillons en commun, ce qui représente de façon plus réaliste les relations alimentaires complexes d'un écosystème.</span></span>
     </div></div>
   </div>
 
@@ -542,14 +542,14 @@ Les herbivores qui se nourrissent de ces plantes seraient a leur tour affectes, 
     <div class="cehd"><div class="cen cen2">Exercice 3 — Les niveaux de biodiversité</div><div class="cpts cpts2">6 pts</div></div>
     
     <div class="csub">
-      <b> — 6 pts</b>Cite et explique brievement les trois niveaux de la biodiversite.
+      <b> — 6 pts</b>Cite et explique brièvement les trois niveaux de la biodiversité.
       <div class="ans xt">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc3')">📋 Correction </button>
-    <div class="cco" id="cc3"><div class="ccoh">✔ Correction — Barème : 2 pts par niveau correctement cite et explique</div><div class="ccob">
-      <span class="l">La diversite des ecosystemes : la variete des milieux de vie presents sur Terre (forets, oceans, deserts...).</span>
-      <span class="l">La diversite des especes : le nombre d especes differentes presentes dans un milieu donne.</span>
-      <span class="l"><span class="hi">La diversite genetique : la variabilite genetique existant entre les individus d une meme espece.</span></span>
+    <div class="cco" id="cc3"><div class="ccoh">✔ Correction — Barème : 2 pts par niveau correctement cité et expliqué</div><div class="ccob">
+      <span class="l">La diversité des écosystèmes : la variété des milieux de vie présents sur Terre (forêts, océans, déserts...).</span>
+      <span class="l">La diversité des espèces : le nombre d'espèces différentes présentes dans un milieu donné.</span>
+      <span class="l"><span class="hi">La diversité génétique : la variabilité génétique existant entre les individus d'une même espèce.</span></span>
     </div></div>
   </div>
 
@@ -557,14 +557,14 @@ Les herbivores qui se nourrissent de ces plantes seraient a leur tour affectes, 
     <div class="cehd"><div class="cen cen2">Exercice 4 — Problème d'effet en cascade</div><div class="cpts cpts2">5 pts</div></div>
     
     <div class="csub">
-      <b> — 5 pts</b>Une maladie fait disparaitre une grande partie des lapins d un ecosysteme. Ces lapins etaient consommes par les renards et se nourrissaient eux-memes d herbe. Decris l effet en cascade probable de cette disparition sur les renards et sur l herbe.
+      <b> — 5 pts</b>Une maladie fait disparaître une grande partie des lapins d'un écosystème. Ces lapins étaient consommés par les renards et se nourrissaient eux-mêmes d'herbe. Décris l'effet en cascade probable de cette disparition sur les renards et sur l'herbe.
       <div class="ans xt">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc4')">📋 Correction </button>
-    <div class="cco" id="cc4"><div class="ccoh">✔ Correction — Barème : 2 pts effet sur les renards, 3 pts effet sur l herbe et conclusion</div><div class="ccob">
-      <span class="l">Les renards, qui se nourrissaient des lapins, auront moins de nourriture disponible, ce qui devrait entrainer une diminution de leur propre population a terme.</span>
-      <span class="l">L herbe, moins consommee par une population reduite de lapins, pourrait se developper de facon plus importante dans cet ecosysteme.</span>
-      <span class="l"><span class="hi">Cet exemple illustre un effet en cascade : la disparition d un seul maillon (les lapins) impacte a la fois les especes situees au-dessus (renards, qui diminuent) et en dessous (herbe, qui prolifere) dans le reseau trophique.</span></span>
+    <div class="cco" id="cc4"><div class="ccoh">✔ Correction — Barème : 2 pts effet sur les renards, 3 pts effet sur l'herbe et conclusion</div><div class="ccob">
+      <span class="l">Les renards, qui se nourrissaient des lapins, auront moins de nourriture disponible, ce qui devrait entraîner une diminution de leur propre population à terme.</span>
+      <span class="l">L'herbe, moins consommée par une population réduite de lapins, pourrait se développer de façon plus importante dans cet écosystème.</span>
+      <span class="l"><span class="hi">Cet exemple illustre un effet en cascade : la disparition d'un seul maillon (les lapins) impacte à la fois les espèces situées au-dessus (renards, qui diminuent) et en dessous (herbe, qui prolifère) dans le réseau trophique.</span></span>
     </div></div>
   </div>
 </div>

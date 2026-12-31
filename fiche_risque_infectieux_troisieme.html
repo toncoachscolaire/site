@@ -228,7 +228,7 @@ function check(id,cor,ex,s){
   const ch=document.getElementsByName(id);let sel=null;
   for(let c of ch)if(c.checked)sel=c.value;
   const r=document.getElementById(id+'-r');
-  if(!sel){r.innerHTML="<span class='bad-l'>&#9888; Choisis une reponse !</span>";r.className='res bad';r.style.display='block';return;}
+  if(!sel){r.innerHTML="<span class='bad-l'>&#9888; Choisis une réponse !</span>";r.className='res bad';r.style.display='block';return;}
   if(ans[id])return;ans[id]=true;tot[s]++;ta++;
   if(sel===cor){sc[s]++;tc2++;r.innerHTML="<span class='ok-l'>&#10004; Correct !</span><div class='expl'>"+ex+"</div>";r.className='res ok';}
   else{r.innerHTML="<span class='bad-l'>&#10008; Incorrect. Consulte la correction.</span><div class='expl'>"+ex+"</div>";r.className='res bad';}
@@ -238,7 +238,7 @@ function checkF(id,cor,ex,s){
   const inp=document.getElementById(id+'-i'),r=document.getElementById(id+'-r');
   const val=inp.value.trim().toLowerCase().replace(/\s+/g,'').replace(/,/g,'.');
   const a=cor.split('|').map(v=>v.trim().toLowerCase().replace(/\s+/g,'').replace(/,/g,'.'));
-  if(!val){r.innerHTML="<span class='bad-l'>&#9888; Ecris ta reponse !</span>";r.className='res bad';r.style.display='block';return;}
+  if(!val){r.innerHTML="<span class='bad-l'>&#9888; Écris ta réponse !</span>";r.className='res bad';r.style.display='block';return;}
   if(ans[id])return;ans[id]=true;tot[s]++;ta++;
   if(a.includes(val)){sc[s]++;tc2++;r.innerHTML="<span class='ok-l'>&#10004; Correct !</span><div class='expl'>"+ex+"</div>";r.className='res ok';}
   else{r.innerHTML="<span class='bad-l'>&#10008; Incorrect. Consulte la correction ci-dessous.</span><div class='expl'>"+ex+"</div>";r.className='res bad';}
@@ -308,16 +308,16 @@ window.onload=()=>showTab('t1');
 
   <div class="cours c1">
     <div class="clbl">📖 Bactéries et virus, deux types de micro-organismes</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Un micro-organisme (ou microbe) est un etre vivant invisible a l oeil nu, observable uniquement au microscope. La plupart des micro-organismes presents dans notre environnement sont inoffensifs, voire utiles (comme la flore intestinale). Certains, appeles agents pathogenes, provoquent des maladies infectieuses lorsqu ils se multiplient dans l organisme.</p>
-    <span class="form f1">Bacterie : etre vivant unicellulaire, capable de se multiplier seul dans l organisme</span>
-    <span class="form f1">Virus : element beaucoup plus petit qu une bacterie, incapable de se multiplier seul (il doit utiliser une cellule hote)</span>
+    <p style="font-size:.89rem;margin-bottom:8px">Un micro-organisme (ou microbe) est un être vivant invisible à l'œil nu, observable uniquement au microscope. La plupart des micro-organismes présents dans notre environnement sont inoffensifs, voire utiles (comme la flore intestinale). Certains, appelés agents pathogènes, provoquent des maladies infectieuses lorsqu'ils se multiplient dans l'organisme.</p>
+    <span class="form f1">Bactérie : être vivant unicellulaire, capable de se multiplier seul dans l'organisme</span>
+    <span class="form f1">Virus : élément beaucoup plus petit qu'une bactérie, incapable de se multiplier seul (il doit utiliser une cellule hôte)</span>
     <table class="ctbl">
       <tr><th>Caractéristique</th><th>Bactérie</th><th>Virus</th></tr>
       <tr><td class="lab">Taille</td><td>Plus grande (visible au microscope optique)</td><td>Beaucoup plus petit</td></tr>
-      <tr><td class="lab">Multiplication</td><td>Seule, par division</td><td>Necessite une cellule hote</td></tr>
+      <tr><td class="lab">Multiplication</td><td>Seule, par division</td><td>Nécessite une cellule hôte</td></tr>
       <tr><td class="lab">Efficacité des antibiotiques</td><td>Oui</td><td>Non</td></tr>
     </table>
-    <div class="tip"><b>Piège fréquent au brevet</b>Les antibiotiques sont efficaces UNIQUEMENT contre les bacteries, jamais contre les virus (comme celui du rhume ou de la grippe). Prendre un antibiotique lors d une infection virale n a donc aucun effet sur le virus, et peut favoriser l apparition de bacteries resistantes aux antibiotiques.</div>
+    <div class="tip"><b>Piège fréquent au brevet</b>Les antibiotiques sont efficaces UNIQUEMENT contre les bactéries, jamais contre les virus (comme celui du rhume ou de la grippe). Prendre un antibiotique lors d'une infection virale n'a donc aucun effet sur le virus, et peut favoriser l'apparition de bactéries résistantes aux antibiotiques.</div>
   <!-- schema:debut:microbes --><div class="schema-bloc"><div class="schema-titre">🔍 Schéma : Bactérie et virus : ne pas les confondre</div><div class="schema-corps"><div class="schema-svg" style="width:100%;max-width:520px;padding:6px;margin:0 auto;box-sizing:border-box"><svg style="width:100%" viewBox="0 0 480 350" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="À gauche une bactérie, une cellule qui se divise seule ; à droite un virus, beaucoup plus petit, qui doit entrer dans une cellule pour se multiplier."><rect x="0" y="0" width="480" height="350" rx="10" fill="#f8fafc" stroke="none" stroke-width="2" opacity="1"/><text x="120" y="28" font-size="18" font-weight="700" fill="#15803d" text-anchor="middle" font-family="Outfit,sans-serif">Bactérie</text><text x="380" y="28" font-size="18" font-weight="700" fill="#be123c" text-anchor="middle" font-family="Outfit,sans-serif">Virus</text><path d="M258 14 V336" fill="none" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6,5"/><g transform="translate(112 92) scale(1)"><path d="M88 6 q14 -16 26 0 t26 0" fill="none" stroke="#15803d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><rect x="-90" y="-42" width="180" height="84" rx="42" fill="#bbf7d0" stroke="#15803d" stroke-width="6" opacity="1"/><path d="M-50 0 C-56 -26 -20 -24 -8 -10 S30 -24 40 -4 S14 24 -4 12 S-46 24 -50 0Z" fill="none" stroke="#7c3aed" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" /><circle cx="-62" cy="-18" r="3.5" fill="#16a34a" stroke="none" stroke-width="2"/><circle cx="-64" cy="16" r="3.5" fill="#16a34a" stroke="none" stroke-width="2"/><circle cx="58" cy="-18" r="3.5" fill="#16a34a" stroke="none" stroke-width="2"/><circle cx="62" cy="14" r="3.5" fill="#16a34a" stroke="none" stroke-width="2"/><circle cx="20" cy="26" r="3.5" fill="#16a34a" stroke="none" stroke-width="2"/><circle cx="-20" cy="28" r="3.5" fill="#16a34a" stroke="none" stroke-width="2"/><circle cx="4" cy="-28" r="3.5" fill="#16a34a" stroke="none" stroke-width="2"/></g><g transform="translate(380 92) scale(1)"><path d="M24 0 L36 0" fill="none" stroke="#be123c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><circle cx="38" cy="0" r="4" fill="#be123c" stroke="none" stroke-width="2"/><path d="M19 14 L29 21" fill="none" stroke="#be123c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><circle cx="31" cy="22" r="4" fill="#be123c" stroke="none" stroke-width="2"/><path d="M7 23 L11 34" fill="none" stroke="#be123c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><circle cx="12" cy="36" r="4" fill="#be123c" stroke="none" stroke-width="2"/><path d="M-7 23 L-11 34" fill="none" stroke="#be123c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><circle cx="-12" cy="36" r="4" fill="#be123c" stroke="none" stroke-width="2"/><path d="M-19 14 L-29 21" fill="none" stroke="#be123c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><circle cx="-31" cy="22" r="4" fill="#be123c" stroke="none" stroke-width="2"/><path d="M-24 0 L-36 0" fill="none" stroke="#be123c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><circle cx="-38" cy="0" r="4" fill="#be123c" stroke="none" stroke-width="2"/><path d="M-19 -14 L-29 -21" fill="none" stroke="#be123c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><circle cx="-31" cy="-22" r="4" fill="#be123c" stroke="none" stroke-width="2"/><path d="M-7 -23 L-11 -34" fill="none" stroke="#be123c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><circle cx="-12" cy="-36" r="4" fill="#be123c" stroke="none" stroke-width="2"/><path d="M7 -23 L11 -34" fill="none" stroke="#be123c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><circle cx="12" cy="-36" r="4" fill="#be123c" stroke="none" stroke-width="2"/><path d="M19 -14 L29 -21" fill="none" stroke="#be123c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><circle cx="31" cy="-22" r="4" fill="#be123c" stroke="none" stroke-width="2"/><circle cx="0" cy="0" r="26" fill="#fecdd3" stroke="#be123c" stroke-width="4"/><path d="M-12 -4 q6 -12 12 0 t12 0 M-10 9 q5 -9 10 0 t10 0" fill="none" stroke="#7c3aed" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /></g><circle cx="30" cy="146" r="13" fill="#1e293b" stroke="#fff" stroke-width="2"/><text x="30" y="146" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" font-family="Outfit,sans-serif">1</text><path d="M42 138 L76 104" fill="none" stroke="#1e293b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><circle cx="318" cy="146" r="13" fill="#1e293b" stroke="#fff" stroke-width="2"/><text x="318" y="146" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" font-family="Outfit,sans-serif">2</text><path d="M328 137 L368 98" fill="none" stroke="#1e293b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><text x="120" y="182" font-size="14" font-weight="700" fill="#1e293b" text-anchor="middle" font-family="Outfit,sans-serif">Elle se divise seule</text><g transform="translate(58 240) scale(0.4)"><path d="M88 6 q14 -16 26 0 t26 0" fill="none" stroke="#15803d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><rect x="-90" y="-42" width="180" height="84" rx="42" fill="#bbf7d0" stroke="#15803d" stroke-width="6" opacity="1"/><path d="M-50 0 C-56 -26 -20 -24 -8 -10 S30 -24 40 -4 S14 24 -4 12 S-46 24 -50 0Z" fill="none" stroke="#7c3aed" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" /><circle cx="-62" cy="-18" r="3.5" fill="#16a34a" stroke="none" stroke-width="2"/><circle cx="-64" cy="16" r="3.5" fill="#16a34a" stroke="none" stroke-width="2"/><circle cx="58" cy="-18" r="3.5" fill="#16a34a" stroke="none" stroke-width="2"/><circle cx="62" cy="14" r="3.5" fill="#16a34a" stroke="none" stroke-width="2"/><circle cx="20" cy="26" r="3.5" fill="#16a34a" stroke="none" stroke-width="2"/><circle cx="-20" cy="28" r="3.5" fill="#16a34a" stroke="none" stroke-width="2"/><circle cx="4" cy="-28" r="3.5" fill="#16a34a" stroke="none" stroke-width="2"/></g><path d="M110 240 L132 240" fill="none" stroke="#1e293b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><polygon points="142,240 129,234 129,246" fill="#1e293b"/><g transform="translate(194 214) scale(0.4)"><path d="M88 6 q14 -16 26 0 t26 0" fill="none" stroke="#15803d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><rect x="-90" y="-42" width="180" height="84" rx="42" fill="#bbf7d0" stroke="#15803d" stroke-width="6" opacity="1"/><path d="M-50 0 C-56 -26 -20 -24 -8 -10 S30 -24 40 -4 S14 24 -4 12 S-46 24 -50 0Z" fill="none" stroke="#7c3aed" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" /><circle cx="-62" cy="-18" r="3.5" fill="#16a34a" stroke="none" stroke-width="2"/><circle cx="-64" cy="16" r="3.5" fill="#16a34a" stroke="none" stroke-width="2"/><circle cx="58" cy="-18" r="3.5" fill="#16a34a" stroke="none" stroke-width="2"/><circle cx="62" cy="14" r="3.5" fill="#16a34a" stroke="none" stroke-width="2"/><circle cx="20" cy="26" r="3.5" fill="#16a34a" stroke="none" stroke-width="2"/><circle cx="-20" cy="28" r="3.5" fill="#16a34a" stroke="none" stroke-width="2"/><circle cx="4" cy="-28" r="3.5" fill="#16a34a" stroke="none" stroke-width="2"/></g><g transform="translate(194 268) scale(0.4)"><path d="M88 6 q14 -16 26 0 t26 0" fill="none" stroke="#15803d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><rect x="-90" y="-42" width="180" height="84" rx="42" fill="#bbf7d0" stroke="#15803d" stroke-width="6" opacity="1"/><path d="M-50 0 C-56 -26 -20 -24 -8 -10 S30 -24 40 -4 S14 24 -4 12 S-46 24 -50 0Z" fill="none" stroke="#7c3aed" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" /><circle cx="-62" cy="-18" r="3.5" fill="#16a34a" stroke="none" stroke-width="2"/><circle cx="-64" cy="16" r="3.5" fill="#16a34a" stroke="none" stroke-width="2"/><circle cx="58" cy="-18" r="3.5" fill="#16a34a" stroke="none" stroke-width="2"/><circle cx="62" cy="14" r="3.5" fill="#16a34a" stroke="none" stroke-width="2"/><circle cx="20" cy="26" r="3.5" fill="#16a34a" stroke="none" stroke-width="2"/><circle cx="-20" cy="28" r="3.5" fill="#16a34a" stroke="none" stroke-width="2"/><circle cx="4" cy="-28" r="3.5" fill="#16a34a" stroke="none" stroke-width="2"/></g><text x="368" y="182" font-size="14" font-weight="700" fill="#1e293b" text-anchor="middle" font-family="Outfit,sans-serif">Il lui faut une cellule</text><g transform="translate(284 240) scale(0.36)"><path d="M24 0 L36 0" fill="none" stroke="#be123c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><circle cx="38" cy="0" r="4" fill="#be123c" stroke="none" stroke-width="2"/><path d="M19 14 L29 21" fill="none" stroke="#be123c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><circle cx="31" cy="22" r="4" fill="#be123c" stroke="none" stroke-width="2"/><path d="M7 23 L11 34" fill="none" stroke="#be123c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><circle cx="12" cy="36" r="4" fill="#be123c" stroke="none" stroke-width="2"/><path d="M-7 23 L-11 34" fill="none" stroke="#be123c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><circle cx="-12" cy="36" r="4" fill="#be123c" stroke="none" stroke-width="2"/><path d="M-19 14 L-29 21" fill="none" stroke="#be123c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><circle cx="-31" cy="22" r="4" fill="#be123c" stroke="none" stroke-width="2"/><path d="M-24 0 L-36 0" fill="none" stroke="#be123c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><circle cx="-38" cy="0" r="4" fill="#be123c" stroke="none" stroke-width="2"/><path d="M-19 -14 L-29 -21" fill="none" stroke="#be123c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><circle cx="-31" cy="-22" r="4" fill="#be123c" stroke="none" stroke-width="2"/><path d="M-7 -23 L-11 -34" fill="none" stroke="#be123c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><circle cx="-12" cy="-36" r="4" fill="#be123c" stroke="none" stroke-width="2"/><path d="M7 -23 L11 -34" fill="none" stroke="#be123c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><circle cx="12" cy="-36" r="4" fill="#be123c" stroke="none" stroke-width="2"/><path d="M19 -14 L29 -21" fill="none" stroke="#be123c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><circle cx="31" cy="-22" r="4" fill="#be123c" stroke="none" stroke-width="2"/><circle cx="0" cy="0" r="26" fill="#fecdd3" stroke="#be123c" stroke-width="4"/><path d="M-12 -4 q6 -12 12 0 t12 0 M-10 9 q5 -9 10 0 t10 0" fill="none" stroke="#7c3aed" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /></g><path d="M300 240 L312 240" fill="none" stroke="#1e293b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><polygon points="322,240 309,234 309,246" fill="#1e293b"/><ellipse cx="388" cy="246" rx="62" ry="48" fill="#fef3c7" stroke="#d97706" stroke-width="3"/><circle cx="400" cy="262" r="13" fill="#ddd6fe" stroke="#7c3aed" stroke-width="2"/><g transform="translate(356 238) scale(0.3)"><path d="M24 0 L36 0" fill="none" stroke="#be123c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><circle cx="38" cy="0" r="4" fill="#be123c" stroke="none" stroke-width="2"/><path d="M19 14 L29 21" fill="none" stroke="#be123c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><circle cx="31" cy="22" r="4" fill="#be123c" stroke="none" stroke-width="2"/><path d="M7 23 L11 34" fill="none" stroke="#be123c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><circle cx="12" cy="36" r="4" fill="#be123c" stroke="none" stroke-width="2"/><path d="M-7 23 L-11 34" fill="none" stroke="#be123c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><circle cx="-12" cy="36" r="4" fill="#be123c" stroke="none" stroke-width="2"/><path d="M-19 14 L-29 21" fill="none" stroke="#be123c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><circle cx="-31" cy="22" r="4" fill="#be123c" stroke="none" stroke-width="2"/><path d="M-24 0 L-36 0" fill="none" stroke="#be123c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><circle cx="-38" cy="0" r="4" fill="#be123c" stroke="none" stroke-width="2"/><path d="M-19 -14 L-29 -21" fill="none" stroke="#be123c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><circle cx="-31" cy="-22" r="4" fill="#be123c" stroke="none" stroke-width="2"/><path d="M-7 -23 L-11 -34" fill="none" stroke="#be123c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><circle cx="-12" cy="-36" r="4" fill="#be123c" stroke="none" stroke-width="2"/><path d="M7 -23 L11 -34" fill="none" stroke="#be123c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><circle cx="12" cy="-36" r="4" fill="#be123c" stroke="none" stroke-width="2"/><path d="M19 -14 L29 -21" fill="none" stroke="#be123c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><circle cx="31" cy="-22" r="4" fill="#be123c" stroke="none" stroke-width="2"/><circle cx="0" cy="0" r="26" fill="#fecdd3" stroke="#be123c" stroke-width="4"/><path d="M-12 -4 q6 -12 12 0 t12 0 M-10 9 q5 -9 10 0 t10 0" fill="none" stroke="#7c3aed" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /></g><g transform="translate(384 222) scale(0.3)"><path d="M24 0 L36 0" fill="none" stroke="#be123c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><circle cx="38" cy="0" r="4" fill="#be123c" stroke="none" stroke-width="2"/><path d="M19 14 L29 21" fill="none" stroke="#be123c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><circle cx="31" cy="22" r="4" fill="#be123c" stroke="none" stroke-width="2"/><path d="M7 23 L11 34" fill="none" stroke="#be123c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><circle cx="12" cy="36" r="4" fill="#be123c" stroke="none" stroke-width="2"/><path d="M-7 23 L-11 34" fill="none" stroke="#be123c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><circle cx="-12" cy="36" r="4" fill="#be123c" stroke="none" stroke-width="2"/><path d="M-19 14 L-29 21" fill="none" stroke="#be123c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><circle cx="-31" cy="22" r="4" fill="#be123c" stroke="none" stroke-width="2"/><path d="M-24 0 L-36 0" fill="none" stroke="#be123c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><circle cx="-38" cy="0" r="4" fill="#be123c" stroke="none" stroke-width="2"/><path d="M-19 -14 L-29 -21" fill="none" stroke="#be123c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><circle cx="-31" cy="-22" r="4" fill="#be123c" stroke="none" stroke-width="2"/><path d="M-7 -23 L-11 -34" fill="none" stroke="#be123c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><circle cx="-12" cy="-36" r="4" fill="#be123c" stroke="none" stroke-width="2"/><path d="M7 -23 L11 -34" fill="none" stroke="#be123c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><circle cx="12" cy="-36" r="4" fill="#be123c" stroke="none" stroke-width="2"/><path d="M19 -14 L29 -21" fill="none" stroke="#be123c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><circle cx="31" cy="-22" r="4" fill="#be123c" stroke="none" stroke-width="2"/><circle cx="0" cy="0" r="26" fill="#fecdd3" stroke="#be123c" stroke-width="4"/><path d="M-12 -4 q6 -12 12 0 t12 0 M-10 9 q5 -9 10 0 t10 0" fill="none" stroke="#7c3aed" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /></g><g transform="translate(418 232) scale(0.3)"><path d="M24 0 L36 0" fill="none" stroke="#be123c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><circle cx="38" cy="0" r="4" fill="#be123c" stroke="none" stroke-width="2"/><path d="M19 14 L29 21" fill="none" stroke="#be123c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><circle cx="31" cy="22" r="4" fill="#be123c" stroke="none" stroke-width="2"/><path d="M7 23 L11 34" fill="none" stroke="#be123c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><circle cx="12" cy="36" r="4" fill="#be123c" stroke="none" stroke-width="2"/><path d="M-7 23 L-11 34" fill="none" stroke="#be123c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><circle cx="-12" cy="36" r="4" fill="#be123c" stroke="none" stroke-width="2"/><path d="M-19 14 L-29 21" fill="none" stroke="#be123c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><circle cx="-31" cy="22" r="4" fill="#be123c" stroke="none" stroke-width="2"/><path d="M-24 0 L-36 0" fill="none" stroke="#be123c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><circle cx="-38" cy="0" r="4" fill="#be123c" stroke="none" stroke-width="2"/><path d="M-19 -14 L-29 -21" fill="none" stroke="#be123c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><circle cx="-31" cy="-22" r="4" fill="#be123c" stroke="none" stroke-width="2"/><path d="M-7 -23 L-11 -34" fill="none" stroke="#be123c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><circle cx="-12" cy="-36" r="4" fill="#be123c" stroke="none" stroke-width="2"/><path d="M7 -23 L11 -34" fill="none" stroke="#be123c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><circle cx="12" cy="-36" r="4" fill="#be123c" stroke="none" stroke-width="2"/><path d="M19 -14 L29 -21" fill="none" stroke="#be123c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><circle cx="31" cy="-22" r="4" fill="#be123c" stroke="none" stroke-width="2"/><circle cx="0" cy="0" r="26" fill="#fecdd3" stroke="#be123c" stroke-width="4"/><path d="M-12 -4 q6 -12 12 0 t12 0 M-10 9 q5 -9 10 0 t10 0" fill="none" stroke="#7c3aed" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /></g><g transform="translate(366 268) scale(0.3)"><path d="M24 0 L36 0" fill="none" stroke="#be123c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><circle cx="38" cy="0" r="4" fill="#be123c" stroke="none" stroke-width="2"/><path d="M19 14 L29 21" fill="none" stroke="#be123c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><circle cx="31" cy="22" r="4" fill="#be123c" stroke="none" stroke-width="2"/><path d="M7 23 L11 34" fill="none" stroke="#be123c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><circle cx="12" cy="36" r="4" fill="#be123c" stroke="none" stroke-width="2"/><path d="M-7 23 L-11 34" fill="none" stroke="#be123c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><circle cx="-12" cy="36" r="4" fill="#be123c" stroke="none" stroke-width="2"/><path d="M-19 14 L-29 21" fill="none" stroke="#be123c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><circle cx="-31" cy="22" r="4" fill="#be123c" stroke="none" stroke-width="2"/><path d="M-24 0 L-36 0" fill="none" stroke="#be123c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><circle cx="-38" cy="0" r="4" fill="#be123c" stroke="none" stroke-width="2"/><path d="M-19 -14 L-29 -21" fill="none" stroke="#be123c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><circle cx="-31" cy="-22" r="4" fill="#be123c" stroke="none" stroke-width="2"/><path d="M-7 -23 L-11 -34" fill="none" stroke="#be123c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><circle cx="-12" cy="-36" r="4" fill="#be123c" stroke="none" stroke-width="2"/><path d="M7 -23 L11 -34" fill="none" stroke="#be123c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><circle cx="12" cy="-36" r="4" fill="#be123c" stroke="none" stroke-width="2"/><path d="M19 -14 L29 -21" fill="none" stroke="#be123c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><circle cx="31" cy="-22" r="4" fill="#be123c" stroke="none" stroke-width="2"/><circle cx="0" cy="0" r="26" fill="#fecdd3" stroke="#be123c" stroke-width="4"/><path d="M-12 -4 q6 -12 12 0 t12 0 M-10 9 q5 -9 10 0 t10 0" fill="none" stroke="#7c3aed" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /></g><g transform="translate(432 258) scale(0.3)"><path d="M24 0 L36 0" fill="none" stroke="#be123c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><circle cx="38" cy="0" r="4" fill="#be123c" stroke="none" stroke-width="2"/><path d="M19 14 L29 21" fill="none" stroke="#be123c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><circle cx="31" cy="22" r="4" fill="#be123c" stroke="none" stroke-width="2"/><path d="M7 23 L11 34" fill="none" stroke="#be123c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><circle cx="12" cy="36" r="4" fill="#be123c" stroke="none" stroke-width="2"/><path d="M-7 23 L-11 34" fill="none" stroke="#be123c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><circle cx="-12" cy="36" r="4" fill="#be123c" stroke="none" stroke-width="2"/><path d="M-19 14 L-29 21" fill="none" stroke="#be123c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><circle cx="-31" cy="22" r="4" fill="#be123c" stroke="none" stroke-width="2"/><path d="M-24 0 L-36 0" fill="none" stroke="#be123c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><circle cx="-38" cy="0" r="4" fill="#be123c" stroke="none" stroke-width="2"/><path d="M-19 -14 L-29 -21" fill="none" stroke="#be123c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><circle cx="-31" cy="-22" r="4" fill="#be123c" stroke="none" stroke-width="2"/><path d="M-7 -23 L-11 -34" fill="none" stroke="#be123c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><circle cx="-12" cy="-36" r="4" fill="#be123c" stroke="none" stroke-width="2"/><path d="M7 -23 L11 -34" fill="none" stroke="#be123c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><circle cx="12" cy="-36" r="4" fill="#be123c" stroke="none" stroke-width="2"/><path d="M19 -14 L29 -21" fill="none" stroke="#be123c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><circle cx="31" cy="-22" r="4" fill="#be123c" stroke="none" stroke-width="2"/><circle cx="0" cy="0" r="26" fill="#fecdd3" stroke="#be123c" stroke-width="4"/><path d="M-12 -4 q6 -12 12 0 t12 0 M-10 9 q5 -9 10 0 t10 0" fill="none" stroke="#7c3aed" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /></g><circle cx="24" cy="316" r="13" fill="#1e293b" stroke="#fff" stroke-width="2"/><text x="24" y="316" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" font-family="Outfit,sans-serif">3</text><text x="44" y="321" font-size="14" font-weight="700" fill="#1e293b" text-anchor="start" font-family="Outfit,sans-serif">Antibiotique efficace</text><circle cx="280" cy="316" r="13" fill="#1e293b" stroke="#fff" stroke-width="2"/><text x="280" y="316" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" font-family="Outfit,sans-serif">4</text><text x="300" y="321" font-size="14" font-weight="700" fill="#1e293b" text-anchor="start" font-family="Outfit,sans-serif">Antibiotique inutile</text></svg></div><div class="schema-legendes" style="flex-basis:100%"><div class="schema-legende"><span class="schema-num" style="background:#1e293b">1</span><span><b>Une bactérie est une cellule.</b> Elle contient son ADN (en violet) et mesure environ un millième de millimètre.</span></div>
 <div class="schema-legende"><span class="schema-num" style="background:#1e293b">2</span><span><b>Un virus n'est pas une cellule.</b> C'est une coque qui protège un matériel génétique. Il est en général 10 à 100 fois plus petit.</span></div>
 <div class="schema-legende"><span class="schema-num" style="background:#1e293b">3</span><span><b>Contre une bactérie,</b> le médecin peut prescrire un antibiotique.</span></div>
@@ -326,17 +326,17 @@ window.onload=()=>showTab('t1');
 
   <div class="cours c1">
     <div class="clbl">📖 Comment se transmettent les micro-organismes ?</div>
-    <p style="font-size:.89rem;margin-bottom:8px">La transmission (aussi appelee contamination) est le passage d un micro-organisme pathogene d une personne (ou d un environnement) a une autre. Selon le micro-organisme concerne, cette transmission peut se faire de differentes manieres.</p>
+    <p style="font-size:.89rem;margin-bottom:8px">La transmission (aussi appelée contamination) est le passage d'un micro-organisme pathogène d'une personne (ou d'un environnement) à une autre. Selon le micro-organisme concerné, cette transmission peut se faire de différentes manières.</p>
     <div class="methode">
       <div class="mlbl">🔢 Principaux modes de transmission</div>
       <ul class="steps">
-        <li>Par voie aerienne : par les postillons ou la toux (exemple : la grippe, le rhume).</li>
-        <li>Par contact direct : par la peau ou les muqueuses (exemple : certaines infections cutanees).</li>
-        <li>Par voie sexuelle : lors de rapports sexuels non proteges (exemple : les infections sexuellement transmissibles, ou IST).</li>
-        <li>Par un vecteur : un intermediaire comme un moustique qui transmet le microbe d une personne a une autre (exemple : le paludisme).</li>
+        <li>Par voie aérienne : par les postillons ou la toux (exemple : la grippe, le rhume).</li>
+        <li>Par contact direct : par la peau ou les muqueuses (exemple : certaines infections cutanées).</li>
+        <li>Par voie sexuelle : lors de rapports sexuels non protégés (exemple : les infections sexuellement transmissibles, ou IST).</li>
+        <li>Par un vecteur : un intermédiaire comme un moustique qui transmet le microbe d'une personne à une autre (exemple : le paludisme).</li>
       </ul>
     </div>
-    <div class="pt">"Ce micro-organisme se transmet par voie [aerienne / directe / sexuelle / par un vecteur], ce qui explique la propagation de cette maladie infectieuse dans la population."</div>
+    <div class="pt">"Ce micro-organisme se transmet par voie [aérienne / directe / sexuelle / par un vecteur], ce qui explique la propagation de cette maladie infectieuse dans la population."</div>
   </div>
 
   <div class="pr"><div class="pb"><div class="pf pf1" id="pb-t1"></div></div><div class="pt2" id="pt-t1">0 / 0</div></div>
@@ -349,14 +349,14 @@ window.onload=()=>showTab('t1');
       <label><input type="radio" name="q11" value="B"> Les virus uniquement</label>
       <label><input type="radio" name="q11" value="C"> Les bactéries et les virus</label>
     </div>
-    <button class="btn b1" onclick="check('q11','A','Les antibiotiques sont efficaces uniquement contre les bacteries. Ils n ont aucun effet sur les virus, comme ceux responsables du rhume ou de la grippe.','t1')">Vérifier</button>
+    <button class="btn b1" onclick="check('q11','A','Les antibiotiques sont efficaces uniquement contre les bactéries. Ils n’ont aucun effet sur les virus, comme ceux responsables du rhume ou de la grippe.','t1')">Vérifier</button>
     <div class="res" id="q11-r"></div>
   </div>
 <div class="exo">
     <div class="exo-hd">Q2 <span class="lvl le">Facile</span></div>
     <p>Comment appelle-t-on le passage d'un micro-organisme pathogène d'une personne à une autre ?</p>
     <input class="fi" id="q12-i" placeholder="Ta réponse…">
-    <button class="btn b1" onclick="checkF('q12','transmission|la transmission|contamination|la contamination','Ce passage d un micro-organisme pathogene d une personne (ou d un environnement) a une autre s appelle la transmission, ou contamination.','t1')">Vérifier</button>
+    <button class="btn b1" onclick="checkF('q12','transmission|la transmission|contamination|la contamination','Ce passage d’un micro-organisme pathogène d’une personne (ou d’un environnement) à une autre s’appelle la transmission, ou contamination.','t1')">Vérifier</button>
     <div class="res" id="q12-r"></div>
   </div>
 <div class="div">⭐⭐ Intermédiaire</div>
@@ -365,8 +365,8 @@ window.onload=()=>showTab('t1');
     <p>Le paludisme est transmis par la piqûre d'un moustique infecté. Quel mode de transmission cela illustre-t-il ? Explique pourquoi lutter contre les moustiques permet de limiter la propagation de cette maladie.</p>
     <button class="bg btn" onclick="toggle('q13')">📋 Correction</button>
     <div class="corr" id="q13">
-      <div class="s">Ce mode de transmission correspond a la transmission par un vecteur : le moustique sert d intermediaire pour transmettre le parasite responsable du paludisme d une personne infectee a une autre personne.</div>
-      <div class="s"><span class="hi">En luttant contre les moustiques (par exemple avec des moustiquaires ou des insecticides), on supprime le vecteur de transmission, ce qui empeche le parasite de circuler d une personne a une autre et limite ainsi la propagation de la maladie dans la population.</span></div>
+      <div class="s">Ce mode de transmission correspond à la transmission par un vecteur : le moustique sert d'intermédiaire pour transmettre le parasite responsable du paludisme d'une personne infectée à une autre personne.</div>
+      <div class="s"><span class="hi">En luttant contre les moustiques (par exemple avec des moustiquaires ou des insecticides), on supprime le vecteur de transmission, ce qui empêche le parasite de circuler d'une personne à une autre et limite ainsi la propagation de la maladie dans la population.</span></div>
     </div>
   </div>
 </div>
@@ -378,31 +378,31 @@ window.onload=()=>showTab('t1');
 
   <div class="cours c2">
     <div class="clbl">📖 La vaccination</div>
-    <p style="font-size:.89rem;margin-bottom:8px">La vaccination consiste a injecter dans l organisme un agent pathogene rendu inoffensif (virus tue, bacterie affaiblie, ou simple fragment du microbe). Le systeme immunitaire le reconnait comme un element etranger, fabrique des anticorps, et surtout garde en memoire cette rencontre grace aux lymphocytes memoire. Ainsi, si la personne rencontre un jour le vrai microbe dangereux, ses defenses sont deja prete a le neutraliser rapidement, avant meme l apparition de symptomes graves.</p>
-    <span class="form f2">Vaccin = agent pathogene rendu inoffensif, injecte pour declencher une memoire immunitaire sans provoquer la maladie</span>
+    <p style="font-size:.89rem;margin-bottom:8px">La vaccination consiste à injecter dans l'organisme un agent pathogène rendu inoffensif (virus tué, bactérie affaiblie, ou simple fragment du microbe). Le système immunitaire le reconnaît comme un élément étranger, fabrique des anticorps, et surtout garde en mémoire cette rencontre grâce aux lymphocytes mémoire. Ainsi, si la personne rencontre un jour le vrai microbe dangereux, ses défenses sont déjà prêtes à le neutraliser rapidement, avant même l'apparition de symptômes graves.</p>
+    <span class="form f2">Vaccin = agent pathogène rendu inoffensif, injecté pour déclencher une mémoire immunitaire sans provoquer la maladie</span>
     <div class="ex"><b>Exemple historique : la découverte des antibiotiques</b>
-En 1928, le scientifique Alexander Fleming observe qu une moisissure empeche le developpement de bacteries dans une boite de culture.
-Cette decouverte mene a l isolement de la penicilline en 1941, le premier antibiotique utilise a grande echelle.
-Cette decouverte a permis de traiter efficacement de nombreuses infections bacteriennes auparavant mortelles.</div>
-    <div class="tip"><b>La vaccination protège aussi les autres</b>En se faisant vacciner, une personne ne se protege pas seulement elle-meme : elle limite aussi la circulation du microbe dans la population, ce qui protege indirectement les personnes qui ne peuvent pas etre vaccinees (nourrissons, personnes immunodeprimees). C est ce qu on appelle l immunite collective.</div>
+En 1928, le scientifique Alexander Fleming observe qu'une moisissure empêche le développement de bactéries dans une boîte de culture.
+Cette découverte mène à l'isolement de la pénicilline en 1941, le premier antibiotique utilisé à grande échelle.
+Cette découverte a permis de traiter efficacement de nombreuses infections bactériennes auparavant mortelles.</div>
+    <div class="tip"><b>La vaccination protège aussi les autres</b>En se faisant vacciner, une personne ne se protège pas seulement elle-même : elle limite aussi la circulation du microbe dans la population, ce qui protège indirectement les personnes qui ne peuvent pas être vaccinées (nourrissons, personnes immunodéprimées). C'est ce qu'on appelle l'immunité collective.</div>
   </div>
 
   <div class="cours c2">
     <div class="clbl">📖 Les gestes de prévention au quotidien</div>
-    <p style="font-size:.89rem;margin-bottom:8px">En plus de la vaccination, plusieurs comportements responsables permettent de limiter la transmission des micro-organismes pathogenes et de reduire le risque infectieux, aussi bien pour soi-meme que pour les autres.</p>
+    <p style="font-size:.89rem;margin-bottom:8px">En plus de la vaccination, plusieurs comportements responsables permettent de limiter la transmission des micro-organismes pathogènes et de réduire le risque infectieux, aussi bien pour soi-même que pour les autres.</p>
     <div class="methode">
       <div class="mlbl">🔢 Méthode pour associer un geste de prévention à un mode de transmission</div>
       <ul class="steps">
-        <li>Identifier le mode de transmission du micro-organisme concerne (aerien, contact direct, sexuel, vecteur).</li>
-        <li>Chercher le geste qui interrompt precisement ce mode de transmission (par exemple, un masque interrompt la transmission aerienne).</li>
-        <li>Verifier que le geste choisi agit bien sur le trajet du microbe, et non sur un autre aspect non concerne.</li>
+        <li>Identifier le mode de transmission du micro-organisme concerné (aérien, contact direct, sexuel, vecteur).</li>
+        <li>Chercher le geste qui interrompt précisément ce mode de transmission (par exemple, un masque interrompt la transmission aérienne).</li>
+        <li>Vérifier que le geste choisi agit bien sur le trajet du microbe, et non sur un autre aspect non concerné.</li>
       </ul>
     </div>
     <table class="ctbl">
       <tr><th>Geste de prévention</th><th>Mode de transmission limité</th></tr>
-      <tr><td class="lab">Se laver regulierement les mains</td><td>Contact direct</td></tr>
-      <tr><td class="lab">Tousser dans son coude</td><td>Transmission par voie aerienne</td></tr>
-      <tr><td class="lab">Utiliser un preservatif</td><td>Transmission par voie sexuelle</td></tr>
+      <tr><td class="lab">Se laver régulièrement les mains</td><td>Contact direct</td></tr>
+      <tr><td class="lab">Tousser dans son coude</td><td>Transmission par voie aérienne</td></tr>
+      <tr><td class="lab">Utiliser un préservatif</td><td>Transmission par voie sexuelle</td></tr>
       <tr><td class="lab">Utiliser une moustiquaire</td><td>Transmission par un vecteur (moustique)</td></tr>
     </table>
   </div>
@@ -417,7 +417,7 @@ Cette decouverte a permis de traiter efficacement de nombreuses infections bacte
       <label><input type="radio" name="q21" value="B"> Injecter directement des antibiotiques dans le sang</label>
       <label><input type="radio" name="q21" value="C"> Éliminer tous les micro-organismes du corps</label>
     </div>
-    <button class="btn b2" onclick="check('q21','A','La vaccination consiste a injecter un agent pathogene rendu inoffensif, ce qui permet au systeme immunitaire de fabriquer des anticorps et de garder en memoire cette rencontre, sans provoquer la maladie.','t2')">Vérifier</button>
+    <button class="btn b2" onclick="check('q21','A','La vaccination consiste à injecter un agent pathogène rendu inoffensif, ce qui permet au système immunitaire de fabriquer des anticorps et de garder en mémoire cette rencontre, sans provoquer la maladie.','t2')">Vérifier</button>
     <div class="res" id="q21-r"></div>
   </div>
 <div class="div">⭐⭐ Intermédiaire</div>
@@ -426,9 +426,9 @@ Cette decouverte a permis de traiter efficacement de nombreuses infections bacte
     <p>Explique pourquoi se faire vacciner protège non seulement la personne vaccinée, mais aussi les autres personnes de son entourage.</p>
     <button class="bg btn" onclick="toggle('q22')">📋 Correction</button>
     <div class="corr" id="q22">
-      <div class="s">Une personne vaccinee produit des anticorps et conserve une memoire immunitaire qui lui permet de neutraliser rapidement le microbe si elle le rencontre, ce qui l empeche generalement de developper la maladie.</div>
-      <div class="s">Une personne qui ne tombe pas malade ne peut pas non plus transmettre le microbe a d autres personnes de son entourage.</div>
-      <div class="s"><span class="hi">En limitant ainsi la circulation du microbe dans la population, la vaccination protege indirectement les personnes non vaccinees (comme les nourrissons ou les personnes immunodeprimees qui ne peuvent pas se faire vacciner) : c est le principe de l immunite collective.</span></div>
+      <div class="s">Une personne vaccinée produit des anticorps et conserve une mémoire immunitaire qui lui permet de neutraliser rapidement le microbe si elle le rencontre, ce qui l'empêche généralement de développer la maladie.</div>
+      <div class="s">Une personne qui ne tombe pas malade ne peut pas non plus transmettre le microbe à d'autres personnes de son entourage.</div>
+      <div class="s"><span class="hi">En limitant ainsi la circulation du microbe dans la population, la vaccination protège indirectement les personnes non vaccinées (comme les nourrissons ou les personnes immunodéprimées qui ne peuvent pas se faire vacciner) : c'est le principe de l'immunité collective.</span></div>
     </div>
   </div>
 </div>
@@ -441,44 +441,44 @@ Cette decouverte a permis de traiter efficacement de nombreuses infections bacte
   <div class="div">Étude 1 — Un patient prend des antibiotiques pour un rhume</div>
 <div class="exo">
     <div class="exo-hd"> <span class="lvl lm">Intermédiaire</span></div>
-    <p>Un patient enrhumé demande à son médecin de lui prescrire des antibiotiques, pensant que cela guérira plus vite son rhume. Explique pourquoi le médecin refuse cette prescription, et quel est le risque associé à une prise inutile d antibiotiques.</p>
+    <p>Un patient enrhumé demande à son médecin de lui prescrire des antibiotiques, pensant que cela guérira plus vite son rhume. Explique pourquoi le médecin refuse cette prescription, et quel est le risque associé à une prise inutile d'antibiotiques.</p>
     <button class="bg btn" onclick="toggle('pb1')">📋 Correction</button>
     <div class="corr" id="pb1">
-      <div class="s">Le rhume est une maladie causee par un virus (le rhinovirus), et les antibiotiques ne sont efficaces que contre les bacteries, jamais contre les virus.</div>
-      <div class="s">Prendre des antibiotiques pour une infection virale n aurait donc aucun effet sur le virus responsable du rhume.</div>
-      <div class="s"><span class="hi">De plus, une utilisation inutile et repetee d antibiotiques favorise l apparition de bacteries resistantes aux antibiotiques, ce qui rend ces medicaments moins efficaces a l avenir pour traiter de vraies infections bacteriennes. Le medecin a donc raison de refuser cette prescription.</span></div>
+      <div class="s">Le rhume est une maladie causée par un virus (le rhinovirus), et les antibiotiques ne sont efficaces que contre les bactéries, jamais contre les virus.</div>
+      <div class="s">Prendre des antibiotiques pour une infection virale n'aurait donc aucun effet sur le virus responsable du rhume.</div>
+      <div class="s"><span class="hi">De plus, une utilisation inutile et répétée d'antibiotiques favorise l'apparition de bactéries résistantes aux antibiotiques, ce qui rend ces médicaments moins efficaces à l'avenir pour traiter de vraies infections bactériennes. Le médecin a donc raison de refuser cette prescription.</span></div>
     </div>
   </div>
 <div class="div">Étude 2 — Épidémie dans une région tropicale</div>
 <div class="exo">
     <div class="exo-hd"> <span class="lvl lh">Avancé</span></div>
-    <p>Dans une région tropicale, une épidémie de paludisme se propage rapidement pendant la saison des pluies, période où les moustiques se multiplient fortement. Propose deux mesures de prévention adaptées à ce contexte, en expliquant leur mode d action.</p>
+    <p>Dans une région tropicale, une épidémie de paludisme se propage rapidement pendant la saison des pluies, période où les moustiques se multiplient fortement. Propose deux mesures de prévention adaptées à ce contexte, en expliquant leur mode d'action.</p>
     <button class="bg btn" onclick="toggle('pb2')">📋 Correction</button>
     <div class="corr" id="pb2">
-      <div class="s">Le paludisme se transmet par un vecteur, le moustique, qui pique une personne infectee puis transmet le parasite a une autre personne lors d une piqure suivante.</div>
-      <div class="s">Premiere mesure : l utilisation de moustiquaires (notamment imprégnées d insecticide) pendant la nuit, qui empeche physiquement les moustiques de piquer les personnes pendant leur sommeil.</div>
-      <div class="s"><span class="hi">Deuxieme mesure : l elimination des eaux stagnantes autour des habitations, qui sont les lieux de reproduction des moustiques, ce qui reduit directement leur population et donc les occasions de transmission du parasite.</span></div>
+      <div class="s">Le paludisme se transmet par un vecteur, le moustique, qui pique une personne infectée puis transmet le parasite à une autre personne lors d'une piqûre suivante.</div>
+      <div class="s">Première mesure : l'utilisation de moustiquaires (notamment imprégnées d'insecticide) pendant la nuit, qui empêche physiquement les moustiques de piquer les personnes pendant leur sommeil.</div>
+      <div class="s"><span class="hi">Deuxième mesure : l'élimination des eaux stagnantes autour des habitations, qui sont les lieux de reproduction des moustiques, ce qui réduit directement leur population et donc les occasions de transmission du parasite.</span></div>
     </div>
   </div>
 <div class="div">Étude 3 — Comparer deux maladies selon leur agent infectieux</div>
 <div class="exo">
     <div class="exo-hd"> <span class="lvl lm">Intermédiaire</span></div>
-    <p>La grippe est causée par un virus, tandis qu une angine bactérienne est causée par une bactérie. Pour chacune de ces deux maladies, indique si un traitement antibiotique serait efficace, en justifiant ta réponse.</p>
+    <p>La grippe est causée par un virus, tandis qu'une angine bactérienne est causée par une bactérie. Pour chacune de ces deux maladies, indique si un traitement antibiotique serait efficace, en justifiant ta réponse.</p>
     <button class="bg btn" onclick="toggle('pb3')">📋 Correction</button>
     <div class="corr" id="pb3">
-      <div class="s">Pour la grippe, causee par un virus, un traitement antibiotique ne serait pas efficace : les antibiotiques n agissent que sur les bacteries, jamais sur les virus.</div>
-      <div class="s"><span class="hi">Pour l angine bacterienne, causee par une bacterie, un traitement antibiotique serait efficace, puisque les antibiotiques sont justement concus pour eliminer les bacteries responsables de l infection.</span></div>
+      <div class="s">Pour la grippe, causée par un virus, un traitement antibiotique ne serait pas efficace : les antibiotiques n'agissent que sur les bactéries, jamais sur les virus.</div>
+      <div class="s"><span class="hi">Pour l'angine bactérienne, causée par une bactérie, un traitement antibiotique serait efficace, puisque les antibiotiques sont justement conçus pour éliminer les bactéries responsables de l'infection.</span></div>
     </div>
   </div>
 <div class="div">Étude 4 — Calendrier vaccinal d'un nourrisson</div>
 <div class="exo">
     <div class="exo-hd"> <span class="lvl lh">Avancé</span></div>
-    <p>Un nourrisson reçoit plusieurs vaccins au cours de ses premiers mois de vie, contre des maladies comme la rougeole ou la coqueluche. Explique pourquoi il est important de vacciner les enfants dès leur plus jeune âge, plutôt que d attendre qu ils tombent naturellement malades pour développer une immunité.</p>
+    <p>Un nourrisson reçoit plusieurs vaccins au cours de ses premiers mois de vie, contre des maladies comme la rougeole ou la coqueluche. Explique pourquoi il est important de vacciner les enfants dès leur plus jeune âge, plutôt que d'attendre qu'ils tombent naturellement malades pour développer une immunité.</p>
     <button class="bg btn" onclick="toggle('pb4')">📋 Correction</button>
     <div class="corr" id="pb4">
-      <div class="s">Certaines maladies infectieuses (comme la rougeole ou la coqueluche) peuvent provoquer des complications graves, voire mortelles, notamment chez les jeunes enfants dont le systeme immunitaire est encore immature.</div>
-      <div class="s">La vaccination permet de creer une memoire immunitaire protectrice SANS faire courir a l enfant les risques reels de la maladie et de ses complications.</div>
-      <div class="s"><span class="hi">Attendre qu un enfant tombe naturellement malade pour developper une immunite l exposerait inutilement aux dangers reels de ces maladies infectieuses, alors que la vaccination offre une protection equivalente sans ce risque.</span></div>
+      <div class="s">Certaines maladies infectieuses (comme la rougeole ou la coqueluche) peuvent provoquer des complications graves, voire mortelles, notamment chez les jeunes enfants dont le système immunitaire est encore immature.</div>
+      <div class="s">La vaccination permet de créer une mémoire immunitaire protectrice SANS faire courir à l'enfant les risques réels de la maladie et de ses complications.</div>
+      <div class="s"><span class="hi">Attendre qu'un enfant tombe naturellement malade pour développer une immunité l'exposerait inutilement aux dangers réels de ces maladies infectieuses, alors que la vaccination offre une protection équivalente sans ce risque.</span></div>
     </div>
   </div>
 </div>
@@ -492,7 +492,7 @@ Cette decouverte a permis de traiter efficacement de nombreuses infections bacte
     <div class="cbdg cbdg2">📋 Test d'entraînement corrigé</div>
     <div class="cinfo">
       <h3>Contrôle sur le risque infectieux et les comportements responsables</h3>
-      <p>Inspiré des ressources académiques de SVT 3ème (Pass Education, AlloClasse).</p>
+      <p>Inspiré des ressources académiques de SVT 3ème (Pass Éducation, AlloClasse).</p>
       <ul>
         <li>Durée : 40 min · Calculatrice NON autorisée</li>
         <li>Montre tous tes calculs · Rédige des phrases pour les interprétations</li>
@@ -504,13 +504,13 @@ Cette decouverte a permis de traiter efficacement de nombreuses infections bacte
     <div class="cehd"><div class="cen cen2">Exercice 1 — Bactéries et virus</div><div class="cpts cpts2">5 pts</div></div>
     
     <div class="csub">
-      <b> — 5 pts</b>Explique la difference principale entre une bacterie et un virus, en precisant leur capacite (ou non) a se multiplier seuls.
+      <b> — 5 pts</b>Explique la différence principale entre une bactérie et un virus, en précisant leur capacité (ou non) à se multiplier seuls.
       <div class="ans tall">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc1')">📋 Correction </button>
-    <div class="cco" id="cc1"><div class="ccoh">✔ Correction — Barème : 2 pts pour la bacterie, 3 pts pour le virus</div><div class="ccob">
-      <span class="l">Une bacterie est un etre vivant unicellulaire capable de se multiplier seule dans l organisme.</span>
-      <span class="l"><span class="hi">Un virus, beaucoup plus petit, est incapable de se multiplier seul : il doit obligatoirement utiliser une cellule hote de l organisme infecte pour se reproduire.</span></span>
+    <div class="cco" id="cc1"><div class="ccoh">✔ Correction — Barème : 2 pts pour la bactérie, 3 pts pour le virus</div><div class="ccob">
+      <span class="l">Une bactérie est un être vivant unicellulaire capable de se multiplier seule dans l'organisme.</span>
+      <span class="l"><span class="hi">Un virus, beaucoup plus petit, est incapable de se multiplier seul : il doit obligatoirement utiliser une cellule hôte de l'organisme infecté pour se reproduire.</span></span>
     </div></div>
   </div>
 
@@ -518,12 +518,12 @@ Cette decouverte a permis de traiter efficacement de nombreuses infections bacte
     <div class="cehd"><div class="cen cen2">Exercice 2 — Modes de transmission</div><div class="cpts cpts2">5 pts</div></div>
     
     <div class="csub">
-      <b> — 5 pts</b>Associe chaque maladie a son mode de transmission le plus probable : a) la grippe  b) le paludisme  c) une infection sexuellement transmissible (IST). Choisis parmi : voie aerienne, transmission par un vecteur, voie sexuelle.
+      <b> — 5 pts</b>Associe chaque maladie à son mode de transmission le plus probable : a) la grippe  b) le paludisme  c) une infection sexuellement transmissible (IST). Choisis parmi : voie aérienne, transmission par un vecteur, voie sexuelle.
       <div class="ans tall">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc2')">📋 Correction </button>
     <div class="cco" id="cc2"><div class="ccoh">✔ Correction — Barème : un peu moins de 2 pts par association correcte</div><div class="ccob">
-      <span class="l">a) La grippe se transmet par voie aerienne (postillons, toux).</span>
+      <span class="l">a) La grippe se transmet par voie aérienne (postillons, toux).</span>
       <span class="l">b) Le paludisme se transmet par un vecteur (le moustique).</span>
       <span class="l"><span class="hi">c) Une IST se transmet par voie sexuelle.</span></span>
     </div></div>
@@ -533,13 +533,13 @@ Cette decouverte a permis de traiter efficacement de nombreuses infections bacte
     <div class="cehd"><div class="cen cen2">Exercice 3 — La vaccination</div><div class="cpts cpts2">6 pts</div></div>
     
     <div class="csub">
-      <b> — 6 pts</b>Explique le principe de la vaccination, en precisant ce qui est injecte et quel est le role de la memoire immunitaire.
+      <b> — 6 pts</b>Explique le principe de la vaccination, en précisant ce qui est injecté et quel est le rôle de la mémoire immunitaire.
       <div class="ans xt">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc3')">📋 Correction </button>
-    <div class="cco" id="cc3"><div class="ccoh">✔ Correction — Barème : 3 pts principe de l injection, 3 pts memoire immunitaire</div><div class="ccob">
-      <span class="l">La vaccination consiste a injecter dans l organisme un agent pathogene rendu inoffensif (virus tue, bacterie affaiblie, ou simple fragment du microbe).</span>
-      <span class="l"><span class="hi">Le systeme immunitaire reconnait cet element etranger, fabrique des anticorps, et conserve une memoire immunitaire grace aux lymphocytes memoire, ce qui permet une reaction rapide et efficace si la personne rencontre plus tard le vrai microbe dangereux.</span></span>
+    <div class="cco" id="cc3"><div class="ccoh">✔ Correction — Barème : 3 pts principe de l'injection, 3 pts mémoire immunitaire</div><div class="ccob">
+      <span class="l">La vaccination consiste à injecter dans l'organisme un agent pathogène rendu inoffensif (virus tué, bactérie affaiblie, ou simple fragment du microbe).</span>
+      <span class="l"><span class="hi">Le système immunitaire reconnaît cet élément étranger, fabrique des anticorps, et conserve une mémoire immunitaire grâce aux lymphocytes mémoire, ce qui permet une réaction rapide et efficace si la personne rencontre plus tard le vrai microbe dangereux.</span></span>
     </div></div>
   </div>
 
@@ -547,13 +547,13 @@ Cette decouverte a permis de traiter efficacement de nombreuses infections bacte
     <div class="cehd"><div class="cen cen2">Exercice 4 — Problème sur les antibiotiques</div><div class="cpts cpts2">4 pts</div></div>
     
     <div class="csub">
-      <b> — 4 pts</b>Un patient atteint d une angine virale prend des antibiotiques sans consulter de medecin, pensant que cela l aidera a guerir. Explique pourquoi ce traitement est inutile, et quel risque plus large cela peut representer pour la sante publique.
+      <b> — 4 pts</b>Un patient atteint d'une angine virale prend des antibiotiques sans consulter de médecin, pensant que cela l'aidera à guérir. Explique pourquoi ce traitement est inutile, et quel risque plus large cela peut représenter pour la santé publique.
       <div class="ans tall">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc4')">📋 Correction </button>
-    <div class="cco" id="cc4"><div class="ccoh">✔ Correction — Barème : 2 pts inefficacite sur le virus, 2 pts risque de resistance</div><div class="ccob">
-      <span class="l">Les antibiotiques n ont aucun effet sur les virus : ils ne sont efficaces que contre les bacteries. Ce traitement est donc inutile pour soigner une angine virale.</span>
-      <span class="l"><span class="hi">De plus, une utilisation inutile et repetee d antibiotiques favorise l apparition de bacteries resistantes, ce qui represente un risque pour la sante publique en rendant ces medicaments moins efficaces a l avenir face a de vraies infections bacteriennes.</span></span>
+    <div class="cco" id="cc4"><div class="ccoh">✔ Correction — Barème : 2 pts inefficacité sur le virus, 2 pts risque de résistance</div><div class="ccob">
+      <span class="l">Les antibiotiques n'ont aucun effet sur les virus : ils ne sont efficaces que contre les bactéries. Ce traitement est donc inutile pour soigner une angine virale.</span>
+      <span class="l"><span class="hi">De plus, une utilisation inutile et répétée d'antibiotiques favorise l'apparition de bactéries résistantes, ce qui représente un risque pour la santé publique en rendant ces médicaments moins efficaces à l'avenir face à de vraies infections bactériennes.</span></span>
     </div></div>
   </div>
 </div>
@@ -578,7 +578,7 @@ Cette decouverte a permis de traiter efficacement de nombreuses infections bacte
   <a href="https://www.youtube.com/@TonCoachScolaire" target="_blank">YouTube</a> ·
   <a href="https://www.instagram.com/toncoachscolaire?igsh=bHo0em05OHk3bDVt&utm_source=qr" target="_blank">Instagram</a>
   <div class="fc">
-    <strong>© 2025 Ton Coach Scolaire</strong> — Tous droits réservés · Reproduction interdite · L.111-1 CPI<br>Sources : <a href="https://www.pass-education.fr/risques-infectieux-et-protection-de-lorganisme-3eme-cours-svt/" target="_blank">Pass Education</a> · <a href="https://www.alloclasse.fr/niveaux/3eme/svt/risques-infectieux-et-protection-de-lorganisme" target="_blank">AlloClasse</a>
+    <strong>© 2025 Ton Coach Scolaire</strong> — Tous droits réservés · Reproduction interdite · L.111-1 CPI<br>Sources : <a href="https://www.pass-education.fr/risques-infectieux-et-protection-de-lorganisme-3eme-cours-svt/" target="_blank">Pass Éducation</a> · <a href="https://www.alloclasse.fr/niveaux/3eme/svt/risques-infectieux-et-protection-de-lorganisme" target="_blank">AlloClasse</a>
   </div>
 </footer>
 <div class="ctp-nav" id="ctp-nav"><a href="qcm_risque_infectieux_troisieme.html">📝 Faire le QCM</a><a class="ctrl" href="controle_risque_infectieux_svt_troisieme.html">🧪 Faire le contrôle</a></div>

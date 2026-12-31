@@ -228,7 +228,7 @@ function check(id,cor,ex,s){
   const ch=document.getElementsByName(id);let sel=null;
   for(let c of ch)if(c.checked)sel=c.value;
   const r=document.getElementById(id+'-r');
-  if(!sel){r.innerHTML="<span class='bad-l'>&#9888; Choisis une reponse !</span>";r.className='res bad';r.style.display='block';return;}
+  if(!sel){r.innerHTML="<span class='bad-l'>&#9888; Choisis une réponse !</span>";r.className='res bad';r.style.display='block';return;}
   if(ans[id])return;ans[id]=true;tot[s]++;ta++;
   if(sel===cor){sc[s]++;tc2++;r.innerHTML="<span class='ok-l'>&#10004; Correct !</span><div class='expl'>"+ex+"</div>";r.className='res ok';}
   else{r.innerHTML="<span class='bad-l'>&#10008; Incorrect. Consulte la correction.</span><div class='expl'>"+ex+"</div>";r.className='res bad';}
@@ -238,7 +238,7 @@ function checkF(id,cor,ex,s){
   const inp=document.getElementById(id+'-i'),r=document.getElementById(id+'-r');
   const val=inp.value.trim().toLowerCase().replace(/\s+/g,'').replace(/,/g,'.');
   const a=cor.split('|').map(v=>v.trim().toLowerCase().replace(/\s+/g,'').replace(/,/g,'.'));
-  if(!val){r.innerHTML="<span class='bad-l'>&#9888; Ecris ta reponse !</span>";r.className='res bad';r.style.display='block';return;}
+  if(!val){r.innerHTML="<span class='bad-l'>&#9888; Écris ta réponse !</span>";r.className='res bad';r.style.display='block';return;}
   if(ans[id])return;ans[id]=true;tot[s]++;ta++;
   if(a.includes(val)){sc[s]++;tc2++;r.innerHTML="<span class='ok-l'>&#10004; Correct !</span><div class='expl'>"+ex+"</div>";r.className='res ok';}
   else{r.innerHTML="<span class='bad-l'>&#10008; Incorrect. Consulte la correction ci-dessous.</span><div class='expl'>"+ex+"</div>";r.className='res bad';}
@@ -308,15 +308,15 @@ window.onload=()=>showTab('t1');
 
   <div class="cours c1">
     <div class="clbl">📖 Le principe de la classification</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Les especes sont classees en fonction de caracteristiques qu elles ont en commun, appelees des attributs. Toutes les especes qui partagent un meme attribut constituent un groupe.</p>
-    <span class="form f1">Plus deux especes partagent d attributs, plus elles sont proches parentes</span>
-    <div class="pt">"Les especes qui possedent un attribut commun (par exemple des poils et des mamelles) forment un groupe. Ce groupe peut lui-meme etre inclus dans un groupe plus large."</div>
+    <p style="font-size:.89rem;margin-bottom:8px">Les espèces sont classées en fonction de caractéristiques qu'elles ont en commun, appelées des attributs. Toutes les espèces qui partagent un même attribut constituent un groupe.</p>
+    <span class="form f1">Plus deux espèces partagent d'attributs, plus elles sont proches parentes</span>
+    <div class="pt">"Les espèces qui possèdent un attribut commun (par exemple des poils et des mamelles) forment un groupe. Ce groupe peut lui-même être inclus dans un groupe plus large."</div>
   </div>
 
   <div class="cours c1">
     <div class="clbl">📖 La classification en groupes emboîtés</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Dans une classification en groupes emboites, les especes partageant le meme attribut apparaissent dans la meme boite. Une espece donnee possede tous les attributs des boites qui la contiennent.</p>
-    <div class="ex"><b>Exemple avec 4 especes : sardine, crapaud, mesange, Homme</b>
+    <p style="font-size:.89rem;margin-bottom:8px">Dans une classification en groupes emboîtés, les espèces partageant le même attribut apparaissent dans la même boîte. Une espèce donnée possède tous les attributs des boîtes qui la contiennent.</p>
+    <div class="ex"><b>Exemple avec 4 espèces : sardine, crapaud, mésange, Homme</b>
 Toutes ont un squelette interne : groupe le plus large<br>
 Crapaud, mésange, Homme ont 4 membres : sous-groupe<br>
 La mésange a des plumes ; l'Homme a des poils et des mamelles : deux petits groupes séparés</div>
@@ -334,19 +334,19 @@ La mésange a des plumes ; l'Homme a des poils et des mamelles : deux petits gro
       <label><input type="radio" name="q11" value="B"> Un fossile</label>
       <label><input type="radio" name="q11" value="C"> Un ancêtre</label>
     </div>
-    <button class="btn b1" onclick="check('q11','A','Une caracteristique commune a plusieurs especes est appelee un attribut. C est en comparant les attributs de differentes especes qu on peut les classer en groupes.','t1')">Vérifier</button>
+    <button class="btn b1" onclick="check('q11','A','Une caractéristique commune à plusieurs espèces est appelée un attribut. C’est en comparant les attributs de différentes espèces qu’on peut les classer en groupes.','t1')">Vérifier</button>
     <div class="res" id="q11-r"></div>
   </div>
 <div class="div">⭐⭐ Intermédiaire</div>
 <div class="exo">
     <div class="exo-hd">Q2 <span class="lvl lm">Intermédiaire</span></div>
-    <div class="ctx">On compare 4 especes : le chat, l Homme, le crapaud, la mesange. Le chat et l Homme ont des poils et des mamelles. La mesange a des plumes. Le crapaud n a ni poils ni plumes.</div>
-    <p>Parmi ces 4 especes, lesquelles sont les plus proches parentes entre elles ? Justifie ta reponse.</p>
+    <div class="ctx">On compare 4 espèces : le chat, l'Homme, le crapaud, la mésange. Le chat et l'Homme ont des poils et des mamelles. La mésange a des plumes. Le crapaud n'a ni poils ni plumes.</div>
+    <p>Parmi ces 4 espèces, lesquelles sont les plus proches parentes entre elles ? Justifie ta réponse.</p>
     <button class="bg btn" onclick="toggle('q12')">📋 Correction</button>
     <div class="corr" id="q12">
-      <div class="s">Le chat et l Homme partagent un attribut commun : ils ont tous les deux des poils et des mamelles.</div>
-      <div class="s"><span class="hi">Le chat et l Homme sont donc les especes les plus proches parentes</span> parmi les 4 citees, car ils partagent le plus d attributs communs.</div>
-      <div class="s">La mesange et le crapaud, eux, ne partagent pas cet attribut avec le chat et l Homme, ils sont donc plus eloignes.</div>
+      <div class="s">Le chat et l'Homme partagent un attribut commun : ils ont tous les deux des poils et des mamelles.</div>
+      <div class="s"><span class="hi">Le chat et l'Homme sont donc les espèces les plus proches parentes</span> parmi les 4 citées, car ils partagent le plus d'attributs communs.</div>
+      <div class="s">La mésange et le crapaud, eux, ne partagent pas cet attribut avec le chat et l'Homme, ils sont donc plus éloignés.</div>
     </div>
   </div>
 </div>
@@ -358,8 +358,8 @@ La mésange a des plumes ; l'Homme a des poils et des mamelles : deux petits gro
 
   <div class="cours c2">
     <div class="clbl">📖 Qu'est-ce qu'un arbre phylogénétique ?</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Un arbre phylogenetique est un schema en forme d arbre qui montre les liens de parente entre les etres vivants. Chaque embranchement (noeud) de l arbre correspond a un ancetre commun.</p>
-    <div class="pt">"Chaque noeud de l arbre phylogenetique represente un ancetre commun a l origine de plusieurs especes ou groupes differents."</div>
+    <p style="font-size:.89rem;margin-bottom:8px">Un arbre phylogénétique est un schéma en forme d'arbre qui montre les liens de parenté entre les êtres vivants. Chaque embranchement (nœud) de l'arbre correspond à un ancêtre commun.</p>
+    <div class="pt">"Chaque nœud de l'arbre phylogénétique représente un ancêtre commun à l'origine de plusieurs espèces ou groupes différents."</div>
   <!-- schema:debut:arbre --><div class="schema-bloc"><div class="schema-titre">🔍 Schéma : Un arbre phylogénétique simple</div><div class="schema-corps"><div class="schema-svg" style="width:100%;max-width:520px;padding:6px;margin:0 auto;box-sizing:border-box"><svg style="width:100%" viewBox="0 0 480 350" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Arbre de parenté : la mésange et l'Homme partagent l'ancêtre commun le plus récent, puis le crapaud, puis la sardine."><rect x="0" y="0" width="480" height="350" rx="10" fill="#f8fafc" stroke="none" stroke-width="2" opacity="1"/><path d="M70 90 V285 H268 M180 90 V225 H355 M300 90 V165 H410 V90 M355 165 V225 M268 225 V285 M169 285 V335" fill="none" stroke="#475569" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" /><text x="70" y="36" font-size="40" text-anchor="middle" dominant-baseline="central">🐟</text><text x="70" y="80" font-size="15" font-weight="700" fill="#1e293b" text-anchor="middle" font-family="Outfit,sans-serif">Sardine</text><text x="180" y="36" font-size="40" text-anchor="middle" dominant-baseline="central">🐸</text><text x="180" y="80" font-size="15" font-weight="700" fill="#1e293b" text-anchor="middle" font-family="Outfit,sans-serif">Crapaud</text><text x="300" y="36" font-size="40" text-anchor="middle" dominant-baseline="central">🐦</text><text x="300" y="80" font-size="15" font-weight="700" fill="#1e293b" text-anchor="middle" font-family="Outfit,sans-serif">Mésange</text><text x="410" y="36" font-size="40" text-anchor="middle" dominant-baseline="central">🧍</text><text x="410" y="80" font-size="15" font-weight="700" fill="#1e293b" text-anchor="middle" font-family="Outfit,sans-serif">Homme</text><circle cx="355" cy="165" r="9" fill="#dc2626" stroke="#fff" stroke-width="2"/><circle cx="268" cy="225" r="9" fill="#dc2626" stroke="#fff" stroke-width="2"/><circle cx="169" cy="285" r="9" fill="#dc2626" stroke="#fff" stroke-width="2"/><rect x="291" y="122" width="18" height="6" rx="2" fill="#16a34a" stroke="none" stroke-width="2" opacity="1"/><rect x="401" y="122" width="18" height="6" rx="2" fill="#16a34a" stroke="none" stroke-width="2" opacity="1"/><rect x="259" y="253" width="18" height="6" rx="2" fill="#16a34a" stroke="none" stroke-width="2" opacity="1"/><rect x="160" y="311" width="18" height="6" rx="2" fill="#16a34a" stroke="none" stroke-width="2" opacity="1"/><text x="288" y="130" font-size="14" font-weight="700" fill="#15803d" text-anchor="end" font-family="Outfit,sans-serif">plumes</text><text x="422" y="124" font-size="13" font-weight="700" fill="#15803d" text-anchor="start" font-family="Outfit,sans-serif">poils,</text><text x="422" y="140" font-size="13" font-weight="700" fill="#15803d" text-anchor="start" font-family="Outfit,sans-serif">mam.</text><text x="282" y="261" font-size="14" font-weight="700" fill="#15803d" text-anchor="start" font-family="Outfit,sans-serif">4 membres</text><text x="183" y="320" font-size="14" font-weight="700" fill="#15803d" text-anchor="start" font-family="Outfit,sans-serif">squelette interne</text><text x="368" y="188" font-size="13" font-weight="700" fill="#b91c1c" text-anchor="start" font-family="Outfit,sans-serif">ancêtre</text><text x="368" y="203" font-size="13" font-weight="700" fill="#b91c1c" text-anchor="start" font-family="Outfit,sans-serif">commun récent</text></svg></div><div class="schema-legendes" style="flex-basis:100%"><div class="schema-legende"><span class="schema-num" style="background:#1e293b">•</span><span><b>Les points rouges</b> sont des ancêtres communs.</span></div>
 <div class="schema-legende"><span class="schema-num" style="background:#1e293b">•</span><span><b>Les traits verts</b> marquent l'apparition d'un attribut (mam. = mamelles).</span></div>
 <div class="schema-legende"><span class="schema-num" style="background:#1e293b">•</span><span><b>La mésange et l'Homme</b> sont ici les plus proches parents : leur ancêtre commun est le plus récent des trois.</span></div></div></div></div><!-- schema:fin:arbre -->
@@ -367,8 +367,8 @@ La mésange a des plumes ; l'Homme a des poils et des mamelles : deux petits gro
 
   <div class="cours c2">
     <div class="clbl">📖 L'évolution, un phénomène lent</div>
-    <p style="font-size:.89rem;margin-bottom:8px">L evolution est un phenomene tres lent qui a permis aux differentes especes d apparaitre peu a peu en se differenciant les unes des autres a partir d un ancetre commun. Les premieres formes de vie sont apparues sur Terre il y a environ 3,8 milliards d annees.</p>
-    <div class="tip"><b>À retenir</b>Plus un noeud de l arbre est recent (proche du sommet), plus la parente entre les especes qui en descendent est proche.</div>
+    <p style="font-size:.89rem;margin-bottom:8px">L'évolution est un phénomène très lent qui a permis aux différentes espèces d'apparaître peu à peu en se différenciant les unes des autres à partir d'un ancêtre commun. Les premières formes de vie sont apparues sur Terre il y a environ 3,8 milliards d'années.</p>
+    <div class="tip"><b>À retenir</b>Plus un nœud de l'arbre est récent (proche du sommet), plus la parenté entre les espèces qui en descendent est proche.</div>
   </div>
 
   <div class="pr"><div class="pb"><div class="pf pf2" id="pb-t2"></div></div><div class="pt2" id="pt-t2">0 / 0</div></div>
@@ -381,7 +381,7 @@ La mésange a des plumes ; l'Homme a des poils et des mamelles : deux petits gro
       <label><input type="radio" name="q21" value="B"> Une espèce actuelle uniquement</label>
       <label><input type="radio" name="q21" value="C"> Un fossile trouvé récemment</label>
     </div>
-    <button class="btn b2" onclick="check('q21','A','Chaque noeud d un arbre phylogenetique correspond a un ancetre commun, a l origine de plusieurs especes ou groupes qui se sont ensuite differencies au cours de l evolution.','t2')">Vérifier</button>
+    <button class="btn b2" onclick="check('q21','A','Chaque nœud d’un arbre phylogénétique correspond à un ancêtre commun, à l’origine de plusieurs espèces ou groupes qui se sont ensuite différenciés au cours de l’évolution.','t2')">Vérifier</button>
     <div class="res" id="q21-r"></div>
   </div>
 </div>
@@ -394,13 +394,13 @@ La mésange a des plumes ; l'Homme a des poils et des mamelles : deux petits gro
   <div class="div">Étude 1 — Le tableau d'attributs</div>
 <div class="exo">
     <div class="exo-hd"> <span class="lvl lh">Avancé</span></div>
-    <p>On donne le tableau d attributs suivant pour 4 especes (sardine, crapaud, mesange, Homme) : la sardine n a ni poils ni plumes ni mamelles ; le crapaud n a ni poils ni plumes ni mamelles mais a 4 membres ; la mesange a des plumes et 4 membres ; l Homme a des poils, des mamelles et 4 membres. Range ces especes en groupes emboites, du plus large au plus restreint.</p>
+    <p>On donne le tableau d'attributs suivant pour 4 espèces (sardine, crapaud, mésange, Homme) : la sardine n'a ni poils ni plumes ni mamelles ; le crapaud n'a ni poils ni plumes ni mamelles mais a 4 membres ; la mésange a des plumes et 4 membres ; l'Homme a des poils, des mamelles et 4 membres. Range ces espèces en groupes emboîtés, du plus large au plus restreint.</p>
     <button class="bg btn" onclick="toggle('pb1')">📋 Correction</button>
     <div class="corr" id="pb1">
-      <div class="s">Groupe le plus large (toutes les especes) : sardine, crapaud, mesange, Homme.</div>
-      <div class="s">Groupe 'especes a 4 membres' : crapaud, mesange, Homme (la sardine n en fait pas partie, elle n a pas 4 membres).</div>
-      <div class="s">Groupe 'especes avec poils et mamelles' : <span class="hi">Homme uniquement</span> parmi ce sous-ensemble.</div>
-      <div class="s">La mesange forme un groupe a part avec ses plumes, distinct du groupe poils/mamelles de l Homme.</div>
+      <div class="s">Groupe le plus large (toutes les espèces) : sardine, crapaud, mésange, Homme.</div>
+      <div class="s">Groupe 'espèces à 4 membres' : crapaud, mésange, Homme (la sardine n'en fait pas partie, elle n'a pas 4 membres).</div>
+      <div class="s">Groupe 'espèces avec poils et mamelles' : <span class="hi">Homme uniquement</span> parmi ce sous-ensemble.</div>
+      <div class="s">La mésange forme un groupe à part avec ses plumes, distinct du groupe poils/mamelles de l'Homme.</div>
     </div>
   </div>
 </div>

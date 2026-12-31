@@ -228,7 +228,7 @@ function check(id,cor,ex,s){
   const ch=document.getElementsByName(id);let sel=null;
   for(let c of ch)if(c.checked)sel=c.value;
   const r=document.getElementById(id+'-r');
-  if(!sel){r.innerHTML="<span class='bad-l'>&#9888; Choisis une reponse !</span>";r.className='res bad';r.style.display='block';return;}
+  if(!sel){r.innerHTML="<span class='bad-l'>&#9888; Choisis une réponse !</span>";r.className='res bad';r.style.display='block';return;}
   if(ans[id])return;ans[id]=true;tot[s]++;ta++;
   if(sel===cor){sc[s]++;tc2++;r.innerHTML="<span class='ok-l'>&#10004; Correct !</span><div class='expl'>"+ex+"</div>";r.className='res ok';}
   else{r.innerHTML="<span class='bad-l'>&#10008; Incorrect. Consulte la correction.</span><div class='expl'>"+ex+"</div>";r.className='res bad';}
@@ -238,7 +238,7 @@ function checkF(id,cor,ex,s){
   const inp=document.getElementById(id+'-i'),r=document.getElementById(id+'-r');
   const val=inp.value.trim().toLowerCase().replace(/\s+/g,'').replace(/,/g,'.');
   const a=cor.split('|').map(v=>v.trim().toLowerCase().replace(/\s+/g,'').replace(/,/g,'.'));
-  if(!val){r.innerHTML="<span class='bad-l'>&#9888; Ecris ta reponse !</span>";r.className='res bad';r.style.display='block';return;}
+  if(!val){r.innerHTML="<span class='bad-l'>&#9888; Écris ta réponse !</span>";r.className='res bad';r.style.display='block';return;}
   if(ans[id])return;ans[id]=true;tot[s]++;ta++;
   if(a.includes(val)){sc[s]++;tc2++;r.innerHTML="<span class='ok-l'>&#10004; Correct !</span><div class='expl'>"+ex+"</div>";r.className='res ok';}
   else{r.innerHTML="<span class='bad-l'>&#10008; Incorrect. Consulte la correction ci-dessous.</span><div class='expl'>"+ex+"</div>";r.className='res bad';}
@@ -308,29 +308,29 @@ window.onload=()=>showTab('t1');
 
   <div class="cours c1">
     <div class="clbl">📖 Les besoins d'une plante chlorophyllienne</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Contrairement aux animaux, qui doivent se nourrir d autres etres vivants pour obtenir leur matiere organique, les vegetaux chlorophylliens (plantes vertes) sont capables de fabriquer eux-memes leur propre matiere organique, a partir uniquement d elements mineraux et de lumiere. Ce processus s appelle la photosynthese.</p>
-    <span class="form f1">Elements necessaires a la photosynthese : dioxyde de carbone (CO2), eau, sels mineraux, et lumiere</span>
-    <div class="tip"><b>Une différence essentielle avec les animaux</b>Les animaux sont incapables de fabriquer leur propre matiere organique : ils doivent l obtenir en se nourrissant d autres etres vivants (vegetaux ou animaux). Les plantes chlorophylliennes, elles, produisent directement leur matiere organique a partir d elements mineraux simples, grace a l energie lumineuse.</div>
+    <p style="font-size:.89rem;margin-bottom:8px">Contrairement aux animaux, qui doivent se nourrir d'autres êtres vivants pour obtenir leur matière organique, les végétaux chlorophylliens (plantes vertes) sont capables de fabriquer eux-mêmes leur propre matière organique, à partir uniquement d'éléments minéraux et de lumière. Ce processus s'appelle la photosynthèse.</p>
+    <span class="form f1">Éléments nécessaires à la photosynthèse : dioxyde de carbone (CO2), eau, sels minéraux, et lumière</span>
+    <div class="tip"><b>Une différence essentielle avec les animaux</b>Les animaux sont incapables de fabriquer leur propre matière organique : ils doivent l'obtenir en se nourrissant d'autres êtres vivants (végétaux ou animaux). Les plantes chlorophylliennes, elles, produisent directement leur matière organique à partir d'éléments minéraux simples, grâce à l'énergie lumineuse.</div>
   </div>
 
   <div class="cours c1">
     <div class="clbl">📖 Le mécanisme de la photosynthèse</div>
-    <p style="font-size:.89rem;margin-bottom:8px">La photosynthese se deroule dans des structures specialisees des cellules des feuilles, appelees chloroplastes. Ces chloroplastes contiennent un pigment vert, la chlorophylle, qui capte l energie lumineuse necessaire a la reaction. La photosynthese transforme le dioxyde de carbone et l eau en matiere organique (glucose), avec un rejet de dioxygene dans l atmosphere.</p>
-    <span class="form f1">6 CO2 + 6 H2O (en presence de lumiere) -&gt; glucose (C6H12O6) + 6 O2</span>
+    <p style="font-size:.89rem;margin-bottom:8px">La photosynthèse se déroule dans des structures spécialisées des cellules des feuilles, appelées chloroplastes. Ces chloroplastes contiennent un pigment vert, la chlorophylle, qui capte l'énergie lumineuse nécessaire à la réaction. La photosynthèse transforme le dioxyde de carbone et l'eau en matière organique (glucose), avec un rejet de dioxygène dans l'atmosphère.</p>
+    <span class="form f1">6 CO2 + 6 H2O (en présence de lumière) -&gt; glucose (C6H12O6) + 6 O2</span>
     <div class="methode">
       <div class="mlbl">🔢 Méthode pour retenir l'équation de la photosynthèse</div>
       <ul class="steps">
-        <li>Identifier les elements consommes par la plante : le dioxyde de carbone (CO2) et l eau (H2O), en presence de lumiere.</li>
-        <li>Identifier ce qui est produit : de la matiere organique (glucose) et du dioxygene (O2), rejete dans l atmosphere.</li>
-        <li>Retenir que ce processus ne se produit qu en presence de lumiere : la photosynthese s arrete completement la nuit.</li>
+        <li>Identifier les éléments consommés par la plante : le dioxyde de carbone (CO2) et l'eau (H2O), en présence de lumière.</li>
+        <li>Identifier ce qui est produit : de la matière organique (glucose) et du dioxygène (O2), rejeté dans l'atmosphère.</li>
+        <li>Retenir que ce processus ne se produit qu'en présence de lumière : la photosynthèse s'arrête complètement la nuit.</li>
       </ul>
     </div>
     <table class="ctbl">
       <tr><th>Élément</th><th>Rôle dans la photosynthèse</th></tr>
-      <tr><td class="lab">Chlorophylle</td><td>Pigment vert qui capte l energie lumineuse</td></tr>
-      <tr><td class="lab">Chloroplaste</td><td>Structure de la cellule ou se deroule la photosynthese</td></tr>
-      <tr><td class="lab">CO2</td><td>Prelevé dans l air, consommé lors de la reaction</td></tr>
-      <tr><td class="lab">O2</td><td>Produit et rejeté dans l atmosphère</td></tr>
+      <tr><td class="lab">Chlorophylle</td><td>Pigment vert qui capte l'énergie lumineuse</td></tr>
+      <tr><td class="lab">Chloroplaste</td><td>Structure de la cellule où se déroule la photosynthèse</td></tr>
+      <tr><td class="lab">CO2</td><td>Prelevé dans l'air, consommé lors de la réaction</td></tr>
+      <tr><td class="lab">O2</td><td>Produit et rejeté dans l'atmosphère</td></tr>
     </table>
   <!-- schema:debut:photosynthese --><div class="schema-bloc"><div class="schema-titre">🔍 Schéma : Ce que la plante prend, ce qu'elle fabrique</div><div class="schema-corps"><div class="schema-svg" style="width:100%;max-width:520px;padding:6px;margin:0 auto;box-sizing:border-box"><svg style="width:100%" viewBox="0 0 480 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="La plante reçoit la lumière, prend du dioxyde de carbone par les feuilles, de l'eau et des sels minéraux par les racines ; elle rejette du dioxygène et fabrique du glucose."><rect x="0" y="0" width="480" height="400" rx="10" fill="#f8fafc" stroke="none" stroke-width="2" opacity="1"/><rect x="0" y="0" width="480" height="400" rx="10" fill="#e0f2fe" stroke="none" stroke-width="2" opacity="1"/><rect x="0" y="292" width="480" height="108" rx="0" fill="#c08a5a" stroke="none" stroke-width="2" opacity="1"/><circle cx="58" cy="52" r="30" fill="#fde047" stroke="#f59e0b" stroke-width="4"/><path d="M240 292 C236 230 244 170 240 80" fill="none" stroke="#15803d" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" /><path d="M240 292 C230 320 200 330 186 366 M240 292 C246 326 238 350 240 380 M240 292 C256 318 282 330 298 364 M214 322 C196 324 184 322 170 330 M270 326 C288 326 296 322 312 330" fill="none" stroke="#fef3c7" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" /><path d="M238 190 C190 200 140 180 122 138 C176 122 226 146 238 190Z" fill="#4ade80" stroke="#15803d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><path d="M242 220 C290 226 344 204 360 160 C304 148 254 176 242 220Z" fill="#4ade80" stroke="#15803d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><path d="M240 96 C214 76 216 44 240 24 C266 44 266 76 240 96Z" fill="#4ade80" stroke="#15803d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><path d="M88 72 L139 123" fill="none" stroke="#f59e0b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" /><polygon points="148,132 142,115 131,126" fill="#f59e0b"/><text x="66" y="108" font-size="15" font-weight="700" fill="#b45309" text-anchor="middle" font-family="Outfit,sans-serif">Lumière</text><path d="M40 206 L120 174" fill="none" stroke="#475569" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" /><polygon points="130,170 114,169 119,182" fill="#475569"/><text x="10" y="232" font-size="18" font-weight="700" fill="#334155" text-anchor="start" font-family="Outfit,sans-serif">CO₂</text><text x="10" y="250" font-size="13" font-weight="500" fill="#334155" text-anchor="start" font-family="Outfit,sans-serif">(dioxyde de carbone)</text><path d="M350 150 L411 112" fill="none" stroke="#0284c7" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" /><polygon points="420,106 404,108 412,120" fill="#0284c7"/><text x="470" y="74" font-size="18" font-weight="700" fill="#0369a1" text-anchor="end" font-family="Outfit,sans-serif">O₂</text><text x="470" y="92" font-size="13" font-weight="500" fill="#0369a1" text-anchor="end" font-family="Outfit,sans-serif">(dioxygène)</text><path d="M120 350 L173 342" fill="none" stroke="#1d4ed8" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" /><polygon points="184,340 169,335 171,349" fill="#1d4ed8"/><text x="10" y="344" font-size="15" font-weight="700" fill="#fff" text-anchor="start" font-family="Outfit,sans-serif">Eau et sels</text><text x="10" y="364" font-size="15" font-weight="700" fill="#fff" text-anchor="start" font-family="Outfit,sans-serif">minéraux</text><path d="M300 200 L264 238 L264 273" fill="none" stroke="#ea580c" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" /><polygon points="264,284 271,270 257,270" fill="#ea580c"/><text x="282" y="250" font-size="16" font-weight="700" fill="#c2410c" text-anchor="start" font-family="Outfit,sans-serif">Glucose</text><text x="282" y="268" font-size="13" font-weight="500" fill="#c2410c" text-anchor="start" font-family="Outfit,sans-serif">(matière organique)</text></svg></div><div class="schema-legendes" style="flex-basis:100%"><div class="schema-legende"><span class="schema-num" style="background:#1e293b">•</span><span><b>La plante prend</b> du CO₂ par les feuilles, de l'eau et des sels minéraux par les racines.</span></div>
 <div class="schema-legende"><span class="schema-num" style="background:#1e293b">•</span><span><b>Avec la lumière,</b> captée par la chlorophylle, elle fabrique du glucose dans les feuilles.</span></div>
@@ -347,14 +347,14 @@ window.onload=()=>showTab('t1');
       <label><input type="radio" name="q11" value="B"> Le glucose</label>
       <label><input type="radio" name="q11" value="C"> Le dioxygène</label>
     </div>
-    <button class="btn b1" onclick="check('q11','A','La chlorophylle est le pigment vert present dans les chloroplastes, qui permet a la plante de capter l energie lumineuse necessaire a la photosynthese.','t1')">Vérifier</button>
+    <button class="btn b1" onclick="check('q11','A','La chlorophylle est le pigment vert présent dans les chloroplastes, qui permet à la plante de capter l’énergie lumineuse nécessaire à la photosynthèse.','t1')">Vérifier</button>
     <div class="res" id="q11-r"></div>
   </div>
 <div class="exo">
     <div class="exo-hd">Q2 <span class="lvl le">Facile</span></div>
     <p>Quel gaz est rejeté par la plante lors de la photosynthèse (formule chimique en majuscules, exemple de format: CO2) ?</p>
     <input class="fi" id="q12-i" placeholder="Ta réponse…">
-    <button class="btn b1" onclick="checkF('q12','O2|o2','Lors de la photosynthese, la plante rejette du dioxygene (O2) dans l atmosphere, tout en consommant du dioxyde de carbone (CO2).','t1')">Vérifier</button>
+    <button class="btn b1" onclick="checkF('q12','O2|o2','Lors de la photosynthèse, la plante rejette du dioxygène (O2) dans l’atmosphère, tout en consommant du dioxyde de carbone (CO2).','t1')">Vérifier</button>
     <div class="res" id="q12-r"></div>
   </div>
 <div class="div">⭐⭐ Intermédiaire</div>
@@ -363,8 +363,8 @@ window.onload=()=>showTab('t1');
     <p>Explique pourquoi la photosynthèse est impossible la nuit, et quelle en est la conséquence directe pour la plante.</p>
     <button class="bg btn" onclick="toggle('q13')">📋 Correction</button>
     <div class="corr" id="q13">
-      <div class="s">La photosynthese necessite de l energie lumineuse, captee par la chlorophylle presente dans les chloroplastes des cellules des feuilles.</div>
-      <div class="s"><span class="hi">La nuit, en l absence totale de lumiere, la plante ne peut plus capter cette energie necessaire a la reaction : la photosynthese s arrete donc completement pendant la nuit, et la plante ne produit plus de matiere organique ni de dioxygene durant cette periode, contrairement a sa respiration qui, elle, continue jour et nuit.</span></div>
+      <div class="s">La photosynthèse nécessite de l'énergie lumineuse, captée par la chlorophylle présente dans les chloroplastes des cellules des feuilles.</div>
+      <div class="s"><span class="hi">La nuit, en l'absence totale de lumière, la plante ne peut plus capter cette énergie nécessaire à la réaction : la photosynthèse s'arrête donc complètement pendant la nuit, et la plante ne produit plus de matière organique ni de dioxygène durant cette période, contrairement à sa respiration qui, elle, continue jour et nuit.</span></div>
     </div>
   </div>
 </div>
@@ -376,27 +376,27 @@ window.onload=()=>showTab('t1');
 
   <div class="cours c2">
     <div class="clbl">📖 L'entrée des matières premières dans la plante</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Pour realiser la photosynthese, une plante doit se procurer ses matieres premieres depuis differents endroits de son environnement, qui doivent ensuite etre transportees jusqu aux feuilles, lieu principal de la photosynthese.</p>
+    <p style="font-size:.89rem;margin-bottom:8px">Pour réaliser la photosynthèse, une plante doit se procurer ses matières premières depuis différents endroits de son environnement, qui doivent ensuite être transportées jusqu'aux feuilles, lieu principal de la photosynthèse.</p>
     <div class="methode">
       <div class="mlbl">🔢 D'où viennent les matières premières de la photosynthèse ?</div>
       <ul class="steps">
-        <li>L eau et les sels mineraux sont preleves dans le sol par les racines, grace a de nombreux poils absorbants.</li>
-        <li>Le dioxyde de carbone est preleve directement dans l air par les feuilles, grace a de petits orifices appeles stomates.</li>
-        <li>La lumiere est captee directement par les feuilles, qui offrent une vaste surface exposee au soleil.</li>
-        <li>L eau et les sels mineraux prelevés par les racines forment la seve brute, transportee jusqu aux feuilles par un reseau de vaisseaux specialises.</li>
+        <li>L'eau et les sels minéraux sont prélevés dans le sol par les racines, grâce à de nombreux poils absorbants.</li>
+        <li>Le dioxyde de carbone est prélevé directement dans l'air par les feuilles, grâce à de petits orifices appelés stomates.</li>
+        <li>La lumière est captée directement par les feuilles, qui offrent une vaste surface exposée au soleil.</li>
+        <li>L'eau et les sels minéraux prelevés par les racines forment la sève brute, transportée jusqu'aux feuilles par un réseau de vaisseaux spécialisés.</li>
       </ul>
     </div>
-    <div class="tip"><b>Le rôle des stomates</b>Les stomates sont de petits orifices situes sur les feuilles, qui peuvent s ouvrir ou se fermer selon les besoins de la plante. Ils s ouvrent le jour pour laisser entrer le CO2 necessaire a la photosynthese, et se ferment la nuit (photosynthese impossible sans lumiere) ou en cas de forte chaleur, pour limiter les pertes d eau par evaporation.</div>
+    <div class="tip"><b>Le rôle des stomates</b>Les stomates sont de petits orifices situés sur les feuilles, qui peuvent s'ouvrir ou se fermer selon les besoins de la plante. Ils s'ouvrent le jour pour laisser entrer le CO2 nécessaire à la photosynthèse, et se ferment la nuit (photosynthèse impossible sans lumière) ou en cas de forte chaleur, pour limiter les pertes d'eau par évaporation.</div>
   </div>
 
   <div class="cours c2">
     <div class="clbl">📖 Le transport et le stockage de la matière organique produite</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Une fois produite dans les feuilles par la photosynthese, la matiere organique (sous forme de seve elaboree) est transportee par un autre reseau de vaisseaux vers l ensemble des organes de la plante, ou elle est soit directement utilisee, soit mise en reserve.</p>
-    <span class="form f2">Seve brute : eau + sels mineraux, circule des racines vers les feuilles</span>
-    <span class="form f2">Seve elaborée : matiere organique produite, circule des feuilles vers le reste de la plante</span>
+    <p style="font-size:.89rem;margin-bottom:8px">Une fois produite dans les feuilles par la photosynthèse, la matière organique (sous forme de sève élaborée) est transportée par un autre réseau de vaisseaux vers l'ensemble des organes de la plante, où elle est soit directement utilisée, soit mise en réserve.</p>
+    <span class="form f2">Sève brute : eau + sels minéraux, circule des racines vers les feuilles</span>
+    <span class="form f2">Sève elaborée : matière organique produite, circule des feuilles vers le reste de la plante</span>
     <div class="ex"><b>Exemple de stockage : les tubercules</b>
-Certaines plantes stockent leur matiere organique dans des organes de reserve situes au niveau des racines, comme les tubercules (exemple : la pomme de terre).
-Ces reserves permettent a la plante de survivre pendant l hiver et de repousser au printemps suivant, meme sans photosynthese active.</div>
+Certaines plantes stockent leur matière organique dans des organes de réserve situés au niveau des racines, comme les tubercules (exemple : la pomme de terre).
+Ces réserves permettent à la plante de survivre pendant l'hiver et de repousser au printemps suivant, même sans photosynthèse active.</div>
   </div>
 
   <div class="pr"><div class="pb"><div class="pf pf2" id="pb-t2"></div></div><div class="pt2" id="pt-t2">0 / 0</div></div>
@@ -409,7 +409,7 @@ Ces reserves permettent a la plante de survivre pendant l hiver et de repousser 
       <label><input type="radio" name="q21" value="B"> Les chloroplastes</label>
       <label><input type="radio" name="q21" value="C"> Les racines</label>
     </div>
-    <button class="btn b2" onclick="check('q21','A','Les stomates sont de petits orifices situes sur les feuilles, qui s ouvrent et se ferment pour laisser entrer le CO2 necessaire a la photosynthese.','t2')">Vérifier</button>
+    <button class="btn b2" onclick="check('q21','A','Les stomates sont de petits orifices situés sur les feuilles, qui s’ouvrent et se ferment pour laisser entrer le CO2 nécessaire à la photosynthèse.','t2')">Vérifier</button>
     <div class="res" id="q21-r"></div>
   </div>
 <div class="div">⭐⭐ Intermédiaire</div>
@@ -418,8 +418,8 @@ Ces reserves permettent a la plante de survivre pendant l hiver et de repousser 
     <p>Distingue la sève brute et la sève élaborée, en précisant leur composition et leur direction de circulation dans la plante.</p>
     <button class="bg btn" onclick="toggle('q22')">📋 Correction</button>
     <div class="corr" id="q22">
-      <div class="s">La seve brute est composee d eau et de sels mineraux, prelevés par les racines dans le sol. Elle circule des racines vers les feuilles, lieu de la photosynthese.</div>
-      <div class="s"><span class="hi">La seve elaboree, elle, est composee de la matiere organique produite par la photosynthese dans les feuilles. Elle circule dans la direction inverse : des feuilles vers l ensemble des autres organes de la plante, ou elle est utilisee immediatement ou mise en reserve.</span></div>
+      <div class="s">La sève brute est composée d'eau et de sels minéraux, prelevés par les racines dans le sol. Elle circule des racines vers les feuilles, lieu de la photosynthèse.</div>
+      <div class="s"><span class="hi">La sève élaborée, elle, est composée de la matière organique produite par la photosynthèse dans les feuilles. Elle circule dans la direction inverse : des feuilles vers l'ensemble des autres organes de la plante, où elle est utilisée immédiatement ou mise en réserve.</span></div>
     </div>
   </div>
 </div>
@@ -432,11 +432,11 @@ Ces reserves permettent a la plante de survivre pendant l hiver et de repousser 
   <div class="div">Étude 1 — Une plante placée à l'obscurité</div>
 <div class="exo">
     <div class="exo-hd"> <span class="lvl lm">Intermédiaire</span></div>
-    <p>Un élève place une plante verte dans un placard totalement obscur pendant une semaine, tout en continuant à l arroser normalement. Prédit ce qui va se passer, en expliquant ton raisonnement à partir des besoins de la photosynthèse.</p>
+    <p>Un élève place une plante verte dans un placard totalement obscur pendant une semaine, tout en continuant à l'arroser normalement. Prédit ce qui va se passer, en expliquant ton raisonnement à partir des besoins de la photosynthèse.</p>
     <button class="bg btn" onclick="toggle('pb1')">📋 Correction</button>
     <div class="corr" id="pb1">
-      <div class="s">La photosynthese necessite de l energie lumineuse, captee par la chlorophylle. Sans lumiere, ce processus ne peut pas se derouler, meme si la plante recoit suffisamment d eau.</div>
-      <div class="s"><span class="hi">Privee de lumiere pendant une semaine complete, la plante ne pourra plus fabriquer de matiere organique par photosynthese. Elle va progressivement puiser dans ses reserves existantes pour survivre, mais sans nouvel apport de matiere organique, elle risque de s affaiblir, de perdre ses feuilles, voire de mourir si l obscurite se prolonge trop longtemps.</span></div>
+      <div class="s">La photosynthèse nécessite de l'énergie lumineuse, captée par la chlorophylle. Sans lumière, ce processus ne peut pas se dérouler, même si la plante reçoit suffisamment d'eau.</div>
+      <div class="s"><span class="hi">Privée de lumière pendant une semaine complète, la plante ne pourra plus fabriquer de matière organique par photosynthèse. Elle va progressivement puiser dans ses réserves existantes pour survivre, mais sans nouvel apport de matière organique, elle risque de s'affaiblir, de perdre ses feuilles, voire de mourir si l'obscurité se prolonge trop longtemps.</span></div>
     </div>
   </div>
 <div class="div">Étude 2 — Comparer une plante verte et un champignon</div>
@@ -445,28 +445,28 @@ Ces reserves permettent a la plante de survivre pendant l hiver et de repousser 
     <p>Un champignon et une plante verte poussent côte à côte dans une forêt. Explique pourquoi le champignon, contrairement à la plante, ne peut pas fabriquer sa propre matière organique par photosynthèse.</p>
     <button class="bg btn" onclick="toggle('pb2')">📋 Correction</button>
     <div class="corr" id="pb2">
-      <div class="s">La photosynthese necessite la presence de chlorophylle, un pigment vert contenu dans des structures specialisees appelees chloroplastes, presentes uniquement dans les cellules des vegetaux chlorophylliens (plantes vertes).</div>
-      <div class="s"><span class="hi">Le champignon ne possede pas de chlorophylle ni de chloroplastes : il est donc incapable de realiser la photosynthese. Contrairement a la plante verte, il doit se procurer sa matiere organique en la prelevant directement dans son environnement (matiere organique morte ou en decomposition), comme le font les animaux.</span></div>
+      <div class="s">La photosynthèse nécessite la présence de chlorophylle, un pigment vert contenu dans des structures spécialisées appelées chloroplastes, présentes uniquement dans les cellules des végétaux chlorophylliens (plantes vertes).</div>
+      <div class="s"><span class="hi">Le champignon ne possède pas de chlorophylle ni de chloroplastes : il est donc incapable de réaliser la photosynthèse. Contrairement à la plante verte, il doit se procurer sa matière organique en la prélevant directement dans son environnement (matière organique morte ou en décomposition), comme le font les animaux.</span></div>
     </div>
   </div>
 <div class="div">Étude 3 — Expérience sur une feuille partiellement recouverte</div>
 <div class="exo">
     <div class="exo-hd"> <span class="lvl lh">Avancé</span></div>
-    <p>Un scientifique recouvre une partie d une feuille avec du papier aluminium opaque pendant plusieurs jours, en laissant l autre partie exposée à la lumière normalement. Après un test à l eau iodée (qui révèle la présence d amidon, une forme de stockage du glucose), seule la partie non recouverte de la feuille devient bleu-noir. Explique ce résultat.</p>
+    <p>Un scientifique recouvre une partie d'une feuille avec du papier aluminium opaque pendant plusieurs jours, en laissant l'autre partie exposée à la lumière normalement. Après un test à l'eau iodée (qui révèle la présence d'amidon, une forme de stockage du glucose), seule la partie non recouverte de la feuille devient bleu-noir. Explique ce résultat.</p>
     <button class="bg btn" onclick="toggle('pb3')">📋 Correction</button>
     <div class="corr" id="pb3">
-      <div class="s">Le test a l eau iodee revele la presence d amidon, qui est une forme de stockage de la matiere organique produite par la photosynthese.</div>
-      <div class="s"><span class="hi">La partie de la feuille recouverte de papier aluminium n a pas recu de lumiere : elle n a donc pas pu realiser la photosynthese et n a pas produit d amidon, ce qui explique l absence de coloration bleu-noir a cet endroit. La partie exposee a la lumiere, elle, a normalement realise la photosynthese et produit de l amidon, d ou la coloration positive du test a cet endroit. Cette experience confirme que la lumiere est indispensable a la photosynthese.</span></div>
+      <div class="s">Le test à l'eau iodée révèle la présence d'amidon, qui est une forme de stockage de la matière organique produite par la photosynthèse.</div>
+      <div class="s"><span class="hi">La partie de la feuille recouverte de papier aluminium n'a pas reçu de lumière : elle n'a donc pas pu réaliser la photosynthèse et n'a pas produit d'amidon, ce qui explique l'absence de coloration bleu-noir à cet endroit. La partie exposée à la lumière, elle, a normalement réalisé la photosynthèse et produit de l'amidon, d'où la coloration positive du test à cet endroit. Cette expérience confirme que la lumière est indispensable à la photosynthèse.</span></div>
     </div>
   </div>
 <div class="div">Étude 4 — Le rôle des plantes dans le cycle du carbone</div>
 <div class="exo">
     <div class="exo-hd"> <span class="lvl lh">Avancé</span></div>
-    <p>Explique en quoi la photosynthèse réalisée par les plantes participe à limiter la quantité de CO2 dans l atmosphère, en te basant sur l équation-bilan de la photosynthèse.</p>
+    <p>Explique en quoi la photosynthèse réalisée par les plantes participe à limiter la quantité de CO2 dans l'atmosphère, en te basant sur l'équation-bilan de la photosynthèse.</p>
     <button class="bg btn" onclick="toggle('pb4')">📋 Correction</button>
     <div class="corr" id="pb4">
-      <div class="s">L equation-bilan de la photosynthese montre que les plantes consomment du CO2 (6 CO2 + 6 H2O -> glucose + 6 O2), qu elles prelevent directement dans l atmosphere par leurs stomates.</div>
-      <div class="s"><span class="hi">En consommant ainsi le CO2 atmospherique pour le transformer en matiere organique (glucose), les plantes contribuent a limiter la concentration de ce gaz a effet de serre dans l atmosphere, ce qui explique pourquoi la deforestation (qui reduit le nombre de plantes realisant la photosynthese) aggrave le probleme du rechauffement climatique.</span></div>
+      <div class="s">L'équation-bilan de la photosynthèse montre que les plantes consomment du CO2 (6 CO2 + 6 H2O -> glucose + 6 O2), qu'elles prélèvent directement dans l'atmosphère par leurs stomates.</div>
+      <div class="s"><span class="hi">En consommant ainsi le CO2 atmosphérique pour le transformer en matière organique (glucose), les plantes contribuent à limiter la concentration de ce gaz à effet de serre dans l'atmosphère, ce qui explique pourquoi la déforestation (qui réduit le nombre de plantes réalisant la photosynthèse) aggrave le problème du réchauffement climatique.</span></div>
     </div>
   </div>
 </div>
@@ -492,13 +492,13 @@ Ces reserves permettent a la plante de survivre pendant l hiver et de repousser 
     <div class="cehd"><div class="cen cen2">Exercice 1 — Les besoins de la photosynthèse</div><div class="cpts cpts2">5 pts</div></div>
     
     <div class="csub">
-      <b> — 5 pts</b>Cite les quatre elements necessaires a la realisation de la photosynthese par une plante.
+      <b> — 5 pts</b>Cite les quatre éléments nécessaires à la réalisation de la photosynthèse par une plante.
       <div class="ans tall">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc1')">📋 Correction </button>
-    <div class="cco" id="cc1"><div class="ccoh">✔ Correction — Barème : un peu plus de 1 pt par element correct</div><div class="ccob">
-      <span class="l">Les quatre elements necessaires sont : le dioxyde de carbone (CO2), l eau, les sels mineraux, et la lumiere.</span>
-      <span class="l"><span class="hi">Sans l un de ces quatre elements, la photosynthese ne peut pas se derouler normalement.</span></span>
+    <div class="cco" id="cc1"><div class="ccoh">✔ Correction — Barème : un peu plus de 1 pt par élément correct</div><div class="ccob">
+      <span class="l">Les quatre éléments nécessaires sont : le dioxyde de carbone (CO2), l'eau, les sels minéraux, et la lumière.</span>
+      <span class="l"><span class="hi">Sans l'un de ces quatre éléments, la photosynthèse ne peut pas se dérouler normalement.</span></span>
     </div></div>
   </div>
 
@@ -506,13 +506,13 @@ Ces reserves permettent a la plante de survivre pendant l hiver et de repousser 
     <div class="cehd"><div class="cen cen2">Exercice 2 — L'équation de la photosynthèse</div><div class="cpts cpts2">5 pts</div></div>
     
     <div class="csub">
-      <b> — 5 pts</b>Ecris l equation-bilan simplifiee de la photosynthese, en precisant ce qui est consomme et ce qui est produit.
+      <b> — 5 pts</b>Écris l'équation-bilan simplifiée de la photosynthèse, en précisant ce qui est consommé et ce qui est produit.
       <div class="ans tall">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc2')">📋 Correction </button>
-    <div class="cco" id="cc2"><div class="ccoh">✔ Correction — Barème : 3 pts equation, 2 pts explication</div><div class="ccob">
-      <span class="l">L equation-bilan est : dioxyde de carbone + eau (en presence de lumiere) -> matiere organique (glucose) + dioxygene.</span>
-      <span class="l"><span class="hi">La plante consomme du CO2 et de l eau, et produit de la matiere organique ainsi que du dioxygene, rejete dans l atmosphere.</span></span>
+    <div class="cco" id="cc2"><div class="ccoh">✔ Correction — Barème : 3 pts équation, 2 pts explication</div><div class="ccob">
+      <span class="l">L'équation-bilan est : dioxyde de carbone + eau (en présence de lumière) -> matière organique (glucose) + dioxygène.</span>
+      <span class="l"><span class="hi">La plante consomme du CO2 et de l'eau, et produit de la matière organique ainsi que du dioxygène, rejeté dans l'atmosphère.</span></span>
     </div></div>
   </div>
 
@@ -520,13 +520,13 @@ Ces reserves permettent a la plante de survivre pendant l hiver et de repousser 
     <div class="cehd"><div class="cen cen2">Exercice 3 — Circulation dans la plante</div><div class="cpts cpts2">6 pts</div></div>
     
     <div class="csub">
-      <b> — 6 pts</b>Distingue la seve brute et la seve elaboree, en precisant leur composition et le sens de leur circulation.
+      <b> — 6 pts</b>Distingue la sève brute et la sève élaborée, en précisant leur composition et le sens de leur circulation.
       <div class="ans xt">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc3')">📋 Correction </button>
-    <div class="cco" id="cc3"><div class="ccoh">✔ Correction — Barème : 3 pts par seve correctement decrite</div><div class="ccob">
-      <span class="l">La seve brute est composee d eau et de sels mineraux, prelevés par les racines. Elle circule des racines vers les feuilles.</span>
-      <span class="l"><span class="hi">La seve elaboree est composee de matiere organique produite par la photosynthese. Elle circule des feuilles vers l ensemble des autres organes de la plante.</span></span>
+    <div class="cco" id="cc3"><div class="ccoh">✔ Correction — Barème : 3 pts par sève correctement décrite</div><div class="ccob">
+      <span class="l">La sève brute est composée d'eau et de sels minéraux, prelevés par les racines. Elle circule des racines vers les feuilles.</span>
+      <span class="l"><span class="hi">La sève élaborée est composée de matière organique produite par la photosynthèse. Elle circule des feuilles vers l'ensemble des autres organes de la plante.</span></span>
     </div></div>
   </div>
 
@@ -534,13 +534,13 @@ Ces reserves permettent a la plante de survivre pendant l hiver et de repousser 
     <div class="cehd"><div class="cen cen2">Exercice 4 — Problème expérimental</div><div class="cpts cpts2">4 pts</div></div>
     
     <div class="csub">
-      <b> — 4 pts</b>Une plante privee de lumiere pendant plusieurs jours perd progressivement ses reserves de matiere organique. Explique ce phenomene en te basant sur les besoins de la photosynthese.
+      <b> — 4 pts</b>Une plante privée de lumière pendant plusieurs jours perd progressivement ses réserves de matière organique. Explique ce phénomène en te basant sur les besoins de la photosynthèse.
       <div class="ans tall">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc4')">📋 Correction </button>
-    <div class="cco" id="cc4"><div class="ccoh">✔ Correction — Barème : 2 pts explication de l absence de photosynthese, 2 pts consequence sur les reserves</div><div class="ccob">
-      <span class="l">Sans lumiere, la photosynthese ne peut pas se derouler, car la chlorophylle ne peut plus capter l energie lumineuse necessaire a la reaction.</span>
-      <span class="l"><span class="hi">La plante ne produit donc plus de nouvelle matiere organique, mais continue a en consommer pour ses besoins vitaux (respiration), ce qui explique la diminution progressive de ses reserves de matiere organique deja stockees.</span></span>
+    <div class="cco" id="cc4"><div class="ccoh">✔ Correction — Barème : 2 pts explication de l'absence de photosynthèse, 2 pts conséquence sur les réserves</div><div class="ccob">
+      <span class="l">Sans lumière, la photosynthèse ne peut pas se dérouler, car la chlorophylle ne peut plus capter l'énergie lumineuse nécessaire à la réaction.</span>
+      <span class="l"><span class="hi">La plante ne produit donc plus de nouvelle matière organique, mais continue à en consommer pour ses besoins vitaux (respiration), ce qui explique la diminution progressive de ses réserves de matière organique déjà stockées.</span></span>
     </div></div>
   </div>
 </div>

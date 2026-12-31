@@ -228,7 +228,7 @@ function check(id,cor,ex,s){
   const ch=document.getElementsByName(id);let sel=null;
   for(let c of ch)if(c.checked)sel=c.value;
   const r=document.getElementById(id+'-r');
-  if(!sel){r.innerHTML="<span class='bad-l'>&#9888; Choisis une reponse !</span>";r.className='res bad';r.style.display='block';return;}
+  if(!sel){r.innerHTML="<span class='bad-l'>&#9888; Choisis une réponse !</span>";r.className='res bad';r.style.display='block';return;}
   if(ans[id])return;ans[id]=true;tot[s]++;ta++;
   if(sel===cor){sc[s]++;tc2++;r.innerHTML="<span class='ok-l'>&#10004; Correct !</span><div class='expl'>"+ex+"</div>";r.className='res ok';}
   else{r.innerHTML="<span class='bad-l'>&#10008; Incorrect. Consulte la correction.</span><div class='expl'>"+ex+"</div>";r.className='res bad';}
@@ -238,7 +238,7 @@ function checkF(id,cor,ex,s){
   const inp=document.getElementById(id+'-i'),r=document.getElementById(id+'-r');
   const val=inp.value.trim().toLowerCase().replace(/\s+/g,'').replace(/,/g,'.');
   const a=cor.split('|').map(v=>v.trim().toLowerCase().replace(/\s+/g,'').replace(/,/g,'.'));
-  if(!val){r.innerHTML="<span class='bad-l'>&#9888; Ecris ta reponse !</span>";r.className='res bad';r.style.display='block';return;}
+  if(!val){r.innerHTML="<span class='bad-l'>&#9888; Écris ta réponse !</span>";r.className='res bad';r.style.display='block';return;}
   if(ans[id])return;ans[id]=true;tot[s]++;ta++;
   if(a.includes(val)){sc[s]++;tc2++;r.innerHTML="<span class='ok-l'>&#10004; Correct !</span><div class='expl'>"+ex+"</div>";r.className='res ok';}
   else{r.innerHTML="<span class='bad-l'>&#10008; Incorrect. Consulte la correction ci-dessous.</span><div class='expl'>"+ex+"</div>";r.className='res bad';}
@@ -308,9 +308,9 @@ window.onload=()=>showTab('t1');
 
   <div class="cours c1">
     <div class="clbl">📖 L'effet de serre, un phénomène naturel</div>
-    <p style="font-size:.89rem;margin-bottom:8px">L effet de serre est un phenomene naturel indispensable a la vie sur Terre : certains gaz presents dans l atmosphere (comme le dioxyde de carbone, ou CO2) retiennent une partie des rayonnements infrarouges emis par la Terre, ce qui maintient une temperature moyenne compatible avec la vie. Sans effet de serre naturel, la temperature moyenne de la Terre serait bien trop basse.</p>
-    <span class="form f1">Sans effet de serre : temperature moyenne beaucoup plus froide, incompatible avec la vie telle qu on la connait</span>
-    <div class="tip"><b>Un phénomène naturel utile, mais aujourd'hui trop intense</b>Il ne faut pas confondre l effet de serre naturel (indispensable et present depuis toujours) avec son AMPLIFICATION recente due aux activites humaines, qui elle pose probleme en rechauffant la Terre de facon anormalement rapide.</div>
+    <p style="font-size:.89rem;margin-bottom:8px">L'effet de serre est un phénomène naturel indispensable à la vie sur Terre : certains gaz présents dans l'atmosphère (comme le dioxyde de carbone, ou CO2) retiennent une partie des rayonnements infrarouges émis par la Terre, ce qui maintient une température moyenne compatible avec la vie. Sans effet de serre naturel, la température moyenne de la Terre serait bien trop basse.</p>
+    <span class="form f1">Sans effet de serre : température moyenne beaucoup plus froide, incompatible avec la vie telle qu'on la connaît</span>
+    <div class="tip"><b>Un phénomène naturel utile, mais aujourd'hui trop intense</b>Il ne faut pas confondre l'effet de serre naturel (indispensable et présent depuis toujours) avec son AMPLIFICATION récente due aux activités humaines, qui elle pose problème en réchauffant la Terre de façon anormalement rapide.</div>
   <!-- schema:debut:serre --><div class="schema-bloc"><div class="schema-titre">🔍 Schéma : L'effet de serre</div><div class="schema-corps"><div class="schema-svg" style="width:100%;max-width:520px;padding:6px;margin:0 auto;box-sizing:border-box"><svg style="width:100%" viewBox="0 0 480 350" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Le Soleil éclaire la Terre, la Terre émet des infrarouges, une partie part dans l'espace et les gaz à effet de serre en renvoient une partie vers le sol."><rect x="0" y="0" width="480" height="350" rx="10" fill="#f8fafc" stroke="none" stroke-width="2" opacity="1"/><rect x="0" y="0" width="480" height="350" rx="10" fill="#0f2a4a" stroke="none" stroke-width="2" opacity="1"/><rect x="0" y="120" width="480" height="80" rx="0" fill="#60a5fa" stroke="none" stroke-width="2" opacity="0.45"/><rect x="0" y="200" width="480" height="150" rx="0" fill="#bfdbfe" stroke="none" stroke-width="2" opacity="1"/><path d="M0 296 Q240 262 480 296 V350 H0Z" fill="#65a30d" stroke="#3f6212" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><circle cx="52" cy="48" r="32" fill="#fde047" stroke="#f59e0b" stroke-width="4"/><text x="472" y="28" font-size="15" font-weight="700" fill="#fff" text-anchor="end" font-family="Outfit,sans-serif">Espace</text><text x="12" y="145" font-size="14" font-weight="700" fill="#fff" text-anchor="start" font-family="Outfit,sans-serif">Gaz à effet</text><text x="12" y="163" font-size="14" font-weight="700" fill="#fff" text-anchor="start" font-family="Outfit,sans-serif">de serre</text><text x="240" y="332" font-size="15" font-weight="700" fill="#fff" text-anchor="middle" font-family="Outfit,sans-serif">Sol de la Terre</text><circle cx="130" cy="180" r="9" fill="#e2e8f0" stroke="#475569" stroke-width="2"/><circle cx="250" cy="140" r="9" fill="#e2e8f0" stroke="#475569" stroke-width="2"/><circle cx="290" cy="180" r="9" fill="#e2e8f0" stroke="#475569" stroke-width="2"/><circle cx="330" cy="145" r="9" fill="#e2e8f0" stroke="#475569" stroke-width="2"/><circle cx="385" cy="175" r="9" fill="#e2e8f0" stroke="#475569" stroke-width="2"/><circle cx="430" cy="140" r="9" fill="#e2e8f0" stroke="#475569" stroke-width="2"/><circle cx="455" cy="182" r="9" fill="#e2e8f0" stroke="#475569" stroke-width="2"/><path d="M84 72 L184 264" fill="none" stroke="#fde047" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" /><polygon points="190,276 189,256 174,264" fill="#fde047"/><path d="M262 272 L262 73" fill="none" stroke="#ef4444" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" /><polygon points="262,60 254,76 270,76" fill="#ef4444"/><path d="M330 274 L348 180" fill="none" stroke="#ef4444" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" /><polygon points="350,168 339,182 355,185" fill="#ef4444"/><path d="M362 166 L403 266" fill="none" stroke="#ef4444" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" /><polygon points="408,278 409,260 395,266" fill="#ef4444"/><circle cx="128" cy="108" r="13" fill="#1e293b" stroke="#fff" stroke-width="2"/><text x="128" y="108" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" font-family="Outfit,sans-serif">1</text><circle cx="300" cy="236" r="13" fill="#1e293b" stroke="#fff" stroke-width="2"/><text x="300" y="236" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" font-family="Outfit,sans-serif">2</text><circle cx="262" cy="42" r="13" fill="#1e293b" stroke="#fff" stroke-width="2"/><text x="262" y="42" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" font-family="Outfit,sans-serif">3</text><circle cx="412" cy="222" r="13" fill="#1e293b" stroke="#fff" stroke-width="2"/><text x="412" y="222" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" font-family="Outfit,sans-serif">4</text></svg></div><div class="schema-legendes" style="flex-basis:100%"><div class="schema-legende"><span class="schema-num" style="background:#1e293b">1</span><span><b>La lumière du Soleil</b> traverse l'atmosphère et chauffe le sol.</span></div>
 <div class="schema-legende"><span class="schema-num" style="background:#1e293b">2</span><span><b>Le sol chauffé</b> émet des rayons infrarouges (en rouge).</span></div>
 <div class="schema-legende"><span class="schema-num" style="background:#1e293b">3</span><span><b>Une partie</b> des infrarouges repart dans l'espace.</span></div>
@@ -319,17 +319,17 @@ window.onload=()=>showTab('t1');
 
   <div class="cours c1">
     <div class="clbl">📖 L'amplification de l'effet de serre par l'activité humaine</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Depuis le debut de la revolution industrielle (il y a environ 200 ans), le taux de dioxyde de carbone dans l atmosphere augmente sans cesse. Cette augmentation est due a la combustion massive des energies fossiles (charbon, petrole, gaz), qui liberent du CO2 supplementaire dans l atmosphere. Ce surplus de gaz a effet de serre pigege davantage de rayonnements infrarouges, ce qui provoque un rechauffement climatique global.</p>
+    <p style="font-size:.89rem;margin-bottom:8px">Depuis le début de la révolution industrielle (il y a environ 200 ans), le taux de dioxyde de carbone dans l'atmosphère augmente sans cesse. Cette augmentation est due à la combustion massive des énergies fossiles (charbon, pétrole, gaz), qui libèrent du CO2 supplémentaire dans l'atmosphère. Ce surplus de gaz à effet de serre piège davantage de rayonnements infrarouges, ce qui provoque un réchauffement climatique global.</p>
     <div class="methode">
       <div class="mlbl">🔢 Méthode pour expliquer le lien entre CO2 et réchauffement</div>
       <ul class="steps">
-        <li>Identifier la source du CO2 supplementaire : la combustion des energies fossiles (charbon, petrole, gaz) depuis la revolution industrielle.</li>
-        <li>Expliquer que ce CO2 s ajoute au CO2 naturellement present dans l atmosphere, augmentant sa concentration totale.</li>
-        <li>Relier cette augmentation de concentration a un piegeage accru des rayonnements infrarouges emis par la Terre (effet de serre amplifie).</li>
-        <li>Conclure que ce piegeage accru provoque un rechauffement climatique global, plus rapide que les variations climatiques naturelles passees.</li>
+        <li>Identifier la source du CO2 supplémentaire : la combustion des énergies fossiles (charbon, pétrole, gaz) depuis la révolution industrielle.</li>
+        <li>Expliquer que ce CO2 s'ajoute au CO2 naturellement présent dans l'atmosphère, augmentant sa concentration totale.</li>
+        <li>Relier cette augmentation de concentration à un piégeage accru des rayonnements infrarouges émis par la Terre (effet de serre amplifié).</li>
+        <li>Conclure que ce piégeage accru provoque un réchauffement climatique global, plus rapide que les variations climatiques naturelles passées.</li>
       </ul>
     </div>
-    <div class="pt">"L augmentation du taux de CO2 dans l atmosphere, due a la combustion des energies fossiles depuis la revolution industrielle, amplifie l effet de serre et provoque le rechauffement climatique actuel."</div>
+    <div class="pt">"L'augmentation du taux de CO2 dans l'atmosphère, due à la combustion des énergies fossiles depuis la révolution industrielle, amplifie l'effet de serre et provoque le réchauffement climatique actuel."</div>
   </div>
 
   <div class="pr"><div class="pb"><div class="pf pf1" id="pb-t1"></div></div><div class="pt2" id="pt-t1">0 / 0</div></div>
@@ -339,27 +339,27 @@ window.onload=()=>showTab('t1');
     <p>Quelle est la principale cause de l'amplification récente de l'effet de serre ?</p>
     <div class="opts">
       <label><input type="radio" name="q11" value="A"> La combustion des énergies fossiles par les activités humaines</label>
-      <label><input type="radio" name="q11" value="B"> L augmentation naturelle de la temperature du Soleil</label>
+      <label><input type="radio" name="q11" value="B"> L'augmentation naturelle de la température du Soleil</label>
       <label><input type="radio" name="q11" value="C"> La diminution de la population mondiale</label>
     </div>
-    <button class="btn b1" onclick="check('q11','A','La combustion massive des energies fossiles (charbon, petrole, gaz) depuis la revolution industrielle libere du CO2 supplementaire dans l atmosphere, ce qui amplifie l effet de serre.','t1')">Vérifier</button>
+    <button class="btn b1" onclick="check('q11','A','La combustion massive des énergies fossiles (charbon, pétrole, gaz) depuis la révolution industrielle libère du CO2 supplémentaire dans l’atmosphère, ce qui amplifie l’effet de serre.','t1')">Vérifier</button>
     <div class="res" id="q11-r"></div>
   </div>
 <div class="exo">
     <div class="exo-hd">Q2 <span class="lvl le">Facile</span></div>
     <p>Quel gaz, présent naturellement dans l'atmosphère mais dont la concentration augmente à cause des activités humaines, est principalement responsable de l'effet de serre amplifié ?</p>
     <input class="fi" id="q12-i" placeholder="Ta réponse…">
-    <button class="btn b1" onclick="checkF('q12','dioxyde de carbone|co2|CO2','Le dioxyde de carbone (CO2) est le principal gaz a effet de serre dont la concentration augmente a cause de la combustion des energies fossiles.','t1')">Vérifier</button>
+    <button class="btn b1" onclick="checkF('q12','dioxyde de carbone|co2|CO2','Le dioxyde de carbone (CO2) est le principal gaz à effet de serre dont la concentration augmente à cause de la combustion des énergies fossiles.','t1')">Vérifier</button>
     <div class="res" id="q12-r"></div>
   </div>
 <div class="div">⭐⭐ Intermédiaire</div>
 <div class="exo">
     <div class="exo-hd">Q3 <span class="lvl lm">Intermédiaire</span></div>
-    <p>Explique pourquoi l effet de serre est un phénomène naturel utile, mais que son amplification récente pose un problème pour le climat.</p>
+    <p>Explique pourquoi l'effet de serre est un phénomène naturel utile, mais que son amplification récente pose un problème pour le climat.</p>
     <button class="bg btn" onclick="toggle('q13')">📋 Correction</button>
     <div class="corr" id="q13">
-      <div class="s">L effet de serre naturel est indispensable a la vie sur Terre : il retient une partie des rayonnements infrarouges emis par la Terre, ce qui maintient une temperature moyenne compatible avec la vie. Sans lui, la Terre serait beaucoup trop froide.</div>
-      <div class="s"><span class="hi">Cependant, depuis la revolution industrielle, la combustion massive des energies fossiles ajoute une grande quantite de CO2 supplementaire dans l atmosphere, ce qui amplifie ce phenomene naturel et pigege trop de rayonnements infrarouges. Cette amplification recente provoque un rechauffement climatique global anormalement rapide, qui perturbe des equilibres climatiques mis des milliers d annees a se stabiliser.</span></div>
+      <div class="s">L'effet de serre naturel est indispensable à la vie sur Terre : il retient une partie des rayonnements infrarouges émis par la Terre, ce qui maintient une température moyenne compatible avec la vie. Sans lui, la Terre serait beaucoup trop froide.</div>
+      <div class="s"><span class="hi">Cependant, depuis la révolution industrielle, la combustion massive des énergies fossiles ajoute une grande quantité de CO2 supplémentaire dans l'atmosphère, ce qui amplifie ce phénomène naturel et piège trop de rayonnements infrarouges. Cette amplification récente provoque un réchauffement climatique global anormalement rapide, qui perturbe des équilibres climatiques mis des milliers d'années à se stabiliser.</span></div>
     </div>
   </div>
 </div>
@@ -371,30 +371,30 @@ window.onload=()=>showTab('t1');
 
   <div class="cours c2">
     <div class="clbl">📖 Les conséquences du réchauffement climatique</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Le rechauffement climatique global entraine de nombreuses consequences sur l environnement, qui s ajoutent les unes aux autres et s influencent mutuellement.</p>
+    <p style="font-size:.89rem;margin-bottom:8px">Le réchauffement climatique global entraîne de nombreuses conséquences sur l'environnement, qui s'ajoutent les unes aux autres et s'influencent mutuellement.</p>
     <table class="ctbl">
       <tr><th>Conséquence</th><th>Explication</th></tr>
-      <tr><td class="lab">Fonte des glaciers</td><td>Les temperatures plus elevees font fondre les glaces polaires et de montagne</td></tr>
-      <tr><td class="lab">Montee du niveau des eaux</td><td>L eau des glaciers fondus s ajoute au volume des oceans</td></tr>
-      <tr><td class="lab">Désertification</td><td>Certaines regions deviennent plus seches, la vegetation regresse</td></tr>
-      <tr><td class="lab">Modification de la biodiversité</td><td>Certaines especes ne peuvent plus survivre dans leur milieu qui change</td></tr>
+      <tr><td class="lab">Fonte des glaciers</td><td>Les températures plus élevées font fondre les glaces polaires et de montagne</td></tr>
+      <tr><td class="lab">Montée du niveau des eaux</td><td>L'eau des glaciers fondus s'ajoute au volume des océans</td></tr>
+      <tr><td class="lab">Désertification</td><td>Certaines régions deviennent plus sèches, la végétation regresse</td></tr>
+      <tr><td class="lab">Modification de la biodiversité</td><td>Certaines espèces ne peuvent plus survivre dans leur milieu qui change</td></tr>
     </table>
-    <div class="tip"><b>Des risques amplifiés, pas créés</b>Le changement climatique n invente pas de nouveaux risques naturels (les inondations et tempetes ont toujours existe), mais il en augmente la frequence et l intensite, ce qui aggrave l alea et donc le risque global pour les populations exposees.</div>
+    <div class="tip"><b>Des risques amplifiés, pas créés</b>Le changement climatique n'invente pas de nouveaux risques naturels (les inondations et tempêtes ont toujours existe), mais il en augmente la fréquence et l'intensité, ce qui aggrave l'aléa et donc le risque global pour les populations exposées.</div>
   </div>
 
   <div class="cours c2">
     <div class="clbl">📖 Mesures pour limiter le réchauffement climatique</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Face a ce constat, plusieurs mesures peuvent etre mises en place, a differentes echelles (individuelle, nationale, mondiale), pour limiter l emission de gaz a effet de serre et ralentir le rechauffement climatique.</p>
+    <p style="font-size:.89rem;margin-bottom:8px">Face à ce constat, plusieurs mesures peuvent être mises en place, à différentes échelles (individuelle, nationale, mondiale), pour limiter l'émission de gaz à effet de serre et ralentir le réchauffement climatique.</p>
     <div class="methode">
       <div class="mlbl">🔢 Principales mesures d'atténuation</div>
       <ul class="steps">
-        <li>Remplacer les energies fossiles (charbon, petrole, gaz) par des energies renouvelables (eolien, solaire, hydraulique) pour produire de l electricite.</li>
-        <li>Arreter la deforestation et replanter des arbres, qui absorbent du CO2 par la photosynthese.</li>
-        <li>Reduire le gaspillage d energie et d eau dans la vie quotidienne (chauffage, transports, appareils electriques).</li>
-        <li>Privilegier les transports en commun ou les modes de deplacement doux (velo, marche) plutot que la voiture individuelle.</li>
+        <li>Remplacer les énergies fossiles (charbon, pétrole, gaz) par des énergies renouvelables (éolien, solaire, hydraulique) pour produire de l'électricité.</li>
+        <li>Arrêter la déforestation et replanter des arbres, qui absorbent du CO2 par la photosynthèse.</li>
+        <li>Réduire le gaspillage d'énergie et d'eau dans la vie quotidienne (chauffage, transports, appareils électriques).</li>
+        <li>Privilégier les transports en commun ou les modes de déplacement doux (vélo, marche) plutôt que la voiture individuelle.</li>
       </ul>
     </div>
-    <div class="pt">"Pour limiter le rechauffement climatique, il est necessaire de reduire les emissions de gaz a effet de serre, notamment en remplacant les energies fossiles par des energies renouvelables."</div>
+    <div class="pt">"Pour limiter le réchauffement climatique, il est nécessaire de réduire les émissions de gaz à effet de serre, notamment en remplaçant les énergies fossiles par des énergies renouvelables."</div>
   </div>
 
   <div class="pr"><div class="pb"><div class="pf pf2" id="pb-t2"></div></div><div class="pt2" id="pt-t2">0 / 0</div></div>
@@ -403,21 +403,21 @@ window.onload=()=>showTab('t1');
     <div class="exo-hd">Q1 <span class="lvl le">Facile</span></div>
     <p>Quelle est une conséquence directe de la fonte des glaciers liée au réchauffement climatique ?</p>
     <div class="opts">
-      <label><input type="radio" name="q21" value="A"> La montee du niveau des eaux</label>
+      <label><input type="radio" name="q21" value="A"> La montée du niveau des eaux</label>
       <label><input type="radio" name="q21" value="B"> La baisse du niveau des eaux</label>
-      <label><input type="radio" name="q21" value="C"> L augmentation du nombre de glaciers</label>
+      <label><input type="radio" name="q21" value="C"> L'augmentation du nombre de glaciers</label>
     </div>
-    <button class="btn b2" onclick="check('q21','A','La fonte des glaciers ajoute de l eau supplementaire dans les oceans, ce qui provoque une montee du niveau des eaux au niveau mondial.','t2')">Vérifier</button>
+    <button class="btn b2" onclick="check('q21','A','La fonte des glaciers ajoute de l’eau supplémentaire dans les océans, ce qui provoque une montée du niveau des eaux au niveau mondial.','t2')">Vérifier</button>
     <div class="res" id="q21-r"></div>
   </div>
 <div class="div">⭐⭐ Intermédiaire</div>
 <div class="exo">
     <div class="exo-hd">Q2 <span class="lvl lm">Intermédiaire</span></div>
-    <p>Propose deux mesures concrètes permettant de limiter le réchauffement climatique, en expliquant leur mode d action.</p>
+    <p>Propose deux mesures concrètes permettant de limiter le réchauffement climatique, en expliquant leur mode d'action.</p>
     <button class="bg btn" onclick="toggle('q22')">📋 Correction</button>
     <div class="corr" id="q22">
-      <div class="s">Premiere mesure : remplacer les energies fossiles par des energies renouvelables (eolien, solaire) pour produire de l electricite, ce qui reduit directement les emissions de CO2 liees a la combustion du charbon, du petrole et du gaz.</div>
-      <div class="s"><span class="hi">Deuxieme mesure : arreter la deforestation et replanter des arbres, qui absorbent du CO2 par la photosynthese, ce qui aide a limiter l accumulation de ce gaz a effet de serre dans l atmosphere.</span></div>
+      <div class="s">Première mesure : remplacer les énergies fossiles par des énergies renouvelables (éolien, solaire) pour produire de l'électricité, ce qui réduit directement les émissions de CO2 liées à la combustion du charbon, du pétrole et du gaz.</div>
+      <div class="s"><span class="hi">Deuxième mesure : arrêter la déforestation et replanter des arbres, qui absorbent du CO2 par la photosynthèse, ce qui aide à limiter l'accumulation de ce gaz à effet de serre dans l'atmosphère.</span></div>
     </div>
   </div>
 </div>
@@ -430,41 +430,41 @@ window.onload=()=>showTab('t1');
   <div class="div">Étude 1 — Comparer deux sources d'énergie</div>
 <div class="exo">
     <div class="exo-hd"> <span class="lvl lm">Intermédiaire</span></div>
-    <p>Une centrale électrique brûle du charbon pour produire de l électricité, tandis qu un parc éolien produit de l électricité grâce au vent. Explique pourquoi remplacer la centrale à charbon par des éoliennes contribuerait à limiter le réchauffement climatique.</p>
+    <p>Une centrale électrique brûle du charbon pour produire de l'électricité, tandis qu'un parc éolien produit de l'électricité grâce au vent. Explique pourquoi remplacer la centrale à charbon par des éoliennes contribuerait à limiter le réchauffement climatique.</p>
     <button class="bg btn" onclick="toggle('pb1')">📋 Correction</button>
     <div class="corr" id="pb1">
-      <div class="s">La combustion du charbon dans une centrale libere du CO2, un gaz a effet de serre, qui s ajoute a celui deja present dans l atmosphere et amplifie l effet de serre.</div>
-      <div class="s"><span class="hi">Un parc eolien, lui, produit de l electricite a partir du vent, une energie renouvelable qui n emet pas de CO2 lors de son fonctionnement. En remplacant la centrale a charbon par des eoliennes, on reduit directement les emissions de gaz a effet de serre, ce qui contribue a limiter l amplification de l effet de serre et donc le rechauffement climatique.</span></div>
+      <div class="s">La combustion du charbon dans une centrale libère du CO2, un gaz à effet de serre, qui s'ajoute à celui déjà présent dans l'atmosphère et amplifie l'effet de serre.</div>
+      <div class="s"><span class="hi">Un parc éolien, lui, produit de l'électricité à partir du vent, une énergie renouvelable qui n'émet pas de CO2 lors de son fonctionnement. En remplaçant la centrale à charbon par des éoliennes, on réduit directement les émissions de gaz à effet de serre, ce qui contribue à limiter l'amplification de l'effet de serre et donc le réchauffement climatique.</span></div>
     </div>
   </div>
 <div class="div">Étude 2 — Zone côtière menacée par la montée des eaux</div>
 <div class="exo">
     <div class="exo-hd"> <span class="lvl lh">Avancé</span></div>
-    <p>Une ville côtière de faible altitude s inquiète de la montée du niveau des océans liée au réchauffement climatique. Explique le lien de cause à effet entre le réchauffement climatique et cette montée des eaux, et propose une conséquence possible pour cette ville si aucune mesure n est prise.</p>
+    <p>Une ville côtière de faible altitude s'inquiète de la montée du niveau des océans liée au réchauffement climatique. Explique le lien de cause à effet entre le réchauffement climatique et cette montée des eaux, et propose une conséquence possible pour cette ville si aucune mesure n'est prise.</p>
     <button class="bg btn" onclick="toggle('pb2')">📋 Correction</button>
     <div class="corr" id="pb2">
-      <div class="s">Le rechauffement climatique global fait fondre les glaciers polaires et de montagne, ce qui ajoute une grande quantite d eau supplementaire dans les oceans du monde entier.</div>
-      <div class="s"><span class="hi">Cette eau supplementaire provoque une montee generale du niveau des oceans. Pour une ville cotiere de faible altitude, cela pourrait entrainer des inondations de plus en plus frequentes, voire a terme la submersion de certaines zones habitees si aucune mesure d adaptation ou de protection n est prise.</span></div>
+      <div class="s">Le réchauffement climatique global fait fondre les glaciers polaires et de montagne, ce qui ajoute une grande quantité d'eau supplémentaire dans les océans du monde entier.</div>
+      <div class="s"><span class="hi">Cette eau supplémentaire provoque une montée générale du niveau des océans. Pour une ville côtière de faible altitude, cela pourrait entraîner des inondations de plus en plus fréquentes, voire à terme la submersion de certaines zones habitées si aucune mesure d'adaptation ou de protection n'est prise.</span></div>
     </div>
   </div>
 <div class="div">Étude 3 — Déforestation et effet de serre</div>
 <div class="exo">
     <div class="exo-hd"> <span class="lvl lh">Avancé</span></div>
-    <p>Une vaste zone de forêt tropicale est abattue pour développer des cultures agricoles. Explique en quoi cette déforestation contribue à l amplification de l effet de serre, en plus des émissions directes liées à la combustion des énergies fossiles.</p>
+    <p>Une vaste zone de forêt tropicale est abattue pour développer des cultures agricoles. Explique en quoi cette déforestation contribue à l'amplification de l'effet de serre, en plus des émissions directes liées à la combustion des énergies fossiles.</p>
     <button class="bg btn" onclick="toggle('pb3')">📋 Correction</button>
     <div class="corr" id="pb3">
-      <div class="s">Les arbres absorbent naturellement du CO2 de l atmosphere lors de la photosynthese, ce qui contribue a limiter la concentration de ce gaz a effet de serre.</div>
-      <div class="s"><span class="hi">En abattant une vaste zone de foret, on supprime cette capacite d absorption du CO2 par les arbres. Le CO2 qui aurait normalement ete absorbe reste donc dans l atmosphere, ce qui s ajoute aux emissions directes des energies fossiles et contribue davantage a l amplification de l effet de serre et au rechauffement climatique.</span></div>
+      <div class="s">Les arbres absorbent naturellement du CO2 de l'atmosphère lors de la photosynthèse, ce qui contribue à limiter la concentration de ce gaz à effet de serre.</div>
+      <div class="s"><span class="hi">En abattant une vaste zone de forêt, on supprime cette capacité d'absorption du CO2 par les arbres. Le CO2 qui aurait normalement été absorbé reste donc dans l'atmosphère, ce qui s'ajoute aux émissions directes des énergies fossiles et contribue davantage à l'amplification de l'effet de serre et au réchauffement climatique.</span></div>
     </div>
   </div>
 <div class="div">Étude 4 — Choix de transport quotidien</div>
 <div class="exo">
     <div class="exo-hd"> <span class="lvl lm">Intermédiaire</span></div>
-    <p>Un habitant hésite entre prendre sa voiture individuelle ou le bus pour se rendre au travail chaque jour. Explique en quoi le choix du bus, en plus d être un choix individuel, peut avoir un effet à plus grande échelle sur le réchauffement climatique.</p>
+    <p>Un habitant hésite entre prendre sa voiture individuelle ou le bus pour se rendre au travail chaque jour. Explique en quoi le choix du bus, en plus d'être un choix individuel, peut avoir un effet à plus grande échelle sur le réchauffement climatique.</p>
     <button class="bg btn" onclick="toggle('pb4')">📋 Correction</button>
     <div class="corr" id="pb4">
-      <div class="s">Une voiture individuelle emet du CO2 par sa combustion de carburant, et ce CO2 s accumule dans l atmosphere en s ajoutant a celui de toutes les autres voitures individuelles.</div>
-      <div class="s"><span class="hi">Un bus transporte de nombreux passagers a la fois pour une quantite de carburant bien moindre par personne transportee que si chacun utilisait sa propre voiture. Si un grand nombre d habitants adoptent ce choix a l echelle d une ville ou d un pays, la reduction cumulee des emissions de CO2 devient significative et contribue a limiter le rechauffement climatique global, montrant que des choix individuels repetes ont un impact collectif reel.</span></div>
+      <div class="s">Une voiture individuelle émet du CO2 par sa combustion de carburant, et ce CO2 s'accumule dans l'atmosphère en s'ajoutant à celui de toutes les autres voitures individuelles.</div>
+      <div class="s"><span class="hi">Un bus transporte de nombreux passagers à la fois pour une quantité de carburant bien moindre par personne transportée que si chacun utilisait sa propre voiture. Si un grand nombre d'habitants adoptent ce choix à l'échelle d'une ville ou d'un pays, la réduction cumulée des émissions de CO2 devient significative et contribue à limiter le réchauffement climatique global, montrant que des choix individuels répétés ont un impact collectif réel.</span></div>
     </div>
   </div>
 </div>
@@ -478,7 +478,7 @@ window.onload=()=>showTab('t1');
     <div class="cbdg cbdg2">📋 Test d'entraînement corrigé</div>
     <div class="cinfo">
       <h3>Contrôle sur le climat et les risques climatiques</h3>
-      <p>Inspiré des ressources académiques de SVT 3ème (SchoolMouv, l'Etudiant).</p>
+      <p>Inspiré des ressources académiques de SVT 3ème (SchoolMouv, l'Étudiant).</p>
       <ul>
         <li>Durée : 40 min · Calculatrice NON autorisée</li>
         <li>Montre tous tes calculs · Rédige des phrases pour les interprétations</li>
@@ -490,13 +490,13 @@ window.onload=()=>showTab('t1');
     <div class="cehd"><div class="cen cen2">Exercice 1 — L'effet de serre</div><div class="cpts cpts2">5 pts</div></div>
     
     <div class="csub">
-      <b> — 5 pts</b>Explique en quoi l effet de serre est un phenomene naturel indispensable, en precisant ce qui se passerait sans lui.
+      <b> — 5 pts</b>Explique en quoi l'effet de serre est un phénomène naturel indispensable, en précisant ce qui se passerait sans lui.
       <div class="ans tall">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc1')">📋 Correction </button>
-    <div class="cco" id="cc1"><div class="ccoh">✔ Correction — Barème : 3 pts explication du phenomene, 2 pts consequence de son absence</div><div class="ccob">
-      <span class="l">L effet de serre est un phenomene naturel dans lequel certains gaz de l atmosphere retiennent une partie des rayonnements infrarouges emis par la Terre, ce qui maintient une temperature moyenne compatible avec la vie.</span>
-      <span class="l"><span class="hi">Sans effet de serre naturel, la temperature moyenne de la Terre serait beaucoup trop basse pour permettre la vie telle qu on la connait.</span></span>
+    <div class="cco" id="cc1"><div class="ccoh">✔ Correction — Barème : 3 pts explication du phénomène, 2 pts conséquence de son absence</div><div class="ccob">
+      <span class="l">L'effet de serre est un phénomène naturel dans lequel certains gaz de l'atmosphère retiennent une partie des rayonnements infrarouges émis par la Terre, ce qui maintient une température moyenne compatible avec la vie.</span>
+      <span class="l"><span class="hi">Sans effet de serre naturel, la température moyenne de la Terre serait beaucoup trop basse pour permettre la vie telle qu'on la connaît.</span></span>
     </div></div>
   </div>
 
@@ -504,13 +504,13 @@ window.onload=()=>showTab('t1');
     <div class="cehd"><div class="cen cen2">Exercice 2 — Cause du réchauffement actuel</div><div class="cpts cpts2">5 pts</div></div>
     
     <div class="csub">
-      <b> — 5 pts</b>Explique le lien entre la combustion des energies fossiles et le rechauffement climatique actuel.
+      <b> — 5 pts</b>Explique le lien entre la combustion des énergies fossiles et le réchauffement climatique actuel.
       <div class="ans tall">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc2')">📋 Correction </button>
-    <div class="cco" id="cc2"><div class="ccoh">✔ Correction — Barème : 2 pts source du CO2, 3 pts mecanisme du rechauffement</div><div class="ccob">
-      <span class="l">La combustion des energies fossiles (charbon, petrole, gaz) depuis la revolution industrielle libere du CO2 supplementaire dans l atmosphere.</span>
-      <span class="l"><span class="hi">Ce CO2 supplementaire amplifie l effet de serre naturel en piegeant davantage de rayonnements infrarouges, ce qui provoque le rechauffement climatique global observe actuellement.</span></span>
+    <div class="cco" id="cc2"><div class="ccoh">✔ Correction — Barème : 2 pts source du CO2, 3 pts mécanisme du réchauffement</div><div class="ccob">
+      <span class="l">La combustion des énergies fossiles (charbon, pétrole, gaz) depuis la révolution industrielle libère du CO2 supplémentaire dans l'atmosphère.</span>
+      <span class="l"><span class="hi">Ce CO2 supplémentaire amplifie l'effet de serre naturel en piégeant davantage de rayonnements infrarouges, ce qui provoque le réchauffement climatique global observé actuellement.</span></span>
     </div></div>
   </div>
 
@@ -518,14 +518,14 @@ window.onload=()=>showTab('t1');
     <div class="cehd"><div class="cen cen2">Exercice 3 — Conséquences du réchauffement</div><div class="cpts cpts2">6 pts</div></div>
     
     <div class="csub">
-      <b> — 6 pts</b>Cite trois consequences du rechauffement climatique sur l environnement, en expliquant brievement chacune.
+      <b> — 6 pts</b>Cite trois conséquences du réchauffement climatique sur l'environnement, en expliquant brièvement chacune.
       <div class="ans xt">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc3')">📋 Correction </button>
-    <div class="cco" id="cc3"><div class="ccoh">✔ Correction — Barème : 2 pts par consequence citee et expliquee</div><div class="ccob">
-      <span class="l">La fonte des glaciers : les temperatures plus elevees font fondre les glaces polaires et de montagne.</span>
-      <span class="l">La montee du niveau des eaux : l eau des glaciers fondus s ajoute au volume des oceans.</span>
-      <span class="l"><span class="hi">La modification de la biodiversite : certaines especes ne peuvent plus survivre dans leur milieu qui change trop rapidement.</span></span>
+    <div class="cco" id="cc3"><div class="ccoh">✔ Correction — Barème : 2 pts par conséquence citée et expliquée</div><div class="ccob">
+      <span class="l">La fonte des glaciers : les températures plus élevées font fondre les glaces polaires et de montagne.</span>
+      <span class="l">La montée du niveau des eaux : l'eau des glaciers fondus s'ajoute au volume des océans.</span>
+      <span class="l"><span class="hi">La modification de la biodiversité : certaines espèces ne peuvent plus survivre dans leur milieu qui change trop rapidement.</span></span>
     </div></div>
   </div>
 
@@ -533,13 +533,13 @@ window.onload=()=>showTab('t1');
     <div class="cehd"><div class="cen cen2">Exercice 4 — Mesures d'atténuation</div><div class="cpts cpts2">4 pts</div></div>
     
     <div class="csub">
-      <b> — 4 pts</b>Propose une mesure d attenuation du rechauffement climatique applicable a l echelle individuelle, et une autre applicable a l echelle d un pays.
+      <b> — 4 pts</b>Propose une mesure d'atténuation du réchauffement climatique applicable à l'échelle individuelle, et une autre applicable à l'échelle d'un pays.
       <div class="ans tall">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc4')">📋 Correction </button>
-    <div class="cco" id="cc4"><div class="ccoh">✔ Correction — Barème : 2 pts par mesure pertinente et bien situee a la bonne echelle</div><div class="ccob">
-      <span class="l">A l echelle individuelle : privilegier les transports en commun, le velo ou la marche plutot que la voiture individuelle pour ses deplacements quotidiens.</span>
-      <span class="l"><span class="hi">A l echelle d un pays : remplacer les centrales electriques fonctionnant aux energies fossiles par des installations d energies renouvelables (eolien, solaire, hydraulique).</span></span>
+    <div class="cco" id="cc4"><div class="ccoh">✔ Correction — Barème : 2 pts par mesure pertinente et bien située à la bonne échelle</div><div class="ccob">
+      <span class="l">À l'échelle individuelle : privilégier les transports en commun, le vélo ou la marche plutôt que la voiture individuelle pour ses déplacements quotidiens.</span>
+      <span class="l"><span class="hi">À l'échelle d'un pays : remplacer les centrales électriques fonctionnant aux énergies fossiles par des installations d'énergies renouvelables (éolien, solaire, hydraulique).</span></span>
     </div></div>
   </div>
 </div>
@@ -564,7 +564,7 @@ window.onload=()=>showTab('t1');
   <a href="https://www.youtube.com/@TonCoachScolaire" target="_blank">YouTube</a> ·
   <a href="https://www.instagram.com/toncoachscolaire?igsh=bHo0em05OHk3bDVt&utm_source=qr" target="_blank">Instagram</a>
   <div class="fc">
-    <strong>© 2025 Ton Coach Scolaire</strong> — Tous droits réservés · Reproduction interdite · L.111-1 CPI<br>Sources : <a href="https://schoolmouv.letudiant.fr/3eme/svt-3eme/l-evolution-du-climat-les-risques-climatiques-et-meteorologiques" target="_blank">SchoolMouv</a> · <a href="https://3emesvtcycle4.wordpress.com/theme-1-planete-terre-environnement-et-action-humaine/s6-les-changements-climatiques-risques-et-enjeux/" target="_blank">3eme SVT Cycle 4</a>
+    <strong>© 2025 Ton Coach Scolaire</strong> — Tous droits réservés · Reproduction interdite · L.111-1 CPI<br>Sources : <a href="https://schoolmouv.letudiant.fr/3eme/svt-3eme/l-evolution-du-climat-les-risques-climatiques-et-meteorologiques" target="_blank">SchoolMouv</a> · <a href="https://3emesvtcycle4.wordpress.com/theme-1-planete-terre-environnement-et-action-humaine/s6-les-changements-climatiques-risques-et-enjeux/" target="_blank">3ème SVT Cycle 4</a>
   </div>
 </footer>
 <div class="ctp-nav" id="ctp-nav"><a href="qcm_climat_risques_climatiques_troisieme.html">📝 Faire le QCM</a><a class="ctrl" href="controle_climat_risques_climatiques_svt_troisieme.html">🧪 Faire le contrôle</a></div>
