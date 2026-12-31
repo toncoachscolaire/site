@@ -5,7 +5,7 @@
  "totaux": {
   "fiches": 207,
   "qcms": 198,
-  "controles": 59,
+  "controles": 60,
   "etudes": {
    "choulhan-aroukh": 2529,
    "daf-yomi": 877,
@@ -341,6 +341,13 @@
       }
      ],
      "controles": [
+      {
+       "titre": "Système immunitaire et réaction inflammatoire (contrôle complet)",
+       "url": "controle_systeme_immunitaire_svt_troisieme.html",
+       "type": "contrôle",
+       "duree": "1 heure",
+       "bareme": "20 points"
+      },
       {
        "titre": "Nutrition et organisation des plantes (contrôle complet)",
        "url": "controle_nutrition_plantes_svt_troisieme.html",
