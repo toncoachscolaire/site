@@ -228,7 +228,7 @@ function check(id,cor,ex,s){
   const ch=document.getElementsByName(id);let sel=null;
   for(let c of ch)if(c.checked)sel=c.value;
   const r=document.getElementById(id+'-r');
-  if(!sel){r.innerHTML="<span class='bad-l'>&#9888; Choisis une reponse !</span>";r.className='res bad';r.style.display='block';return;}
+  if(!sel){r.innerHTML="<span class='bad-l'>&#9888; Choisis une réponse !</span>";r.className='res bad';r.style.display='block';return;}
   if(ans[id])return;ans[id]=true;tot[s]++;ta++;
   if(sel===cor){sc[s]++;tc2++;r.innerHTML="<span class='ok-l'>&#10004; Correct !</span><div class='expl'>"+ex+"</div>";r.className='res ok';}
   else{r.innerHTML="<span class='bad-l'>&#10008; Incorrect. Consulte la correction.</span><div class='expl'>"+ex+"</div>";r.className='res bad';}
@@ -238,7 +238,7 @@ function checkF(id,cor,ex,s){
   const inp=document.getElementById(id+'-i'),r=document.getElementById(id+'-r');
   const val=inp.value.trim().toLowerCase().replace(/\s+/g,'').replace(/,/g,'.');
   const a=cor.split('|').map(v=>v.trim().toLowerCase().replace(/\s+/g,'').replace(/,/g,'.'));
-  if(!val){r.innerHTML="<span class='bad-l'>&#9888; Ecris ta reponse !</span>";r.className='res bad';r.style.display='block';return;}
+  if(!val){r.innerHTML="<span class='bad-l'>&#9888; Écris ta réponse !</span>";r.className='res bad';r.style.display='block';return;}
   if(ans[id])return;ans[id]=true;tot[s]++;ta++;
   if(a.includes(val)){sc[s]++;tc2++;r.innerHTML="<span class='ok-l'>&#10004; Correct !</span><div class='expl'>"+ex+"</div>";r.className='res ok';}
   else{r.innerHTML="<span class='bad-l'>&#10008; Incorrect. Consulte la correction ci-dessous.</span><div class='expl'>"+ex+"</div>";r.className='res bad';}
@@ -308,8 +308,8 @@ window.onload=()=>showTab('t1');
 
   <div class="cours c1">
     <div class="clbl">📖 La moyenne pondérée</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Quand une serie statistique présente des valeurs avec des effectifs différents, on calcule une moyenne PONDEREE, qui tient compte du poids (l effectif) de chaque valeur.</p>
-    <span class="form f1">x̄ = (n1×x1 + n2×x2 + ... + np×xp) / N, avec N l effectif total</span>
+    <p style="font-size:.89rem;margin-bottom:8px">Quand une série statistique présente des valeurs avec des effectifs différents, on calcule une moyenne PONDÉRÉE, qui tient compte du poids (l'effectif) de chaque valeur.</p>
+    <span class="form f1">x̄ = (n1×x1 + n2×x2 + ... + np×xp) / N, avec N l'effectif total</span>
     <div class="ex"><b>Exemple résolu : moyenne pondérée</b>
 Valeurs 8, 12, 15 avec effectifs respectifs 3, 5, 2 (N=10)
 x̄ = (3×8 + 5×12 + 2×15)/10 = (24+60+30)/10 = 114/10
@@ -318,23 +318,23 @@ x̄ = 11,4</div>
 
   <div class="cours c1">
     <div class="clbl">📖 La médiane</div>
-    <p style="font-size:.89rem;margin-bottom:8px">La mediane d une serie ordonnee est la valeur qui partage la serie en deux moities de même effectif. Sa méthode de calcul depend de la parite de l effectif total.</p>
+    <p style="font-size:.89rem;margin-bottom:8px">La médiane d'une série ordonnée est la valeur qui partage la série en deux moitiés de même effectif. Sa méthode de calcul dépend de la parité de l'effectif total.</p>
     <div class="methode">
       <div class="mlbl">🔢 Méthode pour calculer la médiane</div>
       <ul class="steps">
-        <li>Ranger toutes les valeurs de la serie dans l ordre croissant.</li>
-        <li>Si l effectif total est impair, la mediane est la valeur exactement au milieu.</li>
-        <li>Si l effectif total est pair, la mediane est la moyenne des deux valeurs centrales.</li>
-        <li>Verifier que la moitie des valeurs sont bien inferieures ou egales a la mediane trouvee.</li>
+        <li>Ranger toutes les valeurs de la série dans l'ordre croissant.</li>
+        <li>Si l'effectif total est impair, la médiane est la valeur exactement au milieu.</li>
+        <li>Si l'effectif total est pair, la médiane est la moyenne des deux valeurs centrales.</li>
+        <li>Vérifier que la moitié des valeurs sont bien inférieures ou égales à la médiane trouvée.</li>
       </ul>
     </div>
   </div>
 
   <div class="cours c1">
     <div class="clbl">📖 Les quartiles</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Le premier quartile Q1 est la plus petite valeur telle qu au moins 25% des donnees lui sont inferieures ou egales. Le troisieme quartile Q3 est la plus petite valeur telle qu au moins 75% des donnees lui sont inferieures ou egales.</p>
+    <p style="font-size:.89rem;margin-bottom:8px">Le premier quartile Q1 est la plus petite valeur telle qu'au moins 25% des données lui sont inférieures ou égales. Le troisième quartile Q3 est la plus petite valeur telle qu'au moins 75% des données lui sont inférieures ou égales.</p>
     <span class="form f1">écart interquartile = Q3 - Q1</span>
-    <div class="tip"><b>L'écart interquartile, un indicateur robuste</b>L écart interquartile mesure la dispersion de la moitie centrale des donnees, en ignorant les 25% les plus faibles et les 25% les plus fortes. Il est donc moins sensible aux valeurs extremes que l etendue.</div>
+    <div class="tip"><b>L'écart interquartile, un indicateur robuste</b>L'écart interquartile mesure la dispersion de la moitié centrale des données, en ignorant les 25% les plus faibles et les 25% les plus fortes. Il est donc moins sensible aux valeurs extrêmes que l'étendue.</div>
   </div>
 
   <div class="pr"><div class="pb"><div class="pf pf1" id="pb-t1"></div></div><div class="pt2" id="pt-t1">0 / 0</div></div>
@@ -347,7 +347,7 @@ x̄ = 11,4</div>
       <label><input type="radio" name="q11" value="B"> La différence entre le maximum et le minimum</label>
       <label><input type="radio" name="q11" value="C"> La moyenne des quartiles</label>
     </div>
-    <button class="btn b1" onclick="check('q11','A','L écart interquartile est la différence Q3-Q1, qui mesure la dispersion de la moitie centrale des donnees.','t1')">Vérifier</button>
+    <button class="btn b1" onclick="check('q11','A','L’écart interquartile est la différence Q3-Q1, qui mesure la dispersion de la moitié centrale des données.','t1')">Vérifier</button>
     <div class="res" id="q11-r"></div>
   </div>
 <div class="div">⭐⭐ Intermédiaire</div>
@@ -363,9 +363,9 @@ x̄ = 11,4</div>
     <p>Voici une série ordonnée de 8 valeurs : 5, 8, 10, 12, 14, 16, 18, 20. Calcule la médiane, en détaillant ta méthode.</p>
     <button class="bg btn" onclick="toggle('q13')">📋 Correction</button>
     <div class="corr" id="q13">
-      <div class="s">La serie contient 8 valeurs (effectif pair).</div>
-      <div class="s">La mediane est la moyenne des deux valeurs centrales, situees en 4eme et 5eme position : 12 et 14.</div>
-      <div class="s"><span class="hi">Mediane = (12+14)/2 = 13.</span></div>
+      <div class="s">La série contient 8 valeurs (effectif pair).</div>
+      <div class="s">La médiane est la moyenne des deux valeurs centrales, situées en 4ème et 5ème position : 12 et 14.</div>
+      <div class="s"><span class="hi">Médiane = (12+14)/2 = 13.</span></div>
     </div>
   </div>
 </div>
@@ -377,21 +377,21 @@ x̄ = 11,4</div>
 
   <div class="cours c2">
     <div class="clbl">📖 L'étendue</div>
-    <p style="font-size:.89rem;margin-bottom:8px">L etendue d une serie est la différence entre sa valeur maximale et sa valeur minimale. C est l indicateur de dispersion le plus simple, mais aussi le plus sensible aux valeurs extremes.</p>
-    <span class="form f2">Etendue = valeur maximale - valeur minimale</span>
-    <div class="tip"><b>Limite de l'étendue</b>L etendue ne renseigne pas sur la repartition des valeurs entre le minimum et le maximum : elle ne prend en compte que les deux valeurs extremes, ce qui peut donner une image trompeuse si une seule valeur est isolee.</div>
+    <p style="font-size:.89rem;margin-bottom:8px">L'étendue d'une série est la différence entre sa valeur maximale et sa valeur minimale. C'est l'indicateur de dispersion le plus simple, mais aussi le plus sensible aux valeurs extrêmes.</p>
+    <span class="form f2">Étendue = valeur maximale - valeur minimale</span>
+    <div class="tip"><b>Limite de l'étendue</b>L'étendue ne renseigne pas sur la répartition des valeurs entre le minimum et le maximum : elle ne prend en compte que les deux valeurs extrêmes, ce qui peut donner une image trompeuse si une seule valeur est isolée.</div>
   </div>
 
   <div class="cours c2">
     <div class="clbl">📖 La variance</div>
-    <p style="font-size:.89rem;margin-bottom:8px">La variance mesure la dispersion d une serie autour de sa moyenne : elle correspond a la moyenne des CARRES des ecarts entre chaque valeur et la moyenne. Elever au carre permet d eviter que les ecarts positifs et negatifs ne s annulent entre eux.</p>
+    <p style="font-size:.89rem;margin-bottom:8px">La variance mesure la dispersion d'une série autour de sa moyenne : elle correspond à la moyenne des CARRÉS des écarts entre chaque valeur et la moyenne. Élever au carré permet d'éviter que les écarts positifs et négatifs ne s'annulent entre eux.</p>
     <span class="form f2">V = (1/N) × Σ nᵢ(xᵢ - x̄)²</span>
     <div class="methode">
       <div class="mlbl">🔢 Méthode pour calculer une variance</div>
       <ul class="steps">
-        <li>Calculer la moyenne x̄ de la serie.</li>
-        <li>Pour chaque valeur, calculer l écart a la moyenne (xᵢ-x̄), puis elever cet écart au carre.</li>
-        <li>Calculer la moyenne (ponderee si necessaire) de tous ces carres d ecarts.</li>
+        <li>Calculer la moyenne x̄ de la série.</li>
+        <li>Pour chaque valeur, calculer l'écart à la moyenne (xᵢ-x̄), puis élever cet écart au carré.</li>
+        <li>Calculer la moyenne (pondérée si nécessaire) de tous ces carrés d'écarts.</li>
         <li>Le résultat obtenu est la variance.</li>
       </ul>
     </div>
@@ -399,12 +399,12 @@ x̄ = 11,4</div>
 
   <div class="cours c2">
     <div class="clbl">📖 L'écart-type</div>
-    <p style="font-size:.89rem;margin-bottom:8px">L écart-type est la racine carree de la variance. Il présente l avantage de s exprimer dans la même UNITE que les donnees de depart, contrairement a la variance qui s exprime dans l unite au carre.</p>
+    <p style="font-size:.89rem;margin-bottom:8px">L'écart-type est la racine carrée de la variance. Il présente l'avantage de s'exprimer dans la même UNITÉ que les données de départ, contrairement à la variance qui s'exprime dans l'unité au carré.</p>
     <span class="form f2">σ = √V</span>
     <div class="ex"><b>Exemple résolu : interpréter un écart-type</b>
-Une serie de notes sur 20 a une moyenne de 12 et un écart-type de 2,5.
-Cela signifie que les notes sont, en moyenne, dispersees d environ 2,5 points autour de la moyenne de 12.</div>
-    <div class="tip"><b>Comparer deux séries</b>A moyenne egale, la serie la plus fiable ou la plus homogene est celle dont l écart-type (ou l écart interquartile) est le plus PETIT : les valeurs sont alors plus concentrees autour de la moyenne.</div>
+Une série de notes sur 20 a une moyenne de 12 et un écart-type de 2,5.
+Cela signifie que les notes sont, en moyenne, dispersées d'environ 2,5 points autour de la moyenne de 12.</div>
+    <div class="tip"><b>Comparer deux séries</b>A moyenne égale, la série la plus fiable ou la plus homogène est celle dont l'écart-type (ou l'écart interquartile) est le plus PETIT : les valeurs sont alors plus concentrées autour de la moyenne.</div>
   </div>
 
   <div class="pr"><div class="pb"><div class="pf pf2" id="pb-t2"></div></div><div class="pt2" id="pt-t2">0 / 0</div></div>
@@ -413,11 +413,11 @@ Cela signifie que les notes sont, en moyenne, dispersees d environ 2,5 points au
     <div class="exo-hd">Q1 <span class="lvl le">Facile</span></div>
     <p>Comment obtient-on l'écart-type à partir de la variance ?</p>
     <div class="opts">
-      <label><input type="radio" name="q21" value="A"> En prenant la racine carree de la variance</label>
+      <label><input type="radio" name="q21" value="A"> En prenant la racine carrée de la variance</label>
       <label><input type="radio" name="q21" value="B"> En multipliant la variance par 2</label>
-      <label><input type="radio" name="q21" value="C"> En divisant la variance par l effectif</label>
+      <label><input type="radio" name="q21" value="C"> En divisant la variance par l'effectif</label>
     </div>
-    <button class="btn b2" onclick="check('q21','A','L écart-type est defini comme la racine carree de la variance : σ = √V.','t2')">Vérifier</button>
+    <button class="btn b2" onclick="check('q21','A','L’écart-type est défini comme la racine carrée de la variance : σ = √V.','t2')">Vérifier</button>
     <div class="res" id="q21-r"></div>
   </div>
 <div class="div">⭐⭐⭐ Avancé</div>
@@ -426,8 +426,8 @@ Cela signifie que les notes sont, en moyenne, dispersees d environ 2,5 points au
     <p>Deux classes ont la même moyenne de 12 en mathématiques. La classe A a un écart-type de 1,5, la classe B a un écart-type de 4. Laquelle des deux classes est la plus homogène ?</p>
     <button class="bg btn" onclick="toggle('q22')">📋 Correction</button>
     <div class="corr" id="q22">
-      <div class="s">Un écart-type plus petit indique que les valeurs sont plus concentrees autour de la moyenne, donc une plus grande homogeneite.</div>
-      <div class="s"><span class="hi">La classe A (écart-type 1,5) est plus homogene que la classe B (écart-type 4) : les notes des élèves de la classe A sont plus proches les unes des autres autour de la moyenne de 12.</span></div>
+      <div class="s">Un écart-type plus petit indique que les valeurs sont plus concentrées autour de la moyenne, donc une plus grande homogénéité.</div>
+      <div class="s"><span class="hi">La classe A (écart-type 1,5) est plus homogène que la classe B (écart-type 4) : les notes des élèves de la classe A sont plus proches les unes des autres autour de la moyenne de 12.</span></div>
     </div>
   </div>
 </div>
@@ -444,7 +444,7 @@ Cela signifie que les notes sont, en moyenne, dispersees d environ 2,5 points au
     <button class="bg btn" onclick="toggle('pb1')">📋 Correction</button>
     <div class="corr" id="pb1">
       <div class="s">On identifie la valeur maximale (180) et la valeur minimale (158).</div>
-      <div class="s"><span class="hi">Etendue = 180 - 158 = 22 cm.</span></div>
+      <div class="s"><span class="hi">Étendue = 180 - 158 = 22 cm.</span></div>
     </div>
   </div>
 <div class="div">Problème 2 — Moyenne pondérée d'un contrôle</div>
@@ -453,8 +453,8 @@ Cela signifie que les notes sont, en moyenne, dispersees d environ 2,5 points au
     <p>Dans une classe de 25 élèves, 5 ont eu 8/20, 12 ont eu 12/20, et 8 ont eu 16/20. Calcule la moyenne de la classe.</p>
     <button class="bg btn" onclick="toggle('pb2')">📋 Correction</button>
     <div class="corr" id="pb2">
-      <div class="s">On applique la formule de la moyenne ponderee : x̄ = (5×8 + 12×12 + 8×16)/25.</div>
-      <div class="s">On calcule le numerateur : 40+144+128 = 312.</div>
+      <div class="s">On applique la formule de la moyenne pondérée : x̄ = (5×8 + 12×12 + 8×16)/25.</div>
+      <div class="s">On calcule le numérateur : 40+144+128 = 312.</div>
       <div class="s"><span class="hi">x̄ = 312/25 = 12,48. La moyenne de la classe est de 12,48/20.</span></div>
     </div>
   </div>
@@ -465,7 +465,7 @@ Cela signifie que les notes sont, en moyenne, dispersees d environ 2,5 points au
     <button class="bg btn" onclick="toggle('pb3')">📋 Correction</button>
     <div class="corr" id="pb3">
       <div class="s">Moyenne : x̄ = (4+6+8+10)/4 = 28/4 = 7.</div>
-      <div class="s">On calcule les carres des ecarts a la moyenne : (4-7)²=9, (6-7)²=1, (8-7)²=1, (10-7)²=9.</div>
+      <div class="s">On calcule les carrés des écarts à la moyenne : (4-7)²=9, (6-7)²=1, (8-7)²=1, (10-7)²=9.</div>
       <div class="s">Variance : V = (9+1+1+9)/4 = 20/4 = 5.</div>
       <div class="s"><span class="hi">écart-type : σ = √5 ≈ 2,24.</span></div>
     </div>
@@ -476,8 +476,8 @@ Cela signifie que les notes sont, en moyenne, dispersees d environ 2,5 points au
     <p>Deux séries ordonnées de 8 valeurs ont pour quartiles : série A, Q1=10 et Q3=14 ; série B, Q1=6 et Q3=18. Compare la dispersion de la moitié centrale de ces deux séries.</p>
     <button class="bg btn" onclick="toggle('pb4')">📋 Correction</button>
     <div class="corr" id="pb4">
-      <div class="s">On calcule l écart interquartile de chaque serie : serie A : 14-10=4. Serie B : 18-6=12.</div>
-      <div class="s"><span class="hi">La serie A (écart interquartile 4) a une moitie centrale de donnees beaucoup plus resserree que la serie B (écart interquartile 12) : la serie A est donc plus homogene sur sa moitie centrale.</span></div>
+      <div class="s">On calcule l'écart interquartile de chaque série : série A : 14-10=4. Série B : 18-6=12.</div>
+      <div class="s"><span class="hi">La série A (écart interquartile 4) a une moitié centrale de données beaucoup plus resserrée que la série B (écart interquartile 12) : la série A est donc plus homogène sur sa moitié centrale.</span></div>
     </div>
   </div>
 </div>
@@ -503,7 +503,7 @@ Cela signifie que les notes sont, en moyenne, dispersees d environ 2,5 points au
     <div class="cehd"><div class="cen cen2">Exercice 1 — Moyenne pondérée</div><div class="cpts cpts2">5 pts</div></div>
     
     <div class="csub">
-      <b> — 5 pts</b>Calcule la moyenne ponderee des valeurs 5 (effectif 2), 10 (effectif 3), 15 (effectif 5).
+      <b> — 5 pts</b>Calcule la moyenne pondérée des valeurs 5 (effectif 2), 10 (effectif 3), 15 (effectif 5).
       <div class="ans tall">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc1')">📋 Correction </button>
@@ -517,14 +517,14 @@ Cela signifie que les notes sont, en moyenne, dispersees d environ 2,5 points au
     <div class="cehd"><div class="cen cen2">Exercice 2 — Médiane et quartiles</div><div class="cpts cpts2">6 pts</div></div>
     
     <div class="csub">
-      <b> — 6 pts</b>Serie ordonnee : 3, 6, 9, 12, 15, 18, 21, 24, 27, 30 (10 valeurs). Calcule la mediane, Q1 et Q3.
+      <b> — 6 pts</b>Série ordonnée : 3, 6, 9, 12, 15, 18, 21, 24, 27, 30 (10 valeurs). Calcule la médiane, Q1 et Q3.
       <div class="ans xt">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc2')">📋 Correction </button>
     <div class="cco" id="cc2"><div class="ccoh">✔ Correction — Barème : 2 pts par indicateur</div><div class="ccob">
-      <span class="l">Mediane (effectif pair, 5eme et 6eme valeurs) : (15+18)/2 = 16,5.</span>
-      <span class="l">Q1 (mediane des 5 premières valeurs 3,6,9,12,15) : 9.</span>
-      <span class="l"><span class="hi">Q3 (mediane des 5 dernières valeurs 18,21,24,27,30) : 24.</span></span>
+      <span class="l">Médiane (effectif pair, 5ème et 6ème valeurs) : (15+18)/2 = 16,5.</span>
+      <span class="l">Q1 (médiane des 5 premières valeurs 3,6,9,12,15) : 9.</span>
+      <span class="l"><span class="hi">Q3 (médiane des 5 dernières valeurs 18,21,24,27,30) : 24.</span></span>
     </div></div>
   </div>
 
@@ -532,13 +532,13 @@ Cela signifie que les notes sont, en moyenne, dispersees d environ 2,5 points au
     <div class="cehd"><div class="cen cen2">Exercice 3 — Variance et écart-type</div><div class="cpts cpts2">6 pts</div></div>
     
     <div class="csub">
-      <b> — 6 pts</b>Serie : 2, 4, 6, 8. Calcule la moyenne, la variance, puis l écart-type.
+      <b> — 6 pts</b>Série : 2, 4, 6, 8. Calcule la moyenne, la variance, puis l'écart-type.
       <div class="ans xt">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc3')">📋 Correction </button>
     <div class="cco" id="cc3"><div class="ccoh">✔ Correction — Barème : 2 pts moyenne, 2 pts variance, 2 pts écart-type</div><div class="ccob">
       <span class="l">Moyenne : (2+4+6+8)/4 = 5.</span>
-      <span class="l">Carres des ecarts : (2-5)²=9, (4-5)²=1, (6-5)²=1, (8-5)²=9. Variance = (9+1+1+9)/4 = 5.</span>
+      <span class="l">Carrés des écarts : (2-5)²=9, (4-5)²=1, (6-5)²=1, (8-5)²=9. Variance = (9+1+1+9)/4 = 5.</span>
       <span class="l"><span class="hi">écart-type = √5 ≈ 2,24.</span></span>
     </div></div>
   </div>
@@ -547,13 +547,13 @@ Cela signifie que les notes sont, en moyenne, dispersees d environ 2,5 points au
     <div class="cehd"><div class="cen cen2">Exercice 4 — Comparaison de deux séries</div><div class="cpts cpts2">3 pts</div></div>
     
     <div class="csub">
-      <b> — 3 pts</b>Deux series ont la même moyenne. La serie X a un écart-type de 3, la serie Y un écart-type de 0,8. Laquelle est la plus homogene ? Justifie.
+      <b> — 3 pts</b>Deux séries ont la même moyenne. La série X a un écart-type de 3, la série Y un écart-type de 0,8. Laquelle est la plus homogène ? Justifie.
       <div class="ans tall">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc4')">📋 Correction </button>
     <div class="cco" id="cc4"><div class="ccoh">✔ Correction — Barème : 1 pt réponse, 2 pts justification</div><div class="ccob">
-      <span class="l">Un écart-type plus faible indique une plus grande homogeneite (valeurs plus concentrees autour de la moyenne).</span>
-      <span class="l"><span class="hi">La serie Y (écart-type 0,8) est plus homogene que la serie X (écart-type 3).</span></span>
+      <span class="l">Un écart-type plus faible indique une plus grande homogénéité (valeurs plus concentrées autour de la moyenne).</span>
+      <span class="l"><span class="hi">La série Y (écart-type 0,8) est plus homogène que la série X (écart-type 3).</span></span>
     </div></div>
   </div>
 </div>

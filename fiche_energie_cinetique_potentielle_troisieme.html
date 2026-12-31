@@ -237,7 +237,7 @@ function check(id,cor,ex,s){
   const ch=document.getElementsByName(id);let sel=null;
   for(let c of ch)if(c.checked)sel=c.value;
   const r=document.getElementById(id+'-r');
-  if(!sel){r.innerHTML="<span class='bad-l'>&#9888; Choisis une reponse !</span>";r.className='res bad';r.style.display='block';return;}
+  if(!sel){r.innerHTML="<span class='bad-l'>&#9888; Choisis une réponse !</span>";r.className='res bad';r.style.display='block';return;}
   if(ans[id])return;ans[id]=true;tot[s]++;ta++;
   if(sel===cor){sc[s]++;tc2++;r.innerHTML="<span class='ok-l'>&#10004; Correct !</span><div class='expl'>"+ex+"</div>";r.className='res ok';}
   else{r.innerHTML="<span class='bad-l'>&#10008; Incorrect. Consulte la correction.</span><div class='expl'>"+ex+"</div>";r.className='res bad';}
@@ -247,7 +247,7 @@ function checkF(id,cor,ex,s){
   const inp=document.getElementById(id+'-i'),r=document.getElementById(id+'-r');
   const val=inp.value.trim().toLowerCase().replace(/\s+/g,'').replace(/,/g,'.');
   const a=cor.split('|').map(v=>v.trim().toLowerCase().replace(/\s+/g,'').replace(/,/g,'.'));
-  if(!val){r.innerHTML="<span class='bad-l'>&#9888; Ecris ta reponse !</span>";r.className='res bad';r.style.display='block';return;}
+  if(!val){r.innerHTML="<span class='bad-l'>&#9888; Écris ta réponse !</span>";r.className='res bad';r.style.display='block';return;}
   if(ans[id])return;ans[id]=true;tot[s]++;ta++;
   if(a.includes(val)){sc[s]++;tc2++;r.innerHTML="<span class='ok-l'>&#10004; Correct !</span><div class='expl'>"+ex+"</div>";r.className='res ok';}
   else{r.innerHTML="<span class='bad-l'>&#10008; Incorrect. Consulte la correction ci-dessous.</span><div class='expl'>"+ex+"</div>";r.className='res bad';}
@@ -317,34 +317,34 @@ window.onload=()=>showTab('t1');
 
   <div class="cours c1">
     <div class="clbl">📖 Qu'est-ce que l'énergie ?</div>
-    <p style="font-size:.89rem;margin-bottom:8px">L energie est une grandeur qui caracterise la capacite d un systeme a produire des transformations : mettre un objet en mouvement, le chauffer, l eclairer, le deformer. L unite internationale de l energie est le joule, notee J. Un systeme peut posseder plusieurs formes d energie en meme temps, et l energie totale d un systeme isole se conserve toujours : elle ne peut ni etre creee, ni etre detruite, seulement transformee ou transferee.</p>
-    <span class="form f1">Unite de l energie : le joule (J)</span>
-    <div class="tip"><b>L'énergie ne disparaît jamais</b>Un principe fondamental en physique est la conservation de l energie : elle ne peut jamais disparaitre completement, elle se transforme simplement d une forme a une autre (par exemple, de l energie chimique en energie de mouvement dans un moteur), avec parfois une partie perdue sous forme de chaleur non utilisable.</div>
+    <p style="font-size:.89rem;margin-bottom:8px">L'énergie est une grandeur qui caractérise la capacité d'un système à produire des transformations : mettre un objet en mouvement, le chauffer, l'éclairer, le déformer. L'unité internationale de l'énergie est le joule, notée J. Un système peut posséder plusieurs formes d'énergie en même temps, et l'énergie totale d'un système isolé se conserve toujours : elle ne peut ni être créée, ni être détruite, seulement transformée ou transférée.</p>
+    <span class="form f1">Unité de l'énergie : le joule (J)</span>
+    <div class="tip"><b>L'énergie ne disparaît jamais</b>Un principe fondamental en physique est la conservation de l'énergie : elle ne peut jamais disparaître complètement, elle se transforme simplement d'une forme à une autre (par exemple, de l'énergie chimique en énergie de mouvement dans un moteur), avec parfois une partie perdue sous forme de chaleur non utilisable.</div>
   </div>
 
   <div class="cours c1">
     <div class="clbl">📖 Définition de l'énergie cinétique</div>
-    <p style="font-size:.89rem;margin-bottom:8px">L energie cinetique est l energie que possede un objet du fait de son mouvement. Plus un objet est rapide et massif, plus son energie cinetique est grande. Un objet immobile (vitesse nulle) a une energie cinetique nulle.</p>
+    <p style="font-size:.89rem;margin-bottom:8px">L'énergie cinétique est l'énergie que possède un objet du fait de son mouvement. Plus un objet est rapide et massif, plus son énergie cinétique est grande. Un objet immobile (vitesse nulle) a une énergie cinétique nulle.</p>
     <span class="form f1">Ec = (1/2) × m × v²  (avec Ec en joules, m la masse en kg, v la vitesse en m/s)</span>
     <div class="ex"><b>Exemple résolu : énergie cinétique d'une voiture</b>
-Une voiture de masse 1000 kg roule a une vitesse de 20 m/s.
+Une voiture de masse 1000 kg roule à une vitesse de 20 m/s.
 On applique la formule : Ec = (1/2) × 1000 × 20² = (1/2) × 1000 × 400
 Ec = 200 000 J, soit 200 kJ.</div>
   </div>
 
   <div class="cours c1">
     <div class="clbl">📖 L'effet de la vitesse sur l'énergie cinétique</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Dans la formule de l energie cinetique, la vitesse est elevee au carre, contrairement a la masse qui intervient de facon simple. Cette difference a une consequence tres importante : doubler la vitesse d un objet ne double pas son energie cinetique, mais la multiplie par quatre.</p>
+    <p style="font-size:.89rem;margin-bottom:8px">Dans la formule de l'énergie cinétique, la vitesse est élevée au carré, contrairement à la masse qui intervient de façon simple. Cette différence a une conséquence très importante : doubler la vitesse d'un objet ne double pas son énergie cinétique, mais la multiplie par quatre.</p>
     <div class="methode">
       <div class="mlbl">🔢 Méthode pour comparer deux énergies cinétiques</div>
       <ul class="steps">
-        <li>Identifier le facteur multiplicatif applique a la vitesse (par exemple, vitesse doublee, triplee...).</li>
-        <li>Elever ce facteur au carre pour connaitre l effet sur l energie cinetique (facteur 2 -&gt; énergie x4, facteur 3 -&gt; énergie x9).</li>
-        <li>Verifier separement l effet d un changement de masse, qui lui agit de facon simple (proportionnelle) sur l energie cinetique.</li>
-        <li>Combiner les deux effets si la masse ET la vitesse changent en meme temps.</li>
+        <li>Identifier le facteur multiplicatif appliqué à la vitesse (par exemple, vitesse doublée, triplée...).</li>
+        <li>Élever ce facteur au carré pour connaître l'effet sur l'énergie cinétique (facteur 2 -&gt; énergie x4, facteur 3 -&gt; énergie x9).</li>
+        <li>Vérifier séparément l'effet d'un changement de masse, qui lui agit de façon simple (proportionnelle) sur l'énergie cinétique.</li>
+        <li>Combiner les deux effets si la masse ET la vitesse changent en même temps.</li>
       </ul>
     </div>
-    <div class="tip"><b>Le danger de la vitesse en sécurité routière</b>C est cette relation au carre qui explique pourquoi rouler plus vite est particulierement dangereux : une voiture roulant deux fois plus vite possede quatre fois plus d energie cinetique a dissiper lors d un freinage, ce qui multiplie d autant la distance de freinage necessaire pour s arreter.</div>
+    <div class="tip"><b>Le danger de la vitesse en sécurité routière</b>C'est cette relation au carré qui explique pourquoi rouler plus vite est particulièrement dangereux : une voiture roulant deux fois plus vite possède quatre fois plus d'énergie cinétique à dissiper lors d'un freinage, ce qui multiplie d'autant la distance de freinage nécessaire pour s'arrêter.</div>
   </div>
 
   <div class="pr"><div class="pb"><div class="pf pf1" id="pb-t1"></div></div><div class="pt2" id="pt-t1">0 / 0</div></div>
@@ -357,7 +357,7 @@ Ec = 200 000 J, soit 200 kJ.</div>
       <label><input type="radio" name="q11" value="B"> Ec = m × v</label>
       <label><input type="radio" name="q11" value="C"> Ec = 2 × m × v</label>
     </div>
-    <button class="btn b1" onclick="check('q11','A','L energie cinetique se calcule avec la formule Ec = (1/2) × m × v², ou m est la masse en kg et v la vitesse en m/s.','t1')">Vérifier</button>
+    <button class="btn b1" onclick="check('q11','A','L’énergie cinétique se calcule avec la formule Ec = (1/2) × m × v², où m est la masse en kg et v la vitesse en m/s.','t1')">Vérifier</button>
     <div class="res" id="q11-r"></div>
   </div>
 <div class="exo">
@@ -375,7 +375,7 @@ Ec = 200 000 J, soit 200 kJ.</div>
       <label><input type="radio" name="q13" value="B"> Le newton (N)</label>
       <label><input type="radio" name="q13" value="C"> Le watt (W)</label>
     </div>
-    <button class="btn b1" onclick="check('q13','A','L unite internationale de l energie est le joule, note J. Le newton est l unite de force, et le watt est l unite de puissance.','t1')">Vérifier</button>
+    <button class="btn b1" onclick="check('q13','A','L’unité internationale de l’énergie est le joule, noté J. Le newton est l’unité de force, et le watt est l’unité de puissance.','t1')">Vérifier</button>
     <div class="res" id="q13-r"></div>
   </div>
 <div class="div">⭐⭐ Intermédiaire</div>
@@ -391,9 +391,9 @@ Ec = 200 000 J, soit 200 kJ.</div>
     <p>Une moto roule d'abord à 30 km/h, puis accélère jusqu'à 60 km/h (la vitesse double). Sans refaire tout le calcul, explique par quel facteur son énergie cinétique a été multipliée, et justifie.</p>
     <button class="bg btn" onclick="toggle('q15')">📋 Correction</button>
     <div class="corr" id="q15">
-      <div class="s">Dans la formule de l energie cinetique Ec = (1/2) × m × v², la vitesse est elevee au carre, alors que la masse (constante ici) intervient de facon simple.</div>
-      <div class="s">Comme la vitesse a ete multipliee par 2, l energie cinetique est multipliee par 2 au carre, soit 4.</div>
-      <div class="s"><span class="hi">L energie cinetique de la moto a donc ete multipliee par 4, meme si sa vitesse n a fait que doubler.</span></div>
+      <div class="s">Dans la formule de l'énergie cinétique Ec = (1/2) × m × v², la vitesse est élevée au carré, alors que la masse (constante ici) intervient de façon simple.</div>
+      <div class="s">Comme la vitesse a été multipliée par 2, l'énergie cinétique est multipliée par 2 au carré, soit 4.</div>
+      <div class="s"><span class="hi">L'énergie cinétique de la moto a donc été multipliée par 4, même si sa vitesse n'a fait que doubler.</span></div>
     </div>
   </div>
 <div class="div">⭐⭐⭐ Avancé</div>
@@ -402,9 +402,9 @@ Ec = 200 000 J, soit 200 kJ.</div>
     <p>Deux voitures A et B ont la même vitesse. La voiture A a une masse de 800 kg, la voiture B a une masse de 1600 kg (le double). Compare leurs énergies cinétiques.</p>
     <button class="bg btn" onclick="toggle('q16')">📋 Correction</button>
     <div class="corr" id="q16">
-      <div class="s">Dans la formule Ec = (1/2) × m × v², la masse intervient de facon simple (proportionnelle), contrairement a la vitesse qui est elevee au carre.</div>
-      <div class="s">Comme la masse de la voiture B est le double de celle de la voiture A, et que leur vitesse est identique, l energie cinetique de B sera egalement le double de celle de A.</div>
-      <div class="s"><span class="hi">L energie cinetique de la voiture B est donc 2 fois plus grande que celle de la voiture A, proportionnellement a leur difference de masse.</span></div>
+      <div class="s">Dans la formule Ec = (1/2) × m × v², la masse intervient de façon simple (proportionnelle), contrairement à la vitesse qui est élevée au carré.</div>
+      <div class="s">Comme la masse de la voiture B est le double de celle de la voiture A, et que leur vitesse est identique, l'énergie cinétique de B sera également le double de celle de A.</div>
+      <div class="s"><span class="hi">L'énergie cinétique de la voiture B est donc 2 fois plus grande que celle de la voiture A, proportionnellement à leur différence de masse.</span></div>
     </div>
   </div>
 </div>
@@ -416,40 +416,40 @@ Ec = 200 000 J, soit 200 kJ.</div>
 
   <div class="cours c2">
     <div class="clbl">📖 Définition de l'énergie potentielle de pesanteur</div>
-    <p style="font-size:.89rem;margin-bottom:8px">L energie potentielle de pesanteur est l energie que possede un objet du fait de sa position en hauteur par rapport a un niveau de reference (souvent le sol). Plus un objet est haut et massif, plus son energie potentielle de pesanteur est grande. Un objet au niveau du sol (hauteur nulle) a une energie potentielle de pesanteur nulle.</p>
-    <span class="form f2">Epp = m × g × h  (avec Epp en joules, m la masse en kg, g l intensite de pesanteur en N/kg, h la hauteur en m)</span>
-    <span class="form f2">Sur Terre, g est environ egal a 10 N/kg</span>
+    <p style="font-size:.89rem;margin-bottom:8px">L'énergie potentielle de pesanteur est l'énergie que possède un objet du fait de sa position en hauteur par rapport à un niveau de référence (souvent le sol). Plus un objet est haut et massif, plus son énergie potentielle de pesanteur est grande. Un objet au niveau du sol (hauteur nulle) a une énergie potentielle de pesanteur nulle.</p>
+    <span class="form f2">Epp = m × g × h  (avec Epp en joules, m la masse en kg, g l'intensité de pesanteur en N/kg, h la hauteur en m)</span>
+    <span class="form f2">Sur Terre, g est environ égal à 10 N/kg</span>
     <div class="ex"><b>Exemple résolu : énergie potentielle d'un objet en hauteur</b>
-Un objet de masse 2 kg est place a 5 metres de hauteur.
+Un objet de masse 2 kg est placé à 5 mètres de hauteur.
 On applique la formule : Epp = 2 × 10 × 5 = 100 J
-Cet objet possede donc une energie potentielle de pesanteur de 100 J.</div>
+Cet objet possède donc une énergie potentielle de pesanteur de 100 J.</div>
   </div>
 
   <div class="cours c2">
     <div class="clbl">📖 L'énergie mécanique et sa conservation</div>
-    <p style="font-size:.89rem;margin-bottom:8px">L energie mecanique d un objet est la somme de son energie cinetique et de son energie potentielle de pesanteur. En l absence de frottements (comme l air ou les frottements mecaniques), l energie mecanique totale se conserve au cours d un mouvement : quand l energie potentielle diminue, l energie cinetique augmente d autant, et inversement.</p>
-    <span class="form f2">Energie mecanique = Ec + Epp</span>
-    <span class="form f2">Sans frottement : l energie mecanique reste constante tout au long du mouvement</span>
+    <p style="font-size:.89rem;margin-bottom:8px">L'énergie mécanique d'un objet est la somme de son énergie cinétique et de son énergie potentielle de pesanteur. En l'absence de frottements (comme l'air ou les frottements mécaniques), l'énergie mécanique totale se conserve au cours d'un mouvement : quand l'énergie potentielle diminue, l'énergie cinétique augmente d'autant, et inversement.</p>
+    <span class="form f2">Énergie mécanique = Ec + Epp</span>
+    <span class="form f2">Sans frottement : l'énergie mécanique reste constante tout au long du mouvement</span>
     <div class="methode">
       <div class="mlbl">🔢 Méthode pour utiliser la conservation de l'énergie mécanique</div>
       <ul class="steps">
-        <li>Calculer l energie mecanique totale au point de depart (souvent uniquement de l energie potentielle si l objet est immobile en hauteur).</li>
-        <li>Identifier ce qui est demande au point d arrivee (souvent la vitesse, a partir de l energie cinetique).</li>
-        <li>Poser l egalite entre l energie mecanique de depart et l energie mecanique d arrivee (en l absence de frottement).</li>
-        <li>Isoler l inconnue recherchee et calculer sa valeur.</li>
+        <li>Calculer l'énergie mécanique totale au point de départ (souvent uniquement de l'énergie potentielle si l'objet est immobile en hauteur).</li>
+        <li>Identifier ce qui est demandé au point d'arrivée (souvent la vitesse, à partir de l'énergie cinétique).</li>
+        <li>Poser l'égalité entre l'énergie mécanique de départ et l'énergie mécanique d'arrivée (en l'absence de frottement).</li>
+        <li>Isoler l'inconnue recherchée et calculer sa valeur.</li>
       </ul>
     </div>
     <div class="ex"><b>Exemple résolu : chute libre et conservation de l'énergie</b>
 Un objet de 2 kg tombe en chute libre depuis une hauteur de 20 m, sans vitesse initiale.
-Energie mecanique de depart : Epp = 2 × 10 × 20 = 400 J (l objet est immobile, Ec=0)
-Au sol (h=0), toute cette energie s est transformee en energie cinetique : Ec finale = 400 J
-On en deduit la vitesse au sol : comme Ec = (1/2) × m × v², on calcule v = 20 m/s</div>
+Énergie mécanique de départ : Epp = 2 × 10 × 20 = 400 J (l'objet est immobile, Ec=0)
+Au sol (h=0), toute cette énergie s'est transformée en énergie cinétique : Ec finale = 400 J
+On en déduit la vitesse au sol : comme Ec = (1/2) × m × v², on calcule v = 20 m/s</div>
   </div>
 
   <div class="cours c2">
     <div class="clbl">📖 Application aux sources d'énergie renouvelables</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Le principe de l energie potentielle et sa transformation en energie cinetique est directement exploite dans les centrales hydroelectriques : l eau retenue en hauteur dans un barrage possede une grande energie potentielle de pesanteur, qui se transforme en energie cinetique en s ecoulant, puis en energie electrique grace a des turbines.</p>
-    <div class="tip"><b>Attention à la hauteur de référence</b>L energie potentielle de pesanteur depend du niveau de reference choisi pour mesurer la hauteur h. Il faut toujours preciser clairement par rapport a quel niveau (le sol, le rez-de-chaussee, la base d une montagne...) la hauteur est mesuree avant de faire un calcul.</div>
+    <p style="font-size:.89rem;margin-bottom:8px">Le principe de l'énergie potentielle et sa transformation en énergie cinétique est directement exploité dans les centrales hydroélectriques : l'eau retenue en hauteur dans un barrage possède une grande énergie potentielle de pesanteur, qui se transforme en énergie cinétique en s'écoulant, puis en énergie électrique grâce à des turbines.</p>
+    <div class="tip"><b>Attention à la hauteur de référence</b>L'énergie potentielle de pesanteur dépend du niveau de référence choisi pour mesurer la hauteur h. Il faut toujours préciser clairement par rapport à quel niveau (le sol, le rez-de-chaussée, la base d'une montagne...) la hauteur est mesurée avant de faire un calcul.</div>
   </div>
 
   <div class="pr"><div class="pb"><div class="pf pf2" id="pb-t2"></div></div><div class="pt2" id="pt-t2">0 / 0</div></div>
@@ -462,7 +462,7 @@ On en deduit la vitesse au sol : comme Ec = (1/2) × m × v², on calcule v = 20
       <label><input type="radio" name="q21" value="B"> Epp = (1/2) × m × v²</label>
       <label><input type="radio" name="q21" value="C"> Epp = m × v</label>
     </div>
-    <button class="btn b2" onclick="check('q21','A','L energie potentielle de pesanteur se calcule avec Epp = m × g × h, ou m est la masse, g l intensite de pesanteur (environ 10 N/kg sur Terre), et h la hauteur.','t2')">Vérifier</button>
+    <button class="btn b2" onclick="check('q21','A','L’énergie potentielle de pesanteur se calcule avec Epp = m × g × h, où m est la masse, g l’intensité de pesanteur (environ 10 N/kg sur Terre), et h la hauteur.','t2')">Vérifier</button>
     <div class="res" id="q21-r"></div>
   </div>
 <div class="exo">
@@ -481,7 +481,7 @@ On en deduit la vitesse au sol : comme Ec = (1/2) × m × v², on calcule v = 20
       <label><input type="radio" name="q23" value="B"> Elle disparaît complètement</label>
       <label><input type="radio" name="q23" value="C"> Elle reste identique tout au long de la descente</label>
     </div>
-    <button class="btn b2" onclick="check('q23','A','En l absence de frottement, l energie potentielle de pesanteur diminue progressivement a mesure que l objet descend, et se transforme en energie cinetique, l energie mecanique totale restant constante.','t2')">Vérifier</button>
+    <button class="btn b2" onclick="check('q23','A','En l’absence de frottement, l’énergie potentielle de pesanteur diminue progressivement à mesure que l’objet descend, et se transforme en énergie cinétique, l’énergie mécanique totale restant constante.','t2')">Vérifier</button>
     <div class="res" id="q23-r"></div>
   </div>
 <div class="exo">
@@ -489,10 +489,10 @@ On en deduit la vitesse au sol : comme Ec = (1/2) × m × v², on calcule v = 20
     <p>Un objet de 3 kg est lâché sans vitesse initiale depuis une hauteur de 10 m (on prend g=10 N/kg, pas de frottement). Calcule sa vitesse au moment où il touche le sol, en détaillant ta méthode.</p>
     <button class="bg btn" onclick="toggle('q24')">📋 Correction</button>
     <div class="corr" id="q24">
-      <div class="s">On calcule l energie mecanique de depart, uniquement composee d energie potentielle de pesanteur (l objet est immobile) : Epp = m × g × h = 3 × 10 × 10 = 300 J.</div>
-      <div class="s">Sans frottement, l energie mecanique se conserve : au sol (h=0), toute cette energie s est transformee en energie cinetique, donc Ec finale = 300 J.</div>
-      <div class="s">On utilise la formule de l energie cinetique pour trouver la vitesse : 300 = (1/2) × 3 × v², soit v² = 300/1,5 = 200, donc v = racine carree de 200 ≈ 14,14 m/s.</div>
-      <div class="s"><span class="hi">La vitesse de l objet au moment ou il touche le sol est d environ 14,14 m/s.</span></div>
+      <div class="s">On calcule l'énergie mécanique de départ, uniquement composée d'énergie potentielle de pesanteur (l'objet est immobile) : Epp = m × g × h = 3 × 10 × 10 = 300 J.</div>
+      <div class="s">Sans frottement, l'énergie mécanique se conserve : au sol (h=0), toute cette énergie s'est transformée en énergie cinétique, donc Ec finale = 300 J.</div>
+      <div class="s">On utilise la formule de l'énergie cinétique pour trouver la vitesse : 300 = (1/2) × 3 × v², soit v² = 300/1,5 = 200, donc v = racine carrée de 200 ≈ 14,14 m/s.</div>
+      <div class="s"><span class="hi">La vitesse de l'objet au moment où il touche le sol est d'environ 14,14 m/s.</span></div>
     </div>
   </div>
 </div>
@@ -508,41 +508,41 @@ On en deduit la vitesse au sol : comme Ec = (1/2) × m × v², on calcule v = 20
     <p>Une voiture roulant à 50 km/h a une distance de freinage de 20 mètres. Estime la distance de freinage approximative de cette même voiture si elle roule à 100 km/h (vitesse doublée), en te basant sur la relation entre vitesse et énergie cinétique.</p>
     <button class="bg btn" onclick="toggle('pb1')">📋 Correction</button>
     <div class="corr" id="pb1">
-      <div class="s">L energie cinetique est proportionnelle au carre de la vitesse : Ec = (1/2) × m × v². Doubler la vitesse multiplie donc l energie cinetique par 4.</div>
-      <div class="s">La distance de freinage necessaire pour dissiper cette energie cinetique (par frottement des freins) suit approximativement la meme proportion.</div>
-      <div class="s"><span class="hi">En doublant sa vitesse (de 50 a 100 km/h), la voiture aura une energie cinetique 4 fois plus grande a dissiper, donc une distance de freinage environ 4 fois plus longue, soit environ 80 metres au lieu de 20 metres.</span></div>
+      <div class="s">L'énergie cinétique est proportionnelle au carré de la vitesse : Ec = (1/2) × m × v². Doubler la vitesse multiplie donc l'énergie cinétique par 4.</div>
+      <div class="s">La distance de freinage nécessaire pour dissiper cette énergie cinétique (par frottement des freins) suit approximativement la même proportion.</div>
+      <div class="s"><span class="hi">En doublant sa vitesse (de 50 à 100 km/h), la voiture aura une énergie cinétique 4 fois plus grande à dissiper, donc une distance de freinage environ 4 fois plus longue, soit environ 80 mètres au lieu de 20 mètres.</span></div>
     </div>
   </div>
 <div class="div">Étude 2 — Un barrage hydroélectrique</div>
 <div class="exo">
     <div class="exo-hd"> <span class="lvl lh">Avancé</span></div>
-    <p>Un barrage retient de l eau à 50 m de hauteur par rapport aux turbines situées en contrebas. Une masse de 1000 kg d eau s écoule et atteint les turbines. Calcule l énergie potentielle de pesanteur perdue par cette eau, en supposant qu elle est intégralement convertie en énergie cinétique (on prend g=10 N/kg).</p>
+    <p>Un barrage retient de l'eau à 50 m de hauteur par rapport aux turbines situées en contrebas. Une masse de 1000 kg d'eau s'écoule et atteint les turbines. Calcule l'énergie potentielle de pesanteur perdue par cette eau, en supposant qu'elle est intégralement convertie en énergie cinétique (on prend g=10 N/kg).</p>
     <button class="bg btn" onclick="toggle('pb2')">📋 Correction</button>
     <div class="corr" id="pb2">
-      <div class="s">On calcule l energie potentielle de pesanteur de l eau au niveau du barrage : Epp = m × g × h = 1000 × 10 × 50 = 500 000 J.</div>
-      <div class="s"><span class="hi">Comme cette energie est integralement convertie en energie cinetique en arrivant aux turbines (en l absence de frottement significatif), l eau transmet 500 000 J d energie aux turbines, ce qui illustre le principe utilise dans les centrales hydroelectriques pour produire de l electricite.</span></div>
+      <div class="s">On calcule l'énergie potentielle de pesanteur de l'eau au niveau du barrage : Epp = m × g × h = 1000 × 10 × 50 = 500 000 J.</div>
+      <div class="s"><span class="hi">Comme cette énergie est intégralement convertie en énergie cinétique en arrivant aux turbines (en l'absence de frottement significatif), l'eau transmet 500 000 J d'énergie aux turbines, ce qui illustre le principe utilisé dans les centrales hydroélectriques pour produire de l'électricité.</span></div>
     </div>
   </div>
 <div class="div">Étude 3 — Comparer deux sauteurs à l'élastique</div>
 <div class="exo">
     <div class="exo-hd"> <span class="lvl lh">Avancé</span></div>
-    <p>Deux sauteurs à l élastique, de même masse 70 kg, sautent l un depuis une hauteur de 30 m, l autre depuis une hauteur de 60 m (le double). Compare leur énergie potentielle de pesanteur au moment du saut, et leur vitesse théorique juste avant que l élastique commence à se tendre (en l absence de frottement de l air).</p>
+    <p>Deux sauteurs à l'élastique, de même masse 70 kg, sautent l'un depuis une hauteur de 30 m, l'autre depuis une hauteur de 60 m (le double). Compare leur énergie potentielle de pesanteur au moment du saut, et leur vitesse théorique juste avant que l'élastique commence à se tendre (en l'absence de frottement de l'air).</p>
     <button class="bg btn" onclick="toggle('pb3')">📋 Correction</button>
     <div class="corr" id="pb3">
-      <div class="s">L energie potentielle de pesanteur est proportionnelle a la hauteur (Epp = m × g × h). Comme la hauteur du second sauteur est le double de celle du premier, avec la meme masse, son energie potentielle sera egalement le double.</div>
-      <div class="s">Pour la vitesse, on utilise la conservation de l energie mecanique : toute l energie potentielle se transforme en energie cinetique juste avant que l elastique ne commence a agir.</div>
-      <div class="s"><span class="hi">Comme Ec = (1/2) × m × v² et que l energie cinetique du second sauteur est le double de celle du premier, sa vitesse n est pas le double mais correspond a racine carree de 2 fois la vitesse du premier (soit environ 1,41 fois plus rapide), car la vitesse depend de la racine carree de l energie, pas directement de l energie elle-meme.</span></div>
+      <div class="s">L'énergie potentielle de pesanteur est proportionnelle à la hauteur (Epp = m × g × h). Comme la hauteur du second sauteur est le double de celle du premier, avec la même masse, son énergie potentielle sera également le double.</div>
+      <div class="s">Pour la vitesse, on utilise la conservation de l'énergie mécanique : toute l'énergie potentielle se transforme en énergie cinétique juste avant que l'élastique ne commence à agir.</div>
+      <div class="s"><span class="hi">Comme Ec = (1/2) × m × v² et que l'énergie cinétique du second sauteur est le double de celle du premier, sa vitesse n'est pas le double mais correspond à racine carrée de 2 fois la vitesse du premier (soit environ 1,41 fois plus rapide), car la vitesse dépend de la racine carrée de l'énergie, pas directement de l'énergie elle-même.</span></div>
     </div>
   </div>
 <div class="div">Étude 4 — Le pendule et la conservation d'énergie</div>
 <div class="exo">
     <div class="exo-hd"> <span class="lvl lh">Avancé</span></div>
-    <p>Un pendule de masse 0,5 kg est lâché sans vitesse initiale depuis un point situé à 0,8 m au-dessus de sa position la plus basse. En l absence de frottement, calcule sa vitesse au point le plus bas de sa trajectoire (on prend g=10 N/kg).</p>
+    <p>Un pendule de masse 0,5 kg est lâché sans vitesse initiale depuis un point situé à 0,8 m au-dessus de sa position la plus basse. En l'absence de frottement, calcule sa vitesse au point le plus bas de sa trajectoire (on prend g=10 N/kg).</p>
     <button class="bg btn" onclick="toggle('pb4')">📋 Correction</button>
     <div class="corr" id="pb4">
-      <div class="s">On calcule l energie mecanique de depart, uniquement composee d energie potentielle de pesanteur (le pendule est immobile) : Epp = m × g × h = 0,5 × 10 × 0,8 = 4 J.</div>
-      <div class="s">Sans frottement, l energie mecanique se conserve : au point le plus bas (h=0 par rapport a ce niveau), toute cette energie s est transformee en energie cinetique, donc Ec = 4 J.</div>
-      <div class="s">On utilise la formule de l energie cinetique pour trouver la vitesse : 4 = (1/2) × 0,5 × v², soit v² = 4/0,25 = 16, donc v = racine carree de 16 = 4 m/s.</div>
+      <div class="s">On calcule l'énergie mécanique de départ, uniquement composée d'énergie potentielle de pesanteur (le pendule est immobile) : Epp = m × g × h = 0,5 × 10 × 0,8 = 4 J.</div>
+      <div class="s">Sans frottement, l'énergie mécanique se conserve : au point le plus bas (h=0 par rapport à ce niveau), toute cette énergie s'est transformée en énergie cinétique, donc Ec = 4 J.</div>
+      <div class="s">On utilise la formule de l'énergie cinétique pour trouver la vitesse : 4 = (1/2) × 0,5 × v², soit v² = 4/0,25 = 16, donc v = racine carrée de 16 = 4 m/s.</div>
       <div class="s"><span class="hi">La vitesse du pendule au point le plus bas de sa trajectoire est de 4 m/s.</span></div>
     </div>
   </div>
@@ -569,7 +569,7 @@ On en deduit la vitesse au sol : comme Ec = (1/2) × m × v², on calcule v = 20
     <div class="cehd"><div class="cen cen2">Exercice 1 — Énergie cinétique</div><div class="cpts cpts2">5 pts</div></div>
     
     <div class="csub">
-      <b> — 5 pts</b>Un skieur et son equipement ont une masse totale de 80 kg. Il descend une piste a 15 m/s. Calcule son energie cinetique.
+      <b> — 5 pts</b>Un skieur et son équipement ont une masse totale de 80 kg. Il descend une piste à 15 m/s. Calcule son énergie cinétique.
       <div class="ans tall">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc1')">📋 Correction </button>
@@ -583,7 +583,7 @@ On en deduit la vitesse au sol : comme Ec = (1/2) × m × v², on calcule v = 20
     <div class="cehd"><div class="cen cen2">Exercice 2 — Énergie potentielle</div><div class="cpts cpts2">5 pts</div></div>
     
     <div class="csub">
-      <b> — 5 pts</b>Un objet de masse 4 kg est place a 8 m de hauteur (g=10 N/kg). Calcule son energie potentielle de pesanteur.
+      <b> — 5 pts</b>Un objet de masse 4 kg est placé à 8 m de hauteur (g=10 N/kg). Calcule son énergie potentielle de pesanteur.
       <div class="ans tall">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc2')">📋 Correction </button>
@@ -597,13 +597,13 @@ On en deduit la vitesse au sol : comme Ec = (1/2) × m × v², on calcule v = 20
     <div class="cehd"><div class="cen cen2">Exercice 3 — Effet de la vitesse au carré</div><div class="cpts cpts2">5 pts</div></div>
     
     <div class="csub">
-      <b> — 5 pts</b>Une voiture roule d abord a 40 km/h puis triple sa vitesse (120 km/h). Par quel facteur son energie cinetique a-t-elle ete multipliee ? Justifie.
+      <b> — 5 pts</b>Une voiture roule d'abord à 40 km/h puis triple sa vitesse (120 km/h). Par quel facteur son énergie cinétique a-t-elle été multipliée ? Justifie.
       <div class="ans tall">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc3')">📋 Correction </button>
     <div class="cco" id="cc3"><div class="ccoh">✔ Correction — Barème : 2 pts justification, 3 pts calcul du facteur</div><div class="ccob">
-      <span class="l">Dans la formule Ec = (1/2) × m × v², la vitesse est elevee au carre. Si la vitesse est multipliee par 3, l energie cinetique est multipliee par 3 au carre.</span>
-      <span class="l"><span class="hi">L energie cinetique a donc ete multipliee par 9 (3² = 9).</span></span>
+      <span class="l">Dans la formule Ec = (1/2) × m × v², la vitesse est élevée au carré. Si la vitesse est multipliée par 3, l'énergie cinétique est multipliée par 3 au carré.</span>
+      <span class="l"><span class="hi">L'énergie cinétique a donc été multipliée par 9 (3² = 9).</span></span>
     </div></div>
   </div>
 
@@ -611,15 +611,15 @@ On en deduit la vitesse au sol : comme Ec = (1/2) × m × v², on calcule v = 20
     <div class="cehd"><div class="cen cen2">Exercice 4 — Conservation de l'énergie mécanique</div><div class="cpts cpts2">7 pts</div></div>
     
     <div class="csub">
-      <b> — 7 pts</b>Un objet de masse 1 kg est lache sans vitesse initiale depuis 5 m de hauteur (g=10 N/kg, pas de frottement). Calcule sa vitesse au moment ou il touche le sol.
+      <b> — 7 pts</b>Un objet de masse 1 kg est lâché sans vitesse initiale depuis 5 m de hauteur (g=10 N/kg, pas de frottement). Calcule sa vitesse au moment où il touche le sol.
       <div class="ans xt">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc4')">📋 Correction </button>
-    <div class="cco" id="cc4"><div class="ccoh">✔ Correction — Barème : 2 pts energie de depart, 2 pts conservation, 3 pts calcul de la vitesse</div><div class="ccob">
-      <span class="l">On calcule l energie mecanique de depart : Epp = m × g × h = 1 × 10 × 5 = 50 J (l objet est immobile, Ec=0).</span>
-      <span class="l">Sans frottement, cette energie se conserve : au sol, toute l energie potentielle s est transformee en energie cinetique, donc Ec finale = 50 J.</span>
-      <span class="l">On isole la vitesse : 50 = (1/2) × 1 × v², soit v² = 100, donc v = racine carree de 100 = 10 m/s.</span>
-      <span class="l"><span class="hi">La vitesse de l objet au moment ou il touche le sol est de 10 m/s.</span></span>
+    <div class="cco" id="cc4"><div class="ccoh">✔ Correction — Barème : 2 pts énergie de départ, 2 pts conservation, 3 pts calcul de la vitesse</div><div class="ccob">
+      <span class="l">On calcule l'énergie mécanique de départ : Epp = m × g × h = 1 × 10 × 5 = 50 J (l'objet est immobile, Ec=0).</span>
+      <span class="l">Sans frottement, cette énergie se conserve : au sol, toute l'énergie potentielle s'est transformée en énergie cinétique, donc Ec finale = 50 J.</span>
+      <span class="l">On isole la vitesse : 50 = (1/2) × 1 × v², soit v² = 100, donc v = racine carrée de 100 = 10 m/s.</span>
+      <span class="l"><span class="hi">La vitesse de l'objet au moment où il touche le sol est de 10 m/s.</span></span>
     </div></div>
   </div>
 </div>

@@ -3,13 +3,13 @@
 <head>
 <meta charset="UTF-8">
 <!-- seo:debut -->
-<meta name="description" content="Equations et inéquations 3e : fiche de révision interactive avec cours, exercices corrigés et test d&#x27;entraînement. Ton Coach Scolaire.">
+<meta name="description" content="Équations et inéquations 3e : fiche de révision interactive avec cours, exercices corrigés et test d&#x27;entraînement. Ton Coach Scolaire.">
 <link rel="canonical" href="https://toncoachscolaire.fr/fiche_equations_et_inequations_du_premier_degre_troisieme.html">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Ton Coach Scolaire">
 <meta property="og:locale" content="fr_FR">
-<meta property="og:title" content="Equations et inéquations 3e">
-<meta property="og:description" content="Equations et inéquations 3e : fiche de révision interactive avec cours, exercices corrigés et test d&#x27;entraînement. Ton Coach Scolaire.">
+<meta property="og:title" content="Équations et inéquations 3e">
+<meta property="og:description" content="Équations et inéquations 3e : fiche de révision interactive avec cours, exercices corrigés et test d&#x27;entraînement. Ton Coach Scolaire.">
 <meta property="og:url" content="https://toncoachscolaire.fr/fiche_equations_et_inequations_du_premier_degre_troisieme.html">
 <meta property="og:image" content="https://toncoachscolaire.fr/og-image.png">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
@@ -20,7 +20,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="author" content="Ton Coach Scolaire">
 <meta name="copyright" content="© 2025 Ton Coach Scolaire — Tous droits réservés">
-<title>Equations et inéquations 3e</title>
+<title>Équations et inéquations 3e</title>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 
@@ -228,7 +228,7 @@ function check(id,cor,ex,s){
   const ch=document.getElementsByName(id);let sel=null;
   for(let c of ch)if(c.checked)sel=c.value;
   const r=document.getElementById(id+'-r');
-  if(!sel){r.innerHTML="<span class='bad-l'>&#9888; Choisis une reponse !</span>";r.className='res bad';r.style.display='block';return;}
+  if(!sel){r.innerHTML="<span class='bad-l'>&#9888; Choisis une réponse !</span>";r.className='res bad';r.style.display='block';return;}
   if(ans[id])return;ans[id]=true;tot[s]++;ta++;
   if(sel===cor){sc[s]++;tc2++;r.innerHTML="<span class='ok-l'>&#10004; Correct !</span><div class='expl'>"+ex+"</div>";r.className='res ok';}
   else{r.innerHTML="<span class='bad-l'>&#10008; Incorrect. Consulte la correction.</span><div class='expl'>"+ex+"</div>";r.className='res bad';}
@@ -238,7 +238,7 @@ function checkF(id,cor,ex,s){
   const inp=document.getElementById(id+'-i'),r=document.getElementById(id+'-r');
   const val=inp.value.trim().toLowerCase().replace(/\s+/g,'').replace(/,/g,'.');
   const a=cor.split('|').map(v=>v.trim().toLowerCase().replace(/\s+/g,'').replace(/,/g,'.'));
-  if(!val){r.innerHTML="<span class='bad-l'>&#9888; Ecris ta reponse !</span>";r.className='res bad';r.style.display='block';return;}
+  if(!val){r.innerHTML="<span class='bad-l'>&#9888; Écris ta réponse !</span>";r.className='res bad';r.style.display='block';return;}
   if(ans[id])return;ans[id]=true;tot[s]++;ta++;
   if(a.includes(val)){sc[s]++;tc2++;r.innerHTML="<span class='ok-l'>&#10004; Correct !</span><div class='expl'>"+ex+"</div>";r.className='res ok';}
   else{r.innerHTML="<span class='bad-l'>&#10008; Incorrect. Consulte la correction ci-dessous.</span><div class='expl'>"+ex+"</div>";r.className='res bad';}
@@ -270,8 +270,8 @@ window.onload=()=>showTab('t1');
   <div class="hi">
     <div class="ht">
       <img src="TonCoachScolaire.png" alt="Ton Coach Scolaire">
-      <div class="hbdg">Mathématiques · 3eme</div>
-      <h1>Equations et inéquations du premier degré</h1>
+      <div class="hbdg">Mathématiques · 3ème</div>
+      <h1>Équations et inéquations du premier degré</h1>
       <p>Résoudre une équation, une équation produit ou une inéquation du premier degré et les utiliser dans des situations concrètes.</p>
     </div>
     <div class="rb">
@@ -293,7 +293,7 @@ window.onload=()=>showTab('t1');
 
 <div class="tw">
   <div class="tabs">
-    <button class="tab t1 active" id="tab-t1" onclick="showTab('t1')">⚖️ S1 — Equations et équations produit</button>
+    <button class="tab t1 active" id="tab-t1" onclick="showTab('t1')">⚖️ S1 — Équations et équations produit</button>
 <button class="tab t2" id="tab-t2" onclick="showTab('t2')">📊 S2 — Inéquations</button>
 <button class="tab tp" id="tab-tp" onclick="showTab('tp')">🧩 Problèmes</button>
 <button class="tab tc2" id="tab-tc2" onclick="showTab('tc2')">📋 Test</button>
@@ -305,41 +305,41 @@ window.onload=()=>showTab('t1');
 
 <div class="sec active" id="s-t1">
   <div class="si"><div class="sico si1">⚖️</div>
-  <div class="st"><h2>Les équations du premier degré</h2><p>Isoler l inconnue pour trouver la valeur exacte qui rend l égalité vraie.</p></div></div>
+  <div class="st"><h2>Les équations du premier degré</h2><p>Isoler l'inconnue pour trouver la valeur exacte qui rend l'égalité vraie.</p></div></div>
 
   <div class="cours c1">
-    <div class="clbl">📖 Qu est-ce qu une équation du premier degré ?</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Une équation du premier degré à une inconnue x est une égalité qui peut se mettre sous la forme ax + b = 0, où a et b sont des nombres connus et a n est pas nul. Résoudre l équation signifie trouver toutes les valeurs de x qui rendent l égalité vraie. Ces valeurs s appellent les solutions de l équation.</p>
+    <div class="clbl">📖 Qu'est-ce qu'une équation du premier degré ?</div>
+    <p style="font-size:.89rem;margin-bottom:8px">Une équation du premier degré à une inconnue x est une égalité qui peut se mettre sous la forme ax + b = 0, où a et b sont des nombres connus et a n'est pas nul. Résoudre l'équation signifie trouver toutes les valeurs de x qui rendent l'égalité vraie. Ces valeurs s'appellent les solutions de l'équation.</p>
     <span class="form f1">Forme générale : ax + b = 0 avec a ≠ 0</span>
     <span class="form f1">Solution unique : x = -b / a</span>
     <div class="methode">
       <div class="mlbl">🔢 Méthode pour résoudre ax + b = c</div>
       <ul class="steps">
-        <li>On isole d abord le terme contenant x en additionnant ou en soustrayant le même nombre des deux côtés de l égalité.</li>
+        <li>On isole d'abord le terme contenant x en additionnant ou en soustrayant le même nombre des deux côtés de l'égalité.</li>
         <li>On divise ensuite les deux côtés par le coefficient de x (attention au signe de ce coefficient).</li>
-        <li>On vérifie la solution trouvée en la remplaçant dans l équation de départ.</li>
+        <li>On vérifie la solution trouvée en la remplaçant dans l'équation de départ.</li>
       </ul>
     </div>
     <div class="ex"><b>Exemple résolu : 3x - 5 = 10</b>
 On commence par ajouter 5 aux deux membres : 3x - 5 + 5 = 10 + 5, ce qui donne 3x = 15.
 On divise ensuite les deux membres par 3 : x = 15 / 3, donc x = 5.
-Vérification : 3 × 5 - 5 = 15 - 5 = 10. L égalité est bien vérifiée. La solution est donc x = 5.</div>
-    <div class="tip"><b>Piège fréquent</b>Quand on passe un terme d un côté à l autre, on change son signe. Par exemple, dans 2x + 7 = 3, on obtient 2x = 3 - 7 et non 2x = 3 + 7.</div>
+Vérification : 3 × 5 - 5 = 15 - 5 = 10. L'égalité est bien vérifiée. La solution est donc x = 5.</div>
+    <div class="tip"><b>Piège fréquent</b>Quand on passe un terme d'un côté à l'autre, on change son signe. Par exemple, dans 2x + 7 = 3, on obtient 2x = 3 - 7 et non 2x = 3 + 7.</div>
     <div class="pt">"On isole le terme en x puis on divise par le coefficient de x pour obtenir la solution unique x = …"</div>
   </div>
 
   <div class="cours c1">
-    <div class="clbl">📖 Equations avec parenthèses ou fractions</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Certaines équations contiennent des parenthèses ou des coefficients fractionnaires. On commence toujours par développer ou par éliminer les dénominateurs avant d isoler l inconnue.</p>
+    <div class="clbl">📖 Équations avec parenthèses ou fractions</div>
+    <p style="font-size:.89rem;margin-bottom:8px">Certaines équations contiennent des parenthèses ou des coefficients fractionnaires. On commence toujours par développer ou par éliminer les dénominateurs avant d'isoler l'inconnue.</p>
     <span class="form f1">Développement : a(x + b) = ax + ab</span>
-    <span class="form f1">Elimination des dénominateurs : multiplier les deux membres par le plus petit commun multiple des dénominateurs</span>
+    <span class="form f1">Élimination des dénominateurs : multiplier les deux membres par le plus petit commun multiple des dénominateurs</span>
     <div class="methode">
       <div class="mlbl">🔢 Méthode pour une équation avec fractions</div>
       <ul class="steps">
         <li>Identifier le plus petit commun multiple des dénominateurs présents.</li>
         <li>Multiplier chaque terme des deux membres par ce nombre pour supprimer toutes les fractions.</li>
         <li>Développer si nécessaire, puis isoler x comme dans une équation ordinaire.</li>
-        <li>Vérifier la solution dans l équation de départ.</li>
+        <li>Vérifier la solution dans l'équation de départ.</li>
       </ul>
     </div>
     <div class="ex"><b>Exemple résolu : (2x - 1)/3 = 5</b>
@@ -347,42 +347,42 @@ On multiplie les deux membres par 3 : 2x - 1 = 15.
 On ajoute 1 aux deux membres : 2x = 16.
 On divise par 2 : x = 8.
 Vérification : (2 × 8 - 1)/3 = (16 - 1)/3 = 15/3 = 5. La solution est correcte.</div>
-    <div class="tip"><b>Astuce de calcul</b>Multiplier par le dénominateur revient à faire passer le dénominateur de l autre côté en multipliant. Cela évite les erreurs de signe.</div>
+    <div class="tip"><b>Astuce de calcul</b>Multiplier par le dénominateur revient à faire passer le dénominateur de l'autre côté en multipliant. Cela évite les erreurs de signe.</div>
     <div class="pt">"Après avoir éliminé les dénominateurs, on développe puis on isole x pour obtenir la solution."</div>
   </div>
 
   <div class="cours c1">
     <div class="clbl">📖 Les équations produit</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Une équation produit est une équation dont un membre est un produit de facteurs et dont l autre membre est égal à 0, par exemple (x - 3)(2x + 4) = 0. Elle repose sur une propriété essentielle : un produit de facteurs est nul si et seulement si au moins un de ses facteurs est nul. On remplace donc une seule équation compliquée par plusieurs équations du premier degré faciles à résoudre.</p>
+    <p style="font-size:.89rem;margin-bottom:8px">Une équation produit est une équation dont un membre est un produit de facteurs et dont l'autre membre est égal à 0, par exemple (x - 3)(2x + 4) = 0. Elle repose sur une propriété essentielle : un produit de facteurs est nul si et seulement si au moins un de ses facteurs est nul. On remplace donc une seule équation compliquée par plusieurs équations du premier degré faciles à résoudre.</p>
     <span class="form f1">Propriété du produit nul : A × B = 0 équivaut à A = 0 ou B = 0</span>
     <span class="form f1">(ax + b)(cx + d) = 0 : deux solutions, x = -b/a et x = -d/c</span>
     <div class="methode">
       <div class="mlbl">🔢 Méthode pour résoudre une équation produit</div>
       <ul class="steps">
         <li>Se ramener à un second membre égal à 0 : on transpose tous les termes du même côté.</li>
-        <li>Factoriser le premier membre si ce n est pas déjà un produit (facteur commun ou identité remarquable).</li>
+        <li>Factoriser le premier membre si ce n'est pas déjà un produit (facteur commun ou identité remarquable).</li>
         <li>Écrire que chaque facteur est nul, puis résoudre chaque équation du premier degré obtenue.</li>
-        <li>Conclure en donnant toutes les solutions et vérifier au moins une d entre elles dans l équation de départ.</li>
+        <li>Conclure en donnant toutes les solutions et vérifier au moins une d'entre elles dans l'équation de départ.</li>
       </ul>
     </div>
     <div class="ex"><b>Exemple résolu : (x - 3)(2x + 4) = 0</b>
-Un produit est nul si l un de ses facteurs est nul : x - 3 = 0 ou 2x + 4 = 0.
+Un produit est nul si l'un de ses facteurs est nul : x - 3 = 0 ou 2x + 4 = 0.
 Première équation : x - 3 = 0 donne x = 3.
 Seconde équation : 2x + 4 = 0 donne 2x = -4, donc x = -2.
 Vérification pour x = -2 : (-2 - 3)(2 × (-2) + 4) = (-5) × 0 = 0. Les solutions sont donc 3 et -2.</div>
     <div class="ex"><b>Exemple avec factorisation : x² - 49 = 0</b>
-On reconnaît l identité remarquable a² - b² = (a + b)(a - b) avec a = x et b = 7.
-L équation devient (x + 7)(x - 7) = 0, donc x + 7 = 0 ou x - 7 = 0.
+On reconnaît l'identité remarquable a² - b² = (a + b)(a - b) avec a = x et b = 7.
+L'équation devient (x + 7)(x - 7) = 0, donc x + 7 = 0 ou x - 7 = 0.
 Les solutions sont x = -7 et x = 7.</div>
-    <div class="tip"><b>Piège fréquent</b>La propriété du produit nul ne fonctionne que si le produit est égal à 0. Pour (x - 1)(x + 2) = 3, on ne peut pas écrire x - 1 = 3 ou x + 2 = 3. Il faut d abord se ramener à un second membre nul. De même, ne jamais diviser par x dans une équation comme x² + 5x = 0 : on perdrait la solution x = 0. On factorise plutôt en x(x + 5) = 0.</div>
-    <div class="pt">"Un produit de facteurs est nul si l un des facteurs est nul : je pose chaque facteur égal à 0 et je résous."</div>
+    <div class="tip"><b>Piège fréquent</b>La propriété du produit nul ne fonctionne que si le produit est égal à 0. Pour (x - 1)(x + 2) = 3, on ne peut pas écrire x - 1 = 3 ou x + 2 = 3. Il faut d'abord se ramener à un second membre nul. De même, ne jamais diviser par x dans une équation comme x² + 5x = 0 : on perdrait la solution x = 0. On factorise plutôt en x(x + 5) = 0.</div>
+    <div class="pt">"Un produit de facteurs est nul si l'un des facteurs est nul : je pose chaque facteur égal à 0 et je résous."</div>
   </div>
 
   <div class="pr"><div class="pb"><div class="pf pf1" id="pb-t1"></div></div><div class="pt2" id="pt-t1">0 / 0</div></div>
   <div class="div">⭐ Facile</div>
 <div class="exo">
     <div class="exo-hd">Q1 <span class="lvl le">Facile</span></div>
-    <p>Quelle est la solution de l équation 5x + 3 = 18 ?</p>
+    <p>Quelle est la solution de l'équation 5x + 3 = 18 ?</p>
     <div class="opts">
       <label><input type="radio" name="q11" value="A"> x = 3</label>
       <label><input type="radio" name="q11" value="B"> x = 4</label>
@@ -393,7 +393,7 @@ Les solutions sont x = -7 et x = 7.</div>
   </div>
 <div class="exo">
     <div class="exo-hd">Q2 <span class="lvl le">Facile</span></div>
-    <div class="ctx">On considère l équation 4x - 7 = 9.</div>
+    <div class="ctx">On considère l'équation 4x - 7 = 9.</div>
     <p>Quelle est la valeur de x qui est solution de cette équation ?</p>
     <input class="fi" id="q12-i" placeholder="Ta réponse…">
     <button class="btn b1" onclick="checkF('q12','4|x=4|x = 4','On ajoute 7 aux deux membres : 4x = 16. On divise par 4 : x = 4. La vérification confirme que 4 × 4 - 7 = 9.','t1')">Vérifier</button>
@@ -402,7 +402,7 @@ Les solutions sont x = -7 et x = 7.</div>
 <div class="div">⭐⭐ Intermédiaire</div>
 <div class="exo">
     <div class="exo-hd">Q3 <span class="lvl lm">Intermédiaire</span></div>
-    <div class="ctx">Soit l équation 2(x - 3) + 5 = 11.</div>
+    <div class="ctx">Soit l'équation 2(x - 3) + 5 = 11.</div>
     <p>Résous cette équation en détaillant chaque étape de ton raisonnement.</p>
     <button class="bg btn" onclick="toggle('q13')">📋 Correction</button>
     <div class="corr" id="q13">
@@ -415,18 +415,18 @@ Les solutions sont x = -7 et x = 7.</div>
 <div class="div">🧮 Équations produit</div>
 <div class="exo">
     <div class="exo-hd">Q4 <span class="lvl le">Facile</span></div>
-    <p>Quelles sont les solutions de l équation (x + 1)(x - 6) = 0 ?</p>
+    <p>Quelles sont les solutions de l'équation (x + 1)(x - 6) = 0 ?</p>
     <div class="opts">
       <label><input type="radio" name="q14" value="A"> x = 1 ou x = -6</label>
       <label><input type="radio" name="q14" value="B"> x = -1 ou x = 6</label>
       <label><input type="radio" name="q14" value="C"> x = -5</label>
     </div>
-    <button class="btn b1" onclick="check('q14','B','Un produit est nul si l un de ses facteurs est nul : x + 1 = 0 donne x = -1 et x - 6 = 0 donne x = 6. Attention aux signes : on isole x, donc le signe change.','t1')">Vérifier</button>
+    <button class="btn b1" onclick="check('q14','B','Un produit est nul si l’un de ses facteurs est nul : x + 1 = 0 donne x = -1 et x - 6 = 0 donne x = 6. Attention aux signes : on isole x, donc le signe change.','t1')">Vérifier</button>
     <div class="res" id="q14-r"></div>
   </div>
 <div class="exo">
     <div class="exo-hd">Q5 <span class="lvl le">Facile</span></div>
-    <div class="ctx">On considère l équation (2x - 10)(x + 3) = 0 qui admet deux solutions.</div>
+    <div class="ctx">On considère l'équation (2x - 10)(x + 3) = 0 qui admet deux solutions.</div>
     <p>Quelle est la solution positive de cette équation ?</p>
     <input class="fi" id="q15-i" placeholder="Ta réponse…">
     <button class="btn b1" onclick="checkF('q15','5|x=5|x = 5','Si 2x - 10 = 0 alors 2x = 10 et x = 5. Si x + 3 = 0 alors x = -3. La solution positive est donc 5.','t1')">Vérifier</button>
@@ -435,25 +435,25 @@ Les solutions sont x = -7 et x = 7.</div>
 <div class="div">⭐⭐ Intermédiaire</div>
 <div class="exo">
     <div class="exo-hd">Q6 <span class="lvl lm">Intermédiaire</span></div>
-    <div class="ctx">Soit l équation (x + 2)(3x - 1) = (x + 2)(x + 5).</div>
+    <div class="ctx">Soit l'équation (x + 2)(3x - 1) = (x + 2)(x + 5).</div>
     <p>Résous cette équation en te ramenant à une équation produit et en détaillant chaque étape.</p>
     <button class="bg btn" onclick="toggle('q16')">📋 Correction</button>
     <div class="corr" id="q16">
       <div class="s">On se ramène à un second membre nul : (x + 2)(3x - 1) - (x + 2)(x + 5) = 0.</div>
       <div class="s">On factorise avec le facteur commun x + 2 : (x + 2)[(3x - 1) - (x + 5)] = 0.</div>
-      <div class="s">On simplifie le crochet : (3x - 1) - (x + 5) = 3x - 1 - x - 5 = 2x - 6. L équation devient (x + 2)(2x - 6) = 0.</div>
-      <div class="s">Un produit est nul si l un de ses facteurs est nul : x + 2 = 0 donne x = -2, et 2x - 6 = 0 donne x = 3.</div>
+      <div class="s">On simplifie le crochet : (3x - 1) - (x + 5) = 3x - 1 - x - 5 = 2x - 6. L'équation devient (x + 2)(2x - 6) = 0.</div>
+      <div class="s">Un produit est nul si l'un de ses facteurs est nul : x + 2 = 0 donne x = -2, et 2x - 6 = 0 donne x = 3.</div>
       <div class="s">Vérification pour x = 3 : (3 + 2)(3 × 3 - 1) = 5 × 8 = 40 et (3 + 2)(3 + 5) = 5 × 8 = 40. Les solutions sont -2 et 3.</div>
     </div>
   </div>
 <div class="exo">
     <div class="exo-hd">Q7 <span class="lvl lm">Intermédiaire</span></div>
-    <div class="ctx">Soit l équation 4x² - 1 = 0.</div>
-    <p>Factorise le premier membre avec une identité remarquable puis résous l équation.</p>
+    <div class="ctx">Soit l'équation 4x² - 1 = 0.</div>
+    <p>Factorise le premier membre avec une identité remarquable puis résous l'équation.</p>
     <button class="bg btn" onclick="toggle('q17')">📋 Correction</button>
     <div class="corr" id="q17">
       <div class="s">On remarque que 4x² = (2x)² et 1 = 1², donc 4x² - 1 est de la forme a² - b² avec a = 2x et b = 1.</div>
-      <div class="s">On factorise : 4x² - 1 = (2x + 1)(2x - 1). L équation devient (2x + 1)(2x - 1) = 0.</div>
+      <div class="s">On factorise : 4x² - 1 = (2x + 1)(2x - 1). L'équation devient (2x + 1)(2x - 1) = 0.</div>
       <div class="s">2x + 1 = 0 donne x = -1/2, et 2x - 1 = 0 donne x = 1/2.</div>
       <div class="s">Les solutions sont -1/2 et 1/2.</div>
     </div>
@@ -464,39 +464,39 @@ Les solutions sont x = -7 et x = 7.</div>
 
 <div class="sec" id="s-t2">
   <div class="si"><div class="sico si2">📊</div>
-  <div class="st"><h2>Les inéquations du premier degré</h2><p>Trouver l ensemble des valeurs de x qui rendent une inégalité vraie.</p></div></div>
+  <div class="st"><h2>Les inéquations du premier degré</h2><p>Trouver l'ensemble des valeurs de x qui rendent une inégalité vraie.</p></div></div>
 
   <div class="cours c2">
-    <div class="clbl">📖 Définition et sens de l inégalité</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Une inéquation du premier degré est une inégalité de la forme ax + b &lt; 0, ax + b ≤ 0, ax + b &gt; 0 ou ax + b ≥ 0. Résoudre une inéquation consiste à trouver toutes les valeurs de x qui satisfont cette inégalité. Contrairement à une équation, il y a en général une infinité de solutions, que l on représente souvent sur une droite graduée ou sous forme d intervalle.</p>
+    <div class="clbl">📖 Définition et sens de l'inégalité</div>
+    <p style="font-size:.89rem;margin-bottom:8px">Une inéquation du premier degré est une inégalité de la forme ax + b &lt; 0, ax + b ≤ 0, ax + b &gt; 0 ou ax + b ≥ 0. Résoudre une inéquation consiste à trouver toutes les valeurs de x qui satisfont cette inégalité. Contrairement à une équation, il y a en général une infinité de solutions, que l'on représente souvent sur une droite graduée ou sous forme d'intervalle.</p>
     <span class="form f2">Forme générale : ax + b &lt; 0 (ou ≤, &gt;, ≥) avec a ≠ 0</span>
-    <span class="form f2">Attention : multiplier ou diviser par un nombre négatif inverse le sens de l inégalité</span>
+    <span class="form f2">Attention : multiplier ou diviser par un nombre négatif inverse le sens de l'inégalité</span>
     <div class="methode">
-      <div class="mlbl">🔢 Méthode de résolution d une inéquation</div>
+      <div class="mlbl">🔢 Méthode de résolution d'une inéquation</div>
       <ul class="steps">
         <li>On isole le terme en x exactement comme pour une équation, en additionnant ou soustrayant le même nombre des deux côtés.</li>
-        <li>Quand on multiplie ou divise les deux membres par un nombre positif, le sens de l inégalité reste inchangé.</li>
-        <li>Quand on multiplie ou divise les deux membres par un nombre négatif, on inverse obligatoirement le sens de l inégalité.</li>
-        <li>On écrit la solution sous forme d intervalle ou on la représente sur une droite graduée.</li>
+        <li>Quand on multiplie ou divise les deux membres par un nombre positif, le sens de l'inégalité reste inchangé.</li>
+        <li>Quand on multiplie ou divise les deux membres par un nombre négatif, on inverse obligatoirement le sens de l'inégalité.</li>
+        <li>On écrit la solution sous forme d'intervalle ou on la représente sur une droite graduée.</li>
       </ul>
     </div>
     <table class="ctbl">
-      <tr><th>Opération effectuée</th><th>Sens de l inégalité</th></tr>
+      <tr><th>Opération effectuée</th><th>Sens de l'inégalité</th></tr>
       <tr><td class="lab">Ajouter ou soustraire un même nombre</td><td>Inchangé</td></tr>
       <tr><td class="lab">Multiplier ou diviser par un nombre positif</td><td>Inchangé</td></tr>
       <tr><td class="lab">Multiplier ou diviser par un nombre négatif</td><td>On inverse le sens</td></tr>
     </table>
     <div class="ex"><b>Exemple résolu : -2x + 6 &gt; 0</b>
 On soustrait 6 aux deux membres : -2x &gt; -6.
-On divise les deux membres par -2. Comme -2 est négatif, on inverse le sens de l inégalité : x &lt; 3.
-La solution est donc l ensemble des nombres strictement inférieurs à 3, noté ]-∞ ; 3[.</div>
-    <div class="tip"><b>Règle d or à ne jamais oublier</b>Le sens de l inégalité ne change que lorsque l on multiplie ou divise par un nombre strictement négatif. Additionner ou soustraire ne change jamais le sens.</div>
-    <div class="pt">"Après avoir isolé x et inversé le sens si nécessaire, on obtient la solution sous forme d intervalle."</div>
+On divise les deux membres par -2. Comme -2 est négatif, on inverse le sens de l'inégalité : x &lt; 3.
+La solution est donc l'ensemble des nombres strictement inférieurs à 3, noté ]-∞ ; 3[.</div>
+    <div class="tip"><b>Règle d'or à ne jamais oublier</b>Le sens de l'inégalité ne change que lorsque l'on multiplie ou divise par un nombre strictement négatif. Additionner ou soustraire ne change jamais le sens.</div>
+    <div class="pt">"Après avoir isolé x et inversé le sens si nécessaire, on obtient la solution sous forme d'intervalle."</div>
   </div>
 
   <div class="cours c2">
     <div class="clbl">📖 Représentation et écriture des solutions</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Une fois l inéquation résolue, on doit pouvoir écrire l ensemble des solutions de façon claire. On utilise les intervalles ou une droite graduée avec un crochet ouvert ou fermé selon que la borne est exclue ou incluse.</p>
+    <p style="font-size:.89rem;margin-bottom:8px">Une fois l'inéquation résolue, on doit pouvoir écrire l'ensemble des solutions de façon claire. On utilise les intervalles ou une droite graduée avec un crochet ouvert ou fermé selon que la borne est exclue ou incluse.</p>
     <span class="form f2">x &lt; a se note ]-∞ ; a[</span>
     <span class="form f2">x ≤ a se note ]-∞ ; a]</span>
     <span class="form f2">x &gt; a se note ]a ; +∞[</span>
@@ -504,24 +504,24 @@ La solution est donc l ensemble des nombres strictement inférieurs à 3, noté 
     <div class="methode">
       <div class="mlbl">🔢 Comment choisir le crochet</div>
       <ul class="steps">
-        <li>Si l inégalité est stricte (&lt; ou &gt;), la borne est exclue : on utilise un crochet ouvert ] ou [ tourné vers l extérieur.</li>
-        <li>Si l inégalité est large (≤ ou ≥), la borne est incluse : on utilise un crochet fermé [ ou ].</li>
-        <li>On place toujours la plus petite borne à gauche dans l écriture de l intervalle.</li>
+        <li>Si l'inégalité est stricte (&lt; ou &gt;), la borne est exclue : on utilise un crochet ouvert ] ou [ tourné vers l'extérieur.</li>
+        <li>Si l'inégalité est large (≤ ou ≥), la borne est incluse : on utilise un crochet fermé [ ou ].</li>
+        <li>On place toujours la plus petite borne à gauche dans l'écriture de l'intervalle.</li>
       </ul>
     </div>
     <div class="ex"><b>Exemple : résoudre 3x - 9 ≤ 0</b>
 On ajoute 9 : 3x ≤ 9.
 On divise par 3 (positif, le sens reste le même) : x ≤ 3.
-La solution s écrit donc ]-∞ ; 3].</div>
-    <div class="tip"><b>Visualisation rapide</b>Pour vérifier le sens, on peut tester une valeur simple dans l intervalle trouvé et une valeur en dehors. Cela permet de détecter une éventuelle erreur d inversion de sens.</div>
-    <div class="pt">"La solution de l inéquation est l intervalle …"</div>
+La solution s'écrit donc ]-∞ ; 3].</div>
+    <div class="tip"><b>Visualisation rapide</b>Pour vérifier le sens, on peut tester une valeur simple dans l'intervalle trouvé et une valeur en dehors. Cela permet de détecter une éventuelle erreur d'inversion de sens.</div>
+    <div class="pt">"La solution de l'inéquation est l'intervalle …"</div>
   </div>
 
   <div class="pr"><div class="pb"><div class="pf pf2" id="pb-t2"></div></div><div class="pt2" id="pt-t2">0 / 0</div></div>
   <div class="div">⭐ Facile</div>
 <div class="exo">
     <div class="exo-hd">Q1 <span class="lvl le">Facile</span></div>
-    <p>Quelle est la solution de l inéquation 2x + 4 > 10 ?</p>
+    <p>Quelle est la solution de l'inéquation 2x + 4 > 10 ?</p>
     <div class="opts">
       <label><input type="radio" name="q21" value="A"> x &gt; 3</label>
       <label><input type="radio" name="q21" value="B"> x &lt; 3</label>
@@ -532,7 +532,7 @@ La solution s écrit donc ]-∞ ; 3].</div>
   </div>
 <div class="exo">
     <div class="exo-hd">Q2 <span class="lvl le">Facile</span></div>
-    <div class="ctx">On considère l inéquation -3x ≥ 9.</div>
+    <div class="ctx">On considère l'inéquation -3x ≥ 9.</div>
     <p>Écris la solution sous la forme x … (avec le bon symbole et le bon nombre).</p>
     <input class="fi" id="q22-i" placeholder="Ta réponse…">
     <button class="btn b2" onclick="checkF('q22','x ≤ -3|x<=-3|x ≤ -3','On divise les deux membres par -3. Comme -3 est négatif, on inverse le sens : x ≤ -3.','t2')">Vérifier</button>
@@ -541,13 +541,13 @@ La solution s écrit donc ]-∞ ; 3].</div>
 <div class="div">⭐⭐ Intermédiaire</div>
 <div class="exo">
     <div class="exo-hd">Q3 <span class="lvl lm">Intermédiaire</span></div>
-    <div class="ctx">Soit l inéquation 5 - 2x ≤ 11.</div>
-    <p>Résous cette inéquation et donne la solution sous forme d intervalle en justifiant chaque étape.</p>
+    <div class="ctx">Soit l'inéquation 5 - 2x ≤ 11.</div>
+    <p>Résous cette inéquation et donne la solution sous forme d'intervalle en justifiant chaque étape.</p>
     <button class="bg btn" onclick="toggle('q23')">📋 Correction</button>
     <div class="corr" id="q23">
       <div class="s">On commence par soustraire 5 aux deux membres : -2x ≤ 6.</div>
-      <div class="s">On divise ensuite les deux membres par -2. Comme -2 est négatif, on inverse le sens de l inégalité : x ≥ -3.</div>
-      <div class="s">La solution s écrit donc sous forme d intervalle : [-3 ; +∞[.</div>
+      <div class="s">On divise ensuite les deux membres par -2. Comme -2 est négatif, on inverse le sens de l'inégalité : x ≥ -3.</div>
+      <div class="s">La solution s'écrit donc sous forme d'intervalle : [-3 ; +∞[.</div>
     </div>
   </div>
 </div>

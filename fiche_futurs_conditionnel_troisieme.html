@@ -228,7 +228,7 @@ function check(id,cor,ex,s){
   const ch=document.getElementsByName(id);let sel=null;
   for(let c of ch)if(c.checked)sel=c.value;
   const r=document.getElementById(id+'-r');
-  if(!sel){r.innerHTML="<span class='bad-l'>&#9888; Choisis une reponse !</span>";r.className='res bad';r.style.display='block';return;}
+  if(!sel){r.innerHTML="<span class='bad-l'>&#9888; Choisis une réponse !</span>";r.className='res bad';r.style.display='block';return;}
   if(ans[id])return;ans[id]=true;tot[s]++;ta++;
   if(sel===cor){sc[s]++;tc2++;r.innerHTML="<span class='ok-l'>&#10004; Correct !</span><div class='expl'>"+ex+"</div>";r.className='res ok';}
   else{r.innerHTML="<span class='bad-l'>&#10008; Incorrect. Consulte la correction.</span><div class='expl'>"+ex+"</div>";r.className='res bad';}
@@ -238,7 +238,7 @@ function checkF(id,cor,ex,s){
   const inp=document.getElementById(id+'-i'),r=document.getElementById(id+'-r');
   const val=inp.value.trim().toLowerCase().replace(/\s+/g,'').replace(/,/g,'.');
   const a=cor.split('|').map(v=>v.trim().toLowerCase().replace(/\s+/g,'').replace(/,/g,'.'));
-  if(!val){r.innerHTML="<span class='bad-l'>&#9888; Ecris ta reponse !</span>";r.className='res bad';r.style.display='block';return;}
+  if(!val){r.innerHTML="<span class='bad-l'>&#9888; Écris ta réponse !</span>";r.className='res bad';r.style.display='block';return;}
   if(ans[id])return;ans[id]=true;tot[s]++;ta++;
   if(a.includes(val)){sc[s]++;tc2++;r.innerHTML="<span class='ok-l'>&#10004; Correct !</span><div class='expl'>"+ex+"</div>";r.className='res ok';}
   else{r.innerHTML="<span class='bad-l'>&#10008; Incorrect. Consulte la correction ci-dessous.</span><div class='expl'>"+ex+"</div>";r.className='res bad';}
@@ -308,19 +308,19 @@ window.onload=()=>showTab('t1');
 
   <div class="cours c1">
     <div class="clbl">📖 WILL : une prédiction ou une décision spontanée</div>
-    <p style="font-size:.89rem;margin-bottom:8px">WILL s utilise pour exprimer une prediction non planifiee, une promesse, ou une decision prise au moment ou l on parle (decision spontanee).</p>
+    <p style="font-size:.89rem;margin-bottom:8px">WILL s'utilise pour exprimer une prédiction non planifiée, une promesse, ou une décision prise au moment où l'on parle (décision spontanée).</p>
     <span class="form f1">Sujet + WILL + base verbale (ex: I will help you.)</span>
     <div class="ex"><b>Exemple résolu : décision spontanée</b>
-Le telephone sonne. 'I'll answer it!' (decision prise a l instant, sans y avoir reflechi avant)</div>
+Le téléphone sonne. 'I'll answer it!' (décision prise à l'instant, sans y avoir réfléchi avant)</div>
   </div>
 
   <div class="cours c1">
     <div class="clbl">📖 BE GOING TO : un projet ou une intention</div>
-    <p style="font-size:.89rem;margin-bottom:8px">BE GOING TO s utilise pour exprimer un projet déjà decide avant le moment ou l on parle, ou une prediction basee sur des signes visibles dans le présent.</p>
-    <span class="form f1">Sujet + BE (conjugue) + going to + base verbale (ex: She is going to visit Paris next month.)</span>
+    <p style="font-size:.89rem;margin-bottom:8px">BE GOING TO s'utilise pour exprimer un projet déjà décidé avant le moment où l'on parle, ou une prédiction basée sur des signes visibles dans le présent.</p>
+    <span class="form f1">Sujet + BE (conjugué) + going to + base verbale (ex: She is going to visit Paris next month.)</span>
     <div class="ex"><b>Exemple résolu : prédiction basée sur des signes visibles</b>
-On regarde le ciel très noir : 'Look at those clouds! It's going to rain.' (prediction basee sur un signe visible maintenant, pas une decision spontanee)</div>
-    <div class="tip"><b>Bien distinguer WILL et BE GOING TO</b>WILL = decision prise SUR LE MOMENT, sans preparation. BE GOING TO = projet déjà DECIDE avant, ou prediction basee sur des indices visibles maintenant. Comparer : 'I will call her' (je decide maintenant) vs 'I am going to call her' (c est déjà prevu).</div>
+On regarde le ciel très noir : 'Look at those clouds! It's going to rain.' (prédiction basée sur un signe visible maintenant, pas une décision spontanée)</div>
+    <div class="tip"><b>Bien distinguer WILL et BE GOING TO</b>WILL = décision prise SUR LE MOMENT, sans préparation. BE GOING TO = projet déjà DÉCIDÉ avant, ou prédiction basée sur des indices visibles maintenant. Comparer : 'I will call her' (je décide maintenant) vs 'I am going to call her' (c'est déjà prévu).</div>
   </div>
 
   <div class="pr"><div class="pb"><div class="pf pf1" id="pb-t1"></div></div><div class="pt2" id="pt-t1">0 / 0</div></div>
@@ -333,7 +333,7 @@ On regarde le ciel très noir : 'Look at those clouds! It's going to rain.' (pre
       <label><input type="radio" name="q11" value="B"> BE GOING TO</label>
       <label><input type="radio" name="q11" value="C"> Le présent simple</label>
     </div>
-    <button class="btn b1" onclick="check('q11','A','WILL s utilise pour une decision spontanee, prise a l instant même ou l on parle, sans reflexion prealable.','t1')">Vérifier</button>
+    <button class="btn b1" onclick="check('q11','A','WILL s’utilise pour une décision spontanée, prise à l’instant même ou l’on parle, sans réflexion préalable.','t1')">Vérifier</button>
     <div class="res" id="q11-r"></div>
   </div>
 <div class="div">⭐⭐ Intermédiaire</div>
@@ -353,7 +353,7 @@ On regarde le ciel très noir : 'Look at those clouds! It's going to rain.' (pre
 
   <div class="cours c2">
     <div class="clbl">📖 Le conditionnel de type 1 (situation réelle possible)</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Le conditionnel de type 1 exprime une situation reelle ou possible dans le futur, une condition realisable.</p>
+    <p style="font-size:.89rem;margin-bottom:8px">Le conditionnel de type 1 exprime une situation réelle ou possible dans le futur, une condition réalisable.</p>
     <span class="form f2">If + présent simple, ... will + base verbale</span>
     <div class="ex"><b>Exemple résolu : conditionnel type 1</b>
 'If it rains, I will not go out.' (si il pleut -&gt; possible -&gt; je ne sortirai pas)</div>
@@ -361,19 +361,19 @@ On regarde le ciel très noir : 'Look at those clouds! It's going to rain.' (pre
 
   <div class="cours c2">
     <div class="clbl">📖 Le conditionnel de type 2 (situation hypothétique peu probable)</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Le conditionnel de type 2 exprime une situation hypothetique, imaginaire ou peu probable dans le présent ou le futur.</p>
-    <span class="form f2">If + preterit simple, ... would + base verbale</span>
+    <p style="font-size:.89rem;margin-bottom:8px">Le conditionnel de type 2 exprime une situation hypothétique, imaginaire ou peu probable dans le présent ou le futur.</p>
+    <span class="form f2">If + prétérit simple, ... would + base verbale</span>
     <div class="ex"><b>Exemple résolu : conditionnel type 2</b>
-'If I won the lottery, I would travel around the world.' (hypothese peu probable : gagner au loto)</div>
-    <div class="tip"><b>Le cas spécial de BE : 'were' pour tout le monde</b>Au conditionnel de type 2, on utilise souvent 'were' (plutot que 'was') même avec 'I' ou 'he/she/it', surtout dans l expression figee 'If I were you...' (a ta place...).</div>
+'If I won the lottery, I would travel around the world.' (hypothèse peu probable : gagner au loto)</div>
+    <div class="tip"><b>Le cas spécial de BE : 'were' pour tout le monde</b>Au conditionnel de type 2, on utilise souvent 'were' (plutôt que 'was') même avec 'I' ou 'he/she/it', surtout dans l'expression figée 'If I were you...' (à ta place...).</div>
   </div>
 
   <div class="cours c2">
     <div class="clbl">📖 Le conditionnel de type 3 (irréel du passé)</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Le conditionnel de type 3 exprime un regret ou une situation imaginaire dans le PASSE : quelque chose qui aurait pu se produire mais qui ne s est pas produit.</p>
-    <span class="form f2">If + past perfect, ... would have + participe passe</span>
+    <p style="font-size:.89rem;margin-bottom:8px">Le conditionnel de type 3 exprime un regret ou une situation imaginaire dans le PASSÉ : quelque chose qui aurait pu se produire mais qui ne s'est pas produit.</p>
+    <span class="form f2">If + past perfect, ... would have + participe passé</span>
     <div class="ex"><b>Exemple résolu : conditionnel type 3</b>
-'If I had studied harder, I would have passed the exam.' (regret : je n ai pas etudie assez, donc je n ai pas réussi)</div>
+'If I had studied harder, I would have passed the exam.' (regret : je n'ai pas étudié assez, donc je n'ai pas réussi)</div>
   </div>
 
   <div class="pr"><div class="pb"><div class="pf pf2" id="pb-t2"></div></div><div class="pt2" id="pt-t2">0 / 0</div></div>
@@ -383,10 +383,10 @@ On regarde le ciel très noir : 'Look at those clouds! It's going to rain.' (pre
     <p>Quelle structure correspond au conditionnel de type 1 ?</p>
     <div class="opts">
       <label><input type="radio" name="q21" value="A"> If + présent simple, will + base verbale</label>
-      <label><input type="radio" name="q21" value="B"> If + preterit, would + base verbale</label>
+      <label><input type="radio" name="q21" value="B"> If + prétérit, would + base verbale</label>
       <label><input type="radio" name="q21" value="C"> If + past perfect, would have + PP</label>
     </div>
-    <button class="btn b2" onclick="check('q21','A','Le conditionnel de type 1 (situation reelle possible) suit la structure : If + présent simple, will + base verbale.','t2')">Vérifier</button>
+    <button class="btn b2" onclick="check('q21','A','Le conditionnel de type 1 (situation réelle possible) suit la structure : If + présent simple, will + base verbale.','t2')">Vérifier</button>
     <div class="res" id="q21-r"></div>
   </div>
 <div class="div">⭐⭐ Intermédiaire</div>
@@ -395,7 +395,7 @@ On regarde le ciel très noir : 'Look at those clouds! It's going to rain.' (pre
     <p>Transforme cette phrase en conditionnel de type 3 : 'I didn't see you, so I didn't say hello.' (exprime le regret avec if)</p>
     <button class="bg btn" onclick="toggle('q22')">📋 Correction</button>
     <div class="corr" id="q22">
-      <div class="s">Le conditionnel type 3 exprime un regret sur le passe : if + past perfect, would have + participe passe.</div>
+      <div class="s">Le conditionnel type 3 exprime un regret sur le passé : if + past perfect, would have + participe passé.</div>
       <div class="s"><span class="hi">'If I had seen you, I would have said hello.'</span></div>
     </div>
   </div>
@@ -412,7 +412,7 @@ On regarde le ciel très noir : 'Look at those clouds! It's going to rain.' (pre
     <p>Une famille a déjà réservé son hôtel pour l'été. Complète : 'We ___ (go) to Spain this summer.' avec la structure adaptée à un projet déjà décidé.</p>
     <button class="bg btn" onclick="toggle('pb1')">📋 Correction</button>
     <div class="corr" id="pb1">
-      <div class="s">Comme le projet est déjà decide (l hotel est reserve), on utilise BE GOING TO.</div>
+      <div class="s">Comme le projet est déjà décidé (l'hôtel est réservé), on utilise BE GOING TO.</div>
       <div class="s"><span class="hi">'We are going to go to Spain this summer.'</span></div>
     </div>
   </div>
@@ -422,7 +422,7 @@ On regarde le ciel très noir : 'Look at those clouds! It's going to rain.' (pre
     <p>Complète avec le conditionnel de type 2 pour donner un conseil : 'If I ___ (be) you, I ___ (apologize) immediately.'</p>
     <button class="bg btn" onclick="toggle('pb2')">📋 Correction</button>
     <div class="corr" id="pb2">
-      <div class="s">Conditionnel type 2 : if + preterit ('were', forme speciale pour BE), would + base verbale.</div>
+      <div class="s">Conditionnel type 2 : if + prétérit ('were', forme spéciale pour BE), would + base verbale.</div>
       <div class="s"><span class="hi">'If I were you, I would apologize immediately.'</span></div>
     </div>
   </div>
@@ -432,7 +432,7 @@ On regarde le ciel très noir : 'Look at those clouds! It's going to rain.' (pre
     <p>Transforme en conditionnel de type 3 : 'I forgot my notes, so I failed the test.'</p>
     <button class="bg btn" onclick="toggle('pb3')">📋 Correction</button>
     <div class="corr" id="pb3">
-      <div class="s">Conditionnel type 3 : if + past perfect, would have + participe passe.</div>
+      <div class="s">Conditionnel type 3 : if + past perfect, would have + participe passé.</div>
       <div class="s"><span class="hi">'If I hadn't forgotten my notes, I wouldn't have failed the test.'</span></div>
     </div>
   </div>
@@ -443,8 +443,8 @@ On regarde le ciel très noir : 'Look at those clouds! It's going to rain.' (pre
     <button class="bg btn" onclick="toggle('pb4')">📋 Correction</button>
     <div class="corr" id="pb4">
       <div class="s">Phrase A (type 1) : situation possible dans le futur, la pluie pourrait vraiment arriver.</div>
-      <div class="s">Phrase B (type 2) : situation hypothetique, moins probable, imaginee au présent/futur.</div>
-      <div class="s"><span class="hi">Phrase C (type 3) : regret sur le passe, il n a probablement pas plu et la personne n est donc pas restee chez elle. Ces trois phrases montrent une gradation dans le degre de realite/probabilite de la condition.</span></div>
+      <div class="s">Phrase B (type 2) : situation hypothétique, moins probable, imaginée au présent/futur.</div>
+      <div class="s"><span class="hi">Phrase C (type 3) : regret sur le passé, il n'a probablement pas plu et la personne n'est donc pas restée chez elle. Ces trois phrases montrent une gradation dans le degré de réalité/probabilité de la condition.</span></div>
     </div>
   </div>
 </div>
@@ -470,12 +470,12 @@ On regarde le ciel très noir : 'Look at those clouds! It's going to rain.' (pre
     <div class="cehd"><div class="cen cen2">Exercice 1 — WILL vs BE GOING TO</div><div class="cpts cpts2">4 pts</div></div>
     
     <div class="csub">
-      <b> — 4 pts</b>Choisis la bonne structure : le telephone sonne, tu dis 'I ___ (answer) it!'
+      <b> — 4 pts</b>Choisis la bonne structure : le téléphone sonne, tu dis 'I ___ (answer) it!'
       <div class="ans tall">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc1')">📋 Correction </button>
     <div class="cco" id="cc1"><div class="ccoh">✔ Correction — Barème : 2 pts choix, 2 pts justification</div><div class="ccob">
-      <span class="l">C est une decision spontanee, prise a l instant : on utilise WILL.</span>
+      <span class="l">C'est une décision spontanée, prise à l'instant : on utilise WILL.</span>
       <span class="l"><span class="hi">'I will answer it!'</span></span>
     </div></div>
   </div>
@@ -484,7 +484,7 @@ On regarde le ciel très noir : 'Look at those clouds! It's going to rain.' (pre
     <div class="cehd"><div class="cen cen2">Exercice 2 — Conditionnel type 1</div><div class="cpts cpts2">5 pts</div></div>
     
     <div class="csub">
-      <b> — 5 pts</b>Complete : 'If she ___ (study), she ___ (pass) the exam.'
+      <b> — 5 pts</b>Complète : 'If she ___ (study), she ___ (pass) the exam.'
       <div class="ans tall">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc2')">📋 Correction </button>
@@ -498,12 +498,12 @@ On regarde le ciel très noir : 'Look at those clouds! It's going to rain.' (pre
     <div class="cehd"><div class="cen cen2">Exercice 3 — Conditionnel type 2</div><div class="cpts cpts2">5 pts</div></div>
     
     <div class="csub">
-      <b> — 5 pts</b>Complete : 'If I ___ (have) more money, I ___ (buy) a new car.'
+      <b> — 5 pts</b>Complète : 'If I ___ (have) more money, I ___ (buy) a new car.'
       <div class="ans tall">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc3')">📋 Correction </button>
-    <div class="cco" id="cc3"><div class="ccoh">✔ Correction — Barème : 2 pts if+preterit, 3 pts would+base</div><div class="ccob">
-      <span class="l">Type 2 : if + preterit, would + base verbale.</span>
+    <div class="cco" id="cc3"><div class="ccoh">✔ Correction — Barème : 2 pts if+prétérit, 3 pts would+base</div><div class="ccob">
+      <span class="l">Type 2 : if + prétérit, would + base verbale.</span>
       <span class="l"><span class="hi">'If I had more money, I would buy a new car.'</span></span>
     </div></div>
   </div>
@@ -512,12 +512,12 @@ On regarde le ciel très noir : 'Look at those clouds! It's going to rain.' (pre
     <div class="cehd"><div class="cen cen2">Exercice 4 — Conditionnel type 3</div><div class="cpts cpts2">6 pts</div></div>
     
     <div class="csub">
-      <b> — 6 pts</b>Complete : 'If they ___ (leave) earlier, they ___ (not miss) the train.'
+      <b> — 6 pts</b>Complète : 'If they ___ (leave) earlier, they ___ (not miss) the train.'
       <div class="ans xt">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc4')">📋 Correction </button>
     <div class="cco" id="cc4"><div class="ccoh">✔ Correction — Barème : 3 pts if+past perfect, 3 pts would have+PP</div><div class="ccob">
-      <span class="l">Type 3 : if + past perfect, would have + participe passe.</span>
+      <span class="l">Type 3 : if + past perfect, would have + participe passé.</span>
       <span class="l"><span class="hi">'If they had left earlier, they wouldn't have missed the train.'</span></span>
     </div></div>
   </div>

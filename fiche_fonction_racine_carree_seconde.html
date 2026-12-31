@@ -228,7 +228,7 @@ function check(id,cor,ex,s){
   const ch=document.getElementsByName(id);let sel=null;
   for(let c of ch)if(c.checked)sel=c.value;
   const r=document.getElementById(id+'-r');
-  if(!sel){r.innerHTML="<span class='bad-l'>&#9888; Choisis une reponse !</span>";r.className='res bad';r.style.display='block';return;}
+  if(!sel){r.innerHTML="<span class='bad-l'>&#9888; Choisis une réponse !</span>";r.className='res bad';r.style.display='block';return;}
   if(ans[id])return;ans[id]=true;tot[s]++;ta++;
   if(sel===cor){sc[s]++;tc2++;r.innerHTML="<span class='ok-l'>&#10004; Correct !</span><div class='expl'>"+ex+"</div>";r.className='res ok';}
   else{r.innerHTML="<span class='bad-l'>&#10008; Incorrect. Consulte la correction.</span><div class='expl'>"+ex+"</div>";r.className='res bad';}
@@ -238,7 +238,7 @@ function checkF(id,cor,ex,s){
   const inp=document.getElementById(id+'-i'),r=document.getElementById(id+'-r');
   const val=inp.value.trim().toLowerCase().replace(/\s+/g,'').replace(/,/g,'.');
   const a=cor.split('|').map(v=>v.trim().toLowerCase().replace(/\s+/g,'').replace(/,/g,'.'));
-  if(!val){r.innerHTML="<span class='bad-l'>&#9888; Ecris ta reponse !</span>";r.className='res bad';r.style.display='block';return;}
+  if(!val){r.innerHTML="<span class='bad-l'>&#9888; Écris ta réponse !</span>";r.className='res bad';r.style.display='block';return;}
   if(ans[id])return;ans[id]=true;tot[s]++;ta++;
   if(a.includes(val)){sc[s]++;tc2++;r.innerHTML="<span class='ok-l'>&#10004; Correct !</span><div class='expl'>"+ex+"</div>";r.className='res ok';}
   else{r.innerHTML="<span class='bad-l'>&#10008; Incorrect. Consulte la correction ci-dessous.</span><div class='expl'>"+ex+"</div>";r.className='res bad';}
@@ -308,15 +308,15 @@ window.onload=()=>showTab('t1');
 
   <div class="cours c1">
     <div class="clbl">📖 Définition et ensemble de définition</div>
-    <p style="font-size:.89rem;margin-bottom:8px">La fonction racine carree, notee f(x)=√x, associe a tout reel POSITIF OU NUL le nombre positif ou nul dont le carre vaut x. Elle n est définie que pour x≥0, car un carre ne peut jamais être négatif.</p>
+    <p style="font-size:.89rem;margin-bottom:8px">La fonction racine carrée, notée f(x)=√x, associe à tout réel POSITIF OU NUL le nombre positif ou nul dont le carré vaut x. Elle n'est définie que pour x≥0, car un carré ne peut jamais être négatif.</p>
     <span class="form f1">f(x) = √x, définie sur [0;+∞[</span>
-    <div class="tip"><b>Piège fréquent : la racine carrée est toujours positive</b>√9 = 3, et non ±3. La confusion vient de l equation x²=9, qui elle admet deux solutions (3 et -3). Mais la fonction racine carree elle-même ne renvoie jamais qu une seule valeur, toujours positive ou nulle.</div>
+    <div class="tip"><b>Piège fréquent : la racine carrée est toujours positive</b>√9 = 3, et non ±3. La confusion vient de l'équation x²=9, qui elle admet deux solutions (3 et -3). Mais la fonction racine carrée elle-même ne renvoie jamais qu'une seule valeur, toujours positive ou nulle.</div>
   </div>
 
   <div class="cours c1">
     <div class="clbl">📖 Variations et représentation graphique</div>
-    <p style="font-size:.89rem;margin-bottom:8px">La fonction racine carree est strictement croissante sur tout son ensemble de définition [0;+∞[. Sa courbe representative est une demi-parabole couchee, qui monte de moins en moins vite (elle est concave, tournee vers le bas).</p>
-    <span class="form f1">Pour tous a,b ≥ 0 avec a&lt;b : √a &lt; √b (la fonction conserve l ordre)</span>
+    <p style="font-size:.89rem;margin-bottom:8px">La fonction racine carrée est strictement croissante sur tout son ensemble de définition [0;+∞[. Sa courbe représentative est une demi-parabole couchée, qui monte de moins en moins vite (elle est concave, tournée vers le bas).</p>
+    <span class="form f1">Pour tous a,b ≥ 0 avec a&lt;b : √a &lt; √b (la fonction conserve l'ordre)</span>
     <table class="ctbl">
       <tr><th>Encadrement utile</th><th>Valeur approchée</th></tr>
       <tr><td class="lab">1 &lt; √2 &lt; √3 &lt; 2</td><td>√2 ≈ 1,41</td></tr>
@@ -328,8 +328,8 @@ La courbe passe par les points (0;0), (1;1), (4;2), (9;3)</div>
 
   <div class="cours c1">
     <div class="clbl">📖 Ni paire, ni impaire</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Contrairement a la fonction carre (paire) ou a la fonction inverse (impaire), la fonction racine carree n est NI paire NI impaire.</p>
-    <div class="tip"><b>Pourquoi cette exception</b>Pour qu une fonction puisse être paire ou impaire, son ensemble de définition doit être symetrique par rapport a 0 (contenir a la fois x et -x). Or, l ensemble de définition de la racine carree est [0;+∞[, qui n est PAS symetrique par rapport a 0 (les nombres negatifs en sont exclus). La question de la parite ne se pose donc même pas.</div>
+    <p style="font-size:.89rem;margin-bottom:8px">Contrairement à la fonction carré (paire) ou à la fonction inverse (impaire), la fonction racine carrée n'est NI paire NI impaire.</p>
+    <div class="tip"><b>Pourquoi cette exception</b>Pour qu'une fonction puisse être paire ou impaire, son ensemble de définition doit être symétrique par rapport à 0 (contenir à la fois x et -x). Or, l'ensemble de définition de la racine carrée est [0;+∞[, qui n'est PAS symétrique par rapport à 0 (les nombres négatifs en sont exclus). La question de la parité ne se pose donc même pas.</div>
   </div>
 
   <div class="pr"><div class="pb"><div class="pf pf1" id="pb-t1"></div></div><div class="pt2" id="pt-t1">0 / 0</div></div>
@@ -342,7 +342,7 @@ La courbe passe par les points (0;0), (1;1), (4;2), (9;3)</div>
       <label><input type="radio" name="q11" value="B"> R tout entier</label>
       <label><input type="radio" name="q11" value="C"> ]-∞;0]</label>
     </div>
-    <button class="btn b1" onclick="check('q11','A','La fonction racine carree n est définie que pour les reels positifs ou nuls, soit l intervalle [0;+∞[.','t1')">Vérifier</button>
+    <button class="btn b1" onclick="check('q11','A','La fonction racine carrée n’est définie que pour les réels positifs ou nuls, soit l’intervalle [0;+∞[.','t1')">Vérifier</button>
     <div class="res" id="q11-r"></div>
   </div>
 <div class="exo">
@@ -353,7 +353,7 @@ La courbe passe par les points (0;0), (1;1), (4;2), (9;3)</div>
       <label><input type="radio" name="q12" value="B"> Paire</label>
       <label><input type="radio" name="q12" value="C"> Impaire</label>
     </div>
-    <button class="btn b1" onclick="check('q12','A','Comme son ensemble de définition [0;+∞[ n est pas symetrique par rapport a 0, la fonction racine carree n est ni paire ni impaire.','t1')">Vérifier</button>
+    <button class="btn b1" onclick="check('q12','A','Comme son ensemble de définition [0;+∞[ n’est pas symétrique par rapport à 0, la fonction racine carrée n’est ni paire ni impaire.','t1')">Vérifier</button>
     <div class="res" id="q12-r"></div>
   </div>
 <div class="div">⭐⭐ Intermédiaire</div>
@@ -362,7 +362,7 @@ La courbe passe par les points (0;0), (1;1), (4;2), (9;3)</div>
     <p>Sans calculatrice, compare √50 et 8, en utilisant les variations de la fonction racine carrée.</p>
     <button class="bg btn" onclick="toggle('q13')">📋 Correction</button>
     <div class="corr" id="q13">
-      <div class="s">On compare 50 et 8² = 64 pour se ramener a la comparaison de deux images de la fonction racine carree.</div>
+      <div class="s">On compare 50 et 8² = 64 pour se ramener à la comparaison de deux images de la fonction racine carrée.</div>
       <div class="s">Comme 50 < 64, et que la fonction racine carree est strictement croissante sur [0;+∞[, on a √50 < √64.</div>
       <div class="s"><span class="hi">Or √64 = 8, donc √50 < 8.</span></div>
     </div>
@@ -376,36 +376,36 @@ La courbe passe par les points (0;0), (1;1), (4;2), (9;3)</div>
 
   <div class="cours c2">
     <div class="clbl">📖 Les règles de calcul sur les racines</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Certaines règles permettent de simplifier des expressions avec racines carrees, mais il faut être très vigilant sur les operations autorisees.</p>
+    <p style="font-size:.89rem;margin-bottom:8px">Certaines règles permettent de simplifier des expressions avec racines carrées, mais il faut être très vigilant sur les opérations autorisées.</p>
     <span class="form f2">√(a×b) = √a × √b (pour a,b ≥ 0)</span>
     <span class="form f2">√(a/b) = √a / √b (pour a≥0, b&gt;0)</span>
     <span class="form f2">(√a)² = a (pour a≥0)</span>
-    <span class="form f2">√(a²) = |a| pour tout reel a</span>
-    <div class="tip"><b>Le piège classique de l'addition</b>√(a+b) n est PAS egal a √a+√b en général. Exemple concret : √(9+16) = √25 = 5, alors que √9+√16 = 3+4 = 7. Ces deux résultats sont différents (5≠7) : ne jamais distribuer la racine sur une somme.</div>
+    <span class="form f2">√(a²) = |a| pour tout réel a</span>
+    <div class="tip"><b>Le piège classique de l'addition</b>√(a+b) n'est PAS égal à √a+√b en général. Exemple concret : √(9+16) = √25 = 5, alors que √9+√16 = 3+4 = 7. Ces deux résultats sont différents (5≠7) : ne jamais distribuer la racine sur une somme.</div>
   </div>
 
   <div class="cours c2">
     <div class="clbl">📖 Simplifier une racine carrée</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Pour simplifier une racine carree, on cherche le plus grand carre parfait qui divise le nombre sous la racine, comme déjà vu au college.</p>
+    <p style="font-size:.89rem;margin-bottom:8px">Pour simplifier une racine carrée, on cherche le plus grand carré parfait qui divise le nombre sous la racine, comme déjà vu au collège.</p>
     <div class="methode">
       <div class="mlbl">🔢 Méthode pour rendre rationnel un dénominateur</div>
       <ul class="steps">
-        <li>Identifier la racine carree présente au denominateur d une fraction.</li>
-        <li>Multiplier le numerateur ET le denominateur par cette même racine carree.</li>
-        <li>Simplifier le denominateur, qui devient un nombre rationnel (sans racine).</li>
-        <li>Simplifier l expression finale si possible.</li>
+        <li>Identifier la racine carrée présente au dénominateur d'une fraction.</li>
+        <li>Multiplier le numérateur ET le dénominateur par cette même racine carrée.</li>
+        <li>Simplifier le dénominateur, qui devient un nombre rationnel (sans racine).</li>
+        <li>Simplifier l'expression finale si possible.</li>
       </ul>
     </div>
     <div class="ex"><b>Exemple résolu : rendre rationnel un dénominateur</b>
 1/√3 = (1×√3)/(√3×√3) = √3/3
-On a bien elimine la racine du denominateur</div>
+On a bien éliminé la racine du dénominateur</div>
   </div>
 
   <div class="cours c2">
     <div class="clbl">📖 Résoudre une équation avec racine carrée</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Pour résoudre une equation du type √x = a (avec a≥0), on peut elever les deux membres au carre, ce qui donne x = a². Attention : cette méthode nécessite de verifier que le second membre est bien positif ou nul avant d elever au carre.</p>
+    <p style="font-size:.89rem;margin-bottom:8px">Pour résoudre une équation du type √x = a (avec a≥0), on peut élever les deux membres au carré, ce qui donne x = a². Attention : cette méthode nécessite de vérifier que le second membre est bien positif ou nul avant d'élever au carré.</p>
     <div class="ex"><b>Exemple résolu : résoudre √x = 5</b>
-On élève les deux membres au carre : x = 25
+On élève les deux membres au carré : x = 25
 On vérifie : √25 = 5, ce qui confirme la solution</div>
   </div>
 
@@ -428,9 +428,9 @@ On vérifie : √25 = 5, ce qui confirme la solution</div>
     <p>Rends rationnel le dénominateur de l'expression 5/√2, en détaillant ta méthode.</p>
     <button class="bg btn" onclick="toggle('q22')">📋 Correction</button>
     <div class="corr" id="q22">
-      <div class="s">On multiplie le numerateur et le denominateur par √2.</div>
+      <div class="s">On multiplie le numérateur et le dénominateur par √2.</div>
       <div class="s">5/√2 = (5×√2)/(√2×√2) = 5√2/2.</div>
-      <div class="s"><span class="hi">Le denominateur est maintenant un nombre rationnel (2), sans racine.</span></div>
+      <div class="s"><span class="hi">Le dénominateur est maintenant un nombre rationnel (2), sans racine.</span></div>
     </div>
   </div>
 </div>
@@ -477,8 +477,8 @@ On vérifie : √25 = 5, ce qui confirme la solution</div>
     <p>Résous l'équation √(2x+1) = 3, en détaillant toutes les étapes, y compris la vérification finale.</p>
     <button class="bg btn" onclick="toggle('pb4')">📋 Correction</button>
     <div class="corr" id="pb4">
-      <div class="s">On élève les deux membres au carre : 2x+1 = 9.</div>
-      <div class="s">On resout : 2x = 8, soit x = 4.</div>
+      <div class="s">On élève les deux membres au carré : 2x+1 = 9.</div>
+      <div class="s">On résout : 2x = 8, soit x = 4.</div>
       <div class="s"><span class="hi">vérification : √(2×4+1) = √9 = 3, ce qui confirme que x=4 est bien la solution.</span></div>
     </div>
   </div>
@@ -505,7 +505,7 @@ On vérifie : √25 = 5, ce qui confirme la solution</div>
     <div class="cehd"><div class="cen cen2">Exercice 1 — Ensemble de définition et variations</div><div class="cpts cpts2">4 pts</div></div>
     
     <div class="csub">
-      <b> — 4 pts</b>Quel est l ensemble de définition de la fonction racine carree, et quel est son sens de variation ?
+      <b> — 4 pts</b>Quel est l'ensemble de définition de la fonction racine carrée, et quel est son sens de variation ?
       <div class="ans tall">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc1')">📋 Correction </button>
@@ -533,11 +533,11 @@ On vérifie : √25 = 5, ce qui confirme la solution</div>
     <div class="cehd"><div class="cen cen2">Exercice 3 — Simplification</div><div class="cpts cpts2">6 pts</div></div>
     
     <div class="csub">
-      <b> — 6 pts</b>Simplifie l expression √20 + √45, en detaillant chaque étape.
+      <b> — 6 pts</b>Simplifie l'expression √20 + √45, en détaillant chaque étape.
       <div class="ans xt">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc3')">📋 Correction </button>
-    <div class="cco" id="cc3"><div class="ccoh">✔ Correction — Barème : 3 pts par racine correctement simplifiee</div><div class="ccob">
+    <div class="cco" id="cc3"><div class="ccoh">✔ Correction — Barème : 3 pts par racine correctement simplifiée</div><div class="ccob">
       <span class="l">√20 = √(4×5) = 2√5.</span>
       <span class="l">√45 = √(9×5) = 3√5.</span>
       <span class="l"><span class="hi">On additionne : 2√5 + 3√5 = 5√5.</span></span>
@@ -548,12 +548,12 @@ On vérifie : √25 = 5, ce qui confirme la solution</div>
     <div class="cehd"><div class="cen cen2">Exercice 4 — Résolution d'équation</div><div class="cpts cpts2">5 pts</div></div>
     
     <div class="csub">
-      <b> — 5 pts</b>Résous l equation √(3x-2) = 4, avec vérification finale.
+      <b> — 5 pts</b>Résous l'équation √(3x-2) = 4, avec vérification finale.
       <div class="ans tall">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc4')">📋 Correction </button>
-    <div class="cco" id="cc4"><div class="ccoh">✔ Correction — Barème : 2 pts mise au carre, 2 pts résolution, 1 pt vérification</div><div class="ccob">
-      <span class="l">On élève au carre : 3x-2 = 16, soit 3x=18, donc x=6.</span>
+    <div class="cco" id="cc4"><div class="ccoh">✔ Correction — Barème : 2 pts mise au carré, 2 pts résolution, 1 pt vérification</div><div class="ccob">
+      <span class="l">On élève au carré : 3x-2 = 16, soit 3x=18, donc x=6.</span>
       <span class="l"><span class="hi">vérification : √(3×6-2) = √16 = 4, ce qui confirme x=6.</span></span>
     </div></div>
   </div>

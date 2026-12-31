@@ -237,7 +237,7 @@ function check(id,cor,ex,s){
   const ch=document.getElementsByName(id);let sel=null;
   for(let c of ch)if(c.checked)sel=c.value;
   const r=document.getElementById(id+'-r');
-  if(!sel){r.innerHTML="<span class='bad-l'>&#9888; Choisis une reponse !</span>";r.className='res bad';r.style.display='block';return;}
+  if(!sel){r.innerHTML="<span class='bad-l'>&#9888; Choisis une réponse !</span>";r.className='res bad';r.style.display='block';return;}
   if(ans[id])return;ans[id]=true;tot[s]++;ta++;
   if(sel===cor){sc[s]++;tc2++;r.innerHTML="<span class='ok-l'>&#10004; Correct !</span><div class='expl'>"+ex+"</div>";r.className='res ok';}
   else{r.innerHTML="<span class='bad-l'>&#10008; Incorrect. Consulte la correction.</span><div class='expl'>"+ex+"</div>";r.className='res bad';}
@@ -247,7 +247,7 @@ function checkF(id,cor,ex,s){
   const inp=document.getElementById(id+'-i'),r=document.getElementById(id+'-r');
   const val=inp.value.trim().toLowerCase().replace(/\s+/g,'').replace(/,/g,'.');
   const a=cor.split('|').map(v=>v.trim().toLowerCase().replace(/\s+/g,'').replace(/,/g,'.'));
-  if(!val){r.innerHTML="<span class='bad-l'>&#9888; Ecris ta reponse !</span>";r.className='res bad';r.style.display='block';return;}
+  if(!val){r.innerHTML="<span class='bad-l'>&#9888; Écris ta réponse !</span>";r.className='res bad';r.style.display='block';return;}
   if(ans[id])return;ans[id]=true;tot[s]++;ta++;
   if(a.includes(val)){sc[s]++;tc2++;r.innerHTML="<span class='ok-l'>&#10004; Correct !</span><div class='expl'>"+ex+"</div>";r.className='res ok';}
   else{r.innerHTML="<span class='bad-l'>&#10008; Incorrect. Consulte la correction ci-dessous.</span><div class='expl'>"+ex+"</div>";r.className='res bad';}
@@ -317,28 +317,28 @@ window.onload=()=>showTab('t1');
 
   <div class="cours c1">
     <div class="clbl">📖 La masse d'un objet</div>
-    <p style="font-size:.89rem;margin-bottom:8px">La masse d un objet represente la quantite de matiere qui le constitue, liee au nombre d atomes et de molecules qui le composent. La masse se mesure avec une balance et s exprime en kilogrammes (kg). C est une propriete intrinseque de l objet : elle ne change jamais, quel que soit l endroit ou se trouve l objet dans l univers.</p>
-    <span class="form f1">Masse : quantite de matiere, mesuree en kg avec une balance, identique partout dans l univers</span>
-    <div class="tip"><b>La masse ne change jamais de lieu</b>Que l objet soit sur Terre, sur la Lune, ou dans l espace, sa masse reste toujours la meme, car le nombre d atomes qui le compose ne change pas.</div>
+    <p style="font-size:.89rem;margin-bottom:8px">La masse d'un objet représente la quantité de matière qui le constitue, liée au nombre d'atomes et de molécules qui le composent. La masse se mesure avec une balance et s'exprime en kilogrammes (kg). C'est une propriété intrinsèque de l'objet : elle ne change jamais, quel que soit l'endroit où se trouve l'objet dans l'univers.</p>
+    <span class="form f1">Masse : quantité de matière, mesurée en kg avec une balance, identique partout dans l'univers</span>
+    <div class="tip"><b>La masse ne change jamais de lieu</b>Que l'objet soit sur Terre, sur la Lune, ou dans l'espace, sa masse reste toujours la même, car le nombre d'atomes qui le compose ne change pas.</div>
   </div>
 
   <div class="cours c1">
     <div class="clbl">📖 Le poids d'un objet</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Le poids d un objet est la force exercee par l attraction gravitationnelle d un astre (comme la Terre) sur cet objet. Contrairement a la masse, le poids depend du lieu ou se trouve l objet : il n est pas le meme sur Terre, sur la Lune, ou sur une autre planete. Le poids se mesure avec un dynamometre et s exprime en newtons (N).</p>
-    <span class="form f1">Poids : force d attraction gravitationnelle, mesuree en N avec un dynamometre, variable selon le lieu</span>
+    <p style="font-size:.89rem;margin-bottom:8px">Le poids d'un objet est la force exercée par l'attraction gravitationnelle d'un astre (comme la Terre) sur cet objet. Contrairement à la masse, le poids dépend du lieu où se trouve l'objet : il n'est pas le même sur Terre, sur la Lune, ou sur une autre planète. Le poids se mesure avec un dynamomètre et s'exprime en newtons (N).</p>
+    <span class="form f1">Poids : force d'attraction gravitationnelle, mesurée en N avec un dynamomètre, variable selon le lieu</span>
     <table class="ctbl">
       <tr><th>Caractéristique</th><th>Masse</th><th>Poids</th></tr>
       <tr><td class="lab">Symbole</td><td>m</td><td>P</td></tr>
       <tr><td class="lab">Unité</td><td>kilogramme (kg)</td><td>newton (N)</td></tr>
       <tr><td class="lab">Instrument de mesure</td><td>Balance</td><td>Dynamomètre</td></tr>
-      <tr><td class="lab">Varie selon le lieu ?</td><td>Non, toujours identique</td><td>Oui, dépend de l astre</td></tr>
+      <tr><td class="lab">Varie selon le lieu ?</td><td>Non, toujours identique</td><td>Oui, dépend de l'astre</td></tr>
     </table>
   </div>
 
   <div class="cours c1">
     <div class="clbl">📖 Une confusion fréquente dans le langage courant</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Dans la vie de tous les jours, on dit souvent qu une personne pese 60 kg, ce qui est en realite un abus de langage : cette personne a une MASSE de 60 kg, et son POIDS, exprime en newtons, correspond a la force exercee sur elle par la gravite terrestre.</p>
-    <div class="pt">"Cet objet a une masse de [valeur] kg, mesuree avec une balance, et un poids de [valeur] N, mesure avec un dynamometre, ces deux grandeurs etant liees par la relation P = m × g."</div>
+    <p style="font-size:.89rem;margin-bottom:8px">Dans la vie de tous les jours, on dit souvent qu'une personne pèse 60 kg, ce qui est en réalité un abus de langage : cette personne a une MASSE de 60 kg, et son POIDS, exprimé en newtons, correspond à la force exercée sur elle par la gravité terrestre.</p>
+    <div class="pt">"Cet objet a une masse de [valeur] kg, mesurée avec une balance, et un poids de [valeur] N, mesure avec un dynamomètre, ces deux grandeurs étant liées par la relation P = m × g."</div>
   </div>
 
   <div class="pr"><div class="pb"><div class="pf pf1" id="pb-t1"></div></div><div class="pt2" id="pt-t1">0 / 0</div></div>
@@ -351,7 +351,7 @@ window.onload=()=>showTab('t1');
       <label><input type="radio" name="q11" value="B"> Un dynamomètre</label>
       <label><input type="radio" name="q11" value="C"> Un thermomètre</label>
     </div>
-    <button class="btn b1" onclick="check('q11','A','La masse se mesure avec une balance, tandis que le poids se mesure avec un dynamometre.','t1')">Vérifier</button>
+    <button class="btn b1" onclick="check('q11','A','La masse se mesure avec une balance, tandis que le poids se mesure avec un dynamomètre.','t1')">Vérifier</button>
     <div class="res" id="q11-r"></div>
   </div>
 <div class="exo">
@@ -362,7 +362,7 @@ window.onload=()=>showTab('t1');
       <label><input type="radio" name="q12" value="B"> Le kilogramme (kg)</label>
       <label><input type="radio" name="q12" value="C"> Le gramme (g)</label>
     </div>
-    <button class="btn b1" onclick="check('q12','A','Le poids est une force, qui s exprime en newtons (N), contrairement a la masse qui s exprime en kilogrammes.','t1')">Vérifier</button>
+    <button class="btn b1" onclick="check('q12','A','Le poids est une force, qui s’exprime en newtons (N), contrairement à la masse qui s’exprime en kilogrammes.','t1')">Vérifier</button>
     <div class="res" id="q12-r"></div>
   </div>
 <div class="div">⭐⭐ Intermédiaire</div>
@@ -374,7 +374,7 @@ window.onload=()=>showTab('t1');
       <label><input type="radio" name="q13" value="B"> Sa masse diminuer, mais son poids rester identique</label>
       <label><input type="radio" name="q13" value="C"> Sa masse et son poids rester tous les deux identiques</label>
     </div>
-    <button class="btn b1" onclick="check('q13','A','La masse ne change jamais de lieu (meme nombre d atomes), mais le poids depend de l intensite de pesanteur du lieu, qui est plus faible sur la Lune que sur Terre : le poids diminue donc, pas la masse.','t1')">Vérifier</button>
+    <button class="btn b1" onclick="check('q13','A','La masse ne change jamais de lieu (même nombre d’atomes), mais le poids dépend de l’intensité de pesanteur du lieu, qui est plus faible sur la Lune que sur Terre : le poids diminue donc, pas la masse.','t1')">Vérifier</button>
     <div class="res" id="q13-r"></div>
   </div>
 <div class="exo">
@@ -382,8 +382,8 @@ window.onload=()=>showTab('t1');
     <p>Explique pourquoi dire "cette personne pèse 60 kg" est un abus de langage en physique, en précisant ce qui devrait être dit à la place.</p>
     <button class="bg btn" onclick="toggle('q14')">📋 Correction</button>
     <div class="corr" id="q14">
-      <div class="s">En physique, le kilogramme (kg) est l unite de la MASSE, pas du poids. Le poids, lui, s exprime en newtons (N).</div>
-      <div class="s"><span class="hi">Dire qu une personne pese 60 kg confond donc masse et poids : il faudrait dire que cette personne a une MASSE de 60 kg, mesuree avec une balance. Son poids, lui, s exprimerait en newtons et se calculerait avec la formule P = m × g.</span></div>
+      <div class="s">En physique, le kilogramme (kg) est l'unité de la MASSE, pas du poids. Le poids, lui, s'exprime en newtons (N).</div>
+      <div class="s"><span class="hi">Dire qu'une personne pèse 60 kg confond donc masse et poids : il faudrait dire que cette personne a une MASSE de 60 kg, mesurée avec une balance. Son poids, lui, s'exprimerait en newtons et se calculerait avec la formule P = m × g.</span></div>
     </div>
   </div>
 </div>
@@ -395,9 +395,9 @@ window.onload=()=>showTab('t1');
 
   <div class="cours c2">
     <div class="clbl">📖 La formule liant poids et masse</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Le poids d un objet est proportionnel a sa masse : plus un objet est massif, plus son poids est grand, pour un meme lieu. Le coefficient de proportionnalite entre le poids et la masse s appelle l intensite de la pesanteur, notee g.</p>
-    <span class="form f2">P = m × g  (avec P le poids en newtons, m la masse en kg, g l intensite de pesanteur en N/kg)</span>
-    <span class="form f2">Sur Terre : g ≈ 10 N/kg (valeur precise : 9,8 N/kg)</span>
+    <p style="font-size:.89rem;margin-bottom:8px">Le poids d'un objet est proportionnel à sa masse : plus un objet est massif, plus son poids est grand, pour un même lieu. Le coefficient de proportionnalité entre le poids et la masse s'appelle l'intensité de la pesanteur, notée g.</p>
+    <span class="form f2">P = m × g  (avec P le poids en newtons, m la masse en kg, g l'intensité de pesanteur en N/kg)</span>
+    <span class="form f2">Sur Terre : g ≈ 10 N/kg (valeur précise : 9,8 N/kg)</span>
     <div class="ex"><b>Exemple résolu : calculer un poids sur Terre</b>
 Un objet a une masse de 5 kg.
 On applique la formule : P = m × g = 5 × 10 = 50
@@ -406,14 +406,14 @@ Le poids de cet objet sur Terre est de 50 N.</div>
 
   <div class="cours c2">
     <div class="clbl">📖 L'intensité de la pesanteur varie selon l'astre</div>
-    <p style="font-size:.89rem;margin-bottom:8px">L intensite de la pesanteur g depend de la masse et de la taille de l astre sur lequel on se trouve. Plus un astre est massif, plus son attraction gravitationnelle est forte, et plus g est grand.</p>
+    <p style="font-size:.89rem;margin-bottom:8px">L'intensité de la pesanteur g dépend de la masse et de la taille de l'astre sur lequel on se trouve. Plus un astre est massif, plus son attraction gravitationnelle est forte, et plus g est grand.</p>
     <div class="methode">
       <div class="mlbl">🔢 Méthode pour comparer un poids sur deux astres différents</div>
       <ul class="steps">
-        <li>Identifier la masse de l objet (qui ne change pas selon l astre).</li>
-        <li>Identifier la valeur de g pour chacun des deux astres consideres.</li>
+        <li>Identifier la masse de l'objet (qui ne change pas selon l'astre).</li>
+        <li>Identifier la valeur de g pour chacun des deux astres considérés.</li>
         <li>Calculer le poids sur le premier astre avec P = m × g.</li>
-        <li>Calculer le poids sur le second astre avec la meme masse mais un g different, puis comparer les deux resultats.</li>
+        <li>Calculer le poids sur le second astre avec la même masse mais un g différent, puis comparer les deux résultats.</li>
       </ul>
     </div>
     <table class="ctbl">
@@ -439,7 +439,7 @@ Le poids est donc environ 6 fois plus faible sur la Lune que sur Terre, alors qu
       <label><input type="radio" name="q21" value="B"> P = m / g</label>
       <label><input type="radio" name="q21" value="C"> P = m + g</label>
     </div>
-    <button class="btn b2" onclick="check('q21','A','Le poids se calcule en multipliant la masse par l intensite de la pesanteur : P = m × g.','t2')">Vérifier</button>
+    <button class="btn b2" onclick="check('q21','A','Le poids se calcule en multipliant la masse par l’intensité de la pesanteur : P = m × g.','t2')">Vérifier</button>
     <div class="res" id="q21-r"></div>
   </div>
 <div class="exo">
@@ -491,8 +491,8 @@ Le poids est donc environ 6 fois plus faible sur la Lune que sur Terre, alors qu
     <p>Dans une station spatiale en orbite, un astronaute flotte librement, en apesanteur apparente. Explique si sa masse a changé par rapport à quand il était sur Terre, en justifiant ta réponse.</p>
     <button class="bg btn" onclick="toggle('pb2')">📋 Correction</button>
     <div class="corr" id="pb2">
-      <div class="s">La masse d un objet represente sa quantite de matiere, liee au nombre d atomes qui le composent. Ce nombre d atomes ne change pas selon le lieu ou se trouve l objet.</div>
-      <div class="s"><span class="hi">La masse de l astronaute n a donc pas change en allant dans l espace : elle reste exactement la meme qu au sol. C est seulement son poids apparent qui semble nul en apesanteur (l astronaute et la station tombent ensemble en orbite), pas sa masse.</span></div>
+      <div class="s">La masse d'un objet représente sa quantité de matière, liée au nombre d'atomes qui le composent. Ce nombre d'atomes ne change pas selon le lieu où se trouve l'objet.</div>
+      <div class="s"><span class="hi">La masse de l'astronaute n'a donc pas change en allant dans l'espace : elle reste exactement la même qu'au sol. C'est seulement son poids apparent qui semble nul en apesanteur (l'astronaute et la station tombent ensemble en orbite), pas sa masse.</span></div>
     </div>
   </div>
 <div class="div">Étude 3 — Comparer trois astres</div>
@@ -504,7 +504,7 @@ Le poids est donc environ 6 fois plus faible sur la Lune que sur Terre, alors qu
       <div class="s">Sur Terre : P = 900 × 10 = 9000 N.</div>
       <div class="s">Sur la Lune : P = 900 × 1,6 = 1440 N.</div>
       <div class="s">Sur Mars : P = 900 × 3,8 = 3420 N.</div>
-      <div class="s"><span class="hi">Classement du plus grand au plus petit poids : Terre (9000 N) > Mars (3420 N) > Lune (1440 N). La masse du rover, elle, reste toujours 900 kg, quel que soit l astre.</span></div>
+      <div class="s"><span class="hi">Classement du plus grand au plus petit poids : Terre (9000 N) > Mars (3420 N) > Lune (1440 N). La masse du rover, elle, reste toujours 900 kg, quel que soit l'astre.</span></div>
     </div>
   </div>
 <div class="div">Étude 4 — Retrouver l'intensité de pesanteur</div>
@@ -515,7 +515,7 @@ Le poids est donc environ 6 fois plus faible sur la Lune que sur Terre, alors qu
     <div class="corr" id="pb4">
       <div class="s">On isole g dans la formule P = m × g, ce qui donne g = P/m.</div>
       <div class="s">On applique cette formule : g = 95/25 = 3,8 N/kg.</div>
-      <div class="s"><span class="hi">Cette valeur (3,8 N/kg) est inferieure a celle de la Terre (10 N/kg) : cette planete a donc une gravite plus faible que la Terre (il s agit d ailleurs de la valeur de g sur Mars).</span></div>
+      <div class="s"><span class="hi">Cette valeur (3,8 N/kg) est inférieure à celle de la Terre (10 N/kg) : cette planète a donc une gravité plus faible que la Terre (il s'agit d'ailleurs de la valeur de g sur Mars).</span></div>
     </div>
   </div>
 </div>
@@ -541,13 +541,13 @@ Le poids est donc environ 6 fois plus faible sur la Lune que sur Terre, alors qu
     <div class="cehd"><div class="cen cen2">Exercice 1 — Distinction poids/masse</div><div class="cpts cpts2">5 pts</div></div>
     
     <div class="csub">
-      <b> — 5 pts</b>Explique la difference entre la masse et le poids d un objet, en precisant leur unite et leur instrument de mesure respectifs.
+      <b> — 5 pts</b>Explique la différence entre la masse et le poids d'un objet, en précisant leur unité et leur instrument de mesure respectifs.
       <div class="ans tall">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc1')">📋 Correction </button>
-    <div class="cco" id="cc1"><div class="ccoh">✔ Correction — Barème : un peu moins de 3 pts par grandeur bien decrite</div><div class="ccob">
-      <span class="l">La masse represente la quantite de matiere d un objet, s exprime en kilogrammes, et se mesure avec une balance. Elle ne change jamais selon le lieu.</span>
-      <span class="l"><span class="hi">Le poids est une force d attraction gravitationnelle, s exprime en newtons, et se mesure avec un dynamometre. Il varie selon le lieu ou se trouve l objet.</span></span>
+    <div class="cco" id="cc1"><div class="ccoh">✔ Correction — Barème : un peu moins de 3 pts par grandeur bien décrite</div><div class="ccob">
+      <span class="l">La masse représente la quantité de matière d'un objet, s'exprime en kilogrammes, et se mesure avec une balance. Elle ne change jamais selon le lieu.</span>
+      <span class="l"><span class="hi">Le poids est une force d'attraction gravitationnelle, s'exprime en newtons, et se mesure avec un dynamomètre. Il varie selon le lieu où se trouve l'objet.</span></span>
     </div></div>
   </div>
 
@@ -573,7 +573,7 @@ Le poids est donc environ 6 fois plus faible sur la Lune que sur Terre, alors qu
       <div class="ans tall">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc3')">📋 Correction </button>
-    <div class="cco" id="cc3"><div class="ccoh">✔ Correction — Barème : 2 pts formule inversee, 3 pts calcul</div><div class="ccob">
+    <div class="cco" id="cc3"><div class="ccoh">✔ Correction — Barème : 2 pts formule inversée, 3 pts calcul</div><div class="ccob">
       <span class="l">On isole la masse : m = P/g = 250/10.</span>
       <span class="l"><span class="hi">m = 25 kg.</span></span>
     </div></div>
@@ -590,7 +590,7 @@ Le poids est donc environ 6 fois plus faible sur la Lune que sur Terre, alors qu
     <div class="cco" id="cc4"><div class="ccoh">✔ Correction — Barème : 2 pts poids sur Terre, 2 pts poids sur Lune, 2 pts conclusion sur la masse</div><div class="ccob">
       <span class="l">Poids sur Terre : P = 75 × 10 = 750 N.</span>
       <span class="l">Poids sur la Lune : P = 75 × 1,6 = 120 N.</span>
-      <span class="l"><span class="hi">La masse de l astronaute reste identique dans les deux cas (75 kg) : seul son poids change, car l intensite de la pesanteur differe entre la Terre et la Lune.</span></span>
+      <span class="l"><span class="hi">La masse de l'astronaute reste identique dans les deux cas (75 kg) : seul son poids change, car l'intensité de la pesanteur diffère entre la Terre et la Lune.</span></span>
     </div></div>
   </div>
 </div>

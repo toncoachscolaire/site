@@ -228,7 +228,7 @@ function check(id,cor,ex,s){
   const ch=document.getElementsByName(id);let sel=null;
   for(let c of ch)if(c.checked)sel=c.value;
   const r=document.getElementById(id+'-r');
-  if(!sel){r.innerHTML="<span class='bad-l'>&#9888; Choisis une reponse !</span>";r.className='res bad';r.style.display='block';return;}
+  if(!sel){r.innerHTML="<span class='bad-l'>&#9888; Choisis une réponse !</span>";r.className='res bad';r.style.display='block';return;}
   if(ans[id])return;ans[id]=true;tot[s]++;ta++;
   if(sel===cor){sc[s]++;tc2++;r.innerHTML="<span class='ok-l'>&#10004; Correct !</span><div class='expl'>"+ex+"</div>";r.className='res ok';}
   else{r.innerHTML="<span class='bad-l'>&#10008; Incorrect. Consulte la correction.</span><div class='expl'>"+ex+"</div>";r.className='res bad';}
@@ -238,7 +238,7 @@ function checkF(id,cor,ex,s){
   const inp=document.getElementById(id+'-i'),r=document.getElementById(id+'-r');
   const val=inp.value.trim().toLowerCase().replace(/\s+/g,'').replace(/,/g,'.');
   const a=cor.split('|').map(v=>v.trim().toLowerCase().replace(/\s+/g,'').replace(/,/g,'.'));
-  if(!val){r.innerHTML="<span class='bad-l'>&#9888; Ecris ta reponse !</span>";r.className='res bad';r.style.display='block';return;}
+  if(!val){r.innerHTML="<span class='bad-l'>&#9888; Écris ta réponse !</span>";r.className='res bad';r.style.display='block';return;}
   if(ans[id])return;ans[id]=true;tot[s]++;ta++;
   if(a.includes(val)){sc[s]++;tc2++;r.innerHTML="<span class='ok-l'>&#10004; Correct !</span><div class='expl'>"+ex+"</div>";r.className='res ok';}
   else{r.innerHTML="<span class='bad-l'>&#10008; Incorrect. Consulte la correction ci-dessous.</span><div class='expl'>"+ex+"</div>";r.className='res bad';}
@@ -306,24 +306,24 @@ window.onload=()=>showTab('t1');
 
   <div class="cours c1">
     <div class="clbl">📖 Définition et variations</div>
-    <p style="font-size:.89rem;margin-bottom:8px">La fonction carre, notee f(x)=x², est définie sur R tout entier : on peut calculer le carre de n importe quel nombre reel. Ses variations changent selon le signe de x.</p>
+    <p style="font-size:.89rem;margin-bottom:8px">La fonction carré, notée f(x)=x², est définie sur R tout entier : on peut calculer le carré de n'importe quel nombre réel. Ses variations changent selon le signe de x.</p>
     <span class="form f1">f(x) = x², définie sur R</span>
     <table class="ctbl">
       <tr><th>Intervalle</th><th>Sens de variation</th></tr>
-      <tr><td class="lab">]-∞;0]</td><td>Decroissante</td></tr>
+      <tr><td class="lab">]-∞;0]</td><td>Décroissante</td></tr>
       <tr><td class="lab">[0;+∞[</td><td>Croissante</td></tr>
     </table>
-    <div class="tip"><b>Le minimum de la fonction carré</b>La fonction carre atteint son minimum absolu en x=0, ou f(0)=0. Pour tout autre x, f(x) est strictement positif : un carre n est jamais négatif.</div>
+    <div class="tip"><b>Le minimum de la fonction carré</b>La fonction carré atteint son minimum absolu en x=0, ou f(0)=0. Pour tout autre x, f(x) est strictement positif : un carré n'est jamais négatif.</div>
   </div>
 
   <div class="cours c1">
     <div class="clbl">📖 Symétrie et représentation graphique</div>
-    <p style="font-size:.89rem;margin-bottom:8px">La courbe representative de la fonction carre est appelee parabole. Elle admet l axe des ordonnees comme axe de symetrie, ce qui traduit le fait que la fonction carre est paire.</p>
-    <span class="form f1">f(-x) = (-x)² = x² = f(x) : la fonction carre est paire</span>
+    <p style="font-size:.89rem;margin-bottom:8px">La courbe représentative de la fonction carré est appelée parabole. Elle admet l'axe des ordonnées comme axe de symétrie, ce qui traduit le fait que la fonction carré est paire.</p>
+    <span class="form f1">f(-x) = (-x)² = x² = f(x) : la fonction carré est paire</span>
     <div class="ex"><b>Exemple résolu : utiliser la symétrie</b>
 f(-3) = (-3)² = 9
 f(3) = 3² = 9
-f(-3) = f(3) : confirme la symetrie par rapport a l axe des ordonnees</div>
+f(-3) = f(3) : confirme la symétrie par rapport à l'axe des ordonnées</div>
   </div>
 
   <div class="pr"><div class="pb"><div class="pf pf1" id="pb-t1"></div></div><div class="pt2" id="pt-t1">0 / 0</div></div>
@@ -336,7 +336,7 @@ f(-3) = f(3) : confirme la symetrie par rapport a l axe des ordonnees</div>
       <label><input type="radio" name="q11" value="B"> ]-∞;0]</label>
       <label><input type="radio" name="q11" value="C"> R tout entier</label>
     </div>
-    <button class="btn b1" onclick="check('q11','A','La fonction carre est croissante sur [0;+∞[ (pour les valeurs positives ou nulles de x) et decroissante sur ]-∞;0].','t1')">Vérifier</button>
+    <button class="btn b1" onclick="check('q11','A','La fonction carré est croissante sur [0;+∞[ (pour les valeurs positives ou nulles de x) et décroissante sur ]-∞;0].','t1')">Vérifier</button>
     <div class="res" id="q11-r"></div>
   </div>
 <div class="div">⭐⭐ Intermédiaire</div>
@@ -358,27 +358,27 @@ f(-3) = f(3) : confirme la symetrie par rapport a l axe des ordonnees</div>
 
   <div class="cours c2">
     <div class="clbl">📖 Définition et ensemble de définition</div>
-    <p style="font-size:.89rem;margin-bottom:8px">La fonction inverse, notee f(x)=1/x, associe a tout reel NON NUL son inverse. Elle n est pas définie en 0, car la division par zero est impossible.</p>
-    <span class="form f2">f(x) = 1/x, définie sur R* = R prive de {0}</span>
-    <div class="tip"><b>La valeur interdite</b>Dans un tableau de variations, une double barre sous 0 indique que la fonction n est pas définie en cet endroit : c est une valeur interdite, pas une simple absence de variation.</div>
+    <p style="font-size:.89rem;margin-bottom:8px">La fonction inverse, notée f(x)=1/x, associe à tout réel NON NUL son inverse. Elle n'est pas définie en 0, car la division par zéro est impossible.</p>
+    <span class="form f2">f(x) = 1/x, définie sur R* = R privé de {0}</span>
+    <div class="tip"><b>La valeur interdite</b>Dans un tableau de variations, une double barre sous 0 indique que la fonction n'est pas définie en cet endroit : c'est une valeur interdite, pas une simple absence de variation.</div>
   </div>
 
   <div class="cours c2">
     <div class="clbl">📖 Variations de la fonction inverse</div>
-    <p style="font-size:.89rem;margin-bottom:8px">La fonction inverse est decroissante sur chacun des deux intervalles qui composent son ensemble de définition, mais ATTENTION : elle n est PAS decroissante sur R* tout entier (a cause de la discontinuite en 0).</p>
+    <p style="font-size:.89rem;margin-bottom:8px">La fonction inverse est décroissante sur chacun des deux intervalles qui composent son ensemble de définition, mais ATTENTION : elle n'est PAS décroissante sur R* tout entier (à cause de la discontinuite en 0).</p>
     <table class="ctbl">
       <tr><th>Intervalle</th><th>Sens de variation</th></tr>
-      <tr><td class="lab">]-∞;0[</td><td>Decroissante</td></tr>
-      <tr><td class="lab">]0;+∞[</td><td>Decroissante</td></tr>
+      <tr><td class="lab">]-∞;0[</td><td>Décroissante</td></tr>
+      <tr><td class="lab">]0;+∞[</td><td>Décroissante</td></tr>
     </table>
     <div class="ex"><b>Exemple résolu : comparer deux inverses</b>
-Comparer 1/2 et 1/5 : comme 2 &lt; 5 et que la fonction inverse est decroissante sur ]0;+∞[, on a 1/2 &gt; 1/5
+Comparer 1/2 et 1/5 : comme 2 &lt; 5 et que la fonction inverse est décroissante sur ]0;+∞[, on a 1/2 &gt; 1/5
 vérification : 1/2=0,5 et 1/5=0,2, donc bien 0,5 &gt; 0,2</div>
   </div>
 
   <div class="cours c2">
     <div class="clbl">📖 Symétrie de la fonction inverse</div>
-    <p style="font-size:.89rem;margin-bottom:8px">La courbe representative de la fonction inverse s appelle une hyperbole. Elle admet l origine du repere comme centre de symetrie, ce qui correspond au fait que la fonction inverse est impaire.</p>
+    <p style="font-size:.89rem;margin-bottom:8px">La courbe représentative de la fonction inverse s'appelle une hyperbole. Elle admet l'origine du repère comme centre de symétrie, ce qui correspond au fait que la fonction inverse est impaire.</p>
     <span class="form f2">f(-x) = 1/(-x) = -1/x = -f(x) : la fonction inverse est impaire</span>
   </div>
 
@@ -388,11 +388,11 @@ vérification : 1/2=0,5 et 1/5=0,2, donc bien 0,5 &gt; 0,2</div>
     <div class="exo-hd">Q1 <span class="lvl le">Facile</span></div>
     <p>Pourquoi la fonction inverse n'est-elle pas définie en 0 ?</p>
     <div class="opts">
-      <label><input type="radio" name="q21" value="A"> Car la division par zero est impossible</label>
-      <label><input type="radio" name="q21" value="B"> Car 0 n est pas un nombre reel</label>
-      <label><input type="radio" name="q21" value="C"> Car l inverse de 0 vaut l infini</label>
+      <label><input type="radio" name="q21" value="A"> Car la division par zéro est impossible</label>
+      <label><input type="radio" name="q21" value="B"> Car 0 n'est pas un nombre réel</label>
+      <label><input type="radio" name="q21" value="C"> Car l'inverse de 0 vaut l'infini</label>
     </div>
-    <button class="btn b2" onclick="check('q21','A','La division par zero n est jamais définie en mathematiques, ce qui rend impossible le calcul de 1/0.','t2')">Vérifier</button>
+    <button class="btn b2" onclick="check('q21','A','La division par zéro n’est jamais définie en mathématiques, ce qui rend impossible le calcul de 1/0.','t2')">Vérifier</button>
     <div class="res" id="q21-r"></div>
   </div>
 <div class="div">⭐⭐ Intermédiaire</div>
@@ -402,7 +402,7 @@ vérification : 1/2=0,5 et 1/5=0,2, donc bien 0,5 &gt; 0,2</div>
     <button class="bg btn" onclick="toggle('q22')">📋 Correction</button>
     <div class="corr" id="q22">
       <div class="s">-8 < -3, et la fonction inverse est decroissante sur ]-∞;0[.</div>
-      <div class="s"><span class="hi">Comme la fonction est decroissante, l ordre s inverse : -8 < -3 implique 1/(-8) > 1/(-3).</span></div>
+      <div class="s"><span class="hi">Comme la fonction est décroissante, l'ordre s'inverse : -8 < -3 implique 1/(-8) > 1/(-3).</span></div>
     </div>
   </div>
 </div>
@@ -420,7 +420,7 @@ vérification : 1/2=0,5 et 1/5=0,2, donc bien 0,5 &gt; 0,2</div>
     <div class="corr" id="pb1">
       <div class="s">A(7) = 7² = 49 cm².</div>
       <div class="s">A(8) = 8² = 64 cm².</div>
-      <div class="s"><span class="hi">L augmentation d aire est de 64-49 = 15 cm² quand le cote passe de 7 a 8 cm.</span></div>
+      <div class="s"><span class="hi">L'augmentation d'aire est de 64-49 = 15 cm² quand le côté passe de 7 à 8 cm.</span></div>
     </div>
   </div>
 <div class="div">Problème 2 — Répartition d'une quantité fixe</div>
@@ -431,7 +431,7 @@ vérification : 1/2=0,5 et 1/5=0,2, donc bien 0,5 &gt; 0,2</div>
     <div class="corr" id="pb2">
       <div class="s">f(4) = 60/4 = 15€ par personne.</div>
       <div class="s">f(12) = 60/12 = 5€ par personne.</div>
-      <div class="s"><span class="hi">Plus le nombre de personnes augmente (de 4 a 12), plus la part de chacune diminue (de 15€ a 5€) : cela illustre bien la decroissance de la fonction inverse (ici un multiple de 1/x) sur les reels strictement positifs.</span></div>
+      <div class="s"><span class="hi">Plus le nombre de personnes augmente (de 4 à 12), plus la part de chacune diminue (de 15€ à 5€) : cela illustre bien la décroissance de la fonction inverse (ici un multiple de 1/x) sur les réels strictement positifs.</span></div>
     </div>
   </div>
 <div class="div">Problème 3 — Résolution graphique avec la fonction carré</div>
@@ -440,9 +440,9 @@ vérification : 1/2=0,5 et 1/5=0,2, donc bien 0,5 &gt; 0,2</div>
     <p>En utilisant les variations de la fonction carré, résous graphiquement l'inéquation x² < 16 pour x positif.</p>
     <button class="bg btn" onclick="toggle('pb3')">📋 Correction</button>
     <div class="corr" id="pb3">
-      <div class="s">Comme la fonction carre est croissante sur [0;+∞[, on peut comparer directement les antecedents.</div>
+      <div class="s">Comme la fonction carré est croissante sur [0;+∞[, on peut comparer directement les antécédents.</div>
       <div class="s">On cherche x tel que x² < 16 = 4², donc x < 4 (pour x positif).</div>
-      <div class="s"><span class="hi">Pour x ≥ 0, l ensemble solution de x² < 16 est [0;4[.</span></div>
+      <div class="s"><span class="hi">Pour x ≥ 0, l'ensemble solution de x² < 16 est [0;4[.</span></div>
     </div>
   </div>
 <div class="div">Problème 4 — Comparaison avec la fonction inverse et signe</div>
@@ -451,7 +451,7 @@ vérification : 1/2=0,5 et 1/5=0,2, donc bien 0,5 &gt; 0,2</div>
     <p>Compare 1/(-2) et 1/5, en expliquant pourquoi on ne peut pas utiliser directement le sens de variation dans ce cas.</p>
     <button class="bg btn" onclick="toggle('pb4')">📋 Correction</button>
     <div class="corr" id="pb4">
-      <div class="s">-2 et 5 ne sont pas dans le même intervalle de définition de la monotonie (l un est négatif, l autre positif) : on ne peut donc PAS appliquer directement le sens de variation de la fonction inverse, qui n est valable QUE sur un même intervalle (]-∞;0[ ou ]0;+∞[).</div>
+      <div class="s">-2 et 5 ne sont pas dans le même intervalle de définition de la monotonie (l'un est négatif, l'autre positif) : on ne peut donc PAS appliquer directement le sens de variation de la fonction inverse, qui n'est valable QUE sur un même intervalle (]-∞;0[ ou ]0;+∞[).</div>
       <div class="s"><span class="hi">On calcule directement : 1/(-2) = -0,5 est négatif, tandis que 1/5 = 0,2 est positif. Donc 1/(-2) < 1/5, simplement car un nombre négatif est toujours inferieur a un nombre positif.</span></div>
     </div>
   </div>
@@ -478,7 +478,7 @@ vérification : 1/2=0,5 et 1/5=0,2, donc bien 0,5 &gt; 0,2</div>
     <div class="cehd"><div class="cen cen2">Exercice 1 — Variations de la fonction carré</div><div class="cpts cpts2">4 pts</div></div>
     
     <div class="csub">
-      <b> — 4 pts</b>Compare f(-6) et f(4) pour la fonction carre f(x)=x².
+      <b> — 4 pts</b>Compare f(-6) et f(4) pour la fonction carré f(x)=x².
       <div class="ans tall">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc1')">📋 Correction </button>
@@ -492,13 +492,13 @@ vérification : 1/2=0,5 et 1/5=0,2, donc bien 0,5 &gt; 0,2</div>
     <div class="cehd"><div class="cen cen2">Exercice 2 — Ensemble de définition et valeur interdite</div><div class="cpts cpts2">4 pts</div></div>
     
     <div class="csub">
-      <b> — 4 pts</b>Quel est l ensemble de définition de la fonction inverse ? Pourquoi cette valeur est-elle interdite ?
+      <b> — 4 pts</b>Quel est l'ensemble de définition de la fonction inverse ? Pourquoi cette valeur est-elle interdite ?
       <div class="ans tall">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc2')">📋 Correction </button>
     <div class="cco" id="cc2"><div class="ccoh">✔ Correction — Barème : 2 pts ensemble, 2 pts justification</div><div class="ccob">
-      <span class="l">L ensemble de définition est R* (R prive de 0).</span>
-      <span class="l"><span class="hi">La valeur 0 est interdite car la division par zero est impossible.</span></span>
+      <span class="l">L'ensemble de définition est R* (R privé de 0).</span>
+      <span class="l"><span class="hi">La valeur 0 est interdite car la division par zéro est impossible.</span></span>
     </div></div>
   </div>
 
@@ -511,9 +511,9 @@ vérification : 1/2=0,5 et 1/5=0,2, donc bien 0,5 &gt; 0,2</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc3')">📋 Correction </button>
     <div class="cco" id="cc3"><div class="ccoh">✔ Correction — Barème : 3 pts justification de la méthode, 3 pts conclusion</div><div class="ccob">
-      <span class="l">3 et 7 sont tous deux strictement positifs, et la fonction inverse est decroissante sur ]0;+∞[.</span>
+      <span class="l">3 et 7 sont tous deux strictement positifs, et la fonction inverse est décroissante sur ]0;+∞[.</span>
       <span class="l">Comme 3 < 7, l ordre s inverse pour les images.</span>
-      <span class="l"><span class="hi">On en deduit : 1/3 > 1/7.</span></span>
+      <span class="l"><span class="hi">On en déduit : 1/3 > 1/7.</span></span>
     </div></div>
   </div>
 
@@ -521,12 +521,12 @@ vérification : 1/2=0,5 et 1/5=0,2, donc bien 0,5 &gt; 0,2</div>
     <div class="cehd"><div class="cen cen2">Exercice 4 — Symétrie et parité</div><div class="cpts cpts2">5 pts</div></div>
     
     <div class="csub">
-      <b> — 5 pts</b>Explique pourquoi la fonction carre est paire et la fonction inverse est impaire, en donnant la formule de chaque parite.
+      <b> — 5 pts</b>Explique pourquoi la fonction carré est paire et la fonction inverse est impaire, en donnant la formule de chaque parité.
       <div class="ans tall">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc4')">📋 Correction </button>
     <div class="cco" id="cc4"><div class="ccoh">✔ Correction — Barème : un peu plus de 2 pts par fonction</div><div class="ccob">
-      <span class="l">La fonction carre est paire car f(-x)=(-x)²=x²=f(x) pour tout x.</span>
+      <span class="l">La fonction carré est paire car f(-x)=(-x)²=x²=f(x) pour tout x.</span>
       <span class="l"><span class="hi">La fonction inverse est impaire car f(-x)=1/(-x)=-1/x=-f(x) pour tout x non nul.</span></span>
     </div></div>
   </div>

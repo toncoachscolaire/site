@@ -228,7 +228,7 @@ function check(id,cor,ex,s){
   const ch=document.getElementsByName(id);let sel=null;
   for(let c of ch)if(c.checked)sel=c.value;
   const r=document.getElementById(id+'-r');
-  if(!sel){r.innerHTML="<span class='bad-l'>&#9888; Choisis une reponse !</span>";r.className='res bad';r.style.display='block';return;}
+  if(!sel){r.innerHTML="<span class='bad-l'>&#9888; Choisis une réponse !</span>";r.className='res bad';r.style.display='block';return;}
   if(ans[id])return;ans[id]=true;tot[s]++;ta++;
   if(sel===cor){sc[s]++;tc2++;r.innerHTML="<span class='ok-l'>&#10004; Correct !</span><div class='expl'>"+ex+"</div>";r.className='res ok';}
   else{r.innerHTML="<span class='bad-l'>&#10008; Incorrect. Consulte la correction.</span><div class='expl'>"+ex+"</div>";r.className='res bad';}
@@ -238,7 +238,7 @@ function checkF(id,cor,ex,s){
   const inp=document.getElementById(id+'-i'),r=document.getElementById(id+'-r');
   const val=inp.value.trim().toLowerCase().replace(/\s+/g,'').replace(/,/g,'.');
   const a=cor.split('|').map(v=>v.trim().toLowerCase().replace(/\s+/g,'').replace(/,/g,'.'));
-  if(!val){r.innerHTML="<span class='bad-l'>&#9888; Ecris ta reponse !</span>";r.className='res bad';r.style.display='block';return;}
+  if(!val){r.innerHTML="<span class='bad-l'>&#9888; Écris ta réponse !</span>";r.className='res bad';r.style.display='block';return;}
   if(ans[id])return;ans[id]=true;tot[s]++;ta++;
   if(a.includes(val)){sc[s]++;tc2++;r.innerHTML="<span class='ok-l'>&#10004; Correct !</span><div class='expl'>"+ex+"</div>";r.className='res ok';}
   else{r.innerHTML="<span class='bad-l'>&#10008; Incorrect. Consulte la correction ci-dessous.</span><div class='expl'>"+ex+"</div>";r.className='res bad';}
@@ -308,7 +308,7 @@ window.onload=()=>showTab('t1');
 
   <div class="cours c1">
     <div class="clbl">📖 Volume du cylindre</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Un cylindre de revolution est un solide obtenu en faisant tourner un rectangle autour d un de ses cotes. Son volume depend du rayon de sa base circulaire et de sa hauteur.</p>
+    <p style="font-size:.89rem;margin-bottom:8px">Un cylindre de révolution est un solide obtenu en faisant tourner un rectangle autour d'un de ses côtés. Son volume dépend du rayon de sa base circulaire et de sa hauteur.</p>
     <span class="form f1">Volume du cylindre : V = π × r² × h (avec r le rayon de la base et h la hauteur)</span>
     <div class="ex"><b>Exemple résolu : cylindre de rayon 5 cm et de hauteur 10 cm</b>
 On applique la formule : V = π × 5² × 10
@@ -318,7 +318,7 @@ En valeur arrondie : V ≈ 785,40 cm³</div>
 
   <div class="cours c1">
     <div class="clbl">📖 Volume du cône et de la sphère</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Le cone de revolution est obtenu en faisant tourner un triangle rectangle autour d un de ses cotes de l angle droit. La sphere est l ensemble des points de l espace situes a une distance donnee (le rayon) d un point fixe (le centre).</p>
+    <p style="font-size:.89rem;margin-bottom:8px">Le cône de révolution est obtenu en faisant tourner un triangle rectangle autour d'un de ses côtés de l'angle droit. La sphère est l'ensemble des points de l'espace situés à une distance donnée (le rayon) d'un point fixe (le centre).</p>
     <span class="form f1">Volume du cône : V = (1/3) × π × r² × h</span>
     <span class="form f1">Volume de la sphère : V = (4/3) × π × r³</span>
     <table class="ctbl">
@@ -331,7 +331,7 @@ En valeur arrondie : V ≈ 785,40 cm³</div>
 On applique la formule : V = (4/3) × π × 6³
 V = (4/3) × π × 216 = 288π
 En valeur arrondie : V ≈ 904,78 cm³</div>
-    <div class="tip"><b>Ne pas confondre les formules</b>Le volume du cone est exactement le tiers du volume du cylindre de meme rayon et de meme hauteur. Pense a bien reperer si le solide est un cone (facteur 1/3) ou un cylindre (pas de facteur), et que la sphere ne depend que du rayon, sans hauteur.</div>
+    <div class="tip"><b>Ne pas confondre les formules</b>Le volume du cône est exactement le tiers du volume du cylindre de même rayon et de même hauteur. Pense à bien repérer si le solide est un cône (facteur 1/3) ou un cylindre (pas de facteur), et que la sphère ne dépend que du rayon, sans hauteur.</div>
   </div>
 
   <div class="pr"><div class="pb"><div class="pf pf1" id="pb-t1"></div></div><div class="pt2" id="pt-t1">0 / 0</div></div>
@@ -344,26 +344,26 @@ En valeur arrondie : V ≈ 904,78 cm³</div>
       <label><input type="radio" name="q11" value="B"> (1/3) × π × r² × h</label>
       <label><input type="radio" name="q11" value="C"> (4/3) × π × r³</label>
     </div>
-    <button class="btn b1" onclick="check('q11','A','Le volume d un cylindre de rayon r et de hauteur h se calcule avec la formule π × r² × h, sans facteur de reduction (contrairement au cone qui a un facteur 1/3).','t1')">Vérifier</button>
+    <button class="btn b1" onclick="check('q11','A','Le volume d’un cylindre de rayon r et de hauteur h se calcule avec la formule π × r² × h, sans facteur de réduction (contrairement au cône qui a un facteur 1/3).','t1')">Vérifier</button>
     <div class="res" id="q11-r"></div>
   </div>
 <div class="div">⭐⭐ Intermédiaire</div>
 <div class="exo">
     <div class="exo-hd">Q2 <span class="lvl lm">Intermédiaire</span></div>
-    <p>Calcule le volume d un cone de rayon 3 cm et de hauteur 8 cm, en fonction de π (donne le coefficient de π, exemple de format: 24 pour 24π).</p>
+    <p>Calcule le volume d'un cône de rayon 3 cm et de hauteur 8 cm, en fonction de π (donne le coefficient de π, exemple de format: 24 pour 24π).</p>
     <input class="fi" id="q12-i" placeholder="Ta réponse…">
-    <button class="btn b1" onclick="checkF('q12','24','On applique la formule du cone : V = (1/3) × π × r² × h = (1/3) × π × 3² × 8 = (1/3) × π × 9 × 8 = (1/3) × 72π = 24π. Le coefficient de π est donc 24.','t1')">Vérifier</button>
+    <button class="btn b1" onclick="checkF('q12','24','On applique la formule du cône : V = (1/3) × π × r² × h = (1/3) × π × 3² × 8 = (1/3) × π × 9 × 8 = (1/3) × 72π = 24π. Le coefficient de π est donc 24.','t1')">Vérifier</button>
     <div class="res" id="q12-r"></div>
   </div>
 <div class="exo">
     <div class="exo-hd">Q3 <span class="lvl lm">Intermédiaire</span></div>
-    <p>Un réservoir cylindrique a un rayon de 2 mètres et une hauteur de 5 mètres. Calcule son volume en m³, puis convertis ce volume en litres, en detaillant chaque etape.</p>
+    <p>Un réservoir cylindrique a un rayon de 2 mètres et une hauteur de 5 mètres. Calcule son volume en m³, puis convertis ce volume en litres, en détaillant chaque étape.</p>
     <button class="bg btn" onclick="toggle('q13')">📋 Correction</button>
     <div class="corr" id="q13">
       <div class="s">On applique la formule du volume du cylindre : V = π × r² × h = π × 2² × 5 = π × 4 × 5 = 20π.</div>
-      <div class="s">On calcule la valeur approchee : V ≈ 62,83 m³.</div>
+      <div class="s">On calcule la valeur approchée : V ≈ 62,83 m³.</div>
       <div class="s">On convertit en litres en sachant que 1 m³ = 1000 L : 62,83 x 1000 = 62 830 L.</div>
-      <div class="s"><span class="hi">Le reservoir a un volume d environ 62,83 m³, soit environ 62 830 litres.</span></div>
+      <div class="s"><span class="hi">Le réservoir a un volume d'environ 62,83 m³, soit environ 62 830 litres.</span></div>
     </div>
   </div>
 </div>
@@ -375,23 +375,23 @@ En valeur arrondie : V ≈ 904,78 cm³</div>
 
   <div class="cours c2">
     <div class="clbl">📖 Section d'un solide par un plan</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Quand on coupe un cone ou une pyramide par un plan parallele a sa base, la section obtenue est une figure de meme forme que la base, mais reduite (un cercle plus petit pour un cone, un polygone plus petit pour une pyramide). Cette section, associee au sommet du solide, forme un petit solide reduit, semblable au solide de depart.</p>
-    <span class="form f2">Si la section reduit les longueurs avec un coefficient k, alors les aires sont multipliees par k² et les volumes par k³</span>
+    <p style="font-size:.89rem;margin-bottom:8px">Quand on coupe un cône ou une pyramide par un plan parallèle à sa base, la section obtenue est une figure de même forme que la base, mais réduite (un cercle plus petit pour un cône, un polygone plus petit pour une pyramide). Cette section, associée au sommet du solide, forme un petit solide réduit, semblable au solide de départ.</p>
+    <span class="form f2">Si la section réduit les longueurs avec un coefficient k, alors les aires sont multipliées par k² et les volumes par k³</span>
     <div class="methode">
       <div class="mlbl">🔢 Méthode pour utiliser le coefficient de réduction</div>
       <ul class="steps">
-        <li>Identifier le coefficient de reduction k, en comparant une longueur du petit solide a la longueur correspondante du grand solide (souvent la hauteur ou le rayon).</li>
+        <li>Identifier le coefficient de réduction k, en comparant une longueur du petit solide à la longueur correspondante du grand solide (souvent la hauteur ou le rayon).</li>
         <li>Pour comparer des longueurs, multiplier simplement par k.</li>
-        <li>Pour comparer des aires, multiplier par k au carre.</li>
+        <li>Pour comparer des aires, multiplier par k au carré.</li>
         <li>Pour comparer des volumes, multiplier par k au cube.</li>
       </ul>
     </div>
     <div class="ex"><b>Exemple résolu : section d'un cône à mi-hauteur</b>
-Un cone a un rayon de base de 6 cm et une hauteur de 12 cm, pour un volume de 452,39 cm³ (valeur approchee).
-On coupe ce cone par un plan parallele a la base, a mi-hauteur : le coefficient de reduction est k = 0,5.
-Le petit cone obtenu (entre le sommet et le plan de coupe) a un volume egal a k³ fois le volume du grand cone : 0,5³ = 0,125.
-Volume du petit cone = 452,39 × 0,125 ≈ 56,55 cm³</div>
-    <div class="tip"><b>Piège fréquent</b>Le coefficient k s applique directement aux longueurs, mais PAS directement aux volumes : il faut toujours elever k au cube pour les volumes (et au carre pour les aires). Une erreur frequente est d appliquer k directement au volume, ce qui donne un resultat totalement faux.</div>
+Un cône a un rayon de base de 6 cm et une hauteur de 12 cm, pour un volume de 452,39 cm³ (valeur approchée).
+On coupe ce cône par un plan parallèle à la base, à mi-hauteur : le coefficient de réduction est k = 0,5.
+Le petit cône obtenu (entre le sommet et le plan de coupe) a un volume égal à k³ fois le volume du grand cône : 0,5³ = 0,125.
+Volume du petit cône = 452,39 × 0,125 ≈ 56,55 cm³</div>
+    <div class="tip"><b>Piège fréquent</b>Le coefficient k s'applique directement aux longueurs, mais PAS directement aux volumes : il faut toujours élever k au cube pour les volumes (et au carré pour les aires). Une erreur fréquente est d'appliquer k directement au volume, ce qui donne un résultat totalement faux.</div>
   </div>
 
   <div class="pr"><div class="pb"><div class="pf pf2" id="pb-t2"></div></div><div class="pt2" id="pt-t2">0 / 0</div></div>
@@ -404,7 +404,7 @@ Volume du petit cone = 452,39 × 0,125 ≈ 56,55 cm³</div>
       <label><input type="radio" name="q21" value="B"> 1/3</label>
       <label><input type="radio" name="q21" value="C"> (1/3)² = 1/9</label>
     </div>
-    <button class="btn b2" onclick="check('q21','A','Quand les longueurs sont multipliees par un coefficient k, les volumes sont multiplies par k au cube. Ici, k = 1/3, donc le volume est multiplie par (1/3)³ = 1/27.','t2')">Vérifier</button>
+    <button class="btn b2" onclick="check('q21','A','Quand les longueurs sont multipliées par un coefficient k, les volumes sont multipliés par k au cube. Ici, k = 1/3, donc le volume est multiplié par (1/3)³ = 1/27.','t2')">Vérifier</button>
     <div class="res" id="q21-r"></div>
   </div>
 <div class="div">⭐⭐ Intermédiaire</div>
@@ -413,10 +413,10 @@ Volume du petit cone = 452,39 × 0,125 ≈ 56,55 cm³</div>
     <p>Un cône a un volume de 900 cm³. On le coupe par un plan parallèle à la base, avec un coefficient de réduction k = 2/3 sur les longueurs. Calcule le volume du petit cône obtenu.</p>
     <button class="bg btn" onclick="toggle('q22')">📋 Correction</button>
     <div class="corr" id="q22">
-      <div class="s">Comme les longueurs sont reduites avec un coefficient k = 2/3, les volumes sont multiplies par k au cube.</div>
+      <div class="s">Comme les longueurs sont réduites avec un coefficient k = 2/3, les volumes sont multipliés par k au cube.</div>
       <div class="s">On calcule k au cube : (2/3)³ = 8/27.</div>
-      <div class="s">On multiplie le volume du grand cone par ce coefficient : 900 × 8/27 = 7200/27 ≈ 266,67 cm³.</div>
-      <div class="s"><span class="hi">Le volume du petit cone est d environ 266,67 cm³.</span></div>
+      <div class="s">On multiplie le volume du grand cône par ce coefficient : 900 × 8/27 = 7200/27 ≈ 266,67 cm³.</div>
+      <div class="s"><span class="hi">Le volume du petit cône est d'environ 266,67 cm³.</span></div>
     </div>
   </div>
 </div>
@@ -429,25 +429,25 @@ Volume du petit cone = 452,39 × 0,125 ≈ 56,55 cm³</div>
   <div class="div">Problème 1 — Un silo à grains</div>
 <div class="exo">
     <div class="exo-hd"> <span class="lvl lm">Intermédiaire</span></div>
-    <p>Un silo agricole a la forme d un cylindre surmonté d un cône, tous deux de même rayon 3 mètres. La partie cylindrique mesure 8 mètres de hauteur, et la partie conique 2 mètres de hauteur. Calcule le volume total du silo, arrondi au m³ près.</p>
+    <p>Un silo agricole a la forme d'un cylindre surmonté d'un cône, tous deux de même rayon 3 mètres. La partie cylindrique mesure 8 mètres de hauteur, et la partie conique 2 mètres de hauteur. Calcule le volume total du silo, arrondi au m³ près.</p>
     <button class="bg btn" onclick="toggle('pb1')">📋 Correction</button>
     <div class="corr" id="pb1">
-      <div class="s">On calcule d abord le volume de la partie cylindrique : V_cylindre = π × r² × h = π × 3² × 8 = π × 9 × 8 = 72π ≈ 226,19 m³.</div>
-      <div class="s">On calcule ensuite le volume de la partie conique : V_cone = (1/3) × π × r² × h = (1/3) × π × 3² × 2 = (1/3) × π × 9 × 2 = 6π ≈ 18,85 m³.</div>
+      <div class="s">On calcule d'abord le volume de la partie cylindrique : V_cylindre = π × r² × h = π × 3² × 8 = π × 9 × 8 = 72π ≈ 226,19 m³.</div>
+      <div class="s">On calcule ensuite le volume de la partie conique : V_cône = (1/3) × π × r² × h = (1/3) × π × 3² × 2 = (1/3) × π × 9 × 2 = 6π ≈ 18,85 m³.</div>
       <div class="s">On additionne les deux volumes pour obtenir le volume total du silo : 226,19 + 18,85 = 245,04 m³.</div>
-      <div class="s"><span class="hi">Le volume total du silo est d environ 245 m³.</span></div>
+      <div class="s"><span class="hi">Le volume total du silo est d'environ 245 m³.</span></div>
     </div>
   </div>
 <div class="div">Problème 2 — Une balle de tennis dans sa boîte</div>
 <div class="exo">
     <div class="exo-hd"> <span class="lvl lm">Intermédiaire</span></div>
-    <p>Une balle de tennis a un rayon de 3,3 cm. Elle est vendue dans une boîte cylindrique de même rayon, qui la contient exactement (le diamètre de la balle est égal à la hauteur du cylindre). Calcule le volume de la balle, puis le volume du cylindre, et donne le pourcentage de la boîte occupé par la balle (arrondi à l unité).</p>
+    <p>Une balle de tennis a un rayon de 3,3 cm. Elle est vendue dans une boîte cylindrique de même rayon, qui la contient exactement (le diamètre de la balle est égal à la hauteur du cylindre). Calcule le volume de la balle, puis le volume du cylindre, et donne le pourcentage de la boîte occupé par la balle (arrondi à l'unité).</p>
     <button class="bg btn" onclick="toggle('pb2')">📋 Correction</button>
     <div class="corr" id="pb2">
-      <div class="s">On calcule le volume de la balle (sphere) : V_sphere = (4/3) × π × r³ = (4/3) × π × 3,3³ ≈ (4/3) × π × 35,94 ≈ 150,53 cm³.</div>
-      <div class="s">La hauteur du cylindre est egale au diametre de la balle, soit 2 × 3,3 = 6,6 cm. On calcule le volume du cylindre : V_cylindre = π × r² × h = π × 3,3² × 6,6 ≈ π × 10,89 × 6,6 ≈ 225,80 cm³.</div>
-      <div class="s">On calcule le pourcentage occupe par la balle : (150,53 / 225,80) × 100 ≈ 66,7 %.</div>
-      <div class="s"><span class="hi">La balle occupe environ 67% du volume de la boite cylindrique (ce resultat, environ 2/3, est une propriete geometrique connue pour une sphere inscrite dans un cylindre ajuste).</span></div>
+      <div class="s">On calcule le volume de la balle (sphère) : V_sphère = (4/3) × π × r³ = (4/3) × π × 3,3³ ≈ (4/3) × π × 35,94 ≈ 150,53 cm³.</div>
+      <div class="s">La hauteur du cylindre est égale au diamètre de la balle, soit 2 × 3,3 = 6,6 cm. On calcule le volume du cylindre : V_cylindre = π × r² × h = π × 3,3² × 6,6 ≈ π × 10,89 × 6,6 ≈ 225,80 cm³.</div>
+      <div class="s">On calcule le pourcentage occupé par la balle : (150,53 / 225,80) × 100 ≈ 66,7 %.</div>
+      <div class="s"><span class="hi">La balle occupe environ 67% du volume de la boîte cylindrique (ce résultat, environ 2/3, est une propriété géométrique connue pour une sphère inscrite dans un cylindre ajusté).</span></div>
     </div>
   </div>
 <div class="div">Problème 3 — Une pyramide réduite</div>
@@ -456,10 +456,10 @@ Volume du petit cone = 452,39 × 0,125 ≈ 56,55 cm³</div>
     <p>Une pyramide à base carrée a un volume de 640 cm³. On la coupe par un plan parallèle à la base, à un tiers de la hauteur en partant du sommet (le coefficient de réduction des longueurs est donc k = 1/3). Calcule le volume de la petite pyramide obtenue entre le sommet et le plan de coupe.</p>
     <button class="bg btn" onclick="toggle('pb3')">📋 Correction</button>
     <div class="corr" id="pb3">
-      <div class="s">Comme les longueurs sont reduites avec un coefficient k = 1/3, les volumes sont multiplies par k au cube.</div>
+      <div class="s">Comme les longueurs sont réduites avec un coefficient k = 1/3, les volumes sont multipliés par k au cube.</div>
       <div class="s">On calcule k au cube : (1/3)³ = 1/27.</div>
       <div class="s">On multiplie le volume de la grande pyramide par ce coefficient : 640 × 1/27 ≈ 23,7 cm³.</div>
-      <div class="s"><span class="hi">Le volume de la petite pyramide est d environ 23,7 cm³.</span></div>
+      <div class="s"><span class="hi">Le volume de la petite pyramide est d'environ 23,7 cm³.</span></div>
     </div>
   </div>
 <div class="div">Problème 4 — Comparer deux réservoirs sphériques</div>
@@ -468,9 +468,9 @@ Volume du petit cone = 452,39 × 0,125 ≈ 56,55 cm³</div>
     <p>Deux réservoirs sphériques ont des rayons respectifs de 2 mètres et 4 mètres (le second a un rayon double du premier). Calcule le rapport entre le volume du grand réservoir et celui du petit réservoir.</p>
     <button class="bg btn" onclick="toggle('pb4')">📋 Correction</button>
     <div class="corr" id="pb4">
-      <div class="s">Le rayon du grand reservoir est le double de celui du petit reservoir, donc le coefficient de reduction des longueurs entre le grand et le petit est k = 2.</div>
-      <div class="s">Comme le volume est multiplie par k au cube pour un agrandissement de longueurs, le rapport des volumes est k³ = 2³ = 8.</div>
-      <div class="s"><span class="hi">Le volume du grand reservoir est 8 fois plus grand que celui du petit reservoir, meme si son rayon n est que 2 fois plus grand.</span></div>
+      <div class="s">Le rayon du grand réservoir est le double de celui du petit réservoir, donc le coefficient de réduction des longueurs entre le grand et le petit est k = 2.</div>
+      <div class="s">Comme le volume est multiplié par k au cube pour un agrandissement de longueurs, le rapport des volumes est k³ = 2³ = 8.</div>
+      <div class="s"><span class="hi">Le volume du grand réservoir est 8 fois plus grand que celui du petit réservoir, même si son rayon n'est que 2 fois plus grand.</span></div>
     </div>
   </div>
 </div>
@@ -496,11 +496,11 @@ Volume du petit cone = 452,39 × 0,125 ≈ 56,55 cm³</div>
     <div class="cehd"><div class="cen cen2">Exercice 1 — Volume du cylindre</div><div class="cpts cpts2">5 pts</div></div>
     
     <div class="csub">
-      <b> — 5 pts</b>Calcule le volume d un cylindre de rayon 4 cm et de hauteur 9 cm, en fonction de π, puis donne une valeur approchee arrondie au centieme.
+      <b> — 5 pts</b>Calcule le volume d'un cylindre de rayon 4 cm et de hauteur 9 cm, en fonction de π, puis donne une valeur approchée arrondie au centième.
       <div class="ans tall">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc1')">📋 Correction </button>
-    <div class="cco" id="cc1"><div class="ccoh">✔ Correction — Barème : 3 pts formule et calcul, 2 pts valeur approchee</div><div class="ccob">
+    <div class="cco" id="cc1"><div class="ccoh">✔ Correction — Barème : 3 pts formule et calcul, 2 pts valeur approchée</div><div class="ccob">
       <span class="l">On applique la formule : V = π × r² × h = π × 4² × 9 = π × 16 × 9 = 144π.</span>
       <span class="l"><span class="hi">V = 144π cm³ ≈ 452,39 cm³.</span></span>
     </div></div>
@@ -510,11 +510,11 @@ Volume du petit cone = 452,39 × 0,125 ≈ 56,55 cm³</div>
     <div class="cehd"><div class="cen cen2">Exercice 2 — Volume du cône</div><div class="cpts cpts2">5 pts</div></div>
     
     <div class="csub">
-      <b> — 5 pts</b>Calcule le volume d un cone de rayon 6 cm et de hauteur 15 cm, en fonction de π, puis donne une valeur approchee arrondie au centieme.
+      <b> — 5 pts</b>Calcule le volume d'un cône de rayon 6 cm et de hauteur 15 cm, en fonction de π, puis donne une valeur approchée arrondie au centième.
       <div class="ans tall">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc2')">📋 Correction </button>
-    <div class="cco" id="cc2"><div class="ccoh">✔ Correction — Barème : 3 pts formule et calcul, 2 pts valeur approchee</div><div class="ccob">
+    <div class="cco" id="cc2"><div class="ccoh">✔ Correction — Barème : 3 pts formule et calcul, 2 pts valeur approchée</div><div class="ccob">
       <span class="l">On applique la formule : V = (1/3) × π × r² × h = (1/3) × π × 6² × 15 = (1/3) × π × 36 × 15 = (1/3) × 540π = 180π.</span>
       <span class="l"><span class="hi">V = 180π cm³ ≈ 565,49 cm³.</span></span>
     </div></div>
@@ -524,14 +524,14 @@ Volume du petit cone = 452,39 × 0,125 ≈ 56,55 cm³</div>
     <div class="cehd"><div class="cen cen2">Exercice 3 — Volume de la sphère et solide composé</div><div class="cpts cpts2">6 pts</div></div>
     
     <div class="csub">
-      <b> — 6 pts</b>Une piscine a la forme d une demi-sphere de rayon 4 metres. Calcule le volume d eau necessaire pour la remplir completement, arrondi au m³ pres (le volume d une demi-sphere est la moitie du volume de la sphere complete).
+      <b> — 6 pts</b>Une piscine a la forme d'une demi-sphère de rayon 4 mètres. Calcule le volume d'eau nécessaire pour la remplir complètement, arrondi au m³ près (le volume d'une demi-sphère est la moitié du volume de la sphère complète).
       <div class="ans xt">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc3')">📋 Correction </button>
-    <div class="cco" id="cc3"><div class="ccoh">✔ Correction — Barème : 3 pts volume sphere complete, 3 pts division par 2</div><div class="ccob">
-      <span class="l">On calcule d abord le volume de la sphere complete : V_sphere = (4/3) × π × r³ = (4/3) × π × 4³ = (4/3) × π × 64 ≈ 268,08 m³.</span>
-      <span class="l">Le volume d une demi-sphere est la moitie de ce volume : 268,08 / 2 ≈ 134,04 m³.</span>
-      <span class="l"><span class="hi">Il faut environ 134 m³ d eau pour remplir cette piscine en forme de demi-sphere.</span></span>
+    <div class="cco" id="cc3"><div class="ccoh">✔ Correction — Barème : 3 pts volume sphère complète, 3 pts division par 2</div><div class="ccob">
+      <span class="l">On calcule d'abord le volume de la sphère complète : V_sphère = (4/3) × π × r³ = (4/3) × π × 4³ = (4/3) × π × 64 ≈ 268,08 m³.</span>
+      <span class="l">Le volume d'une demi-sphère est la moitié de ce volume : 268,08 / 2 ≈ 134,04 m³.</span>
+      <span class="l"><span class="hi">Il faut environ 134 m³ d'eau pour remplir cette piscine en forme de demi-sphère.</span></span>
     </div></div>
   </div>
 
@@ -539,14 +539,14 @@ Volume du petit cone = 452,39 × 0,125 ≈ 56,55 cm³</div>
     <div class="cehd"><div class="cen cen2">Exercice 4 — Section et coefficient de réduction</div><div class="cpts cpts2">4 pts</div></div>
     
     <div class="csub">
-      <b> — 4 pts</b>Un cone a un volume de 810 cm³. On le coupe par un plan parallele a la base avec un coefficient de reduction k = 1/3 sur les longueurs. Calcule le volume du petit cone obtenu.
+      <b> — 4 pts</b>Un cône a un volume de 810 cm³. On le coupe par un plan parallèle à la base avec un coefficient de réduction k = 1/3 sur les longueurs. Calcule le volume du petit cône obtenu.
       <div class="ans tall">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc4')">📋 Correction </button>
     <div class="cco" id="cc4"><div class="ccoh">✔ Correction — Barème : 2 pts calcul de k au cube, 2 pts calcul du volume</div><div class="ccob">
       <span class="l">On calcule k au cube : (1/3)³ = 1/27.</span>
-      <span class="l">On multiplie le volume du grand cone par ce coefficient : 810 × 1/27 = 30 cm³.</span>
-      <span class="l"><span class="hi">Le volume du petit cone est 30 cm³.</span></span>
+      <span class="l">On multiplie le volume du grand cône par ce coefficient : 810 × 1/27 = 30 cm³.</span>
+      <span class="l"><span class="hi">Le volume du petit cône est 30 cm³.</span></span>
     </div></div>
   </div>
 </div>

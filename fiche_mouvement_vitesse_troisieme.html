@@ -237,7 +237,7 @@ function check(id,cor,ex,s){
   const ch=document.getElementsByName(id);let sel=null;
   for(let c of ch)if(c.checked)sel=c.value;
   const r=document.getElementById(id+'-r');
-  if(!sel){r.innerHTML="<span class='bad-l'>&#9888; Choisis une reponse !</span>";r.className='res bad';r.style.display='block';return;}
+  if(!sel){r.innerHTML="<span class='bad-l'>&#9888; Choisis une réponse !</span>";r.className='res bad';r.style.display='block';return;}
   if(ans[id])return;ans[id]=true;tot[s]++;ta++;
   if(sel===cor){sc[s]++;tc2++;r.innerHTML="<span class='ok-l'>&#10004; Correct !</span><div class='expl'>"+ex+"</div>";r.className='res ok';}
   else{r.innerHTML="<span class='bad-l'>&#10008; Incorrect. Consulte la correction.</span><div class='expl'>"+ex+"</div>";r.className='res bad';}
@@ -247,7 +247,7 @@ function checkF(id,cor,ex,s){
   const inp=document.getElementById(id+'-i'),r=document.getElementById(id+'-r');
   const val=inp.value.trim().toLowerCase().replace(/\s+/g,'').replace(/,/g,'.');
   const a=cor.split('|').map(v=>v.trim().toLowerCase().replace(/\s+/g,'').replace(/,/g,'.'));
-  if(!val){r.innerHTML="<span class='bad-l'>&#9888; Ecris ta reponse !</span>";r.className='res bad';r.style.display='block';return;}
+  if(!val){r.innerHTML="<span class='bad-l'>&#9888; Écris ta réponse !</span>";r.className='res bad';r.style.display='block';return;}
   if(ans[id])return;ans[id]=true;tot[s]++;ta++;
   if(a.includes(val)){sc[s]++;tc2++;r.innerHTML="<span class='ok-l'>&#10004; Correct !</span><div class='expl'>"+ex+"</div>";r.className='res ok';}
   else{r.innerHTML="<span class='bad-l'>&#10008; Incorrect. Consulte la correction ci-dessous.</span><div class='expl'>"+ex+"</div>";r.className='res bad';}
@@ -317,26 +317,26 @@ window.onload=()=>showTab('t1');
 
   <div class="cours c1">
     <div class="clbl">📖 Le mouvement dépend de l'observateur</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Le mouvement d un objet ne peut etre decrit que par rapport a un point de reference, appele referentiel. Un objet peut etre immobile par rapport a un referentiel, et en mouvement par rapport a un autre referentiel. Par exemple, un passager assis dans un train en marche est immobile par rapport au train, mais en mouvement par rapport au sol.</p>
-    <span class="form f1">Un mouvement se decrit toujours PAR RAPPORT A un referentiel precis</span>
-    <div class="tip"><b>Bien préciser le référentiel dans une réponse</b>Au brevet, il ne suffit pas de dire qu un objet est en mouvement ou immobile : il faut toujours preciser PAR RAPPORT A QUEL referentiel cette affirmation est vraie, sinon la reponse est incomplete.</div>
+    <p style="font-size:.89rem;margin-bottom:8px">Le mouvement d'un objet ne peut être décrit que par rapport à un point de référence, appelé référentiel. Un objet peut être immobile par rapport à un référentiel, et en mouvement par rapport à un autre référentiel. Par exemple, un passager assis dans un train en marche est immobile par rapport au train, mais en mouvement par rapport au sol.</p>
+    <span class="form f1">Un mouvement se décrit toujours PAR RAPPORT A un référentiel précis</span>
+    <div class="tip"><b>Bien préciser le référentiel dans une réponse</b>Au brevet, il ne suffit pas de dire qu'un objet est en mouvement ou immobile : il faut toujours préciser PAR RAPPORT A QUEL référentiel cette affirmation est vraie, sinon la réponse est incomplète.</div>
   </div>
 
   <div class="cours c1">
     <div class="clbl">📖 La trajectoire d'un objet</div>
-    <p style="font-size:.89rem;margin-bottom:8px">La trajectoire est l ensemble des positions successives occupees par un objet au cours de son mouvement, par rapport a un referentiel donne. Elle peut prendre differentes formes selon le mouvement observe.</p>
+    <p style="font-size:.89rem;margin-bottom:8px">La trajectoire est l'ensemble des positions successives occupées par un objet au cours de son mouvement, par rapport à un référentiel donné. Elle peut prendre différentes formes selon le mouvement observé.</p>
     <table class="ctbl">
       <tr><th>Type de trajectoire</th><th>Exemple</th></tr>
       <tr><td class="lab">Rectiligne</td><td>Une voiture roulant tout droit sur une route</td></tr>
-      <tr><td class="lab">Circulaire</td><td>Un point sur le bord d une roue qui tourne</td></tr>
-      <tr><td class="lab">Quelconque (curviligne)</td><td>Une balle lancee en l air, qui suit une courbe</td></tr>
+      <tr><td class="lab">Circulaire</td><td>Un point sur le bord d'une roue qui tourne</td></tr>
+      <tr><td class="lab">Quelconque (curviligne)</td><td>Une balle lancée en l'air, qui suit une courbe</td></tr>
     </table>
   </div>
 
   <div class="cours c1">
     <div class="clbl">📖 La vitesse moyenne</div>
-    <p style="font-size:.89rem;margin-bottom:8px">La vitesse moyenne d un objet en mouvement est le rapport entre la distance parcourue et la duree du trajet. C est une grandeur composee, qui s exprime generalement en kilometres par heure (km/h) ou en metres par seconde (m/s).</p>
-    <span class="form f1">v = d / t  (avec v la vitesse, d la distance parcourue, t la duree du trajet)</span>
+    <p style="font-size:.89rem;margin-bottom:8px">La vitesse moyenne d'un objet en mouvement est le rapport entre la distance parcourue et la durée du trajet. C'est une grandeur composée, qui s'exprime généralement en kilomètres par heure (km/h) ou en mètres par seconde (m/s).</p>
+    <span class="form f1">v = d / t  (avec v la vitesse, d la distance parcourue, t la durée du trajet)</span>
     <div class="ex"><b>Exemple résolu : calculer une vitesse moyenne</b>
 Un cycliste parcourt 90 km en 1,5 heure.
 On applique la formule : v = d/t = 90/1,5 = 60
@@ -353,7 +353,7 @@ Sa vitesse moyenne est de 60 km/h.</div>
       <label><input type="radio" name="q11" value="B"> Une trajectoire</label>
       <label><input type="radio" name="q11" value="C"> Une vitesse</label>
     </div>
-    <button class="btn b1" onclick="check('q11','A','Un mouvement se decrit toujours par rapport a un referentiel precis : un objet peut etre immobile dans un referentiel et en mouvement dans un autre.','t1')">Vérifier</button>
+    <button class="btn b1" onclick="check('q11','A','Un mouvement se décrit toujours par rapport à un référentiel précis : un objet peut être immobile dans un référentiel et en mouvement dans un autre.','t1')">Vérifier</button>
     <div class="res" id="q11-r"></div>
   </div>
 <div class="exo">
@@ -371,7 +371,7 @@ Sa vitesse moyenne est de 60 km/h.</div>
       <label><input type="radio" name="q13" value="B"> Une trajectoire rectiligne</label>
       <label><input type="radio" name="q13" value="C"> Une trajectoire circulaire</label>
     </div>
-    <button class="btn b1" onclick="check('q13','A','Une trajectoire curviligne (ou quelconque) est une trajectoire qui n est ni une ligne droite (rectiligne) ni un cercle parfait (circulaire), comme celle d une balle lancee en l air.','t1')">Vérifier</button>
+    <button class="btn b1" onclick="check('q13','A','Une trajectoire curviligne (ou quelconque) est une trajectoire qui n’est ni une ligne droite (rectiligne) ni un cercle parfait (circulaire), comme celle d’une balle lancée en l’air.','t1')">Vérifier</button>
     <div class="res" id="q13-r"></div>
   </div>
 <div class="div">⭐⭐ Intermédiaire</div>
@@ -387,8 +387,8 @@ Sa vitesse moyenne est de 60 km/h.</div>
     <p>Un passager assis dans un avion en plein vol regarde son voisin de siège. Explique en quoi le voisin est à la fois immobile et en mouvement, selon le référentiel choisi.</p>
     <button class="bg btn" onclick="toggle('q15')">📋 Correction</button>
     <div class="corr" id="q15">
-      <div class="s">Par rapport au referentiel de l avion (l interieur de la cabine), le voisin ne change pas de position par rapport au passager : il est donc immobile dans ce referentiel.</div>
-      <div class="s"><span class="hi">Par rapport au referentiel du sol (le sol terrestre), le voisin se deplace a la meme vitesse que l avion, qui vole a plusieurs centaines de km/h : il est donc en mouvement tres rapide dans ce referentiel. Cet exemple illustre bien que le mouvement depend toujours du referentiel choisi pour l observer.</span></div>
+      <div class="s">Par rapport au référentiel de l'avion (l'intérieur de la cabine), le voisin ne change pas de position par rapport au passager : il est donc immobile dans ce référentiel.</div>
+      <div class="s"><span class="hi">Par rapport au référentiel du sol (le sol terrestre), le voisin se déplace à la même vitesse que l'avion, qui vole à plusieurs centaines de km/h : il est donc en mouvement très rapide dans ce référentiel. Cet exemple illustre bien que le mouvement dépend toujours du référentiel choisi pour l'observer.</span></div>
     </div>
   </div>
 <div class="div">⭐⭐⭐ Avancé</div>
@@ -397,9 +397,9 @@ Sa vitesse moyenne est de 60 km/h.</div>
     <p>Un coureur effectue un tour de piste circulaire de 400 m en exactement 1 minute, puis revient exactement à son point de départ. Calcule sa vitesse moyenne sur ce tour, en m/s.</p>
     <button class="bg btn" onclick="toggle('q16')">📋 Correction</button>
     <div class="corr" id="q16">
-      <div class="s">On convertit d abord la duree en secondes : 1 minute = 60 secondes.</div>
+      <div class="s">On convertit d'abord la durée en secondes : 1 minute = 60 secondes.</div>
       <div class="s">On applique la formule de la vitesse moyenne : v = d/t = 400/60.</div>
-      <div class="s"><span class="hi">v ≈ 6,67 m/s. C est la vitesse moyenne du coureur sur ce tour de piste, meme s il revient a son point de depart (la distance parcourue est bien de 400 m, ce n est pas un deplacement nul).</span></div>
+      <div class="s"><span class="hi">v ≈ 6,67 m/s. C'est la vitesse moyenne du coureur sur ce tour de piste, même s'il revient à son point de départ (la distance parcourue est bien de 400 m, ce n'est pas un déplacement nul).</span></div>
     </div>
   </div>
 </div>
@@ -407,43 +407,43 @@ Sa vitesse moyenne est de 60 km/h.</div>
 
 <div class="sec" id="s-t2">
   <div class="si"><div class="sico si2">🔄</div>
-  <div class="st"><h2>Série 2 — Convertir et utiliser la vitesse</h2><p>km/h, m/s et sécurité routière</p></div></div>
+  <div class="st"><h2>Série 2 — Convertir et utiliser la vitesse</h2><p>km/h, m/s'et sécurité routière</p></div></div>
 
   <div class="cours c2">
     <div class="clbl">📖 Convertir entre km/h et m/s</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Selon le contexte, la vitesse peut s exprimer en km/h (usage courant, panneaux routiers) ou en m/s (unite du systeme international, utilisee en physique). Il est indispensable de savoir passer de l une a l autre.</p>
-    <span class="form f2">Pour passer de km/h a m/s : diviser par 3,6</span>
-    <span class="form f2">Pour passer de m/s a km/h : multiplier par 3,6</span>
+    <p style="font-size:.89rem;margin-bottom:8px">Selon le contexte, la vitesse peut s'exprimer en km/h (usage courant, panneaux routiers) ou en m/s (unité du système international, utilisée en physique). Il est indispensable de savoir passer de l'une à l'autre.</p>
+    <span class="form f2">Pour passer de km/h à m/s : diviser par 3,6</span>
+    <span class="form f2">Pour passer de m/s à km/h : multiplier par 3,6</span>
     <div class="methode">
       <div class="mlbl">🔢 Méthode de conversion</div>
       <ul class="steps">
-        <li>Identifier l unite de depart (km/h ou m/s) et l unite d arrivee souhaitee.</li>
+        <li>Identifier l'unité de départ (km/h ou m/s) et l'unité d'arrivée souhaitée.</li>
         <li>Si on convertit de km/h vers m/s, diviser la valeur par 3,6.</li>
         <li>Si on convertit de m/s vers km/h, multiplier la valeur par 3,6.</li>
-        <li>Verifier la coherence du resultat : une vitesse en m/s est toujours un nombre plus petit que la meme vitesse exprimee en km/h.</li>
+        <li>Vérifier la cohérence du résultat : une vitesse en m/s'est toujours un nombre plus petit que la même vitesse exprimée en km/h.</li>
       </ul>
     </div>
     <div class="ex"><b>Exemple résolu : conversion de vitesse</b>
-Une voiture roule a 108 km/h. On veut connaitre cette vitesse en m/s.
+Une voiture roule à 108 km/h. On veut connaître cette vitesse en m/s.
 On divise par 3,6 : 108 / 3,6 = 30
-La voiture roule donc a 30 m/s.</div>
+La voiture roule donc à 30 m/s.</div>
   </div>
 
   <div class="cours c2">
     <div class="clbl">📖 La vitesse du son, une application concrète</div>
-    <p style="font-size:.89rem;margin-bottom:8px">La vitesse du son dans l air est d environ 340 m/s. Cette valeur permet d estimer la distance d un orage : en comptant le nombre de secondes entre l eclair (vu quasi instantanement, la lumiere etant beaucoup plus rapide) et le tonnerre (entendu apres un delai), on peut calculer la distance parcourue par le son.</p>
-    <span class="form f2">Vitesse du son dans l air : environ 340 m/s</span>
-    <span class="form f2">Distance de l orage = vitesse du son × duree entre eclair et tonnerre</span>
+    <p style="font-size:.89rem;margin-bottom:8px">La vitesse du son dans l'air est d'environ 340 m/s. Cette valeur permet d'estimer la distance d'un orage : en comptant le nombre de secondes entre l'éclair (vu quasi instantanément, la lumière étant beaucoup plus rapide) et le tonnerre (entendu après un délai), on peut calculer la distance parcourue par le son.</p>
+    <span class="form f2">Vitesse du son dans l'air : environ 340 m/s</span>
+    <span class="form f2">Distance de l'orage = vitesse du son × durée entre éclair et tonnerre</span>
     <div class="ex"><b>Exemple résolu : estimer la distance d'un orage</b>
-On compte 6 secondes entre l eclair et le tonnerre.
+On compte 6 secondes entre l'éclair et le tonnerre.
 On applique : distance = 340 × 6 = 2040 m
-L orage est donc a environ 2040 metres, soit environ 2 km.</div>
+L'orage est donc à environ 2040 mètres, soit environ 2 km.</div>
   </div>
 
   <div class="cours c2">
     <div class="clbl">📖 Vitesse et sécurité routière</div>
-    <p style="font-size:.89rem;margin-bottom:8px">La vitesse d un vehicule a un impact direct sur la distance necessaire pour s arreter (distance de freinage), ainsi que sur la gravite des chocs en cas d accident. Plus la vitesse est elevee, plus l energie cinetique du vehicule est grande (proportionnelle au carre de la vitesse), ce qui rend le freinage plus long et les consequences d un choc plus graves.</p>
-    <div class="tip"><b>Un ordre de grandeur à retenir</b>La distance de freinage n augmente pas proportionnellement a la vitesse, mais bien plus rapidement (elle suit approximativement le carre de la vitesse, comme l energie cinetique). C est pourquoi meme une augmentation moderee de vitesse peut considerablement allonger la distance necessaire pour s arreter.</div>
+    <p style="font-size:.89rem;margin-bottom:8px">La vitesse d'un véhicule a un impact direct sur la distance nécessaire pour s'arrêter (distance de freinage), ainsi que sur la gravité des chocs en cas d'accident. Plus la vitesse est élevée, plus l'énergie cinétique du véhicule est grande (proportionnelle au carré de la vitesse), ce qui rend le freinage plus long et les conséquences d'un choc plus graves.</p>
+    <div class="tip"><b>Un ordre de grandeur à retenir</b>La distance de freinage n'augmente pas proportionnellement à la vitesse, mais bien plus rapidement (elle suit approximativement le carré de la vitesse, comme l'énergie cinétique). C'est pourquoi même une augmentation modérée de vitesse peut considérablement allonger la distance nécessaire pour s'arrêter.</div>
   </div>
 
   <div class="pr"><div class="pb"><div class="pf pf2" id="pb-t2"></div></div><div class="pt2" id="pt-t2">0 / 0</div></div>
@@ -471,7 +471,7 @@ L orage est donc a environ 2040 metres, soit environ 2 km.</div>
     <div class="exo-hd">Q3 <span class="lvl lm">Intermédiaire</span></div>
     <p>Une personne entend le tonnerre 4 secondes après avoir vu l'éclair. Calcule la distance approximative de l'orage, en mètres (vitesse du son : 340 m/s).</p>
     <input class="fi" id="q23-i" placeholder="Ta réponse…">
-    <button class="btn b2" onclick="checkF('q23','1360','On applique la formule : distance = vitesse du son × duree = 340 × 4 = 1360 m.','t2')">Vérifier</button>
+    <button class="btn b2" onclick="checkF('q23','1360','On applique la formule : distance = vitesse du son × durée = 340 × 4 = 1360 m.','t2')">Vérifier</button>
     <div class="res" id="q23-r"></div>
   </div>
 <div class="div">⭐⭐⭐ Avancé</div>
@@ -480,9 +480,9 @@ L orage est donc a environ 2040 metres, soit environ 2 km.</div>
     <p>Une voiture roule à 50 km/h sur une distance de freinage mesurée à 15 m. Sa vitesse passe à 90 km/h. En te basant sur le fait que l'énergie cinétique (et donc approximativement la distance de freinage) est proportionnelle au carré de la vitesse, estime la nouvelle distance de freinage.</p>
     <button class="bg btn" onclick="toggle('q24')">📋 Correction</button>
     <div class="corr" id="q24">
-      <div class="s">On calcule le facteur multiplicatif applique a la vitesse : 90/50 = 1,8.</div>
-      <div class="s">Comme la distance de freinage suit approximativement le carre de ce facteur : 1,8² = 3,24.</div>
-      <div class="s"><span class="hi">On estime la nouvelle distance de freinage : 15 × 3,24 ≈ 48,6 m. La distance de freinage a donc plus que triple, alors que la vitesse n a augmente que de 80%, ce qui illustre le danger disproportionne d une augmentation de vitesse.</span></div>
+      <div class="s">On calcule le facteur multiplicatif appliqué à la vitesse : 90/50 = 1,8.</div>
+      <div class="s">Comme la distance de freinage suit approximativement le carré de ce facteur : 1,8² = 3,24.</div>
+      <div class="s"><span class="hi">On estime la nouvelle distance de freinage : 15 × 3,24 ≈ 48,6 m. La distance de freinage a donc plus que triple, alors que la vitesse n'a augmente que de 80%, ce qui illustre le danger disproportionné d'une augmentation de vitesse.</span></div>
     </div>
   </div>
 </div>
@@ -498,8 +498,8 @@ L orage est donc a environ 2040 metres, soit environ 2 km.</div>
     <p>Un TGV parcourt 480 km en 2 heures. Calcule sa vitesse moyenne en km/h, puis convertis cette vitesse en m/s.</p>
     <button class="bg btn" onclick="toggle('pb1')">📋 Correction</button>
     <div class="corr" id="pb1">
-      <div class="s">On calcule d abord la vitesse moyenne en km/h : v = d/t = 480/2 = 240 km/h.</div>
-      <div class="s"><span class="hi">On convertit ensuite en m/s en divisant par 3,6 : 240 / 3,6 ≈ 66,67 m/s.</span></div>
+      <div class="s">On calcule d'abord la vitesse moyenne en km/h : v = d/t = 480/2 = 240 km/h.</div>
+      <div class="s"><span class="hi">On convertit ensuite en m/s'en divisant par 3,6 : 240 / 3,6 ≈ 66,67 m/s.</span></div>
     </div>
   </div>
 <div class="div">Étude 2 — Un trajet en deux étapes</div>
@@ -516,11 +516,11 @@ L orage est donc a environ 2040 metres, soit environ 2 km.</div>
 <div class="div">Étude 3 — Estimer la distance d'un éclair</div>
 <div class="exo">
     <div class="exo-hd"> <span class="lvl lm">Intermédiaire</span></div>
-    <p>Pendant un orage, une personne compte 9 secondes entre l éclair et le tonnerre. Calcule la distance approximative de l orage, en mètres puis en kilomètres (vitesse du son : 340 m/s).</p>
+    <p>Pendant un orage, une personne compte 9 secondes entre l'éclair et le tonnerre. Calcule la distance approximative de l'orage, en mètres puis en kilomètres (vitesse du son : 340 m/s).</p>
     <button class="bg btn" onclick="toggle('pb3')">📋 Correction</button>
     <div class="corr" id="pb3">
-      <div class="s">On applique la formule : distance = vitesse du son × duree = 340 × 9 = 3060 m.</div>
-      <div class="s"><span class="hi">On convertit en kilometres : 3060 m = 3,06 km. L orage se situe donc a environ 3,06 km de la personne.</span></div>
+      <div class="s">On applique la formule : distance = vitesse du son × durée = 340 × 9 = 3060 m.</div>
+      <div class="s"><span class="hi">On convertit en kilomètres : 3060 m = 3,06 km. L'orage se situe donc à environ 3,06 km de la personne.</span></div>
     </div>
   </div>
 <div class="div">Étude 4 — Comparer un guépard et une voiture</div>
@@ -530,8 +530,8 @@ L orage est donc a environ 2040 metres, soit environ 2 km.</div>
     <button class="bg btn" onclick="toggle('pb4')">📋 Correction</button>
     <div class="corr" id="pb4">
       <div class="s">On convertit la vitesse de la voiture en m/s pour pouvoir comparer : 100 / 3,6 ≈ 27,78 m/s.</div>
-      <div class="s">On compare les deux vitesses dans la meme unite : le guepard va a 30 m/s, la voiture a environ 27,78 m/s.</div>
-      <div class="s"><span class="hi">Le guepard, avec ses 30 m/s, est donc legerement plus rapide que la voiture roulant a 100 km/h (environ 27,78 m/s), ce qui confirme sa reputation d animal terrestre parmi les plus rapides.</span></div>
+      <div class="s">On compare les deux vitesses dans la même unité : le guépard va à 30 m/s, la voiture à environ 27,78 m/s.</div>
+      <div class="s"><span class="hi">Le guépard, avec ses 30 m/s, est donc légèrement plus rapide que la voiture roulant à 100 km/h (environ 27,78 m/s), ce qui confirme sa réputation d'animal terrestre parmi les plus rapides.</span></div>
     </div>
   </div>
 </div>
@@ -575,7 +575,7 @@ L orage est donc a environ 2040 metres, soit environ 2 km.</div>
       <div class="ans tall">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc2')">📋 Correction </button>
-    <div class="cco" id="cc2"><div class="ccoh">✔ Correction — Barème : 2 pts methode, 2 pts calcul</div><div class="ccob">
+    <div class="cco" id="cc2"><div class="ccoh">✔ Correction — Barème : 2 pts méthode, 2 pts calcul</div><div class="ccob">
       <span class="l">On divise par 3,6 : 126 / 3,6.</span>
       <span class="l"><span class="hi">= 35 m/s.</span></span>
     </div></div>
@@ -585,12 +585,12 @@ L orage est donc a environ 2040 metres, soit environ 2 km.</div>
     <div class="cehd"><div class="cen cen2">Exercice 3 — Distance d'un orage</div><div class="cpts cpts2">5 pts</div></div>
     
     <div class="csub">
-      <b> — 5 pts</b>Une personne compte 5 secondes entre l eclair et le tonnerre. Calcule la distance de l orage en metres (vitesse du son : 340 m/s).
+      <b> — 5 pts</b>Une personne compte 5 secondes entre l'éclair et le tonnerre. Calcule la distance de l'orage en mètres (vitesse du son : 340 m/s).
       <div class="ans tall">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc3')">📋 Correction </button>
     <div class="cco" id="cc3"><div class="ccoh">✔ Correction — Barème : 2 pts formule, 3 pts calcul</div><div class="ccob">
-      <span class="l">On applique la formule : distance = vitesse du son × duree = 340 × 5.</span>
+      <span class="l">On applique la formule : distance = vitesse du son × durée = 340 × 5.</span>
       <span class="l"><span class="hi">distance = 1700 m.</span></span>
     </div></div>
   </div>
@@ -599,7 +599,7 @@ L orage est donc a environ 2040 metres, soit environ 2 km.</div>
     <div class="cehd"><div class="cen cen2">Exercice 4 — Problème de trajet en plusieurs parties</div><div class="cpts cpts2">6 pts</div></div>
     
     <div class="csub">
-      <b> — 6 pts</b>Un cycliste parcourt 40 km en 2 heures, puis 30 km en 1 heure. Calcule sa vitesse moyenne sur l ensemble du trajet.
+      <b> — 6 pts</b>Un cycliste parcourt 40 km en 2 heures, puis 30 km en 1 heure. Calcule sa vitesse moyenne sur l'ensemble du trajet.
       <div class="ans xt">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc4')">📋 Correction </button>

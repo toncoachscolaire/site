@@ -228,7 +228,7 @@ function check(id,cor,ex,s){
   const ch=document.getElementsByName(id);let sel=null;
   for(let c of ch)if(c.checked)sel=c.value;
   const r=document.getElementById(id+'-r');
-  if(!sel){r.innerHTML="<span class='bad-l'>&#9888; Choisis une reponse !</span>";r.className='res bad';r.style.display='block';return;}
+  if(!sel){r.innerHTML="<span class='bad-l'>&#9888; Choisis une réponse !</span>";r.className='res bad';r.style.display='block';return;}
   if(ans[id])return;ans[id]=true;tot[s]++;ta++;
   if(sel===cor){sc[s]++;tc2++;r.innerHTML="<span class='ok-l'>&#10004; Correct !</span><div class='expl'>"+ex+"</div>";r.className='res ok';}
   else{r.innerHTML="<span class='bad-l'>&#10008; Incorrect. Consulte la correction.</span><div class='expl'>"+ex+"</div>";r.className='res bad';}
@@ -238,7 +238,7 @@ function checkF(id,cor,ex,s){
   const inp=document.getElementById(id+'-i'),r=document.getElementById(id+'-r');
   const val=inp.value.trim().toLowerCase().replace(/\s+/g,'').replace(/,/g,'.');
   const a=cor.split('|').map(v=>v.trim().toLowerCase().replace(/\s+/g,'').replace(/,/g,'.'));
-  if(!val){r.innerHTML="<span class='bad-l'>&#9888; Ecris ta reponse !</span>";r.className='res bad';r.style.display='block';return;}
+  if(!val){r.innerHTML="<span class='bad-l'>&#9888; Écris ta réponse !</span>";r.className='res bad';r.style.display='block';return;}
   if(ans[id])return;ans[id]=true;tot[s]++;ta++;
   if(a.includes(val)){sc[s]++;tc2++;r.innerHTML="<span class='ok-l'>&#10004; Correct !</span><div class='expl'>"+ex+"</div>";r.className='res ok';}
   else{r.innerHTML="<span class='bad-l'>&#10008; Incorrect. Consulte la correction ci-dessous.</span><div class='expl'>"+ex+"</div>";r.className='res bad';}
@@ -338,7 +338,7 @@ Ces deux résultats différents illustrent la fluctuation d'échantillonnage, m�
       <label><input type="radio" name="q11" value="B"> L'erreur systématique d'un sondage mal conçu</label>
       <label><input type="radio" name="q11" value="C"> La différence entre deux populations distinctes</label>
     </div>
-    <button class="btn b1" onclick="check('q11','A','La fluctuation d échantillonnage désigne le fait que la fréquence observée d un caractère varie naturellement d un échantillon à l autre, même issus de la même population.','t1')">Vérifier</button>
+    <button class="btn b1" onclick="check('q11','A','La fluctuation d’échantillonnage désigne le fait que la fréquence observée d’un caractère varie naturellement d’un échantillon à l’autre, même issus de la même population.','t1')">Vérifier</button>
     <div class="res" id="q11-r"></div>
   </div>
 <div class="div">⭐⭐ Intermédiaire</div>
@@ -350,7 +350,7 @@ Ces deux résultats différents illustrent la fluctuation d'échantillonnage, m�
       <label><input type="radio" name="q12" value="B"> Elles augmentent</label>
       <label><input type="radio" name="q12" value="C"> Elles restent identiques</label>
     </div>
-    <button class="btn b1" onclick="check('q12','A','Plus la taille de l échantillon augmente, plus les fluctuations d échantillonnage diminuent, et plus la fréquence observée se rapproche de la vraie proportion dans la population.','t1')">Vérifier</button>
+    <button class="btn b1" onclick="check('q12','A','Plus la taille de l’échantillon augmente, plus les fluctuations d’échantillonnage diminuent, et plus la fréquence observée se rapproche de la vraie proportion dans la population.','t1')">Vérifier</button>
     <div class="res" id="q12-r"></div>
   </div>
 <div class="exo">
@@ -413,7 +413,7 @@ Quadrupler la taille de l'échantillon divise par deux la largeur de l'intervall
       <label><input type="radio" name="q21" value="B"> [p - n ; p + n]</label>
       <label><input type="radio" name="q21" value="C"> [p/n ; p×n]</label>
     </div>
-    <button class="btn b2" onclick="check('q21','A','La formule utilisée en seconde pour l intervalle de fluctuation au seuil de 95% est [p-1/√n ; p+1/√n].','t2')">Vérifier</button>
+    <button class="btn b2" onclick="check('q21','A','La formule utilisée en seconde pour l’intervalle de fluctuation au seuil de 95% est [p-1/√n ; p+1/√n].','t2')">Vérifier</button>
     <div class="res" id="q21-r"></div>
   </div>
 <div class="div">⭐⭐ Intermédiaire</div>

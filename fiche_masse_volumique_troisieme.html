@@ -237,7 +237,7 @@ function check(id,cor,ex,s){
   const ch=document.getElementsByName(id);let sel=null;
   for(let c of ch)if(c.checked)sel=c.value;
   const r=document.getElementById(id+'-r');
-  if(!sel){r.innerHTML="<span class='bad-l'>&#9888; Choisis une reponse !</span>";r.className='res bad';r.style.display='block';return;}
+  if(!sel){r.innerHTML="<span class='bad-l'>&#9888; Choisis une réponse !</span>";r.className='res bad';r.style.display='block';return;}
   if(ans[id])return;ans[id]=true;tot[s]++;ta++;
   if(sel===cor){sc[s]++;tc2++;r.innerHTML="<span class='ok-l'>&#10004; Correct !</span><div class='expl'>"+ex+"</div>";r.className='res ok';}
   else{r.innerHTML="<span class='bad-l'>&#10008; Incorrect. Consulte la correction.</span><div class='expl'>"+ex+"</div>";r.className='res bad';}
@@ -247,7 +247,7 @@ function checkF(id,cor,ex,s){
   const inp=document.getElementById(id+'-i'),r=document.getElementById(id+'-r');
   const val=inp.value.trim().toLowerCase().replace(/\s+/g,'').replace(/,/g,'.');
   const a=cor.split('|').map(v=>v.trim().toLowerCase().replace(/\s+/g,'').replace(/,/g,'.'));
-  if(!val){r.innerHTML="<span class='bad-l'>&#9888; Ecris ta reponse !</span>";r.className='res bad';r.style.display='block';return;}
+  if(!val){r.innerHTML="<span class='bad-l'>&#9888; Écris ta réponse !</span>";r.className='res bad';r.style.display='block';return;}
   if(ans[id])return;ans[id]=true;tot[s]++;ta++;
   if(a.includes(val)){sc[s]++;tc2++;r.innerHTML="<span class='ok-l'>&#10004; Correct !</span><div class='expl'>"+ex+"</div>";r.className='res ok';}
   else{r.innerHTML="<span class='bad-l'>&#10008; Incorrect. Consulte la correction ci-dessous.</span><div class='expl'>"+ex+"</div>";r.className='res bad';}
@@ -317,32 +317,32 @@ window.onload=()=>showTab('t1');
 
   <div class="cours c1">
     <div class="clbl">📖 Qu'est-ce que la masse volumique ?</div>
-    <p style="font-size:.89rem;margin-bottom:8px">La masse volumique d une matiere est une grandeur composee qui indique la masse contenue dans un volume donne de cette matiere. Elle permet de comparer la compacite de differents materiaux : plus la masse volumique est grande, plus la matiere est dense (compacte) pour un meme volume.</p>
+    <p style="font-size:.89rem;margin-bottom:8px">La masse volumique d'une matière est une grandeur composée qui indique la masse contenue dans un volume donné de cette matière. Elle permet de comparer la compacité de différents matériaux : plus la masse volumique est grande, plus la matière est dense (compacte) pour un même volume.</p>
     <span class="form f1">ρ = m / V  (avec ρ la masse volumique, m la masse, V le volume)</span>
-    <div class="tip"><b>Le symbole de la masse volumique</b>La masse volumique est generalement notee avec la lettre grecque ρ (rho). Elle s exprime souvent en grammes par centimetre cube (g/cm3) ou en kilogrammes par metre cube (kg/m3).</div>
+    <div class="tip"><b>Le symbole de la masse volumique</b>La masse volumique est généralement notée avec la lettre grecque ρ (rho). Elle s'exprime souvent en grammes par centimètre cube (g/cm3) ou en kilogrammes par mètre cube (kg/m3).</div>
   </div>
 
   <div class="cours c1">
     <div class="clbl">📖 Calculer la masse volumique</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Pour calculer la masse volumique d un objet, il suffit de mesurer sa masse (avec une balance) et son volume (par exemple avec une eprouvette graduee), puis d appliquer la formule.</p>
+    <p style="font-size:.89rem;margin-bottom:8px">Pour calculer la masse volumique d'un objet, il suffit de mesurer sa masse (avec une balance) et son volume (par exemple avec une éprouvette graduée), puis d'appliquer la formule.</p>
     <div class="methode">
       <div class="mlbl">🔢 Méthode pour calculer une masse volumique</div>
       <ul class="steps">
-        <li>Mesurer la masse de l objet ou de la matiere etudiee, en grammes.</li>
-        <li>Mesurer le volume correspondant, en cm3 (par exemple par immersion dans un liquide gradue).</li>
+        <li>Mesurer la masse de l'objet ou de la matière étudiée, en grammes.</li>
+        <li>Mesurer le volume correspondant, en cm3 (par exemple par immersion dans un liquide gradué).</li>
         <li>Diviser la masse par le volume pour obtenir la masse volumique.</li>
-        <li>Verifier la coherence de l unite du resultat (g/cm3 si masse en g et volume en cm3).</li>
+        <li>Vérifier la cohérence de l'unité du résultat (g/cm3 si masse en g et volume en cm3).</li>
       </ul>
     </div>
     <div class="ex"><b>Exemple résolu : masse volumique du fer</b>
-Un echantillon de fer a une masse de 789 g pour un volume de 100 cm³.
+Un échantillon de fer a une masse de 789 g pour un volume de 100 cm³.
 On applique la formule : ρ = m/V = 789/100 = 7,89
 La masse volumique du fer est donc de 7,89 g/cm³.</div>
   </div>
 
   <div class="cours c1">
     <div class="clbl">📖 Comparer différents matériaux</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Chaque materiau possede une masse volumique caracteristique, qui permet de l identifier ou de le comparer a d autres. L eau a une masse volumique de reference tres utile, egale a 1 g/cm3.</p>
+    <p style="font-size:.89rem;margin-bottom:8px">Chaque matériau possède une masse volumique caractéristique, qui permet de l'identifier ou de le comparer à d'autres. L'eau a une masse volumique de référence très utile, égale à 1 g/cm3.</p>
     <table class="ctbl">
       <tr><th>Matériau</th><th>Masse volumique (g/cm³)</th></tr>
       <tr><td class="lab">Eau</td><td>1</td></tr>
@@ -381,7 +381,7 @@ La masse volumique du fer est donc de 7,89 g/cm³.</div>
       <label><input type="radio" name="q13" value="B"> 10 g/cm³</label>
       <label><input type="radio" name="q13" value="C"> 0,1 g/cm³</label>
     </div>
-    <button class="btn b1" onclick="check('q13','A','La masse volumique de l eau est de 1 g/cm³, une valeur de reference tres utilisee en physique-chimie.','t1')">Vérifier</button>
+    <button class="btn b1" onclick="check('q13','A','La masse volumique de l’eau est de 1 g/cm³, une valeur de référence très utilisée en physique-chimie.','t1')">Vérifier</button>
     <div class="res" id="q13-r"></div>
   </div>
 <div class="div">⭐⭐ Intermédiaire</div>
@@ -397,7 +397,7 @@ La masse volumique du fer est donc de 7,89 g/cm³.</div>
     <p>Un bloc de plomb a une masse de 226 g. Sachant que la masse volumique du plomb est de 11,3 g/cm³, calcule le volume de ce bloc, en détaillant ta méthode.</p>
     <button class="bg btn" onclick="toggle('q15')">📋 Correction</button>
     <div class="corr" id="q15">
-      <div class="s">On part de la formule generale : ρ = m/V.</div>
+      <div class="s">On part de la formule générale : ρ = m/V.</div>
       <div class="s">On isole le volume en divisant la masse par la masse volumique : V = m/ρ = 226/11,3.</div>
       <div class="s"><span class="hi">V = 20 cm³. Le bloc de plomb a donc un volume de 20 cm³.</span></div>
     </div>
@@ -408,8 +408,8 @@ La masse volumique du fer est donc de 7,89 g/cm³.</div>
     <p>Deux échantillons ont la même masse de 300 g, mais des volumes différents : 150 cm³ pour le premier, 500 cm³ pour le second. Sans faire le calcul complet, explique lequel des deux a la masse volumique la plus élevée, et pourquoi.</p>
     <button class="bg btn" onclick="toggle('q16')">📋 Correction</button>
     <div class="corr" id="q16">
-      <div class="s">Dans la formule ρ = m/V, pour une meme masse, plus le volume est petit, plus la masse volumique est grande (car on divise une meme valeur par un nombre plus petit).</div>
-      <div class="s"><span class="hi">Le premier echantillon, avec un volume plus petit (150 cm³) pour la meme masse, a donc une masse volumique plus elevee que le second (qui occupe un volume plus grand, 500 cm³, pour la meme masse) : la matiere du premier echantillon est plus compacte.</span></div>
+      <div class="s">Dans la formule ρ = m/V, pour une même masse, plus le volume est petit, plus la masse volumique est grande (car on divise une même valeur par un nombre plus petit).</div>
+      <div class="s"><span class="hi">Le premier échantillon, avec un volume plus petit (150 cm³) pour la même masse, a donc une masse volumique plus élevée que le second (qui occupe un volume plus grand, 500 cm³, pour la même masse) : la matière du premier échantillon est plus compacte.</span></div>
     </div>
   </div>
 </div>
@@ -421,27 +421,27 @@ La masse volumique du fer est donc de 7,89 g/cm³.</div>
 
   <div class="cours c2">
     <div class="clbl">📖 Le principe de la flottaison</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Un objet plonge dans un liquide flotte ou coule selon la comparaison entre sa masse volumique et celle du liquide. Ce principe simple permet de predire le comportement de nombreux objets et materiaux places dans l eau.</p>
-    <span class="form f2">Si masse volumique de l objet &lt; masse volumique du liquide : l objet flotte</span>
-    <span class="form f2">Si masse volumique de l objet &gt; masse volumique du liquide : l objet coule</span>
+    <p style="font-size:.89rem;margin-bottom:8px">Un objet plongé dans un liquide flotte ou coule selon la comparaison entre sa masse volumique et celle du liquide. Ce principe simple permet de prédire le comportement de nombreux objets et matériaux placés dans l'eau.</p>
+    <span class="form f2">Si masse volumique de l'objet &lt; masse volumique du liquide : l'objet flotte</span>
+    <span class="form f2">Si masse volumique de l'objet &gt; masse volumique du liquide : l'objet coule</span>
     <div class="ex"><b>Exemple résolu : le liège flotte, l'acier coule</b>
-La masse volumique du liege est d environ 0,24 g/cm³, inferieure a celle de l eau (1 g/cm³) : le liege flotte.
-La masse volumique de l acier est d environ 7,8 g/cm³, superieure a celle de l eau : l acier coule.</div>
+La masse volumique du liège est d'environ 0,24 g/cm³, inférieure à celle de l'eau (1 g/cm³) : le liège flotte.
+La masse volumique de l'acier est d'environ 7,8 g/cm³, supérieure à celle de l'eau : l'acier coule.</div>
   </div>
 
   <div class="cours c2">
     <div class="clbl">📖 Le cas particulier des bateaux en métal</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Un bateau en metal (comme l acier, plus dense que l eau) flotte pourtant a la surface. Cela s explique par la forme du bateau : sa coque creuse contient beaucoup d air, ce qui augmente considerablement son volume total par rapport a sa masse, et reduit donc sa masse volumique moyenne (masse totale divisee par volume total incluant l air) en dessous de celle de l eau.</p>
+    <p style="font-size:.89rem;margin-bottom:8px">Un bateau en métal (comme l'acier, plus dense que l'eau) flotte pourtant à la surface. Cela s'explique par la forme du bateau : sa coque creuse contient beaucoup d'air, ce qui augmente considérablement son volume total par rapport à sa masse, et réduit donc sa masse volumique moyenne (masse totale divisée par volume total incluant l'air) en dessous de celle de l'eau.</p>
     <div class="methode">
       <div class="mlbl">🔢 Méthode pour analyser la flottaison d'un objet complexe</div>
       <ul class="steps">
-        <li>Ne pas se limiter a la masse volumique du materiau seul (par exemple l acier), mais considerer la masse volumique MOYENNE de l objet complet.</li>
-        <li>Prendre en compte le volume total de l objet, y compris les parties creuses ou remplies d air.</li>
-        <li>Calculer cette masse volumique moyenne : masse totale de l objet divisee par son volume total (incluant les parties vides).</li>
-        <li>Comparer cette masse volumique moyenne a celle du liquide pour predire si l objet flotte ou coule.</li>
+        <li>Ne pas se limiter à la masse volumique du matériau seul (par exemple l'acier), mais considérer la masse volumique MOYENNE de l'objet complet.</li>
+        <li>Prendre en compte le volume total de l'objet, y compris les parties creuses ou remplies d'air.</li>
+        <li>Calculer cette masse volumique moyenne : masse totale de l'objet divisée par son volume total (incluant les parties vides).</li>
+        <li>Comparer cette masse volumique moyenne à celle du liquide pour prédire si l'objet flotte ou coule.</li>
       </ul>
     </div>
-    <div class="tip"><b>Attention à ne pas confondre matériau et objet</b>Un materiau donne (comme l acier) a toujours la meme masse volumique. Mais un OBJET fait de ce materiau peut avoir une masse volumique moyenne differente s il contient des parties vides ou creuses, ce qui explique pourquoi un gros bateau en acier flotte alors qu un simple clou en acier coule.</div>
+    <div class="tip"><b>Attention à ne pas confondre matériau et objet</b>Un matériau donné (comme l'acier) a toujours la même masse volumique. Mais un OBJET fait de ce matériau peut avoir une masse volumique moyenne différente s'il contient des parties vides ou creuses, ce qui explique pourquoi un gros bateau en acier flotte alors qu'un simple clou en acier coule.</div>
   </div>
 
   <div class="pr"><div class="pb"><div class="pf pf2" id="pb-t2"></div></div><div class="pt2" id="pt-t2">0 / 0</div></div>
@@ -454,7 +454,7 @@ La masse volumique de l acier est d environ 7,8 g/cm³, superieure a celle de l 
       <label><input type="radio" name="q21" value="B"> Il va couler</label>
       <label><input type="radio" name="q21" value="C"> Il va rester exactement entre deux eaux</label>
     </div>
-    <button class="btn b2" onclick="check('q21','A','Comme la masse volumique de l objet (0,8 g/cm³) est inferieure a celle de l eau (1 g/cm³), l objet va flotter a la surface.','t2')">Vérifier</button>
+    <button class="btn b2" onclick="check('q21','A','Comme la masse volumique de l’objet (0,8 g/cm³) est inférieure à celle de l’eau (1 g/cm³), l’objet va flotter à la surface.','t2')">Vérifier</button>
     <div class="res" id="q21-r"></div>
   </div>
 <div class="div">⭐⭐ Intermédiaire</div>
@@ -463,8 +463,8 @@ La masse volumique de l acier est d environ 7,8 g/cm³, superieure a celle de l 
     <p>Explique pourquoi un gros paquebot en acier flotte sur l'eau, alors que la masse volumique de l'acier (environ 7,8 g/cm³) est bien supérieure à celle de l'eau (1 g/cm³).</p>
     <button class="bg btn" onclick="toggle('q22')">📋 Correction</button>
     <div class="corr" id="q22">
-      <div class="s">La masse volumique de l acier seul est effectivement superieure a celle de l eau, ce qui expliquerait qu un simple bloc d acier coule.</div>
-      <div class="s"><span class="hi">Cependant, la coque d un paquebot est creuse et contient une grande quantite d air. La masse volumique MOYENNE du paquebot (sa masse totale divisee par son volume total, incluant les parties vides remplies d air) est donc bien inferieure a celle de l acier seul, et devient inferieure a celle de l eau, ce qui permet au paquebot de flotter malgre le materiau dense qui le compose.</span></div>
+      <div class="s">La masse volumique de l'acier seul est effectivement supérieure à celle de l'eau, ce qui expliquerait qu'un simple bloc d'acier coule.</div>
+      <div class="s"><span class="hi">Cependant, la coque d'un paquebot est creuse et contient une grande quantité d'air. La masse volumique MOYENNE du paquebot (sa masse totale divisée par son volume total, incluant les parties vides remplies d'air) est donc bien inférieure à celle de l'acier seul, et devient inférieure à celle de l'eau, ce qui permet au paquebot de flotter malgré le matériau dense qui le compose.</span></div>
     </div>
   </div>
 </div>
@@ -480,40 +480,40 @@ La masse volumique de l acier est d environ 7,8 g/cm³, superieure a celle de l 
     <p>Un bijoutier trouve un échantillon métallique de masse 96,5 g et de volume 5 cm³. En comparant avec les valeurs connues (or : 19,3 g/cm³, argent : 10,5 g/cm³, cuivre : 8,96 g/cm³), identifie ce métal.</p>
     <button class="bg btn" onclick="toggle('pb1')">📋 Correction</button>
     <div class="corr" id="pb1">
-      <div class="s">On calcule la masse volumique de l echantillon : ρ = m/V = 96,5/5 = 19,3 g/cm³.</div>
-      <div class="s"><span class="hi">Cette valeur correspond exactement a la masse volumique de l or (19,3 g/cm³). L echantillon est donc probablement de l or.</span></div>
+      <div class="s">On calcule la masse volumique de l'échantillon : ρ = m/V = 96,5/5 = 19,3 g/cm³.</div>
+      <div class="s"><span class="hi">Cette valeur correspond exactement à la masse volumique de l'or (19,3 g/cm³). L'échantillon est donc probablement de l'or.</span></div>
     </div>
   </div>
 <div class="div">Étude 2 — Volume d'une bouteille remplie</div>
 <div class="exo">
     <div class="exo-hd"> <span class="lvl lm">Intermédiaire</span></div>
-    <p>Une bouteille remplie d huile contient une masse de 920 g d huile. Sachant que la masse volumique de cette huile est de 0,92 g/cm³, calcule le volume d huile contenu dans la bouteille, en cm³ puis en litres.</p>
+    <p>Une bouteille remplie d'huile contient une masse de 920 g d'huile. Sachant que la masse volumique de cette huile est de 0,92 g/cm³, calcule le volume d'huile contenu dans la bouteille, en cm³ puis en litres.</p>
     <button class="bg btn" onclick="toggle('pb2')">📋 Correction</button>
     <div class="corr" id="pb2">
       <div class="s">On isole le volume dans la formule ρ = m/V : V = m/ρ = 920/0,92 = 1000 cm³.</div>
-      <div class="s"><span class="hi">On convertit en litres, sachant que 1000 cm³ = 1 L : la bouteille contient donc 1 litre d huile.</span></div>
+      <div class="s"><span class="hi">On convertit en litres, sachant que 1000 cm³ = 1 L : la bouteille contient donc 1 litre d'huile.</span></div>
     </div>
   </div>
 <div class="div">Étude 3 — Prédire la flottaison de plusieurs matériaux</div>
 <div class="exo">
     <div class="exo-hd"> <span class="lvl lh">Avancé</span></div>
-    <p>On plonge dans l eau (masse volumique 1 g/cm³) quatre objets de masses volumiques différentes : 0,9 g/cm³, 1,2 g/cm³, 0,5 g/cm³ et 2,7 g/cm³. Pour chacun, indique s il va flotter ou couler.</p>
+    <p>On plonge dans l'eau (masse volumique 1 g/cm³) quatre objets de masses volumiques différentes : 0,9 g/cm³, 1,2 g/cm³, 0,5 g/cm³ et 2,7 g/cm³. Pour chacun, indique s'il va flotter ou couler.</p>
     <button class="bg btn" onclick="toggle('pb3')">📋 Correction</button>
     <div class="corr" id="pb3">
-      <div class="s">Un objet flotte si sa masse volumique est inferieure a celle de l eau (1 g/cm³), et coule si elle est superieure.</div>
+      <div class="s">Un objet flotte si sa masse volumique est inférieure à celle de l'eau (1 g/cm³), et coule si elle est supérieure.</div>
       <div class="s">0,9 g/cm³ < 1 g/cm³ : flotte. 0,5 g/cm³ < 1 g/cm³ : flotte.</div>
-      <div class="s"><span class="hi">1,2 g/cm³ > 1 g/cm³ : coule. 2,7 g/cm³ > 1 g/cm³ : coule. Resultats : les objets a 0,9 et 0,5 g/cm³ flottent, ceux a 1,2 et 2,7 g/cm³ coulent.</span></div>
+      <div class="s"><span class="hi">1,2 g/cm³ > 1 g/cm³ : coule. 2,7 g/cm³ > 1 g/cm³ : coule. Résultats : les objets à 0,9 et 0,5 g/cm³ flottent, ceux à 1,2 et 2,7 g/cm³ coulent.</span></div>
     </div>
   </div>
 <div class="div">Étude 4 — Comparer deux échantillons de même masse</div>
 <div class="exo">
     <div class="exo-hd"> <span class="lvl lh">Avancé</span></div>
-    <p>Deux échantillons de bois différents ont chacun une masse de 180 g. Le premier a un volume de 300 cm³, le second un volume de 200 cm³. Calcule la masse volumique de chaque échantillon, puis indique lequel flotterait le mieux (le plus haut) sur l eau.</p>
+    <p>Deux échantillons de bois différents ont chacun une masse de 180 g. Le premier a un volume de 300 cm³, le second un volume de 200 cm³. Calcule la masse volumique de chaque échantillon, puis indique lequel flotterait le mieux (le plus haut) sur l'eau.</p>
     <button class="bg btn" onclick="toggle('pb4')">📋 Correction</button>
     <div class="corr" id="pb4">
-      <div class="s">On calcule la masse volumique du premier echantillon : ρ1 = 180/300 = 0,6 g/cm³.</div>
-      <div class="s">On calcule la masse volumique du second echantillon : ρ2 = 180/200 = 0,9 g/cm³.</div>
-      <div class="s"><span class="hi">Le premier echantillon (0,6 g/cm³) a une masse volumique plus faible que le second (0,9 g/cm³) : plus la masse volumique d un objet flottant est faible par rapport a celle de l eau, plus il flotte haut a la surface. Le premier echantillon flotterait donc plus haut que le second.</span></div>
+      <div class="s">On calcule la masse volumique du premier échantillon : ρ1 = 180/300 = 0,6 g/cm³.</div>
+      <div class="s">On calcule la masse volumique du second échantillon : ρ2 = 180/200 = 0,9 g/cm³.</div>
+      <div class="s"><span class="hi">Le premier échantillon (0,6 g/cm³) a une masse volumique plus faible que le second (0,9 g/cm³) : plus la masse volumique d'un objet flottant est faible par rapport à celle de l'eau, plus il flotte haut à la surface. Le premier échantillon flotterait donc plus haut que le second.</span></div>
     </div>
   </div>
 </div>
@@ -539,7 +539,7 @@ La masse volumique de l acier est d environ 7,8 g/cm³, superieure a celle de l 
     <div class="cehd"><div class="cen cen2">Exercice 1 — Calcul direct</div><div class="cpts cpts2">5 pts</div></div>
     
     <div class="csub">
-      <b> — 5 pts</b>Un echantillon a une masse de 356 g pour un volume de 40 cm³. Calcule sa masse volumique.
+      <b> — 5 pts</b>Un échantillon a une masse de 356 g pour un volume de 40 cm³. Calcule sa masse volumique.
       <div class="ans tall">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc1')">📋 Correction </button>
@@ -553,11 +553,11 @@ La masse volumique de l acier est d environ 7,8 g/cm³, superieure a celle de l 
     <div class="cehd"><div class="cen cen2">Exercice 2 — Calcul de masse</div><div class="cpts cpts2">5 pts</div></div>
     
     <div class="csub">
-      <b> — 5 pts</b>Un volume de 15 cm³ d un liquide de masse volumique 1,26 g/cm³. Calcule sa masse.
+      <b> — 5 pts</b>Un volume de 15 cm³ d'un liquide de masse volumique 1,26 g/cm³. Calcule sa masse.
       <div class="ans tall">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc2')">📋 Correction </button>
-    <div class="cco" id="cc2"><div class="ccoh">✔ Correction — Barème : 2 pts formule inversee, 3 pts calcul</div><div class="ccob">
+    <div class="cco" id="cc2"><div class="ccoh">✔ Correction — Barème : 2 pts formule inversée, 3 pts calcul</div><div class="ccob">
       <span class="l">On isole la masse : m = ρ × V = 1,26 × 15.</span>
       <span class="l"><span class="hi">m = 18,9 g.</span></span>
     </div></div>
@@ -571,7 +571,7 @@ La masse volumique de l acier est d environ 7,8 g/cm³, superieure a celle de l 
       <div class="ans tall">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc3')">📋 Correction </button>
-    <div class="cco" id="cc3"><div class="ccoh">✔ Correction — Barème : 2 pts formule inversee, 3 pts calcul</div><div class="ccob">
+    <div class="cco" id="cc3"><div class="ccoh">✔ Correction — Barème : 2 pts formule inversée, 3 pts calcul</div><div class="ccob">
       <span class="l">On isole le volume : V = m/ρ = 448/8,96.</span>
       <span class="l"><span class="hi">V = 50 cm³.</span></span>
     </div></div>
@@ -581,13 +581,13 @@ La masse volumique de l acier est d environ 7,8 g/cm³, superieure a celle de l 
     <div class="cehd"><div class="cen cen2">Exercice 4 — Problème de flottaison</div><div class="cpts cpts2">5 pts</div></div>
     
     <div class="csub">
-      <b> — 5 pts</b>Un objet a une masse de 850 g pour un volume de 1000 cm³. Calcule sa masse volumique et indique s il flotterait sur l eau (masse volumique de l eau : 1 g/cm³). Justifie.
+      <b> — 5 pts</b>Un objet a une masse de 850 g pour un volume de 1000 cm³. Calcule sa masse volumique et indique s'il flotterait sur l'eau (masse volumique de l'eau : 1 g/cm³). Justifie.
       <div class="ans xt">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc4')">📋 Correction </button>
-    <div class="cco" id="cc4"><div class="ccoh">✔ Correction — Barème : 3 pts calcul, 2 pts conclusion justifiee</div><div class="ccob">
+    <div class="cco" id="cc4"><div class="ccoh">✔ Correction — Barème : 3 pts calcul, 2 pts conclusion justifiée</div><div class="ccob">
       <span class="l">On calcule la masse volumique : ρ = m/V = 850/1000 = 0,85 g/cm³.</span>
-      <span class="l"><span class="hi">Comme 0,85 g/cm³ est inferieur a la masse volumique de l eau (1 g/cm³), cet objet flotterait sur l eau.</span></span>
+      <span class="l"><span class="hi">Comme 0,85 g/cm³ est inférieur à la masse volumique de l'eau (1 g/cm³), cet objet flotterait sur l'eau.</span></span>
     </div></div>
   </div>
 </div>

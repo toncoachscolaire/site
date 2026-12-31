@@ -228,7 +228,7 @@ function check(id,cor,ex,s){
   const ch=document.getElementsByName(id);let sel=null;
   for(let c of ch)if(c.checked)sel=c.value;
   const r=document.getElementById(id+'-r');
-  if(!sel){r.innerHTML="<span class='bad-l'>&#9888; Choisis une reponse !</span>";r.className='res bad';r.style.display='block';return;}
+  if(!sel){r.innerHTML="<span class='bad-l'>&#9888; Choisis une réponse !</span>";r.className='res bad';r.style.display='block';return;}
   if(ans[id])return;ans[id]=true;tot[s]++;ta++;
   if(sel===cor){sc[s]++;tc2++;r.innerHTML="<span class='ok-l'>&#10004; Correct !</span><div class='expl'>"+ex+"</div>";r.className='res ok';}
   else{r.innerHTML="<span class='bad-l'>&#10008; Incorrect. Consulte la correction.</span><div class='expl'>"+ex+"</div>";r.className='res bad';}
@@ -238,7 +238,7 @@ function checkF(id,cor,ex,s){
   const inp=document.getElementById(id+'-i'),r=document.getElementById(id+'-r');
   const val=inp.value.trim().toLowerCase().replace(/\s+/g,'').replace(/,/g,'.');
   const a=cor.split('|').map(v=>v.trim().toLowerCase().replace(/\s+/g,'').replace(/,/g,'.'));
-  if(!val){r.innerHTML="<span class='bad-l'>&#9888; Ecris ta reponse !</span>";r.className='res bad';r.style.display='block';return;}
+  if(!val){r.innerHTML="<span class='bad-l'>&#9888; Écris ta réponse !</span>";r.className='res bad';r.style.display='block';return;}
   if(ans[id])return;ans[id]=true;tot[s]++;ta++;
   if(a.includes(val)){sc[s]++;tc2++;r.innerHTML="<span class='ok-l'>&#10004; Correct !</span><div class='expl'>"+ex+"</div>";r.className='res ok';}
   else{r.innerHTML="<span class='bad-l'>&#10008; Incorrect. Consulte la correction ci-dessous.</span><div class='expl'>"+ex+"</div>";r.className='res bad';}
@@ -306,31 +306,31 @@ window.onload=()=>showTab('t1');
 
   <div class="cours c1">
     <div class="clbl">📖 Les grands ensembles de nombres</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Les nombres que l on manipule au lycée s organisent en une hierarchie d ensembles embo?tes les uns dans les autres. Chaque ensemble a un role precis : compter, mesurer des variations, exprimer des ratios, ou representer toutes les longueurs possibles.</p>
-    <span class="form f1">N (entiers naturels) ⊂ Z (entiers relatifs) ⊂ D (decimaux) ⊂ Q (rationnels) ⊂ R (reels)</span>
+    <p style="font-size:.89rem;margin-bottom:8px">Les nombres que l'on manipule au lycée s'organisent en une hiérarchie d'ensembles embo?tes les uns dans les autres. Chaque ensemble a un rôle précis : compter, mesurer des variations, exprimer des ratios, ou représenter toutes les longueurs possibles.</p>
+    <span class="form f1">N (entiers naturels) ⊂ Z (entiers relatifs) ⊂ D (décimaux) ⊂ Q (rationnels) ⊂ R (réels)</span>
     <table class="ctbl">
       <tr><th>Ensemble</th><th>Contenu</th><th>Exemple</th></tr>
       <tr><td class="lab">N</td><td>Entiers naturels : 0, 1, 2, 3...</td><td>5 ∈ N</td></tr>
-      <tr><td class="lab">Z</td><td>Entiers relatifs (avec les negatifs)</td><td>-3 ∈ Z</td></tr>
-      <tr><td class="lab">D</td><td>Decimaux (nombre fini de chiffres après la virgule)</td><td>0,25 ∈ D</td></tr>
-      <tr><td class="lab">Q</td><td>Rationnels (ecriture a/b)</td><td>1/3 ∈ Q, mais 1/3 ∉ D</td></tr>
-      <tr><td class="lab">R</td><td>Reels (toute la droite numerique)</td><td>√2, π ∈ R mais ∉ Q</td></tr>
+      <tr><td class="lab">Z</td><td>Entiers relatifs (avec les négatifs)</td><td>-3 ∈ Z</td></tr>
+      <tr><td class="lab">D</td><td>Décimaux (nombre fini de chiffres après la virgule)</td><td>0,25 ∈ D</td></tr>
+      <tr><td class="lab">Q</td><td>Rationnels (écriture a/b)</td><td>1/3 ∈ Q, mais 1/3 ∉ D</td></tr>
+      <tr><td class="lab">R</td><td>Réels (toute la droite numérique)</td><td>√2, π ∈ R mais ∉ Q</td></tr>
     </table>
-    <div class="tip"><b>Reconnaître un nombre irrationnel</b>Un nombre irrationnel (comme √2 ou π) ne peut jamais s ecrire sous la forme d une fraction a/b avec a et b entiers. C est un reel, mais ni un rationnel, ni un decimal.</div>
+    <div class="tip"><b>Reconnaître un nombre irrationnel</b>Un nombre irrationnel (comme √2 ou π) ne peut jamais s'écrire sous la forme d'une fraction a/b avec a et b entiers. C'est un réel, mais ni un rationnel, ni un décimal.</div>
   </div>
 
   <div class="cours c1">
     <div class="clbl">📖 Les intervalles</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Un intervalle est une portion continue de la droite des reels, delimitee par deux bornes. La notation avec des crochets precise si chaque borne est incluse (crochet ferme, tourne vers l interieur) ou exclue (crochet ouvert, tourne vers l exterieur).</p>
+    <p style="font-size:.89rem;margin-bottom:8px">Un intervalle est une portion continue de la droite des réels, délimitée par deux bornes. La notation avec des crochets précise si chaque borne est incluse (crochet fermé, tourne vers l'intérieur) ou exclue (crochet ouvert, tourne vers l'extérieur).</p>
     <span class="form f1">[a;b] : a ≤ x ≤ b (les deux bornes incluses)</span>
     <span class="form f1">]a;b[ : a &lt; x &lt; b (les deux bornes exclues)</span>
     <div class="methode">
       <div class="mlbl">🔢 Méthode pour l'union et l'intersection de deux intervalles</div>
       <ul class="steps">
-        <li>Representer les deux intervalles sur une même droite graduee.</li>
-        <li>Pour l union (A∪B) : prendre tout ce qui appartient a A OU a B.</li>
-        <li>Pour l intersection (A∩B) : ne garder que ce qui appartient a A ET a B en même temps.</li>
-        <li>Verifier le résultat en testant quelques valeurs concretes.</li>
+        <li>Représenter les deux intervalles sur une même droite graduée.</li>
+        <li>Pour l'union (A∪B) : prendre tout ce qui appartient à A OU à B.</li>
+        <li>Pour l'intersection (A∩B) : ne garder que ce qui appartient à A ET à B en même temps.</li>
+        <li>Vérifier le résultat en testant quelques valeurs concrètes.</li>
       </ul>
     </div>
     <table class="ctbl">
@@ -354,9 +354,9 @@ A ∩ B = [3;5] (uniquement la partie commune)</div>
     <div class="opts">
       <label><input type="radio" name="q11" value="A"> Non, N ne contient que les entiers positifs ou nuls</label>
       <label><input type="radio" name="q11" value="B"> Oui, N contient tous les entiers</label>
-      <label><input type="radio" name="q11" value="C"> Cela depend du contexte</label>
+      <label><input type="radio" name="q11" value="C"> Cela dépend du contexte</label>
     </div>
-    <button class="btn b1" onclick="check('q11','A','L ensemble N (entiers naturels) ne contient que les entiers positifs ou nuls (0, 1, 2, 3...). Le nombre -3 appartient a Z (entiers relatifs), pas a N.','t1')">Vérifier</button>
+    <button class="btn b1" onclick="check('q11','A','L’ensemble N (entiers naturels) ne contient que les entiers positifs ou nuls (0, 1, 2, 3...). Le nombre -3 appartient à Z (entiers relatifs), pas à N.','t1')">Vérifier</button>
     <div class="res" id="q11-r"></div>
   </div>
 <div class="exo">
@@ -367,7 +367,7 @@ A ∩ B = [3;5] (uniquement la partie commune)</div>
       <label><input type="radio" name="q12" value="B"> 2 ≤ x &lt; 7</label>
       <label><input type="radio" name="q12" value="C"> 2 ≤ x ≤ 7</label>
     </div>
-    <button class="btn b1" onclick="check('q12','A','Le crochet ouvert avant le 2 signifie que 2 est exclu, le crochet ferme après le 7 signifie que 7 est inclus : donc 2 < x ≤ 7.','t1')">Vérifier</button>
+    <button class="btn b1" onclick="check('q12','A','Le crochet ouvert avant le 2 signifie que 2 est exclu, le crochet fermé après le 7 signifie que 7 est inclus : donc 2 < x ≤ 7.','t1')">Vérifier</button>
     <div class="res" id="q12-r"></div>
   </div>
 <div class="div">⭐⭐ Intermédiaire</div>
@@ -376,9 +376,9 @@ A ∩ B = [3;5] (uniquement la partie commune)</div>
     <p>Soit A = [1;6] et B = [4;9]. Calcule A ∩ B et A ∪ B, en détaillant ta méthode.</p>
     <button class="bg btn" onclick="toggle('q13')">📋 Correction</button>
     <div class="corr" id="q13">
-      <div class="s">On représente les deux intervalles sur une droite graduee pour visualiser leur chevauchement.</div>
-      <div class="s">L intersection A ∩ B ne garde que la partie commune aux deux intervalles : de 4 (debut de B) a 6 (fin de A).</div>
-      <div class="s"><span class="hi">A ∩ B = [4;6]. L union A ∪ B regroupe tout ce qui appartient a l un ou l autre : A ∪ B = [1;9].</span></div>
+      <div class="s">On représente les deux intervalles sur une droite graduée pour visualiser leur chevauchement.</div>
+      <div class="s">L'intersection A ∩ B ne garde que la partie commune aux deux intervalles : de 4 (début de B) à 6 (fin de A).</div>
+      <div class="s"><span class="hi">A ∩ B = [4;6]. L'union A ∪ B regroupe tout ce qui appartient à l'un ou l'autre : A ∪ B = [1;9].</span></div>
     </div>
   </div>
 </div>
@@ -390,18 +390,18 @@ A ∩ B = [3;5] (uniquement la partie commune)</div>
 
   <div class="cours c2">
     <div class="clbl">📖 La valeur absolue</div>
-    <p style="font-size:.89rem;margin-bottom:8px">La valeur absolue d un nombre représente sa distance a zero sur la droite des reels : elle est donc toujours positive ou nulle, quel que soit le signe du nombre de depart.</p>
+    <p style="font-size:.89rem;margin-bottom:8px">La valeur absolue d'un nombre représente sa distance à zéro sur la droite des réels : elle est donc toujours positive ou nulle, quel que soit le signe du nombre de départ.</p>
     <span class="form f2">|a| = a si a ≥ 0, et |a| = -a si a &lt; 0</span>
-    <span class="form f2">Distance entre deux reels a et b : d(a,b) = |b-a|</span>
+    <span class="form f2">Distance entre deux réels a et b : d(a,b) = |b-a|</span>
     <div class="ex"><b>Exemple résolu : distance entre deux nombres</b>
 Distance entre 2 et 7 : |7-2| = |5| = 5
 Distance entre -3 et 4 : |4-(-3)| = |7| = 7</div>
-    <div class="tip"><b>Résoudre une inéquation avec valeur absolue</b>L inequation |x-3| &lt; 2 signifie que la distance entre x et 3 est inferieure a 2 : cela revient a l intervalle ]1;5[ (3 moins 2 a 3 plus 2).</div>
+    <div class="tip"><b>Résoudre une inéquation avec valeur absolue</b>L'inéquation |x-3| &lt; 2 signifie que la distance entre x et 3 est inférieure à 2 : cela revient à l'intervalle ]1;5[ (3 moins 2 à 3 plus 2).</div>
   </div>
 
   <div class="cours c2">
     <div class="clbl">📖 Les puissances</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Les règles de calcul sur les puissances, déjà vues au college, sont a maitriser parfaitement pour tout le lycee : elles interviennent dans le calcul litteral, les fonctions, et l ecriture scientifique.</p>
+    <p style="font-size:.89rem;margin-bottom:8px">Les règles de calcul sur les puissances, déjà vues au collège, sont à maîtriser parfaitement pour tout le lycée : elles interviennent dans le calcul littéral, les fonctions, et l'écriture scientifique.</p>
     <span class="form f2">a^m × a^n = a^(m+n)</span>
     <span class="form f2">a^m / a^n = a^(m-n)</span>
     <span class="form f2">(a^m)^n = a^(m×n)</span>
@@ -414,14 +414,14 @@ Distance entre -3 et 4 : |4-(-3)| = |7| = 7</div>
 
   <div class="cours c2">
     <div class="clbl">📖 Les racines carrées</div>
-    <p style="font-size:.89rem;margin-bottom:8px">La racine carree d un nombre positif a est l unique nombre positif dont le carre vaut a. Il faut savoir la simplifier en extrayant les carres parfaits caches dans le nombre de depart.</p>
+    <p style="font-size:.89rem;margin-bottom:8px">La racine carrée d'un nombre positif a est l'unique nombre positif dont le carré vaut a. Il faut savoir la simplifier en extrayant les carrés parfaits cachés dans le nombre de départ.</p>
     <span class="form f2">√(a²) = |a|</span>
     <span class="form f2">√(a × b) = √a × √b (pour a,b ≥ 0)</span>
     <span class="form f2">√(a/b) = √a / √b (pour a≥0, b&gt;0)</span>
     <div class="ex"><b>Exemple résolu : simplifier une racine carrée</b>
-√50 : on cherche le plus grand carre parfait qui divise 50, soit 25 (50=25×2)
+√50 : on cherche le plus grand carré parfait qui divise 50, soit 25 (50=25×2)
 √50 = √25 × √2 = 5√2</div>
-    <div class="tip"><b>Piège fréquent</b>En général, √(a+b) n est PAS egal a √a + √b. Ne jamais distribuer la racine carree sur une somme ou une différence, contrairement au produit et au quotient.</div>
+    <div class="tip"><b>Piège fréquent</b>En général, √(a+b) n'est PAS égal à √a + √b. Ne jamais distribuer la racine carrée sur une somme ou une différence, contrairement au produit et au quotient.</div>
   </div>
 
   <div class="pr"><div class="pb"><div class="pf pf2" id="pb-t2"></div></div><div class="pt2" id="pt-t2">0 / 0</div></div>
@@ -430,7 +430,7 @@ Distance entre -3 et 4 : |4-(-3)| = |7| = 7</div>
     <div class="exo-hd">Q1 <span class="lvl le">Facile</span></div>
     <p>Calcule |−8|. Donne uniquement le nombre.</p>
     <input class="fi" id="q21-i" placeholder="Ta réponse…">
-    <button class="btn b2" onclick="checkF('q21','8','La valeur absolue de -8 est sa distance a zero, soit 8 (on retire le signe négatif).','t2')">Vérifier</button>
+    <button class="btn b2" onclick="checkF('q21','8','La valeur absolue de -8 est sa distance à zéro, soit 8 (on retire le signe négatif).','t2')">Vérifier</button>
     <div class="res" id="q21-r"></div>
   </div>
 <div class="div">⭐⭐ Intermédiaire</div>
@@ -438,7 +438,7 @@ Distance entre -3 et 4 : |4-(-3)| = |7| = 7</div>
     <div class="exo-hd">Q2 <span class="lvl lm">Intermédiaire</span></div>
     <p>Simplifie √72 sous la forme a√b avec b le plus petit possible. Donne le résultat sous la forme 'a√b' (exemple de format: 3√5).</p>
     <input class="fi" id="q22-i" placeholder="Ta réponse…">
-    <button class="btn b2" onclick="checkF('q22','6√2','72 = 36 × 2, et 36 est un carre parfait (6²=36). Donc √72 = √36 × √2 = 6√2.','t2')">Vérifier</button>
+    <button class="btn b2" onclick="checkF('q22','6√2','72 = 36 × 2, et 36 est un carré parfait (6²=36). Donc √72 = √36 × √2 = 6√2.','t2')">Vérifier</button>
     <div class="res" id="q22-r"></div>
   </div>
 <div class="div">⭐⭐⭐ Avancé</div>
@@ -447,9 +447,9 @@ Distance entre -3 et 4 : |4-(-3)| = |7| = 7</div>
     <p>Résous l'inéquation |x-3| < 2, en expliquant ta méthode à l'aide de la notion de distance.</p>
     <button class="bg btn" onclick="toggle('q23')">📋 Correction</button>
     <div class="corr" id="q23">
-      <div class="s">L expression |x-3| représente la distance entre x et 3 sur la droite des reels.</div>
-      <div class="s">L inequation |x-3| < 2 signifie donc que cette distance doit être strictement inferieure a 2.</div>
-      <div class="s"><span class="hi">Cela revient a chercher les x situes entre 3-2=1 et 3+2=5, bornes exclues : l ensemble solution est l intervalle ]1;5[.</span></div>
+      <div class="s">L'expression |x-3| représente la distance entre x et 3 sur la droite des réels.</div>
+      <div class="s">L'inéquation |x-3| < 2 signifie donc que cette distance doit être strictement inferieure a 2.</div>
+      <div class="s"><span class="hi">Cela revient à chercher les x situés entre 3-2=1 et 3+2=5, bornes exclues : l'ensemble solution est l'intervalle ]1;5[.</span></div>
     </div>
   </div>
 </div>
@@ -465,10 +465,10 @@ Distance entre -3 et 4 : |4-(-3)| = |7| = 7</div>
     <p>Classe les nombres suivants dans les ensembles N, Z, D, Q, R les plus restreints possibles : 7 ; -4 ; 0,5 ; 1/3 ; √5.</p>
     <button class="bg btn" onclick="toggle('pb1')">📋 Correction</button>
     <div class="corr" id="pb1">
-      <div class="s">7 appartient a N (entier naturel positif).</div>
-      <div class="s">-4 appartient a Z (entier relatif négatif, pas a N).</div>
-      <div class="s">0,5 appartient a D (decimal, ecriture finie après la virgule).</div>
-      <div class="s"><span class="hi">1/3 appartient a Q (rationnel, mais PAS a D car son ecriture decimale est infinie : 0,333...). √5 appartient a R uniquement (nombre irrationnel, ne peut pas s ecrire comme une fraction).</span></div>
+      <div class="s">7 appartient à N (entier naturel positif).</div>
+      <div class="s">-4 appartient à Z (entier relatif négatif, pas à N).</div>
+      <div class="s">0,5 appartient à D (décimal, écriture finie après la virgule).</div>
+      <div class="s"><span class="hi">1/3 appartient à Q (rationnel, mais PAS à D car son écriture décimale est infinie : 0,333...). √5 appartient à R uniquement (nombre irrationnel, ne peut pas s'écrire comme une fraction).</span></div>
     </div>
   </div>
 <div class="div">Problème 2 — Encadrer une mesure</div>
@@ -477,7 +477,7 @@ Distance entre -3 et 4 : |4-(-3)| = |7| = 7</div>
     <p>Une longueur mesurée vaut environ 7,384 cm, avec une précision au millimètre près (10^-1). Donne un encadrement de cette longueur à 10^-1 près.</p>
     <button class="bg btn" onclick="toggle('pb2')">📋 Correction</button>
     <div class="corr" id="pb2">
-      <div class="s">Un encadrement a 10^-1 pres signifie qu on cherche deux nombres decimaux avec un seul chiffre après la virgule, encadrant la vraie valeur.</div>
+      <div class="s">Un encadrement à 10^-1 près signifie qu'on cherche deux nombres décimaux avec un seul chiffre après la virgule, encadrant la vraie valeur.</div>
       <div class="s"><span class="hi">On obtient : 7,3 ≤ 7,384 ≤ 7,4.</span></div>
     </div>
   </div>
@@ -487,9 +487,9 @@ Distance entre -3 et 4 : |4-(-3)| = |7| = 7</div>
     <p>La distance Terre-Lune est d'environ 384 400 000 mètres. Écris cette distance en écriture scientifique.</p>
     <button class="bg btn" onclick="toggle('pb3')">📋 Correction</button>
     <div class="corr" id="pb3">
-      <div class="s">On deplace la virgule pour obtenir un nombre entre 1 et 10 : 3,844.</div>
-      <div class="s">On compte le nombre de rangs deplaces : 8 rangs vers la gauche.</div>
-      <div class="s"><span class="hi">La distance s ecrit donc 3,844 × 10^8 metres en notation scientifique.</span></div>
+      <div class="s">On déplace la virgule pour obtenir un nombre entre 1 et 10 : 3,844.</div>
+      <div class="s">On compte le nombre de rangs déplacés : 8 rangs vers la gauche.</div>
+      <div class="s"><span class="hi">La distance s'écrit donc 3,844 × 10^8 mètres en notation scientifique.</span></div>
     </div>
   </div>
 <div class="div">Problème 4 — Simplifier une expression avec racines</div>
@@ -498,7 +498,7 @@ Distance entre -3 et 4 : |4-(-3)| = |7| = 7</div>
     <p>Simplifie l'expression √8 + √18, en réduisant chaque racine séparément avant d'additionner.</p>
     <button class="bg btn" onclick="toggle('pb4')">📋 Correction</button>
     <div class="corr" id="pb4">
-      <div class="s">On simplifie chaque racine separement : √8 = √(4×2) = 2√2. √18 = √(9×2) = 3√2.</div>
+      <div class="s">On simplifie chaque racine séparément : √8 = √(4×2) = 2√2. √18 = √(9×2) = 3√2.</div>
       <div class="s"><span class="hi">On peut maintenant additionner les deux termes qui ont la même partie √2 : 2√2 + 3√2 = 5√2.</span></div>
     </div>
   </div>
@@ -525,15 +525,15 @@ Distance entre -3 et 4 : |4-(-3)| = |7| = 7</div>
     <div class="cehd"><div class="cen cen2">Exercice 1 — Ensembles de nombres</div><div class="cpts cpts2">5 pts</div></div>
     
     <div class="csub">
-      <b> — 5 pts</b>Classe les nombres suivants dans l ensemble le plus restreint possible parmi N, Z, D, Q, R : -12 ; 2/5 ; √9 ; π.
+      <b> — 5 pts</b>Classe les nombres suivants dans l'ensemble le plus restreint possible parmi N, Z, D, Q, R : -12 ; 2/5 ; √9 ; π.
       <div class="ans xt">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc1')">📋 Correction </button>
     <div class="cco" id="cc1"><div class="ccoh">✔ Correction — Barème : un peu plus de 1 pt par nombre correctement classe</div><div class="ccob">
-      <span class="l">-12 appartient a Z (entier négatif).</span>
-      <span class="l">2/5 appartient a Q (rationnel, ecriture decimale finie 0,4 donc aussi D en realite).</span>
-      <span class="l">√9 = 3, donc appartient a N (entier naturel positif).</span>
-      <span class="l"><span class="hi">π appartient a R uniquement (irrationnel).</span></span>
+      <span class="l">-12 appartient à Z (entier négatif).</span>
+      <span class="l">2/5 appartient à Q (rationnel, écriture décimale finie 0,4 donc aussi D en réalité).</span>
+      <span class="l">√9 = 3, donc appartient à N (entier naturel positif).</span>
+      <span class="l"><span class="hi">π appartient à R uniquement (irrationnel).</span></span>
     </div></div>
   </div>
 
@@ -559,8 +559,8 @@ Distance entre -3 et 4 : |4-(-3)| = |7| = 7</div>
       <div class="ans tall">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc3')">📋 Correction </button>
-    <div class="cco" id="cc3"><div class="ccoh">✔ Correction — Barème : 3 pts identification du carre parfait, 3 pts simplification</div><div class="ccob">
-      <span class="l">98 = 49 × 2, et 49 est un carre parfait (7²=49).</span>
+    <div class="cco" id="cc3"><div class="ccoh">✔ Correction — Barème : 3 pts identification du carré parfait, 3 pts simplification</div><div class="ccob">
+      <span class="l">98 = 49 × 2, et 49 est un carré parfait (7²=49).</span>
       <span class="l"><span class="hi">√98 = √49 × √2 = 7√2.</span></span>
     </div></div>
   </div>
@@ -573,9 +573,9 @@ Distance entre -3 et 4 : |4-(-3)| = |7| = 7</div>
       <div class="ans tall">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc4')">📋 Correction </button>
-    <div class="cco" id="cc4"><div class="ccoh">✔ Correction — Barème : 2 pts interpretation en distance, 2 pts intervalle final</div><div class="ccob">
-      <span class="l">|x+2| représente la distance entre x et -2. On cherche les x a distance inferieure ou egale a 3 de -2.</span>
-      <span class="l"><span class="hi">L ensemble solution est l intervalle [-5;1].</span></span>
+    <div class="cco" id="cc4"><div class="ccoh">✔ Correction — Barème : 2 pts interprétation en distance, 2 pts intervalle final</div><div class="ccob">
+      <span class="l">|x+2| représente la distance entre x et -2. On cherche les x à distance inférieure ou égale à 3 de -2.</span>
+      <span class="l"><span class="hi">L'ensemble solution est l'intervalle [-5;1].</span></span>
     </div></div>
   </div>
 </div>

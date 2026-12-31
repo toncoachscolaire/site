@@ -237,7 +237,7 @@ function check(id,cor,ex,s){
   const ch=document.getElementsByName(id);let sel=null;
   for(let c of ch)if(c.checked)sel=c.value;
   const r=document.getElementById(id+'-r');
-  if(!sel){r.innerHTML="<span class='bad-l'>&#9888; Choisis une reponse !</span>";r.className='res bad';r.style.display='block';return;}
+  if(!sel){r.innerHTML="<span class='bad-l'>&#9888; Choisis une réponse !</span>";r.className='res bad';r.style.display='block';return;}
   if(ans[id])return;ans[id]=true;tot[s]++;ta++;
   if(sel===cor){sc[s]++;tc2++;r.innerHTML="<span class='ok-l'>&#10004; Correct !</span><div class='expl'>"+ex+"</div>";r.className='res ok';}
   else{r.innerHTML="<span class='bad-l'>&#10008; Incorrect. Consulte la correction.</span><div class='expl'>"+ex+"</div>";r.className='res bad';}
@@ -247,7 +247,7 @@ function checkF(id,cor,ex,s){
   const inp=document.getElementById(id+'-i'),r=document.getElementById(id+'-r');
   const val=inp.value.trim().toLowerCase().replace(/\s+/g,'').replace(/,/g,'.');
   const a=cor.split('|').map(v=>v.trim().toLowerCase().replace(/\s+/g,'').replace(/,/g,'.'));
-  if(!val){r.innerHTML="<span class='bad-l'>&#9888; Ecris ta reponse !</span>";r.className='res bad';r.style.display='block';return;}
+  if(!val){r.innerHTML="<span class='bad-l'>&#9888; Écris ta réponse !</span>";r.className='res bad';r.style.display='block';return;}
   if(ans[id])return;ans[id]=true;tot[s]++;ta++;
   if(a.includes(val)){sc[s]++;tc2++;r.innerHTML="<span class='ok-l'>&#10004; Correct !</span><div class='expl'>"+ex+"</div>";r.className='res ok';}
   else{r.innerHTML="<span class='bad-l'>&#10008; Incorrect. Consulte la correction ci-dessous.</span><div class='expl'>"+ex+"</div>";r.className='res bad';}
@@ -317,36 +317,36 @@ window.onload=()=>showTab('t1');
 
   <div class="cours c1">
     <div class="clbl">📖 Qu'est-ce que la puissance électrique ?</div>
-    <p style="font-size:.89rem;margin-bottom:8px">La puissance electrique caracterise la quantite d energie electrique consommee (ou fournie) par un appareil chaque seconde. Elle depend a la fois de la tension a laquelle est soumis l appareil et de l intensite du courant qui le traverse.</p>
-    <span class="form f1">P = U × I  (avec P la puissance en watts, U la tension en volts, I l intensite en amperes)</span>
-    <div class="tip"><b>Les appareils du quotidien et leur puissance</b>Chaque appareil electrique indique generalement sa puissance nominale (en watts) sur une etiquette : une ampoule classique consomme quelques dizaines de watts, un radiateur electrique plusieurs milliers de watts (kilowatts).</div>
+    <p style="font-size:.89rem;margin-bottom:8px">La puissance électrique caractérise la quantité d'énergie électrique consommée (ou fournie) par un appareil chaque seconde. Elle dépend à la fois de la tension à laquelle est soumis l'appareil et de l'intensité du courant qui le traverse.</p>
+    <span class="form f1">P = U × I  (avec P la puissance en watts, U la tension en volts, I l'intensité en ampères)</span>
+    <div class="tip"><b>Les appareils du quotidien et leur puissance</b>Chaque appareil électrique indique généralement sa puissance nominale (en watts) sur une étiquette : une ampoule classique consomme quelques dizaines de watts, un radiateur électrique plusieurs milliers de watts (kilowatts).</div>
   </div>
 
   <div class="cours c1">
     <div class="clbl">📖 Calculer la puissance d'un appareil</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Pour calculer la puissance electrique consommee par un appareil, il suffit de connaitre la tension a laquelle il est soumis et l intensite du courant qui le traverse, puis d appliquer la formule P = U × I.</p>
+    <p style="font-size:.89rem;margin-bottom:8px">Pour calculer la puissance électrique consommée par un appareil, il suffit de connaître la tension à laquelle il est soumis et l'intensité du courant qui le traverse, puis d'appliquer la formule P = U × I.</p>
     <div class="methode">
       <div class="mlbl">🔢 Méthode pour calculer une puissance électrique</div>
       <ul class="steps">
-        <li>Identifier la tension U aux bornes de l appareil, en volts.</li>
-        <li>Identifier l intensite I du courant qui traverse l appareil, en amperes.</li>
+        <li>Identifier la tension U aux bornes de l'appareil, en volts.</li>
+        <li>Identifier l'intensité I du courant qui traverse l'appareil, en ampères.</li>
         <li>Multiplier ces deux valeurs pour obtenir la puissance en watts.</li>
-        <li>Verifier que le resultat est coherent avec l ordre de grandeur attendu pour ce type d appareil.</li>
+        <li>Vérifier que le résultat est cohérent avec l'ordre de grandeur attendu pour ce type d'appareil.</li>
       </ul>
     </div>
     <div class="ex"><b>Exemple résolu : puissance d'un radiateur</b>
-Un radiateur electrique fonctionne sous une tension de 230 V, traverse par un courant de 8,7 A.
+Un radiateur électrique fonctionne sous une tension de 230 V, traversé par un courant de 8,7 A.
 On applique la formule : P = U × I = 230 × 8,7
 P ≈ 2001 W, soit environ 2 kW.</div>
   </div>
 
   <div class="cours c1">
     <div class="clbl">📖 Isoler l'intensité à partir de la puissance</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Il est parfois necessaire de calculer l intensite du courant traversant un appareil, connaissant sa puissance et la tension du reseau electrique. On utilise alors la formule inversee.</p>
+    <p style="font-size:.89rem;margin-bottom:8px">Il est parfois nécessaire de calculer l'intensité du courant traversant un appareil, connaissant sa puissance et la tension du réseau électrique. On utilise alors la formule inversée.</p>
     <span class="form f1">I = P / U  (formule obtenue en isolant I dans P = U × I)</span>
     <div class="ex"><b>Exemple résolu : intensité traversant une ampoule</b>
-Une ampoule de puissance 60 W est branchee sous une tension de 230 V.
-On applique la formule inversee : I = P/U = 60/230
+Une ampoule de puissance 60 W est branchée sous une tension de 230 V.
+On applique la formule inversée : I = P/U = 60/230
 I ≈ 0,26 A.</div>
   </div>
 
@@ -360,7 +360,7 @@ I ≈ 0,26 A.</div>
       <label><input type="radio" name="q11" value="B"> P = U / I</label>
       <label><input type="radio" name="q11" value="C"> P = U + I</label>
     </div>
-    <button class="btn b1" onclick="check('q11','A','La puissance electrique se calcule en multipliant la tension par l intensite : P = U × I.','t1')">Vérifier</button>
+    <button class="btn b1" onclick="check('q11','A','La puissance électrique se calcule en multipliant la tension par l’intensité : P = U × I.','t1')">Vérifier</button>
     <div class="res" id="q11-r"></div>
   </div>
 <div class="exo">
@@ -376,9 +376,9 @@ I ≈ 0,26 A.</div>
     <div class="opts">
       <label><input type="radio" name="q13" value="A"> Le watt (W)</label>
       <label><input type="radio" name="q13" value="B"> Le volt (V)</label>
-      <label><input type="radio" name="q13" value="C"> L ampère (A)</label>
+      <label><input type="radio" name="q13" value="C"> L'ampère (A)</label>
     </div>
-    <button class="btn b1" onclick="check('q13','A','La puissance electrique s exprime en watts (W), tandis que la tension s exprime en volts et l intensite en amperes.','t1')">Vérifier</button>
+    <button class="btn b1" onclick="check('q13','A','La puissance électrique s’exprime en watts (W), tandis que la tension s’exprime en volts et l’intensité en ampères.','t1')">Vérifier</button>
     <div class="res" id="q13-r"></div>
   </div>
 <div class="div">⭐⭐ Intermédiaire</div>
@@ -394,9 +394,9 @@ I ≈ 0,26 A.</div>
     <p>Une bouilloire électrique a une puissance de 1500 W et fonctionne sous une tension de 230 V. Calcule l'intensité du courant qui la traverse, en détaillant ta méthode.</p>
     <button class="bg btn" onclick="toggle('q15')">📋 Correction</button>
     <div class="corr" id="q15">
-      <div class="s">On isole l intensite dans la formule P = U × I, ce qui donne I = P/U.</div>
+      <div class="s">On isole l'intensité dans la formule P = U × I, ce qui donne I = P/U.</div>
       <div class="s">On applique cette formule : I = 1500/230.</div>
-      <div class="s"><span class="hi">I ≈ 6,52 A. L intensite du courant traversant la bouilloire est d environ 6,52 A.</span></div>
+      <div class="s"><span class="hi">I ≈ 6,52 A. L'intensité du courant traversant la bouilloire est d'environ 6,52 A.</span></div>
     </div>
   </div>
 <div class="div">⭐⭐⭐ Avancé</div>
@@ -405,8 +405,8 @@ I ≈ 0,26 A.</div>
     <p>Deux ampoules ont la même intensité de courant les traversant (0,3 A), mais l'une est branchée sous 12 V et l'autre sous 230 V. Sans faire tout le calcul, explique laquelle des deux consomme la puissance la plus élevée.</p>
     <button class="bg btn" onclick="toggle('q16')">📋 Correction</button>
     <div class="corr" id="q16">
-      <div class="s">Dans la formule P = U × I, pour une meme intensite, plus la tension est elevee, plus la puissance est elevee (relation proportionnelle).</div>
-      <div class="s"><span class="hi">L ampoule branchee sous 230 V consomme donc une puissance plus elevee que celle branchee sous 12 V, puisqu elle est soumise a une tension beaucoup plus grande pour la meme intensite de courant.</span></div>
+      <div class="s">Dans la formule P = U × I, pour une même intensité, plus la tension est élevée, plus la puissance est élevée (relation proportionnelle).</div>
+      <div class="s"><span class="hi">L'ampoule branchée sous 230 V consomme donc une puissance plus élevée que celle branchée sous 12 V, puisqu'elle est soumise à une tension beaucoup plus grande pour la même intensité de courant.</span></div>
     </div>
   </div>
 </div>
@@ -418,36 +418,36 @@ I ≈ 0,26 A.</div>
 
   <div class="cours c2">
     <div class="clbl">📖 Qu'est-ce que la résistance électrique ?</div>
-    <p style="font-size:.89rem;margin-bottom:8px">La resistance electrique caracterise la capacite d un dipole a s opposer au passage du courant electrique. Plus la resistance est grande, plus il est difficile pour le courant de circuler a travers ce dipole, pour une meme tension appliquee.</p>
-    <span class="form f2">R = U / I  (avec R la resistance en ohms, U la tension en volts, I l intensite en amperes)</span>
-    <div class="tip"><b>Le symbole de la résistance</b>L unite de la resistance electrique est l ohm, notee avec la lettre grecque Ω. Un conducteur ohmique (comme un resistor) suit cette relation de proportionnalite entre tension et intensite.</div>
+    <p style="font-size:.89rem;margin-bottom:8px">La résistance électrique caractérise la capacité d'un dipôle à s'opposer au passage du courant électrique. Plus la résistance est grande, plus il est difficile pour le courant de circuler à travers ce dipôle, pour une même tension appliquée.</p>
+    <span class="form f2">R = U / I  (avec R la résistance en ohms, U la tension en volts, I l'intensité en ampères)</span>
+    <div class="tip"><b>Le symbole de la résistance</b>L'unité de la résistance électrique est l'ohm, notée avec la lettre grecque Ω. Un conducteur ohmique (comme un résistor) suit cette relation de proportionnalité entre tension et intensité.</div>
   </div>
 
   <div class="cours c2">
     <div class="clbl">📖 Calculer une résistance</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Pour calculer la resistance d un dipole, il faut mesurer la tension a ses bornes et l intensite du courant qui le traverse, puis diviser la tension par l intensite.</p>
+    <p style="font-size:.89rem;margin-bottom:8px">Pour calculer la résistance d'un dipôle, il faut mesurer la tension à ses bornes et l'intensité du courant qui le traverse, puis diviser la tension par l'intensité.</p>
     <div class="methode">
       <div class="mlbl">🔢 Méthode pour calculer une résistance</div>
       <ul class="steps">
-        <li>Mesurer (ou identifier dans l enonce) la tension U aux bornes du dipole, en volts.</li>
-        <li>Mesurer (ou identifier) l intensite I du courant qui le traverse, en amperes.</li>
-        <li>Diviser la tension par l intensite pour obtenir la resistance en ohms.</li>
-        <li>Verifier que le resultat a un ordre de grandeur coherent (les resistances usuelles vont de quelques ohms a plusieurs kilohms).</li>
+        <li>Mesurer (ou identifier dans l'énoncé) la tension U aux bornes du dipôle, en volts.</li>
+        <li>Mesurer (ou identifier) l'intensité I du courant qui le traverse, en ampères.</li>
+        <li>Diviser la tension par l'intensité pour obtenir la résistance en ohms.</li>
+        <li>Vérifier que le résultat a un ordre de grandeur cohérent (les résistances usuelles vont de quelques ohms à plusieurs kilohms).</li>
       </ul>
     </div>
     <div class="ex"><b>Exemple résolu : calculer une résistance</b>
-Un resistor est soumis a une tension de 12 V, traverse par un courant de 0,5 A.
+Un résistor est soumis à une tension de 12 V, traversé par un courant de 0,5 A.
 On applique la formule : R = U/I = 12/0,5
 R = 24 Ω.</div>
   </div>
 
   <div class="cours c2">
     <div class="clbl">📖 Isoler la tension ou l'intensité</div>
-    <p style="font-size:.89rem;margin-bottom:8px">A partir de la formule R = U/I, on peut aussi calculer la tension connaissant la resistance et l intensite, ou l intensite connaissant la resistance et la tension.</p>
+    <p style="font-size:.89rem;margin-bottom:8px">A partir de la formule R = U/I, on peut aussi calculer la tension connaissant la résistance et l'intensité, ou l'intensité connaissant la résistance et la tension.</p>
     <span class="form f2">U = R × I  (pour calculer la tension)</span>
-    <span class="form f2">I = U / R  (pour calculer l intensite)</span>
+    <span class="form f2">I = U / R  (pour calculer l'intensité)</span>
     <div class="ex"><b>Exemple résolu : calculer une tension à partir de la résistance</b>
-Un resistor de 20 Ω est traverse par un courant de 0,3 A.
+Un résistor de 20 Ω est traversé par un courant de 0,3 A.
 On applique la formule : U = R × I = 20 × 0,3
 U = 6 V.</div>
   </div>
@@ -462,7 +462,7 @@ U = 6 V.</div>
       <label><input type="radio" name="q21" value="B"> R = U × I</label>
       <label><input type="radio" name="q21" value="C"> R = I / U</label>
     </div>
-    <button class="btn b2" onclick="check('q21','A','La resistance electrique se calcule en divisant la tension par l intensite : R = U / I.','t2')">Vérifier</button>
+    <button class="btn b2" onclick="check('q21','A','La résistance électrique se calcule en divisant la tension par l’intensité : R = U / I.','t2')">Vérifier</button>
     <div class="res" id="q21-r"></div>
   </div>
 <div class="exo">
@@ -486,9 +486,9 @@ U = 6 V.</div>
     <p>Un résistor de résistance inconnue est soumis à une tension de 9 V, ce qui provoque un courant de 0,15 A. Calcule sa résistance, puis calcule la puissance qu'il dissipe (en utilisant P = U × I).</p>
     <button class="bg btn" onclick="toggle('q24')">📋 Correction</button>
     <div class="corr" id="q24">
-      <div class="s">On calcule d abord la resistance : R = U/I = 9/0,15 = 60 Ω.</div>
-      <div class="s">On calcule ensuite la puissance dissipee : P = U × I = 9 × 0,15 = 1,35 W.</div>
-      <div class="s"><span class="hi">Le resistor a une resistance de 60 Ω et dissipe une puissance de 1,35 W.</span></div>
+      <div class="s">On calcule d'abord la résistance : R = U/I = 9/0,15 = 60 Ω.</div>
+      <div class="s">On calcule ensuite la puissance dissipée : P = U × I = 9 × 0,15 = 1,35 W.</div>
+      <div class="s"><span class="hi">Le résistor a une résistance de 60 Ω et dissipe une puissance de 1,35 W.</span></div>
     </div>
   </div>
 </div>
@@ -505,17 +505,17 @@ U = 6 V.</div>
     <button class="bg btn" onclick="toggle('pb1')">📋 Correction</button>
     <div class="corr" id="pb1">
       <div class="s">On applique la formule : P = U × I = 230 × 0,043.</div>
-      <div class="s"><span class="hi">P ≈ 9,89 W, soit environ 10 W, ce qui correspond bien a la faible consommation typique d une ampoule LED moderne.</span></div>
+      <div class="s"><span class="hi">P ≈ 9,89 W, soit environ 10 W, ce qui correspond bien à la faible consommation typique d'une ampoule LED moderne.</span></div>
     </div>
   </div>
 <div class="div">Étude 2 — Choisir un fusible adapté</div>
 <div class="exo">
     <div class="exo-hd"> <span class="lvl lh">Avancé</span></div>
-    <p>Un four électrique a une puissance de 2500 W et fonctionne sous 230 V. Calcule l intensité du courant qu il consomme, pour déterminer si un fusible de 10 A serait suffisant (le fusible doit supporter une intensité supérieure à celle consommée).</p>
+    <p>Un four électrique a une puissance de 2500 W et fonctionne sous 230 V. Calcule l'intensité du courant qu'il consomme, pour déterminer si un fusible de 10 A serait suffisant (le fusible doit supporter une intensité supérieure à celle consommée).</p>
     <button class="bg btn" onclick="toggle('pb2')">📋 Correction</button>
     <div class="corr" id="pb2">
-      <div class="s">On isole l intensite : I = P/U = 2500/230 ≈ 10,87 A.</div>
-      <div class="s"><span class="hi">Comme l intensite consommee (environ 10,87 A) est superieure a la capacite du fusible de 10 A, ce fusible ne serait PAS suffisant : il faudrait un fusible capable de supporter au moins 10,87 A, par exemple un fusible de 16 A.</span></div>
+      <div class="s">On isole l'intensité : I = P/U = 2500/230 ≈ 10,87 A.</div>
+      <div class="s"><span class="hi">Comme l'intensité consommée (environ 10,87 A) est supérieure à la capacité du fusible de 10 A, ce fusible ne serait PAS suffisant : il faudrait un fusible capable de supporter au moins 10,87 A, par exemple un fusible de 16 A.</span></div>
     </div>
   </div>
 <div class="div">Étude 3 — Résistance d'un fil chauffant</div>
@@ -524,7 +524,7 @@ U = 6 V.</div>
     <p>Un fil chauffant de radiateur est soumis à une tension de 230 V, traversé par un courant de 4,6 A. Calcule sa résistance, puis sa puissance.</p>
     <button class="bg btn" onclick="toggle('pb3')">📋 Correction</button>
     <div class="corr" id="pb3">
-      <div class="s">On calcule la resistance : R = U/I = 230/4,6 = 50 Ω.</div>
+      <div class="s">On calcule la résistance : R = U/I = 230/4,6 = 50 Ω.</div>
       <div class="s"><span class="hi">On calcule la puissance : P = U × I = 230 × 4,6 = 1058 W, soit environ 1,06 kW.</span></div>
     </div>
   </div>
@@ -534,9 +534,9 @@ U = 6 V.</div>
     <p>Dans un circuit en série, un premier résistor a une résistance de 20 Ω, un second a une résistance de 30 Ω. Le courant qui les traverse tous les deux (circuit série, intensité identique partout) est de 0,2 A. Calcule la tension aux bornes de chaque résistor.</p>
     <button class="bg btn" onclick="toggle('pb4')">📋 Correction</button>
     <div class="corr" id="pb4">
-      <div class="s">On calcule la tension aux bornes du premier resistor : U1 = R1 × I = 20 × 0,2 = 4 V.</div>
-      <div class="s">On calcule la tension aux bornes du second resistor : U2 = R2 × I = 30 × 0,2 = 6 V.</div>
-      <div class="s"><span class="hi">La tension aux bornes du premier resistor est 4 V, celle aux bornes du second est 6 V : plus la resistance est grande, plus la tension a ses bornes est elevee pour une meme intensite, ce qui est coherent avec le fait qu en circuit serie, les tensions s additionnent (4+6=10V ici) pour donner la tension totale du generateur.</span></div>
+      <div class="s">On calcule la tension aux bornes du premier résistor : U1 = R1 × I = 20 × 0,2 = 4 V.</div>
+      <div class="s">On calcule la tension aux bornes du second résistor : U2 = R2 × I = 30 × 0,2 = 6 V.</div>
+      <div class="s"><span class="hi">La tension aux bornes du premier résistor est 4 V, celle aux bornes du second est 6 V : plus la résistance est grande, plus la tension à ses bornes est élevée pour une même intensité, ce qui est cohérent avec le fait qu'en circuit série, les tensions s'additionnent (4+6=10V ici) pour donner la tension totale du générateur.</span></div>
     </div>
   </div>
 </div>
@@ -562,7 +562,7 @@ U = 6 V.</div>
     <div class="cehd"><div class="cen cen2">Exercice 1 — Calcul de puissance</div><div class="cpts cpts2">5 pts</div></div>
     
     <div class="csub">
-      <b> — 5 pts</b>Un appareil est soumis a une tension de 230 V, traverse par un courant de 3 A. Calcule sa puissance.
+      <b> — 5 pts</b>Un appareil est soumis à une tension de 230 V, traversé par un courant de 3 A. Calcule sa puissance.
       <div class="ans tall">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc1')">📋 Correction </button>
@@ -576,12 +576,12 @@ U = 6 V.</div>
     <div class="cehd"><div class="cen cen2">Exercice 2 — Calcul d'intensité</div><div class="cpts cpts2">5 pts</div></div>
     
     <div class="csub">
-      <b> — 5 pts</b>Un radiateur de puissance 1800 W fonctionne sous 230 V. Calcule l intensite du courant qui le traverse.
+      <b> — 5 pts</b>Un radiateur de puissance 1800 W fonctionne sous 230 V. Calcule l'intensité du courant qui le traverse.
       <div class="ans tall">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc2')">📋 Correction </button>
-    <div class="cco" id="cc2"><div class="ccoh">✔ Correction — Barème : 2 pts formule inversee, 3 pts calcul</div><div class="ccob">
-      <span class="l">On isole l intensite : I = P/U = 1800/230.</span>
+    <div class="cco" id="cc2"><div class="ccoh">✔ Correction — Barème : 2 pts formule inversée, 3 pts calcul</div><div class="ccob">
+      <span class="l">On isole l'intensité : I = P/U = 1800/230.</span>
       <span class="l"><span class="hi">I ≈ 7,83 A.</span></span>
     </div></div>
   </div>
@@ -590,7 +590,7 @@ U = 6 V.</div>
     <div class="cehd"><div class="cen cen2">Exercice 3 — Calcul de résistance</div><div class="cpts cpts2">5 pts</div></div>
     
     <div class="csub">
-      <b> — 5 pts</b>Un dipole est soumis a 9 V, traverse par 0,45 A. Calcule sa resistance.
+      <b> — 5 pts</b>Un dipôle est soumis à 9 V, traversé par 0,45 A. Calcule sa résistance.
       <div class="ans tall">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc3')">📋 Correction </button>
@@ -604,7 +604,7 @@ U = 6 V.</div>
     <div class="cehd"><div class="cen cen2">Exercice 4 — Problème combiné</div><div class="cpts cpts2">5 pts</div></div>
     
     <div class="csub">
-      <b> — 5 pts</b>Un resistor de 40 Ω est traverse par un courant de 0,25 A. Calcule la tension a ses bornes, puis la puissance qu il dissipe.
+      <b> — 5 pts</b>Un résistor de 40 Ω est traversé par un courant de 0,25 A. Calcule la tension à ses bornes, puis la puissance qu'il dissipe.
       <div class="ans xt">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc4')">📋 Correction </button>

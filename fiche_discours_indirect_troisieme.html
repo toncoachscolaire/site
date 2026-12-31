@@ -228,7 +228,7 @@ function check(id,cor,ex,s){
   const ch=document.getElementsByName(id);let sel=null;
   for(let c of ch)if(c.checked)sel=c.value;
   const r=document.getElementById(id+'-r');
-  if(!sel){r.innerHTML="<span class='bad-l'>&#9888; Choisis une reponse !</span>";r.className='res bad';r.style.display='block';return;}
+  if(!sel){r.innerHTML="<span class='bad-l'>&#9888; Choisis une réponse !</span>";r.className='res bad';r.style.display='block';return;}
   if(ans[id])return;ans[id]=true;tot[s]++;ta++;
   if(sel===cor){sc[s]++;tc2++;r.innerHTML="<span class='ok-l'>&#10004; Correct !</span><div class='expl'>"+ex+"</div>";r.className='res ok';}
   else{r.innerHTML="<span class='bad-l'>&#10008; Incorrect. Consulte la correction.</span><div class='expl'>"+ex+"</div>";r.className='res bad';}
@@ -238,7 +238,7 @@ function checkF(id,cor,ex,s){
   const inp=document.getElementById(id+'-i'),r=document.getElementById(id+'-r');
   const val=inp.value.trim().toLowerCase().replace(/\s+/g,'').replace(/,/g,'.');
   const a=cor.split('|').map(v=>v.trim().toLowerCase().replace(/\s+/g,'').replace(/,/g,'.'));
-  if(!val){r.innerHTML="<span class='bad-l'>&#9888; Ecris ta reponse !</span>";r.className='res bad';r.style.display='block';return;}
+  if(!val){r.innerHTML="<span class='bad-l'>&#9888; Écris ta réponse !</span>";r.className='res bad';r.style.display='block';return;}
   if(ans[id])return;ans[id]=true;tot[s]++;ta++;
   if(a.includes(val)){sc[s]++;tc2++;r.innerHTML="<span class='ok-l'>&#10004; Correct !</span><div class='expl'>"+ex+"</div>";r.className='res ok';}
   else{r.innerHTML="<span class='bad-l'>&#10008; Incorrect. Consulte la correction ci-dessous.</span><div class='expl'>"+ex+"</div>";r.className='res bad';}
@@ -306,18 +306,18 @@ window.onload=()=>showTab('t1');
 
   <div class="cours c1">
     <div class="clbl">📖 Discours direct vs discours indirect</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Le discours direct (direct speech) rapporte les paroles exactement telles qu elles ont ete prononcees, entre guillemets. Le discours indirect (reported ou indirect speech) rapporte ces mêmes paroles SANS les citer mot pour mot, en les adaptant au contexte du recit (changement de temps, de pronoms, d expressions de temps et de lieu).</p>
+    <p style="font-size:.89rem;margin-bottom:8px">Le discours direct (direct speech) rapporte les paroles exactement telles qu'elles ont été prononcées, entre guillemets. Le discours indirect (reported ou indirect speech) rapporte ces mêmes paroles SANS les citer mot pour mot, en les adaptant au contexte du récit (changement de temps, de pronoms, d'expressions de temps et de lieu).</p>
     <span class="form f1">Discours direct : He said: "I am happy."</span>
     <span class="form f1">Discours indirect : He said (that) he was happy.</span>
-    <div class="tip"><b>Le mot 'that' est souvent facultatif</b>après un verbe introducteur comme 'said' ou 'told', le mot 'that' peut être omis sans changer le sens de la phrase, surtout a l oral. 'He said he was happy' et 'He said that he was happy' sont tous les deux corrects.</div>
+    <div class="tip"><b>Le mot 'that' est souvent facultatif</b>après un verbe introducteur comme 'said' ou 'told', le mot 'that' peut être omis sans changer le sens de la phrase, surtout à l'oral. 'He said he was happy' et 'He said that he was happy' sont tous les deux corrects.</div>
   </div>
 
   <div class="cours c1">
     <div class="clbl">📖 La concordance des temps (backshift)</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Quand le verbe introducteur (say, tell, ask...) est au PASSE, tous les temps de la phrase rapportee doivent RECULER d un cran vers le passe. C est la règle la plus importante du discours indirect, appelee backshift.</p>
-    <span class="form f1">présent simple -&gt; Preterit</span>
+    <p style="font-size:.89rem;margin-bottom:8px">Quand le verbe introducteur (say, tell, ask...) est au PASSÉ, tous les temps de la phrase rapportée doivent RECULER d'un cran vers le passé. C'est la règle la plus importante du discours indirect, appelée backshift.</p>
+    <span class="form f1">présent simple -&gt; Prétérit</span>
     <span class="form f1">présent perfect -&gt; Past perfect</span>
-    <span class="form f1">Preterit -&gt; Past perfect</span>
+    <span class="form f1">Prétérit -&gt; Past perfect</span>
     <span class="form f1">will -&gt; would</span>
     <span class="form f1">can -&gt; could</span>
     <table class="ctbl">
@@ -330,7 +330,7 @@ window.onload=()=>showTab('t1');
 
   <div class="cours c1">
     <div class="clbl">📖 Le cas particulier du verbe introducteur au présent</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Si le verbe introducteur est au présent (say, tells, asks...), alors AUCUN changement de temps n est nécessaire : le temps de la phrase rapportee reste identique a celui du discours direct.</p>
+    <p style="font-size:.89rem;margin-bottom:8px">Si le verbe introducteur est au présent (say, tells, asks...), alors AUCUN changement de temps n'est nécessaire : le temps de la phrase rapportée reste identique à celui du discours direct.</p>
     <div class="ex"><b>Exemple résolu : verbe introducteur au présent</b>
 Discours direct : He says: 'I am tired.'
 Verbe introducteur 'says' au présent -&gt; pas de changement de temps
@@ -343,11 +343,11 @@ Discours indirect : He says that he is tired.</div>
     <div class="exo-hd">Q1 <span class="lvl le">Facile</span></div>
     <p>Quand le verbe introducteur (said, told...) est au passé, que doit-on faire au temps de la phrase rapportée ?</p>
     <div class="opts">
-      <label><input type="radio" name="q11" value="A"> Le faire reculer d un cran vers le passe (backshift)</label>
+      <label><input type="radio" name="q11" value="A"> Le faire reculer d'un cran vers le passé (backshift)</label>
       <label><input type="radio" name="q11" value="B"> Le laisser identique au discours direct</label>
       <label><input type="radio" name="q11" value="C"> Le mettre obligatoirement au futur</label>
     </div>
-    <button class="btn b1" onclick="check('q11','A','Quand le verbe introducteur est au passe, tous les temps de la phrase rapportee doivent reculer d un cran vers le passe : c est la règle du backshift.','t1')">Vérifier</button>
+    <button class="btn b1" onclick="check('q11','A','Quand le verbe introducteur est au passé, tous les temps de la phrase rapportée doivent reculer d’un cran vers le passé : c’est la règle du backshift.','t1')">Vérifier</button>
     <div class="res" id="q11-r"></div>
   </div>
 <div class="exo">
@@ -366,7 +366,7 @@ Discours indirect : He says that he is tired.</div>
     <div class="exo-hd">Q3 <span class="lvl lm">Intermédiaire</span></div>
     <p>Transforme au discours indirect : He said: "I am hungry." Complète : He said (that) he ___ hungry. (donne juste le verbe conjugué)</p>
     <input class="fi" id="q13-i" placeholder="Ta réponse…">
-    <button class="btn b1" onclick="checkF('q13','was','Le présent 'am' devient 'was' (preterit) au discours indirect, car le verbe introducteur 'said' est au passe.','t1')">Vérifier</button>
+    <button class="btn b1" onclick="checkF('q13','was','Le présent 'am' devient 'was' (preterit) au discours indirect, car le verbe introducteur 'said' est au passé.','t1')">Vérifier</button>
     <div class="res" id="q13-r"></div>
   </div>
 <div class="exo">
@@ -374,8 +374,8 @@ Discours indirect : He says that he is tired.</div>
     <p>Explique pourquoi la phrase 'He says: "I am tired."' devient 'He says that he is tired.' sans aucun changement de temps.</p>
     <button class="bg btn" onclick="toggle('q14')">📋 Correction</button>
     <div class="corr" id="q14">
-      <div class="s">La règle du backshift (recul des temps) ne s applique QUE lorsque le verbe introducteur (ici 'says') est au PASSE.</div>
-      <div class="s"><span class="hi">Ici, le verbe introducteur 'says' est au présent, donc aucun changement de temps n est nécessaire : le temps de la phrase rapportee ('is') reste identique a celui du discours direct ('am', simplement adapte au sujet 'he').</span></div>
+      <div class="s">La règle du backshift (recul des temps) ne s'applique QUE lorsque le verbe introducteur (ici 'says') est au PASSÉ.</div>
+      <div class="s"><span class="hi">Ici, le verbe introducteur 'says' est au présent, donc aucun changement de temps n'est nécessaire : le temps de la phrase rapportée ('is') reste identique à celui du discours direct ('am', simplement adapté au sujet 'he').</span></div>
     </div>
   </div>
 </div>
@@ -387,19 +387,19 @@ Discours indirect : He says that he is tired.</div>
 
   <div class="cours c2">
     <div class="clbl">📖 Le changement des pronoms personnels</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Au discours indirect, les pronoms personnels et possessifs changent pour s adapter au point de vue de la personne qui RAPPORTE les paroles, et non plus a celui de la personne qui les a prononcees a l origine.</p>
+    <p style="font-size:.89rem;margin-bottom:8px">Au discours indirect, les pronoms personnels et possessifs changent pour s'adapter au point de vue de la personne qui RAPPORTE les paroles, et non plus à celui de la personne qui les a prononcées à l'origine.</p>
     <span class="form f2">I -&gt; he/she (selon qui parle)</span>
-    <span class="form f2">my -&gt; his/her (attention : depend du GENRE du possesseur, pas du genre de l objet possede)</span>
+    <span class="form f2">my -&gt; his/her (attention : dépend du GENRE du possesseur, pas du genre de l'objet possède)</span>
     <div class="ex"><b>Exemple résolu : changement de pronom possessif</b>
 Mark said: 'This is my book.'
 Mark est un homme, donc 'my' devient 'his' (pas 'her').
 Discours indirect : Mark said that this was his book.</div>
-    <div class="tip"><b>Attention au piège du possessif en anglais</b>Contrairement au francais, le pronom possessif en anglais s accorde avec le GENRE DU POSSESSEUR (celui a qui appartient l objet), jamais avec le genre de l objet lui-même. Une fille qui parle de son livre (book, masculin en francais mais neutre en anglais) dira 'her book', pas 'his book'.</div>
+    <div class="tip"><b>Attention au piège du possessif en anglais</b>Contrairement au français, le pronom possessif en anglais s'accorde avec le GENRE DU POSSESSEUR (celui à qui appartient l'objet), jamais avec le genre de l'objet lui-même. Une fille qui parle de son livre (book, masculin en français mais neutre en anglais) dira 'her book', pas 'his book'.</div>
   </div>
 
   <div class="cours c2">
     <div class="clbl">📖 Le changement des expressions de temps et de lieu</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Certaines expressions de temps ou de lieu changent au discours indirect, car elles doivent rester coherentes avec le nouveau contexte de narration (le moment ou l on RAPPORTE les paroles, différent du moment ou elles ont ete PRONONCEES).</p>
+    <p style="font-size:.89rem;margin-bottom:8px">Certaines expressions de temps ou de lieu changent au discours indirect, car elles doivent rester cohérentes avec le nouveau contexte de narration (le moment où l'on RAPPORTE les paroles, différent du moment où elles ont été PRONONCÉES).</p>
     <table class="ctbl">
       <tr><th>Discours direct</th><th>Discours indirect</th></tr>
       <tr><td class="lab">today</td><td>that day</td></tr>
@@ -410,13 +410,13 @@ Discours indirect : Mark said that this was his book.</div>
     </table>
     <div class="ex"><b>Exemple résolu : changement d'expression de temps</b>
 Discours direct : 'I will call you tomorrow,' he said.
-'tomorrow' devient 'the next day' car le contexte a change (on ne parle plus au moment ou la phrase a ete dite).
+'tomorrow' devient 'the next day' car le contexte a changé (on ne parle plus au moment où la phrase a été dite).
 Discours indirect : He said that he would call me the next day.</div>
   </div>
 
   <div class="cours c2">
     <div class="clbl">📖 Rapporter une question (reported questions)</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Pour rapporter une question au discours indirect, on n utilise JAMAIS l inversion sujet-verbe (contrairement a la question directe). Pour une question fermee (oui/non), on utilise 'if' ou 'whether'.</p>
+    <p style="font-size:.89rem;margin-bottom:8px">Pour rapporter une question au discours indirect, on n'utilise JAMAIS l'inversion sujet-verbe (contrairement à la question directe). Pour une question fermée (oui/non), on utilise 'if' ou 'whether'.</p>
     <span class="form f2">Question directe : 'Are you ready?' -&gt; Question indirecte : He asked if I was ready.</span>
     <span class="form f2">Question directe avec mot interrogatif : 'Where do you live?' -&gt; He asked where I lived.</span>
   </div>
@@ -431,7 +431,7 @@ Discours indirect : He said that he would call me the next day.</div>
       <label><input type="radio" name="q21" value="B"> yesterday</label>
       <label><input type="radio" name="q21" value="C"> today</label>
     </div>
-    <button class="btn b2" onclick="check('q21','A',''Tomorrow' devient 'the next day' (ou 'the following day') au discours indirect, car le contexte temporel a change.','t2')">Vérifier</button>
+    <button class="btn b2" onclick="check('q21','A',''Tomorrow' devient 'the next day' (ou 'the following day') au discours indirect, car le contexte temporel a changé.','t2')">Vérifier</button>
     <div class="res" id="q21-r"></div>
   </div>
 <div class="div">⭐⭐ Intermédiaire</div>
@@ -440,9 +440,9 @@ Discours indirect : He said that he would call me the next day.</div>
     <p>Transforme cette question au discours indirect, en faisant attention à l'ordre des mots : She asked: 'Are you coming tonight?'</p>
     <button class="bg btn" onclick="toggle('q22')">📋 Correction</button>
     <div class="corr" id="q22">
-      <div class="s">Pour une question fermee (oui/non) au discours indirect, on utilise 'if' et on ne fait PAS d inversion sujet-verbe.</div>
-      <div class="s">On applique aussi le backshift : 'are' devient 'was' (le verbe introducteur 'asked' est au passe).</div>
-      <div class="s"><span class="hi">She asked if I was coming that night. (avec 'tonight' devenu 'that night' pour rester coherent avec le contexte)</span></div>
+      <div class="s">Pour une question fermée (oui/non) au discours indirect, on utilise 'if' et on ne fait PAS d'inversion sujet-verbe.</div>
+      <div class="s">On applique aussi le backshift : 'are' devient 'was' (le verbe introducteur 'asked' est au passé).</div>
+      <div class="s"><span class="hi">She asked if I was coming that night. (avec 'tonight' devenu 'that night' pour rester cohérent avec le contexte)</span></div>
     </div>
   </div>
 </div>
@@ -455,12 +455,12 @@ Discours indirect : He said that he would call me the next day.</div>
   <div class="div">Étude 1 — Un message transmis</div>
 <div class="exo">
     <div class="exo-hd"> <span class="lvl lm">Intermédiaire</span></div>
-    <p>Sarah a dit hier : 'I am going to the cinema tonight.' Transforme cette phrase au discours indirect avec le verbe introducteur 'Sarah said', en changeant le temps et l'expression de temps.</p>
+    <p>Sarah a dit hier : 'I am going to the cinéma tonight.' Transforme cette phrase au discours indirect avec le verbe introducteur 'Sarah said', en changeant le temps et l'expression de temps.</p>
     <button class="bg btn" onclick="toggle('pb1')">📋 Correction</button>
     <div class="corr" id="pb1">
-      <div class="s">Le verbe introducteur 'said' est au passe, donc le présent 'am going' recule vers le preterit 'was going' (backshift).</div>
-      <div class="s">'tonight' doit être adapte au nouveau contexte temporel : il devient 'that night'.</div>
-      <div class="s"><span class="hi">Sarah said that she was going to the cinema that night.</span></div>
+      <div class="s">Le verbe introducteur 'said' est au passé, donc le présent 'am going' recule vers le prétérit 'was going' (backshift).</div>
+      <div class="s">'tonight' doit être adapté au nouveau contexte temporel : il devient 'that night'.</div>
+      <div class="s"><span class="hi">Sarah said that she was going to the cinéma that night.</span></div>
     </div>
   </div>
 <div class="div">Étude 2 — Rapporter les propos d'un ami</div>
@@ -470,8 +470,8 @@ Discours indirect : He said that he would call me the next day.</div>
     <button class="bg btn" onclick="toggle('pb2')">📋 Correction</button>
     <div class="corr" id="pb2">
       <div class="s">'can't' devient 'couldn't' (backshift du modal 'can' vers 'could').</div>
-      <div class="s">'have' (présent) devient 'had' (preterit).</div>
-      <div class="s"><span class="hi">Tom told me that he couldn't come to my party because he had too much homework. (noter aussi que 'your' devient 'my', puisque c est maintenant moi qui rapporte les paroles)</span></div>
+      <div class="s">'have' (présent) devient 'had' (prétérit).</div>
+      <div class="s"><span class="hi">Tom told me that he couldn't come to my party because he had too much homework. (noter aussi que 'your' devient 'my', puisque c'est maintenant moi qui rapporte les paroles)</span></div>
     </div>
   </div>
 <div class="div">Étude 3 — Une question rapportée avec mot interrogatif</div>
@@ -480,8 +480,8 @@ Discours indirect : He said that he would call me the next day.</div>
     <p>Le professeur a demandé : 'Where did you go last weekend?' Transforme cette question au discours indirect avec 'The teacher asked me...', en faisant attention à l'ordre des mots et à la concordance des temps.</p>
     <button class="bg btn" onclick="toggle('pb3')">📋 Correction</button>
     <div class="corr" id="pb3">
-      <div class="s">Pour une question avec mot interrogatif (where), on garde ce mot mais on retire l inversion sujet-verbe : l ordre redevient sujet + verbe, comme dans une phrase affirmative.</div>
-      <div class="s">'did go' (preterit) recule vers le past perfect 'had gone' (backshift, car le verbe introducteur 'asked' est au passe).</div>
+      <div class="s">Pour une question avec mot interrogatif (where), on garde ce mot mais on retire l'inversion sujet-verbe : l'ordre redevient sujet + verbe, comme dans une phrase affirmative.</div>
+      <div class="s">'did go' (prétérit) recule vers le past perfect 'had gone' (backshift, car le verbe introducteur 'asked' est au passé).</div>
       <div class="s"><span class="hi">The teacher asked me where I had gone the previous weekend. (noter aussi 'last weekend' devenu 'the previous weekend')</span></div>
     </div>
   </div>
@@ -491,10 +491,10 @@ Discours indirect : He said that he would call me the next day.</div>
     <p>Compare ces deux phrases et identifie TOUS les changements effectués : Direct : Anna said: 'I will finish my homework here tomorrow.' Indirect : Anna said that she would finish her homework there the next day.</p>
     <button class="bg btn" onclick="toggle('pb4')">📋 Correction</button>
     <div class="corr" id="pb4">
-      <div class="s">Changement 1 : 'I' devient 'she' (pronom personnel, adapte au sujet qui parle).</div>
+      <div class="s">Changement 1 : 'I' devient 'she' (pronom personnel, adapté au sujet qui parle).</div>
       <div class="s">Changement 2 : 'will' devient 'would' (backshift du futur).</div>
-      <div class="s">Changement 3 : 'my' devient 'her' (pronom possessif, adapte au sujet).</div>
-      <div class="s"><span class="hi">Changement 4 : 'here' devient 'there' (expression de lieu adaptee au nouveau contexte). Changement 5 : 'tomorrow' devient 'the next day' (expression de temps adaptee). Cette phrase illustre bien les 5 types de changements possibles au discours indirect : temps du verbe, modal, pronom personnel, pronom possessif, et expressions de temps/lieu.</span></div>
+      <div class="s">Changement 3 : 'my' devient 'her' (pronom possessif, adapté au sujet).</div>
+      <div class="s"><span class="hi">Changement 4 : 'here' devient 'there' (expression de lieu adaptée au nouveau contexte). Changement 5 : 'tomorrow' devient 'the next day' (expression de temps adaptée). Cette phrase illustre bien les 5 types de changements possibles au discours indirect : temps du verbe, modal, pronom personnel, pronom possessif, et expressions de temps/lieu.</span></div>
     </div>
   </div>
 </div>
@@ -520,12 +520,12 @@ Discours indirect : He said that he would call me the next day.</div>
     <div class="cehd"><div class="cen cen2">Exercice 1 — Concordance des temps</div><div class="cpts cpts2">5 pts</div></div>
     
     <div class="csub">
-      <b> — 5 pts</b>Transforme au discours indirect (verbe introducteur au passe) : He said: "I am happy."
+      <b> — 5 pts</b>Transforme au discours indirect (verbe introducteur au passé) : He said: "I am happy."
       <div class="ans tall">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc1')">📋 Correction </button>
     <div class="cco" id="cc1"><div class="ccoh">✔ Correction — Barème : 2 pts changement de temps, 2 pts changement de pronom, 1 pt structure</div><div class="ccob">
-      <span class="l">Le présent 'am' recule vers le preterit 'was' (backshift, verbe introducteur au passe).</span>
+      <span class="l">Le présent 'am' recule vers le prétérit 'was' (backshift, verbe introducteur au passé).</span>
       <span class="l"><span class="hi">He said that he was happy.</span></span>
     </div></div>
   </div>
@@ -540,7 +540,7 @@ Discours indirect : He said that he would call me the next day.</div>
     <button class="btn bc1" onclick="showCorr('cc2')">📋 Correction </button>
     <div class="cco" id="cc2"><div class="ccoh">✔ Correction — Barème : 2 pts modal 'could', 2 pts possessif 'her', 1 pt structure</div><div class="ccob">
       <span class="l">'can' devient 'could' (backshift du modal).</span>
-      <span class="l">'my' devient 'her' (Lisa est une fille, le possessif s accorde au genre du possesseur).</span>
+      <span class="l">'my' devient 'her' (Lisa est une fille, le possessif s'accorde au genre du possesseur).</span>
       <span class="l"><span class="hi">Lisa said that she could use her computer.</span></span>
     </div></div>
   </div>
@@ -553,9 +553,9 @@ Discours indirect : He said that he would call me the next day.</div>
       <div class="ans xt">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc3')">📋 Correction </button>
-    <div class="cco" id="cc3"><div class="ccoh">✔ Correction — Barème : 2 pts backshift du preterit vers past perfect, 2 pts changement de 'yesterday', 2 pts structure</div><div class="ccob">
-      <span class="l">Le preterit 'visited' recule vers le past perfect 'had visited' (backshift).</span>
-      <span class="l">'yesterday' devient 'the day before' (ou 'the previous day'), coherent avec le nouveau contexte temporel.</span>
+    <div class="cco" id="cc3"><div class="ccoh">✔ Correction — Barème : 2 pts backshift du prétérit vers past perfect, 2 pts changement de 'yesterday', 2 pts structure</div><div class="ccob">
+      <span class="l">Le prétérit 'visited' recule vers le past perfect 'had visited' (backshift).</span>
+      <span class="l">'yesterday' devient 'the day before' (ou 'the previous day'), cohérent avec le nouveau contexte temporel.</span>
       <span class="l"><span class="hi">He said that he had visited Paris the day before.</span></span>
     </div></div>
   </div>
@@ -569,7 +569,7 @@ Discours indirect : He said that he would call me the next day.</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc4')">📋 Correction </button>
     <div class="cco" id="cc4"><div class="ccoh">✔ Correction — Barème : 2 pts utilisation de 'if', 2 pts ordre des mots (sans inversion)</div><div class="ccob">
-      <span class="l">Pour une question fermee (oui/non), on utilise 'if', sans inversion sujet-verbe.</span>
+      <span class="l">Pour une question fermée (oui/non), on utilise 'if', sans inversion sujet-verbe.</span>
       <span class="l"><span class="hi">She asked if I liked pizza.</span></span>
     </div></div>
   </div>

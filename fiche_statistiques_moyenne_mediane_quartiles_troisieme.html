@@ -228,7 +228,7 @@ function check(id,cor,ex,s){
   const ch=document.getElementsByName(id);let sel=null;
   for(let c of ch)if(c.checked)sel=c.value;
   const r=document.getElementById(id+'-r');
-  if(!sel){r.innerHTML="<span class='bad-l'>&#9888; Choisis une reponse !</span>";r.className='res bad';r.style.display='block';return;}
+  if(!sel){r.innerHTML="<span class='bad-l'>&#9888; Choisis une réponse !</span>";r.className='res bad';r.style.display='block';return;}
   if(ans[id])return;ans[id]=true;tot[s]++;ta++;
   if(sel===cor){sc[s]++;tc2++;r.innerHTML="<span class='ok-l'>&#10004; Correct !</span><div class='expl'>"+ex+"</div>";r.className='res ok';}
   else{r.innerHTML="<span class='bad-l'>&#10008; Incorrect. Consulte la correction.</span><div class='expl'>"+ex+"</div>";r.className='res bad';}
@@ -238,7 +238,7 @@ function checkF(id,cor,ex,s){
   const inp=document.getElementById(id+'-i'),r=document.getElementById(id+'-r');
   const val=inp.value.trim().toLowerCase().replace(/\s+/g,'').replace(/,/g,'.');
   const a=cor.split('|').map(v=>v.trim().toLowerCase().replace(/\s+/g,'').replace(/,/g,'.'));
-  if(!val){r.innerHTML="<span class='bad-l'>&#9888; Ecris ta reponse !</span>";r.className='res bad';r.style.display='block';return;}
+  if(!val){r.innerHTML="<span class='bad-l'>&#9888; Écris ta réponse !</span>";r.className='res bad';r.style.display='block';return;}
   if(ans[id])return;ans[id]=true;tot[s]++;ta++;
   if(a.includes(val)){sc[s]++;tc2++;r.innerHTML="<span class='ok-l'>&#10004; Correct !</span><div class='expl'>"+ex+"</div>";r.className='res ok';}
   else{r.innerHTML="<span class='bad-l'>&#10008; Incorrect. Consulte la correction ci-dessous.</span><div class='expl'>"+ex+"</div>";r.className='res bad';}
@@ -308,36 +308,36 @@ window.onload=()=>showTab('t1');
 
   <div class="cours c1">
     <div class="clbl">📖 La moyenne d'une série statistique</div>
-    <p style="font-size:.89rem;margin-bottom:8px">La moyenne d une serie de valeurs est obtenue en additionnant toutes les valeurs de la serie, puis en divisant cette somme par le nombre total de valeurs (l effectif total). La moyenne represente une valeur qui equilibre la serie, mais elle peut etre fortement influencee par une valeur extreme (tres grande ou tres petite).</p>
+    <p style="font-size:.89rem;margin-bottom:8px">La moyenne d'une série de valeurs est obtenue en additionnant toutes les valeurs de la série, puis en divisant cette somme par le nombre total de valeurs (l'effectif total). La moyenne représente une valeur qui équilibre la série, mais elle peut être fortement influencée par une valeur extrême (très grande ou très petite).</p>
     <span class="form f1">Moyenne = (somme de toutes les valeurs) / (effectif total)</span>
     <div class="ex"><b>Exemple résolu : moyenne de la série 12, 15, 8, 20, 15, 10, 18</b>
 On additionne toutes les valeurs : 12+15+8+20+15+10+18 = 98
-On divise par l effectif total (7 valeurs) : 98 / 7 = 14
-La moyenne de cette serie est donc 14.</div>
-    <div class="tip"><b>Attention aux valeurs extrêmes</b>La moyenne peut donner une image trompeuse d une serie si une valeur est tres eloignee des autres (par exemple un salaire tres eleve dans une serie de salaires modestes). Dans ce cas, la mediane donne souvent une meilleure idee de la valeur typique de la serie.</div>
+On divise par l'effectif total (7 valeurs) : 98 / 7 = 14
+La moyenne de cette série est donc 14.</div>
+    <div class="tip"><b>Attention aux valeurs extrêmes</b>La moyenne peut donner une image trompeuse d'une série si une valeur est très éloignée des autres (par exemple un salaire très élevé dans une série de salaires modestes). Dans ce cas, la médiane donne souvent une meilleure idée de la valeur typique de la série.</div>
   </div>
 
   <div class="cours c1">
     <div class="clbl">📖 La médiane d'une série statistique</div>
-    <p style="font-size:.89rem;margin-bottom:8px">La mediane d une serie est la valeur qui partage la serie ORDONNEE en deux groupes de meme effectif : la moitie des valeurs lui sont inferieures ou egales, l autre moitie lui sont superieures ou egales. Le calcul depend de la parite de l effectif total.</p>
+    <p style="font-size:.89rem;margin-bottom:8px">La médiane d'une série est la valeur qui partage la série ORDONNÉE en deux groupes de même effectif : la moitié des valeurs lui sont inférieures ou égales, l'autre moitié lui sont supérieures ou égales. Le calcul dépend de la parité de l'effectif total.</p>
     <div class="methode">
       <div class="mlbl">🔢 Méthode pour calculer la médiane</div>
       <ul class="steps">
-        <li>Ranger toutes les valeurs de la serie dans l ordre croissant.</li>
-        <li>Si l effectif total est impair, la mediane est la valeur qui se trouve exactement au milieu de la serie ordonnee.</li>
-        <li>Si l effectif total est pair, la mediane est la moyenne des deux valeurs centrales de la serie ordonnee.</li>
-        <li>Verifier que la moitie des valeurs sont bien inferieures ou egales a la mediane trouvee.</li>
+        <li>Ranger toutes les valeurs de la série dans l'ordre croissant.</li>
+        <li>Si l'effectif total est impair, la médiane est la valeur qui se trouve exactement au milieu de la série ordonnée.</li>
+        <li>Si l'effectif total est pair, la médiane est la moyenne des deux valeurs centrales de la série ordonnée.</li>
+        <li>Vérifier que la moitié des valeurs sont bien inférieures ou égales à la médiane trouvée.</li>
       </ul>
     </div>
     <table class="ctbl">
       <tr><th>Effectif total</th><th>Position de la médiane</th></tr>
-      <tr><td class="lab">Impair (ex: 7)</td><td>Valeur au milieu exact (4eme position sur 7)</td></tr>
-      <tr><td class="lab">Pair (ex: 6)</td><td>Moyenne des 2 valeurs centrales (3eme et 4eme sur 6)</td></tr>
+      <tr><td class="lab">Impair (ex: 7)</td><td>Valeur au milieu exact (4ème position sur 7)</td></tr>
+      <tr><td class="lab">Pair (ex: 6)</td><td>Moyenne des 2 valeurs centrales (3ème et 4ème sur 6)</td></tr>
     </table>
     <div class="ex"><b>Exemple résolu : médiane avec un effectif pair</b>
-Serie ordonnee : 4, 8, 10, 12, 15, 20 (6 valeurs, effectif pair)
-Les deux valeurs centrales sont 10 et 12 (3eme et 4eme position)
-La mediane est leur moyenne : (10+12)/2 = 11</div>
+Série ordonnée : 4, 8, 10, 12, 15, 20 (6 valeurs, effectif pair)
+Les deux valeurs centrales sont 10 et 12 (3ème et 4ème position)
+La médiane est leur moyenne : (10+12)/2 = 11</div>
   </div>
 
   <div class="pr"><div class="pb"><div class="pf pf1" id="pb-t1"></div></div><div class="pt2" id="pt-t1">0 / 0</div></div>
@@ -346,30 +346,30 @@ La mediane est leur moyenne : (10+12)/2 = 11</div>
     <div class="exo-hd">Q1 <span class="lvl le">Facile</span></div>
     <p>Comment calcule-t-on la moyenne d'une série de valeurs ?</p>
     <div class="opts">
-      <label><input type="radio" name="q11" value="A"> On additionne les valeurs et on divise par l effectif</label>
+      <label><input type="radio" name="q11" value="A"> On additionne les valeurs et on divise par l'effectif</label>
       <label><input type="radio" name="q11" value="B"> On prend la valeur du milieu de la série ordonnée</label>
-      <label><input type="radio" name="q11" value="C"> On prend la valeur la plus frequente</label>
+      <label><input type="radio" name="q11" value="C"> On prend la valeur la plus fréquente</label>
     </div>
-    <button class="btn b1" onclick="check('q11','A','La moyenne s obtient en additionnant toutes les valeurs de la serie puis en divisant cette somme par l effectif total (le nombre de valeurs).','t1')">Vérifier</button>
+    <button class="btn b1" onclick="check('q11','A','La moyenne s’obtient en additionnant toutes les valeurs de la série puis en divisant cette somme par l’effectif total (le nombre de valeurs).','t1')">Vérifier</button>
     <div class="res" id="q11-r"></div>
   </div>
 <div class="exo">
     <div class="exo-hd">Q2 <span class="lvl le">Facile</span></div>
-    <p>Calcule la moyenne de la serie de notes suivante : 8, 10, 12, 12, 14, 15, 16, 18. Donne le resultat exact (decimal si besoin, avec un point).</p>
+    <p>Calcule la moyenne de la série de notes suivante : 8, 10, 12, 12, 14, 15, 16, 18. Donne le résultat exact (décimal si besoin, avec un point).</p>
     <input class="fi" id="q12-i" placeholder="Ta réponse…">
-    <button class="btn b1" onclick="checkF('q12','13.125|13,125','On additionne toutes les notes : 8+10+12+12+14+15+16+18 = 105. On divise par l effectif (8 notes) : 105/8 = 13,125.','t1')">Vérifier</button>
+    <button class="btn b1" onclick="checkF('q12','13.125|13,125','On additionne toutes les notes : 8+10+12+12+14+15+16+18 = 105. On divise par l’effectif (8 notes) : 105/8 = 13,125.','t1')">Vérifier</button>
     <div class="res" id="q12-r"></div>
   </div>
 <div class="div">⭐⭐ Intermédiaire</div>
 <div class="exo">
     <div class="exo-hd">Q3 <span class="lvl lm">Intermédiaire</span></div>
-    <p>Calcule la mediane de la serie de notes 8, 10, 12, 12, 14, 15, 16, 18, en detaillant ta methode.</p>
+    <p>Calcule la médiane de la série de notes 8, 10, 12, 12, 14, 15, 16, 18, en détaillant ta méthode.</p>
     <button class="bg btn" onclick="toggle('q13')">📋 Correction</button>
     <div class="corr" id="q13">
-      <div class="s">La serie est deja ordonnee dans l ordre croissant, et elle contient 8 valeurs (effectif pair).</div>
-      <div class="s">Comme l effectif est pair, la mediane est la moyenne des deux valeurs centrales, qui se trouvent en 4eme et 5eme position : 12 et 14.</div>
+      <div class="s">La série est déjà ordonnée dans l'ordre croissant, et elle contient 8 valeurs (effectif pair).</div>
+      <div class="s">Comme l'effectif est pair, la médiane est la moyenne des deux valeurs centrales, qui se trouvent en 4ème et 5ème position : 12 et 14.</div>
       <div class="s">On calcule cette moyenne : (12+14)/2 = 13.</div>
-      <div class="s"><span class="hi">La mediane de cette serie est 13.</span></div>
+      <div class="s"><span class="hi">La médiane de cette série est 13.</span></div>
     </div>
   </div>
 </div>
@@ -381,30 +381,30 @@ La mediane est leur moyenne : (10+12)/2 = 11</div>
 
   <div class="cours c2">
     <div class="clbl">📖 Qu'est-ce qu'un quartile ?</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Les quartiles partagent une serie ordonnee en quatre groupes de meme effectif. Le premier quartile (note Q1) est la valeur telle qu au moins un quart des donnees lui sont inferieures ou egales. Le troisieme quartile (note Q3) est la valeur telle qu au moins trois quarts des donnees lui sont inferieures ou egales. Le deuxieme quartile correspond a la mediane.</p>
-    <span class="form f2">Q1 = mediane de la premiere moitie de la serie ordonnee (sans la mediane globale si effectif impair)</span>
-    <span class="form f2">Q3 = mediane de la seconde moitie de la serie ordonnee</span>
+    <p style="font-size:.89rem;margin-bottom:8px">Les quartiles partagent une série ordonnée en quatre groupes de même effectif. Le premier quartile (noté Q1) est la valeur telle qu'au moins un quart des données lui sont inférieures ou égales. Le troisième quartile (noté Q3) est la valeur telle qu'au moins trois quarts des données lui sont inférieures ou égales. Le deuxième quartile correspond à la médiane.</p>
+    <span class="form f2">Q1 = médiane de la première moitié de la série ordonnée (sans la médiane globale si effectif impair)</span>
+    <span class="form f2">Q3 = médiane de la seconde moitié de la série ordonnée</span>
     <div class="methode">
       <div class="mlbl">🔢 Méthode pour calculer Q1 et Q3</div>
       <ul class="steps">
-        <li>Ranger la serie dans l ordre croissant et calculer sa mediane.</li>
-        <li>Pour Q1, calculer la mediane de la premiere moitie des valeurs (celles avant la mediane globale).</li>
-        <li>Pour Q3, calculer la mediane de la seconde moitie des valeurs (celles apres la mediane globale).</li>
-        <li>L intervalle interquartile [Q1 ; Q3] contient la moitie centrale des valeurs de la serie.</li>
+        <li>Ranger la série dans l'ordre croissant et calculer sa médiane.</li>
+        <li>Pour Q1, calculer la médiane de la première moitié des valeurs (celles avant la médiane globale).</li>
+        <li>Pour Q3, calculer la médiane de la seconde moitié des valeurs (celles après la médiane globale).</li>
+        <li>L'intervalle interquartile [Q1 ; Q3] contient la moitié centrale des valeurs de la série.</li>
       </ul>
     </div>
     <div class="ex"><b>Exemple résolu : quartiles d'une série de 12 valeurs</b>
-Serie ordonnee : 5, 8, 10, 12, 14, 15, 18, 20, 22, 25, 28, 30 (12 valeurs)
-La mediane globale est la moyenne des 6eme et 7eme valeurs : (15+18)/2 = 16,5
-Q1 est la mediane des 6 premieres valeurs (5,8,10,12,14,15) : (10+12)/2 = 11
-Q3 est la mediane des 6 dernieres valeurs (18,20,22,25,28,30) : (22+25)/2 = 23,5</div>
+Série ordonnée : 5, 8, 10, 12, 14, 15, 18, 20, 22, 25, 28, 30 (12 valeurs)
+La médiane globale est la moyenne des 6ème et 7ème valeurs : (15+18)/2 = 16,5
+Q1 est la médiane des 6 premières valeurs (5,8,10,12,14,15) : (10+12)/2 = 11
+Q3 est la médiane des 6 dernières valeurs (18,20,22,25,28,30) : (22+25)/2 = 23,5</div>
   </div>
 
   <div class="cours c2">
     <div class="clbl">📖 L'étendue d'une série</div>
-    <p style="font-size:.89rem;margin-bottom:8px">L etendue d une serie est la difference entre la plus grande valeur et la plus petite valeur de la serie. Elle donne une premiere idee simple de la dispersion des donnees, mais elle est tres sensible aux valeurs extremes.</p>
-    <span class="form f2">Etendue = valeur maximale - valeur minimale</span>
-    <div class="tip"><b>Étendue vs intervalle interquartile</b>L etendue prend en compte les valeurs extremes, qui peuvent etre isolees et non representatives. L intervalle interquartile [Q1 ; Q3], lui, ignore le quart le plus bas et le quart le plus haut des valeurs : il donne une image plus fiable de la dispersion typique des donnees.</div>
+    <p style="font-size:.89rem;margin-bottom:8px">L'étendue d'une série est la différence entre la plus grande valeur et la plus petite valeur de la série. Elle donne une première idée simple de la dispersion des données, mais elle est très sensible aux valeurs extrêmes.</p>
+    <span class="form f2">Étendue = valeur maximale - valeur minimale</span>
+    <div class="tip"><b>Étendue vs intervalle interquartile</b>L'étendue prend en compte les valeurs extrêmes, qui peuvent être isolées et non représentatives. L'intervalle interquartile [Q1 ; Q3], lui, ignore le quart le plus bas et le quart le plus haut des valeurs : il donne une image plus fiable de la dispersion typique des données.</div>
   </div>
 
   <div class="pr"><div class="pb"><div class="pf pf2" id="pb-t2"></div></div><div class="pt2" id="pt-t2">0 / 0</div></div>
@@ -413,11 +413,11 @@ Q3 est la mediane des 6 dernieres valeurs (18,20,22,25,28,30) : (22+25)/2 = 23,5
     <div class="exo-hd">Q1 <span class="lvl le">Facile</span></div>
     <p>Que représente le premier quartile Q1 d'une série ?</p>
     <div class="opts">
-      <label><input type="radio" name="q21" value="A"> La valeur telle qu au moins un quart des donnees lui sont inferieures ou egales</label>
-      <label><input type="radio" name="q21" value="B"> La valeur la plus petite de la serie</label>
-      <label><input type="radio" name="q21" value="C"> La moyenne de toute la serie</label>
+      <label><input type="radio" name="q21" value="A"> La valeur telle qu'au moins un quart des données lui sont inférieures ou égales</label>
+      <label><input type="radio" name="q21" value="B"> La valeur la plus petite de la série</label>
+      <label><input type="radio" name="q21" value="C"> La moyenne de toute la série</label>
     </div>
-    <button class="btn b2" onclick="check('q21','A','Le premier quartile Q1 est la valeur telle qu au moins un quart (25%) des valeurs de la serie ordonnee lui sont inferieures ou egales.','t2')">Vérifier</button>
+    <button class="btn b2" onclick="check('q21','A','Le premier quartile Q1 est la valeur telle qu’au moins un quart (25%) des valeurs de la série ordonnée lui sont inférieures ou égales.','t2')">Vérifier</button>
     <div class="res" id="q21-r"></div>
   </div>
 <div class="div">⭐⭐ Intermédiaire</div>
@@ -426,10 +426,10 @@ Q3 est la mediane des 6 dernieres valeurs (18,20,22,25,28,30) : (22+25)/2 = 23,5
     <p>On donne la série ordonnée suivante (12 valeurs) : 5, 8, 10, 12, 14, 15, 18, 20, 22, 25, 28, 30. Calcule la médiane, Q1 et Q3 de cette série, en détaillant ta méthode.</p>
     <button class="bg btn" onclick="toggle('q22')">📋 Correction</button>
     <div class="corr" id="q22">
-      <div class="s">La serie contient 12 valeurs (effectif pair). La mediane est la moyenne des 6eme et 7eme valeurs : (15+18)/2 = 16,5.</div>
-      <div class="s">Pour Q1, on calcule la mediane des 6 premieres valeurs (5, 8, 10, 12, 14, 15) : (10+12)/2 = 11.</div>
-      <div class="s">Pour Q3, on calcule la mediane des 6 dernieres valeurs (18, 20, 22, 25, 28, 30) : (22+25)/2 = 23,5.</div>
-      <div class="s"><span class="hi">Mediane = 16,5 ; Q1 = 11 ; Q3 = 23,5.</span></div>
+      <div class="s">La série contient 12 valeurs (effectif pair). La médiane est la moyenne des 6ème et 7ème valeurs : (15+18)/2 = 16,5.</div>
+      <div class="s">Pour Q1, on calcule la médiane des 6 premières valeurs (5, 8, 10, 12, 14, 15) : (10+12)/2 = 11.</div>
+      <div class="s">Pour Q3, on calcule la médiane des 6 dernières valeurs (18, 20, 22, 25, 28, 30) : (22+25)/2 = 23,5.</div>
+      <div class="s"><span class="hi">Médiane = 16,5 ; Q1 = 11 ; Q3 = 23,5.</span></div>
     </div>
   </div>
 </div>
@@ -445,9 +445,9 @@ Q3 est la mediane des 6 dernieres valeurs (18,20,22,25,28,30) : (22+25)/2 = 23,5
     <p>Voici les notes obtenues par 9 élèves à un contrôle : 6, 8, 10, 11, 12, 13, 15, 17, 19. Calcule la moyenne et la médiane de cette série, puis compare ces deux valeurs.</p>
     <button class="bg btn" onclick="toggle('pb1')">📋 Correction</button>
     <div class="corr" id="pb1">
-      <div class="s">On calcule la moyenne en additionnant toutes les notes : 6+8+10+11+12+13+15+17+19 = 111. On divise par l effectif (9 notes) : 111/9 ≈ 12,33.</div>
-      <div class="s">La serie est deja ordonnee et contient 9 valeurs (effectif impair). La mediane est la valeur du milieu, en 5eme position : 12.</div>
-      <div class="s"><span class="hi">La moyenne (environ 12,33) et la mediane (12) sont ici assez proches, ce qui indique une serie sans valeur extreme qui perturberait la moyenne.</span></div>
+      <div class="s">On calcule la moyenne en additionnant toutes les notes : 6+8+10+11+12+13+15+17+19 = 111. On divise par l'effectif (9 notes) : 111/9 ≈ 12,33.</div>
+      <div class="s">La série est déjà ordonnée et contient 9 valeurs (effectif impair). La médiane est la valeur du milieu, en 5ème position : 12.</div>
+      <div class="s"><span class="hi">La moyenne (environ 12,33) et la médiane (12) sont ici assez proches, ce qui indique une série sans valeur extrême qui perturberait la moyenne.</span></div>
     </div>
   </div>
 <div class="div">Problème 2 — Salaires dans une entreprise</div>
@@ -457,32 +457,32 @@ Q3 est la mediane des 6 dernieres valeurs (18,20,22,25,28,30) : (22+25)/2 = 23,5
     <button class="bg btn" onclick="toggle('pb2')">📋 Correction</button>
     <div class="corr" id="pb2">
       <div class="s">On calcule la moyenne : (1800+1900+2000+2100+8000)/5 = 15800/5 = 3160 €.</div>
-      <div class="s">La serie ordonnee contient 5 valeurs (effectif impair). La mediane est la valeur du milieu, en 3eme position : 2000 €.</div>
-      <div class="s"><span class="hi">La mediane (2000 €) represente mieux le salaire typique dans cette entreprise, car la moyenne (3160 €) est fortement tiree vers le haut par le salaire tres eleve du dirigeant, qui n est pas representatif des autres employes.</span></div>
+      <div class="s">La série ordonnée contient 5 valeurs (effectif impair). La médiane est la valeur du milieu, en 3ème position : 2000 €.</div>
+      <div class="s"><span class="hi">La médiane (2000 €) représente mieux le salaire typique dans cette entreprise, car la moyenne (3160 €) est fortement tirée vers le haut par le salaire très élevé du dirigeant, qui n'est pas représentatif des autres employés.</span></div>
     </div>
   </div>
 <div class="div">Problème 3 — Températures relevées</div>
 <div class="exo">
     <div class="exo-hd"> <span class="lvl lm">Intermédiaire</span></div>
-    <p>Voici les températures maximales relevées sur 8 jours consécutifs (en °C) : 22, 25, 19, 28, 24, 26, 21, 23. Calcule l étendue de cette série de températures.</p>
+    <p>Voici les températures maximales relevées sur 8 jours consécutifs (en °C) : 22, 25, 19, 28, 24, 26, 21, 23. Calcule l'étendue de cette série de températures.</p>
     <button class="bg btn" onclick="toggle('pb3')">📋 Correction</button>
     <div class="corr" id="pb3">
-      <div class="s">Pour calculer l etendue, on cherche d abord la valeur maximale et la valeur minimale de la serie.</div>
+      <div class="s">Pour calculer l'étendue, on cherche d'abord la valeur maximale et la valeur minimale de la série.</div>
       <div class="s">La valeur maximale est 28 °C, la valeur minimale est 19 °C.</div>
-      <div class="s">L etendue est la difference entre ces deux valeurs : 28 - 19 = 9.</div>
-      <div class="s"><span class="hi">L etendue de cette serie de temperatures est de 9 °C.</span></div>
+      <div class="s">L'étendue est la différence entre ces deux valeurs : 28 - 19 = 9.</div>
+      <div class="s"><span class="hi">L'étendue de cette série de températures est de 9 °C.</span></div>
     </div>
   </div>
 <div class="div">Problème 4 — Tailles d'une équipe sportive</div>
 <div class="exo">
     <div class="exo-hd"> <span class="lvl lh">Avancé</span></div>
-    <p>Une équipe de basketball compte 12 joueurs dont les tailles en cm, une fois classées dans l ordre croissant, sont : 175, 178, 180, 182, 184, 186, 188, 190, 192, 195, 198, 205. Calcule la médiane, Q1 et Q3 de cette série de tailles.</p>
+    <p>Une équipe de basketball compte 12 joueurs dont les tailles en cm, une fois classées dans l'ordre croissant, sont : 175, 178, 180, 182, 184, 186, 188, 190, 192, 195, 198, 205. Calcule la médiane, Q1 et Q3 de cette série de tailles.</p>
     <button class="bg btn" onclick="toggle('pb4')">📋 Correction</button>
     <div class="corr" id="pb4">
-      <div class="s">La serie contient 12 valeurs (effectif pair). La mediane est la moyenne des 6eme et 7eme valeurs : (186+188)/2 = 187.</div>
-      <div class="s">Pour Q1, on calcule la mediane des 6 premieres valeurs (175, 178, 180, 182, 184, 186) : (180+182)/2 = 181.</div>
-      <div class="s">Pour Q3, on calcule la mediane des 6 dernieres valeurs (188, 190, 192, 195, 198, 205) : (192+195)/2 = 193,5.</div>
-      <div class="s"><span class="hi">Mediane = 187 cm ; Q1 = 181 cm ; Q3 = 193,5 cm.</span></div>
+      <div class="s">La série contient 12 valeurs (effectif pair). La médiane est la moyenne des 6ème et 7ème valeurs : (186+188)/2 = 187.</div>
+      <div class="s">Pour Q1, on calcule la médiane des 6 premières valeurs (175, 178, 180, 182, 184, 186) : (180+182)/2 = 181.</div>
+      <div class="s">Pour Q3, on calcule la médiane des 6 dernières valeurs (188, 190, 192, 195, 198, 205) : (192+195)/2 = 193,5.</div>
+      <div class="s"><span class="hi">Médiane = 187 cm ; Q1 = 181 cm ; Q3 = 193,5 cm.</span></div>
     </div>
   </div>
 </div>
@@ -508,14 +508,14 @@ Q3 est la mediane des 6 dernieres valeurs (18,20,22,25,28,30) : (22+25)/2 = 23,5
     <div class="cehd"><div class="cen cen2">Exercice 1 — Moyenne</div><div class="cpts cpts2">4 pts</div></div>
     
     <div class="csub">
-      <b> — 4 pts</b>Calcule la moyenne de la serie suivante : 14, 16, 9, 20, 11, 18, 13. Detaille ton calcul.
+      <b> — 4 pts</b>Calcule la moyenne de la série suivante : 14, 16, 9, 20, 11, 18, 13. Détaille ton calcul.
       <div class="ans tall">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc1')">📋 Correction </button>
     <div class="cco" id="cc1"><div class="ccoh">✔ Correction — Barème : 2 pts calcul de la somme, 2 pts division</div><div class="ccob">
       <span class="l">On additionne toutes les valeurs : 14+16+9+20+11+18+13 = 101.</span>
-      <span class="l">On divise par l effectif total (7 valeurs) : 101/7 ≈ 14,43.</span>
-      <span class="l"><span class="hi">La moyenne de cette serie est environ 14,43.</span></span>
+      <span class="l">On divise par l'effectif total (7 valeurs) : 101/7 ≈ 14,43.</span>
+      <span class="l"><span class="hi">La moyenne de cette série est environ 14,43.</span></span>
     </div></div>
   </div>
 
@@ -523,15 +523,15 @@ Q3 est la mediane des 6 dernieres valeurs (18,20,22,25,28,30) : (22+25)/2 = 23,5
     <div class="cehd"><div class="cen cen2">Exercice 2 — Médiane</div><div class="cpts cpts2">5 pts</div></div>
     
     <div class="csub">
-      <b> — 5 pts</b>Calcule la mediane de la serie ordonnee suivante : 3, 7, 9, 12, 15, 18. Detaille ta methode (l effectif est-il pair ou impair ?).
+      <b> — 5 pts</b>Calcule la médiane de la série ordonnée suivante : 3, 7, 9, 12, 15, 18. Détaille ta méthode (l'effectif est-il pair ou impair ?).
       <div class="ans tall">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc2')">📋 Correction </button>
-    <div class="cco" id="cc2"><div class="ccoh">✔ Correction — Barème : 2 pts identification de la parite, 3 pts calcul</div><div class="ccob">
-      <span class="l">La serie contient 6 valeurs, l effectif est donc pair.</span>
-      <span class="l">La mediane est la moyenne des deux valeurs centrales, situees en 3eme et 4eme position : 9 et 12.</span>
+    <div class="cco" id="cc2"><div class="ccoh">✔ Correction — Barème : 2 pts identification de la parité, 3 pts calcul</div><div class="ccob">
+      <span class="l">La série contient 6 valeurs, l'effectif est donc pair.</span>
+      <span class="l">La médiane est la moyenne des deux valeurs centrales, situées en 3ème et 4ème position : 9 et 12.</span>
       <span class="l">On calcule : (9+12)/2 = 10,5.</span>
-      <span class="l"><span class="hi">La mediane de cette serie est 10,5.</span></span>
+      <span class="l"><span class="hi">La médiane de cette série est 10,5.</span></span>
     </div></div>
   </div>
 
@@ -539,15 +539,15 @@ Q3 est la mediane des 6 dernieres valeurs (18,20,22,25,28,30) : (22+25)/2 = 23,5
     <div class="cehd"><div class="cen cen2">Exercice 3 — Quartiles</div><div class="cpts cpts2">8 pts</div></div>
     
     <div class="csub">
-      <b> — 8 pts</b>On donne la serie ordonnee de 10 valeurs suivante : 4, 6, 9, 11, 13, 15, 17, 19, 22, 25. Calcule la mediane, Q1 et Q3 de cette serie.
+      <b> — 8 pts</b>On donne la série ordonnée de 10 valeurs suivante : 4, 6, 9, 11, 13, 15, 17, 19, 22, 25. Calcule la médiane, Q1 et Q3 de cette série.
       <div class="ans xt">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc3')">📋 Correction </button>
-    <div class="cco" id="cc3"><div class="ccoh">✔ Correction — Barème : 2 pts mediane, 3 pts Q1, 3 pts Q3</div><div class="ccob">
-      <span class="l">La serie contient 10 valeurs (effectif pair). La mediane est la moyenne des 5eme et 6eme valeurs : (13+15)/2 = 14.</span>
-      <span class="l">Pour Q1, on calcule la mediane des 5 premieres valeurs (4, 6, 9, 11, 13) : la valeur du milieu est 9.</span>
-      <span class="l">Pour Q3, on calcule la mediane des 5 dernieres valeurs (15, 17, 19, 22, 25) : la valeur du milieu est 19.</span>
-      <span class="l"><span class="hi">Mediane = 14 ; Q1 = 9 ; Q3 = 19.</span></span>
+    <div class="cco" id="cc3"><div class="ccoh">✔ Correction — Barème : 2 pts médiane, 3 pts Q1, 3 pts Q3</div><div class="ccob">
+      <span class="l">La série contient 10 valeurs (effectif pair). La médiane est la moyenne des 5ème et 6ème valeurs : (13+15)/2 = 14.</span>
+      <span class="l">Pour Q1, on calcule la médiane des 5 premières valeurs (4, 6, 9, 11, 13) : la valeur du milieu est 9.</span>
+      <span class="l">Pour Q3, on calcule la médiane des 5 dernières valeurs (15, 17, 19, 22, 25) : la valeur du milieu est 19.</span>
+      <span class="l"><span class="hi">Médiane = 14 ; Q1 = 9 ; Q3 = 19.</span></span>
     </div></div>
   </div>
 
@@ -555,13 +555,13 @@ Q3 est la mediane des 6 dernieres valeurs (18,20,22,25,28,30) : (22+25)/2 = 23,5
     <div class="cehd"><div class="cen cen2">Exercice 4 — Problème avec étendue</div><div class="cpts cpts2">3 pts</div></div>
     
     <div class="csub">
-      <b> — 3 pts</b>Un magasin relève ses ventes quotidiennes (en nombre d articles) sur une semaine : 45, 52, 38, 60, 41, 55, 48. Calcule l etendue de cette serie de ventes.
+      <b> — 3 pts</b>Un magasin relève ses ventes quotidiennes (en nombre d'articles) sur une semaine : 45, 52, 38, 60, 41, 55, 48. Calcule l'étendue de cette série de ventes.
       <div class="ans tall">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc4')">📋 Correction </button>
     <div class="cco" id="cc4"><div class="ccoh">✔ Correction — Barème : 1 pt identification max/min, 2 pts calcul</div><div class="ccob">
-      <span class="l">La valeur maximale de la serie est 60, la valeur minimale est 38.</span>
-      <span class="l"><span class="hi">L etendue est 60 - 38 = 22 articles.</span></span>
+      <span class="l">La valeur maximale de la série est 60, la valeur minimale est 38.</span>
+      <span class="l"><span class="hi">L'étendue est 60 - 38 = 22 articles.</span></span>
     </div></div>
   </div>
 </div>

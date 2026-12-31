@@ -228,7 +228,7 @@ function check(id,cor,ex,s){
   const ch=document.getElementsByName(id);let sel=null;
   for(let c of ch)if(c.checked)sel=c.value;
   const r=document.getElementById(id+'-r');
-  if(!sel){r.innerHTML="<span class='bad-l'>&#9888; Choisis une reponse !</span>";r.className='res bad';r.style.display='block';return;}
+  if(!sel){r.innerHTML="<span class='bad-l'>&#9888; Choisis une réponse !</span>";r.className='res bad';r.style.display='block';return;}
   if(ans[id])return;ans[id]=true;tot[s]++;ta++;
   if(sel===cor){sc[s]++;tc2++;r.innerHTML="<span class='ok-l'>&#10004; Correct !</span><div class='expl'>"+ex+"</div>";r.className='res ok';}
   else{r.innerHTML="<span class='bad-l'>&#10008; Incorrect. Consulte la correction.</span><div class='expl'>"+ex+"</div>";r.className='res bad';}
@@ -238,7 +238,7 @@ function checkF(id,cor,ex,s){
   const inp=document.getElementById(id+'-i'),r=document.getElementById(id+'-r');
   const val=inp.value.trim().toLowerCase().replace(/\s+/g,'').replace(/,/g,'.');
   const a=cor.split('|').map(v=>v.trim().toLowerCase().replace(/\s+/g,'').replace(/,/g,'.'));
-  if(!val){r.innerHTML="<span class='bad-l'>&#9888; Ecris ta reponse !</span>";r.className='res bad';r.style.display='block';return;}
+  if(!val){r.innerHTML="<span class='bad-l'>&#9888; Écris ta réponse !</span>";r.className='res bad';r.style.display='block';return;}
   if(ans[id])return;ans[id]=true;tot[s]++;ta++;
   if(a.includes(val)){sc[s]++;tc2++;r.innerHTML="<span class='ok-l'>&#10004; Correct !</span><div class='expl'>"+ex+"</div>";r.className='res ok';}
   else{r.innerHTML="<span class='bad-l'>&#10008; Incorrect. Consulte la correction ci-dessous.</span><div class='expl'>"+ex+"</div>";r.className='res bad';}
@@ -308,31 +308,31 @@ window.onload=()=>showTab('t1');
 
   <div class="cours c1">
     <div class="clbl">📖 Puissances de 10 positives et négatives</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Une puissance de 10 est le resultat de la multiplication repetee de 10 par lui meme. Pour un exposant positif n, 10 puissance n s ecrit avec un 1 suivi de n zeros. Pour un exposant negatif, 10 puissance moins n est egal a 1 divise par 10 puissance n, ce qui donne un nombre decimal tres petit.</p>
+    <p style="font-size:.89rem;margin-bottom:8px">Une puissance de 10 est le résultat de la multiplication répétée de 10 par lui même. Pour un exposant positif n, 10 puissance n s'écrit avec un 1 suivi de n zéros. Pour un exposant négatif, 10 puissance moins n est égal à 1 divisé par 10 puissance n, ce qui donne un nombre décimal très petit.</p>
     <span class="form f1">10 puissance n = 10 x 10 x ... x 10 (n facteurs), pour n positif</span>
     <span class="form f1">10 puissance moins n = 1 / (10 puissance n)</span>
     <table class="ctbl">
-      <tr><th>Ecriture</th><th>Valeur decimale</th></tr>
+      <tr><th>Écriture</th><th>Valeur décimale</th></tr>
       <tr><td class="lab">10 puissance 3</td><td>1 000</td></tr>
       <tr><td class="lab">10 puissance 0</td><td>1</td></tr>
       <tr><td class="lab">10 puissance moins 2</td><td>0,01</td></tr>
       <tr><td class="lab">10 puissance moins 4</td><td>0,0001</td></tr>
     </table>
-    <div class="tip"><b>Retenir le sens du zero</b>Pour un exposant positif n, on decale la virgule de n rangs vers la droite. Pour un exposant negatif, on decale la virgule de n rangs vers la gauche. Le signe de l exposant indique donc la direction du decalage, pas le signe du nombre lui meme (qui reste toujours positif pour une puissance de 10).</div>
+    <div class="tip"><b>Retenir le sens du zéro</b>Pour un exposant positif n, on décale la virgule de n rangs vers la droite. Pour un exposant négatif, on décale la virgule de n rangs vers la gauche. Le signe de l'exposant indique donc la direction du décalage, pas le signe du nombre lui même (qui reste toujours positif pour une puissance de 10).</div>
   </div>
 
   <div class="cours c1">
     <div class="clbl">📖 Règles de calcul sur les puissances</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Trois regles permettent de simplifier des calculs avec des puissances de meme base, sans avoir a calculer chaque puissance separement.</p>
+    <p style="font-size:.89rem;margin-bottom:8px">Trois règles permettent de simplifier des calculs avec des puissances de même base, sans avoir à calculer chaque puissance séparément.</p>
     <span class="form f1">Produit : 10 puissance a x 10 puissance b = 10 puissance (a+b)</span>
     <span class="form f1">Quotient : 10 puissance a / 10 puissance b = 10 puissance (a-b)</span>
     <span class="form f1">Puissance de puissance : (10 puissance a) puissance b = 10 puissance (a x b)</span>
     <div class="methode">
       <div class="mlbl">🔢 Méthode pour simplifier une expression avec des puissances</div>
       <ul class="steps">
-        <li>Reperer les puissances de 10 presentes et identifier l operation entre elles (produit, quotient, puissance de puissance).</li>
-        <li>Appliquer la regle correspondante en additionnant, soustrayant ou multipliant les exposants selon le cas.</li>
-        <li>Calculer separement le produit des nombres non decimaux (les coefficients).</li>
+        <li>Repérer les puissances de 10 présentes et identifier l'opération entre elles (produit, quotient, puissance de puissance).</li>
+        <li>Appliquer la règle correspondante en additionnant, soustrayant ou multipliant les exposants selon le cas.</li>
+        <li>Calculer séparément le produit des nombres non décimaux (les coefficients).</li>
         <li>Combiner le coefficient obtenu avec la puissance de 10 finale.</li>
       </ul>
     </div>
@@ -351,25 +351,25 @@ On additionne les exposants : 3 + (-2) = 1
       <label><input type="radio" name="q11" value="B"> 1000</label>
       <label><input type="radio" name="q11" value="C"> -1000</label>
     </div>
-    <button class="btn b1" onclick="check('q11','A','10 puissance moins 3 est egal a 1 divise par 10 puissance 3, soit 1/1000 = 0,001. Une puissance de 10 est toujours positive, meme avec un exposant negatif.','t1')">Vérifier</button>
+    <button class="btn b1" onclick="check('q11','A','10 puissance moins 3 est égal à 1 divisé par 10 puissance 3, soit 1/1000 = 0,001. Une puissance de 10 est toujours positive, même avec un exposant négatif.','t1')">Vérifier</button>
     <div class="res" id="q11-r"></div>
   </div>
 <div class="exo">
     <div class="exo-hd">Q2 <span class="lvl le">Facile</span></div>
-    <p>Simplifie l expression (10 puissance 4) puissance 2 sous la forme d une seule puissance de 10. Donne uniquement l exposant.</p>
+    <p>Simplifie l'expression (10 puissance 4) puissance 2 sous la forme d'une seule puissance de 10. Donne uniquement l'exposant.</p>
     <input class="fi" id="q12-i" placeholder="Ta réponse…">
-    <button class="btn b1" onclick="checkF('q12','8','D apres la regle de la puissance de puissance, on multiplie les exposants : 4 x 2 = 8. Donc (10 puissance 4) puissance 2 = 10 puissance 8.','t1')">Vérifier</button>
+    <button class="btn b1" onclick="checkF('q12','8','D’après la règle de la puissance de puissance, on multiplie les exposants : 4 x 2 = 8. Donc (10 puissance 4) puissance 2 = 10 puissance 8.','t1')">Vérifier</button>
     <div class="res" id="q12-r"></div>
   </div>
 <div class="div">⭐⭐ Intermédiaire</div>
 <div class="exo">
     <div class="exo-hd">Q3 <span class="lvl lm">Intermédiaire</span></div>
-    <p>Simplifie l expression (10 puissance 2) puissance 3 x 10 puissance moins 4, en detaillant chaque etape.</p>
+    <p>Simplifie l'expression (10 puissance 2) puissance 3 x 10 puissance moins 4, en détaillant chaque étape.</p>
     <button class="bg btn" onclick="toggle('q13')">📋 Correction</button>
     <div class="corr" id="q13">
-      <div class="s">On calcule d abord la puissance de puissance : (10 puissance 2) puissance 3 = 10 puissance (2x3) = 10 puissance 6.</div>
-      <div class="s">On multiplie ensuite ce resultat par 10 puissance moins 4, en additionnant les exposants : 10 puissance 6 x 10 puissance moins 4 = 10 puissance (6-4) = 10 puissance 2.</div>
-      <div class="s"><span class="hi">Le resultat simplifie est 10 puissance 2, soit 100.</span></div>
+      <div class="s">On calcule d'abord la puissance de puissance : (10 puissance 2) puissance 3 = 10 puissance (2x3) = 10 puissance 6.</div>
+      <div class="s">On multiplie ensuite ce résultat par 10 puissance moins 4, en additionnant les exposants : 10 puissance 6 x 10 puissance moins 4 = 10 puissance (6-4) = 10 puissance 2.</div>
+      <div class="s"><span class="hi">Le résultat simplifie est 10 puissance 2, soit 100.</span></div>
     </div>
   </div>
 </div>
@@ -381,62 +381,62 @@ On additionne les exposants : 3 + (-2) = 1
 
   <div class="cours c2">
     <div class="clbl">📖 Définition de la notation scientifique</div>
-    <p style="font-size:.89rem;margin-bottom:8px">La notation scientifique permet d ecrire n importe quel nombre sous la forme d un produit d un nombre decimal compris entre 1 (inclus) et 10 (exclu) par une puissance de 10. Cette ecriture est tres utile pour comparer facilement des nombres tres grands ou tres petits, comme des distances astronomiques ou des tailles de particules.</p>
-    <span class="form f2">Forme generale : m x 10 puissance n, avec 1 &lt;= m &lt; 10 et n un nombre entier</span>
+    <p style="font-size:.89rem;margin-bottom:8px">La notation scientifique permet d'écrire n'importe quel nombre sous la forme d'un produit d'un nombre décimal compris entre 1 (inclus) et 10 (exclu) par une puissance de 10. Cette écriture est très utile pour comparer facilement des nombres très grands ou très petits, comme des distances astronomiques ou des tailles de particules.</p>
+    <span class="form f2">Forme générale : m x 10 puissance n, avec 1 &lt;= m &lt; 10 et n un nombre entier</span>
     <div class="methode">
       <div class="mlbl">🔢 Méthode pour écrire un nombre en notation scientifique</div>
       <ul class="steps">
-        <li>Deplacer la virgule du nombre de facon a obtenir un seul chiffre non nul avant la virgule (le nombre m doit etre compris entre 1 et 10).</li>
-        <li>Compter le nombre de rangs dont la virgule a ete deplacee : ce nombre devient la valeur absolue de l exposant.</li>
-        <li>Si la virgule a ete deplacee vers la gauche (nombre initialement grand), l exposant est positif.</li>
-        <li>Si la virgule a ete deplacee vers la droite (nombre initialement petit, inferieur a 1), l exposant est negatif.</li>
+        <li>Déplacer la virgule du nombre de façon à obtenir un seul chiffre non nul avant la virgule (le nombre m doit être compris entre 1 et 10).</li>
+        <li>Compter le nombre de rangs dont la virgule a été déplacée : ce nombre devient la valeur absolue de l'exposant.</li>
+        <li>Si la virgule a été déplacée vers la gauche (nombre initialement grand), l'exposant est positif.</li>
+        <li>Si la virgule a été déplacée vers la droite (nombre initialement petit, inférieur à 1), l'exposant est négatif.</li>
       </ul>
     </div>
     <div class="ex"><b>Exemple résolu : écrire 458,59 en notation scientifique</b>
-On deplace la virgule de 2 rangs vers la gauche pour obtenir 4,5859 (un seul chiffre avant la virgule).
-Comme la virgule a ete deplacee vers la gauche, l exposant est positif : 458,59 = 4,5859 x 10 puissance 2</div>
-    <div class="tip"><b>Piège fréquent</b>Le nombre m doit toujours etre compris entre 1 et 10 (1 inclus, 10 exclu). Une ecriture comme 45,9 x 10 puissance 1 n est PAS une notation scientifique correcte, meme si elle donne la bonne valeur : il faut ecrire 4,59 x 10 puissance 2.</div>
+On déplace la virgule de 2 rangs vers la gauche pour obtenir 4,5859 (un seul chiffre avant la virgule).
+Comme la virgule a été déplacée vers la gauche, l'exposant est positif : 458,59 = 4,5859 x 10 puissance 2</div>
+    <div class="tip"><b>Piège fréquent</b>Le nombre m doit toujours être compris entre 1 et 10 (1 inclus, 10 exclu). Une écriture comme 45,9 x 10 puissance 1 n'est PAS une notation scientifique correcte, même si elle donne la bonne valeur : il faut écrire 4,59 x 10 puissance 2.</div>
   </div>
 
   <div class="cours c2">
     <div class="clbl">📖 Un exemple avec un petit nombre</div>
-    <p style="font-size:.89rem;margin-bottom:8px">La meme methode s applique aux nombres inferieurs a 1, mais la virgule se deplace alors vers la droite et l exposant devient negatif.</p>
+    <p style="font-size:.89rem;margin-bottom:8px">La même méthode s'applique aux nombres inférieurs à 1, mais la virgule se déplace alors vers la droite et l'exposant devient négatif.</p>
     <table class="ctbl">
       <tr><th>Domaine</th><th>Grandeur</th><th>Notation scientifique</th></tr>
       <tr><td class="lab">Astronomie</td><td>Distance Terre-Soleil</td><td>1,5 x 10 puissance 8 km</td></tr>
-      <tr><td class="lab">Biologie</td><td>Taille d une bacterie</td><td>2 x 10 puissance moins 6 m</td></tr>
+      <tr><td class="lab">Biologie</td><td>Taille d'une bactérie</td><td>2 x 10 puissance moins 6 m</td></tr>
     </table>
     <div class="ex"><b>Exemple résolu : écrire 0,00258 en notation scientifique</b>
-On deplace la virgule de 3 rangs vers la droite pour obtenir 2,58 (un seul chiffre avant la virgule).
-Comme la virgule a ete deplacee vers la droite, l exposant est negatif : 0,00258 = 2,58 x 10 puissance moins 3</div>
+On déplace la virgule de 3 rangs vers la droite pour obtenir 2,58 (un seul chiffre avant la virgule).
+Comme la virgule a été déplacée vers la droite, l'exposant est négatif : 0,00258 = 2,58 x 10 puissance moins 3</div>
   </div>
 
   <div class="pr"><div class="pb"><div class="pf pf2" id="pb-t2"></div></div><div class="pt2" id="pt-t2">0 / 0</div></div>
   <div class="div">⭐ Facile</div>
 <div class="exo">
     <div class="exo-hd">Q1 <span class="lvl le">Facile</span></div>
-    <p>Quelle est l écriture en notation scientifique de 3200 ?</p>
+    <p>Quelle est l'écriture en notation scientifique de 3200 ?</p>
     <div class="opts">
       <label><input type="radio" name="q21" value="A"> 3,2 x 10 puissance 3</label>
       <label><input type="radio" name="q21" value="B"> 32 x 10 puissance 2</label>
       <label><input type="radio" name="q21" value="C"> 3,2 x 10 puissance 2</label>
     </div>
-    <button class="btn b2" onclick="check('q21','A','On deplace la virgule de 3 rangs vers la gauche pour obtenir 3,2 (un chiffre avant la virgule). L exposant est donc 3, positif car le nombre initial est grand : 3200 = 3,2 x 10 puissance 3.','t2')">Vérifier</button>
+    <button class="btn b2" onclick="check('q21','A','On déplace la virgule de 3 rangs vers la gauche pour obtenir 3,2 (un chiffre avant la virgule). L’exposant est donc 3, positif car le nombre initial est grand : 3200 = 3,2 x 10 puissance 3.','t2')">Vérifier</button>
     <div class="res" id="q21-r"></div>
   </div>
 <div class="div">⭐⭐ Intermédiaire</div>
 <div class="exo">
     <div class="exo-hd">Q2 <span class="lvl lm">Intermédiaire</span></div>
-    <p>Calcule A = 15 x (10 puissance 7) puissance 2 x 3 x 10 puissance moins 9, en donnant le resultat en notation scientifique et en detaillant chaque etape.</p>
+    <p>Calcule A = 15 x (10 puissance 7) puissance 2 x 3 x 10 puissance moins 9, en donnant le résultat en notation scientifique et en détaillant chaque étape.</p>
     <button class="bg btn" onclick="toggle('q22')">📋 Correction</button>
     <div class="corr" id="q22">
-      <div class="s">On simplifie d abord la puissance de puissance : (10 puissance 7) puissance 2 = 10 puissance 14.</div>
-      <div class="s">On regroupe les coefficients numeriques d un cote et les puissances de 10 de l autre : A = (15 x 3) x (10 puissance 14 x 10 puissance moins 9).</div>
+      <div class="s">On simplifie d'abord la puissance de puissance : (10 puissance 7) puissance 2 = 10 puissance 14.</div>
+      <div class="s">On regroupe les coefficients numériques d'un côté et les puissances de 10 de l'autre : A = (15 x 3) x (10 puissance 14 x 10 puissance moins 9).</div>
       <div class="s">On calcule le coefficient : 15 x 3 = 45.</div>
       <div class="s">On calcule la puissance de 10 en additionnant les exposants : 10 puissance 14 x 10 puissance moins 9 = 10 puissance 5.</div>
-      <div class="s">On obtient A = 45 x 10 puissance 5, ce qui n est pas encore en notation scientifique car 45 n est pas compris entre 1 et 10.</div>
+      <div class="s">On obtient A = 45 x 10 puissance 5, ce qui n'est pas encore en notation scientifique car 45 n'est pas compris entre 1 et 10.</div>
       <div class="s">On ajuste : 45 = 4,5 x 10, donc A = 4,5 x 10 x 10 puissance 5 = 4,5 x 10 puissance 6.</div>
-      <div class="s"><span class="hi">Le resultat final en notation scientifique est A = 4,5 x 10 puissance 6.</span></div>
+      <div class="s"><span class="hi">Le résultat final en notation scientifique est A = 4,5 x 10 puissance 6.</span></div>
     </div>
   </div>
 </div>
@@ -449,51 +449,51 @@ Comme la virgule a ete deplacee vers la droite, l exposant est negatif : 0,00258
   <div class="div">Problème 1 — La masse d'un atome</div>
 <div class="exo">
     <div class="exo-hd"> <span class="lvl lm">Intermédiaire</span></div>
-    <p>La masse d un atome d hydrogene est d environ 0,00000000000000000000000167 gramme. Ecris cette masse en notation scientifique.</p>
+    <p>La masse d'un atome d'hydrogène est d'environ 0,00000000000000000000000167 gramme. Écris cette masse en notation scientifique.</p>
     <button class="bg btn" onclick="toggle('pb1')">📋 Correction</button>
     <div class="corr" id="pb1">
-      <div class="s">On compte le nombre de rangs dont il faut deplacer la virgule vers la droite pour obtenir un seul chiffre non nul avant la virgule (ici 1).</div>
-      <div class="s">En comptant precisement les zeros apres la virgule, on trouve qu il faut deplacer la virgule de 24 rangs vers la droite.</div>
-      <div class="s">Comme la virgule est deplacee vers la droite, l exposant est negatif.</div>
-      <div class="s"><span class="hi">La masse de l atome d hydrogene s ecrit donc environ 1,67 x 10 puissance moins 24 gramme.</span></div>
+      <div class="s">On compte le nombre de rangs dont il faut déplacer la virgule vers la droite pour obtenir un seul chiffre non nul avant la virgule (ici 1).</div>
+      <div class="s">En comptant précisément les zéros après la virgule, on trouve qu'il faut déplacer la virgule de 24 rangs vers la droite.</div>
+      <div class="s">Comme la virgule est déplacée vers la droite, l'exposant est négatif.</div>
+      <div class="s"><span class="hi">La masse de l'atome d'hydrogène s'écrit donc environ 1,67 x 10 puissance moins 24 gramme.</span></div>
     </div>
   </div>
 <div class="div">Problème 2 — Le budget d'une commune</div>
 <div class="exo">
     <div class="exo-hd"> <span class="lvl lm">Intermédiaire</span></div>
-    <p>Une commune dispose d un budget annuel de 4 500 000 euros. Elle prevoit de repartir ce budget en 3 projets identiques. Exprime le budget total en notation scientifique, puis calcule le budget de chaque projet.</p>
+    <p>Une commune dispose d'un budget annuel de 4 500 000 euros. Elle prévoit de répartir ce budget en 3 projets identiques. Exprime le budget total en notation scientifique, puis calcule le budget de chaque projet.</p>
     <button class="bg btn" onclick="toggle('pb2')">📋 Correction</button>
     <div class="corr" id="pb2">
-      <div class="s">On ecrit d abord le budget total en notation scientifique : 4 500 000 = 4,5 x 10 puissance 6 euros.</div>
-      <div class="s">Pour repartir ce budget en 3 projets identiques, on divise par 3 : 4 500 000 / 3 = 1 500 000 euros par projet.</div>
-      <div class="s"><span class="hi">Le budget total est 4,5 x 10 puissance 6 euros, et chaque projet recoit 1 500 000 euros, soit 1,5 x 10 puissance 6 euros.</span></div>
+      <div class="s">On écrit d'abord le budget total en notation scientifique : 4 500 000 = 4,5 x 10 puissance 6 euros.</div>
+      <div class="s">Pour répartir ce budget en 3 projets identiques, on divise par 3 : 4 500 000 / 3 = 1 500 000 euros par projet.</div>
+      <div class="s"><span class="hi">Le budget total est 4,5 x 10 puissance 6 euros, et chaque projet reçoit 1 500 000 euros, soit 1,5 x 10 puissance 6 euros.</span></div>
     </div>
   </div>
 <div class="div">Problème 3 — Vitesse de la lumière</div>
 <div class="exo">
     <div class="exo-hd"> <span class="lvl lh">Avancé</span></div>
-    <p>La lumiere parcourt environ 3 x 10 puissance 8 metres en une seconde. Calcule la distance parcourue par la lumiere en une journee complete (24 heures), en donnant le resultat en notation scientifique. On rappelle qu il y a 86 400 secondes dans une journee.</p>
+    <p>La lumière parcourt environ 3 x 10 puissance 8 mètres en une seconde. Calcule la distance parcourue par la lumière en une journée complète (24 heures), en donnant le résultat en notation scientifique. On rappelle qu'il y a 86 400 secondes dans une journée.</p>
     <button class="bg btn" onclick="toggle('pb3')">📋 Correction</button>
     <div class="corr" id="pb3">
-      <div class="s">On multiplie la vitesse de la lumiere par le nombre de secondes dans une journee : distance = 3 x 10 puissance 8 x 86 400.</div>
-      <div class="s">On ecrit d abord 86 400 en notation scientifique : 86 400 = 8,64 x 10 puissance 4.</div>
+      <div class="s">On multiplie la vitesse de la lumière par le nombre de secondes dans une journée : distance = 3 x 10 puissance 8 x 86 400.</div>
+      <div class="s">On écrit d'abord 86 400 en notation scientifique : 86 400 = 8,64 x 10 puissance 4.</div>
       <div class="s">On regroupe les coefficients et les puissances de 10 : distance = (3 x 8,64) x (10 puissance 8 x 10 puissance 4).</div>
       <div class="s">On calcule le coefficient : 3 x 8,64 = 25,92.</div>
       <div class="s">On calcule la puissance de 10 : 10 puissance 8 x 10 puissance 4 = 10 puissance 12.</div>
-      <div class="s">On obtient 25,92 x 10 puissance 12, que l on ajuste en notation scientifique : 25,92 = 2,592 x 10, donc distance = 2,592 x 10 puissance 13.</div>
-      <div class="s"><span class="hi">La lumiere parcourt environ 2,592 x 10 puissance 13 metres en une journee.</span></div>
+      <div class="s">On obtient 25,92 x 10 puissance 12, que l'on ajuste en notation scientifique : 25,92 = 2,592 x 10, donc distance = 2,592 x 10 puissance 13.</div>
+      <div class="s"><span class="hi">La lumière parcourt environ 2,592 x 10 puissance 13 mètres en une journée.</span></div>
     </div>
   </div>
 <div class="div">Problème 4 — Comparer deux quantités</div>
 <div class="exo">
     <div class="exo-hd"> <span class="lvl lm">Intermédiaire</span></div>
-    <p>Un ordinateur A a une memoire de 2,5 x 10 puissance 11 octets. Un ordinateur B a une memoire de 250 000 000 000 octets. Ces deux ordinateurs ont-ils la meme capacite de memoire ? Justifie ta reponse en convertissant les deux valeurs dans la meme ecriture.</p>
+    <p>Un ordinateur A a une mémoire de 2,5 x 10 puissance 11 octets. Un ordinateur B a une mémoire de 250 000 000 000 octets. Ces deux ordinateurs ont-ils la même capacité de mémoire ? Justifie ta réponse en convertissant les deux valeurs dans la même écriture.</p>
     <button class="bg btn" onclick="toggle('pb4')">📋 Correction</button>
     <div class="corr" id="pb4">
-      <div class="s">On convertit la memoire de l ordinateur B en notation scientifique : 250 000 000 000 = 2,5 x 10 puissance 11 octets.</div>
-      <div class="s">On compare cette valeur a celle de l ordinateur A : 2,5 x 10 puissance 11 octets.</div>
+      <div class="s">On convertit la mémoire de l'ordinateur B en notation scientifique : 250 000 000 000 = 2,5 x 10 puissance 11 octets.</div>
+      <div class="s">On compare cette valeur à celle de l'ordinateur A : 2,5 x 10 puissance 11 octets.</div>
       <div class="s">Les deux valeurs sont identiques.</div>
-      <div class="s"><span class="hi">Les deux ordinateurs ont exactement la meme capacite de memoire, soit 2,5 x 10 puissance 11 octets, meme si les nombres etaient ecrits differemment au depart.</span></div>
+      <div class="s"><span class="hi">Les deux ordinateurs ont exactement la même capacité de mémoire, soit 2,5 x 10 puissance 11 octets, même si les nombres étaient écrits différemment au départ.</span></div>
     </div>
   </div>
 </div>
@@ -519,14 +519,14 @@ Comme la virgule a ete deplacee vers la droite, l exposant est negatif : 0,00258
     <div class="cehd"><div class="cen cen2">Exercice 1 — Calcul de puissances</div><div class="cpts cpts2">4 pts</div></div>
     
     <div class="csub">
-      <b> — 4 pts</b>Calcule et donne le resultat sous la forme d une seule puissance de 10 : a) 10 puissance 5 x 10 puissance moins 2  b) (10 puissance 3) puissance 4
+      <b> — 4 pts</b>Calcule et donne le résultat sous la forme d'une seule puissance de 10 : a) 10 puissance 5 x 10 puissance moins 2  b) (10 puissance 3) puissance 4
       <div class="ans tall">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc1')">📋 Correction </button>
     <div class="cco" id="cc1"><div class="ccoh">✔ Correction — Barème : 2 pts par calcul juste</div><div class="ccob">
       <span class="l">a) On additionne les exposants : 5 + (-2) = 3, donc 10 puissance 5 x 10 puissance moins 2 = 10 puissance 3.</span>
       <span class="l">b) On multiplie les exposants : 3 x 4 = 12, donc (10 puissance 3) puissance 4 = 10 puissance 12.</span>
-      <span class="l"><span class="hi">Resultats : a) 10 puissance 3   b) 10 puissance 12</span></span>
+      <span class="l"><span class="hi">Résultats : a) 10 puissance 3   b) 10 puissance 12</span></span>
     </div></div>
   </div>
 
@@ -534,14 +534,14 @@ Comme la virgule a ete deplacee vers la droite, l exposant est negatif : 0,00258
     <div class="cehd"><div class="cen cen2">Exercice 2 — Notation scientifique</div><div class="cpts cpts2">6 pts</div></div>
     
     <div class="csub">
-      <b> — 6 pts</b>Ecris les nombres suivants en notation scientifique : a) 6 250 000  b) 0,000047
+      <b> — 6 pts</b>Écris les nombres suivants en notation scientifique : a) 6 250 000  b) 0,000047
       <div class="ans tall">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc2')">📋 Correction </button>
-    <div class="cco" id="cc2"><div class="ccoh">✔ Correction — Barème : 3 pts par conversion (deplacement de virgule + exposant correct)</div><div class="ccob">
-      <span class="l">a) On deplace la virgule de 6 rangs vers la gauche pour obtenir 6,25. L exposant est positif car le nombre est grand : 6 250 000 = 6,25 x 10 puissance 6.</span>
-      <span class="l">b) On deplace la virgule de 5 rangs vers la droite pour obtenir 4,7. L exposant est negatif car le nombre est petit : 0,000047 = 4,7 x 10 puissance moins 5.</span>
-      <span class="l"><span class="hi">Resultats : a) 6,25 x 10 puissance 6   b) 4,7 x 10 puissance moins 5</span></span>
+    <div class="cco" id="cc2"><div class="ccoh">✔ Correction — Barème : 3 pts par conversion (déplacement de virgule + exposant correct)</div><div class="ccob">
+      <span class="l">a) On déplace la virgule de 6 rangs vers la gauche pour obtenir 6,25. L'exposant est positif car le nombre est grand : 6 250 000 = 6,25 x 10 puissance 6.</span>
+      <span class="l">b) On déplace la virgule de 5 rangs vers la droite pour obtenir 4,7. L'exposant est négatif car le nombre est petit : 0,000047 = 4,7 x 10 puissance moins 5.</span>
+      <span class="l"><span class="hi">Résultats : a) 6,25 x 10 puissance 6   b) 4,7 x 10 puissance moins 5</span></span>
     </div></div>
   </div>
 
@@ -549,16 +549,16 @@ Comme la virgule a ete deplacee vers la droite, l exposant est negatif : 0,00258
     <div class="cehd"><div class="cen cen2">Exercice 3 — Calcul combiné</div><div class="cpts cpts2">6 pts</div></div>
     
     <div class="csub">
-      <b> — 6 pts</b>Calcule B = 4 x 10 puissance moins 3 x 5 x 10 puissance 8, en detaillant les etapes et en donnant le resultat en notation scientifique.
+      <b> — 6 pts</b>Calcule B = 4 x 10 puissance moins 3 x 5 x 10 puissance 8, en détaillant les étapes et en donnant le résultat en notation scientifique.
       <div class="ans xt">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc3')">📋 Correction </button>
     <div class="cco" id="cc3"><div class="ccoh">✔ Correction — Barème : 2 pts regroupement, 2 pts calcul du coefficient, 2 pts calcul de la puissance et ajustement</div><div class="ccob">
-      <span class="l">On regroupe les coefficients numeriques d un cote et les puissances de 10 de l autre : B = (4 x 5) x (10 puissance moins 3 x 10 puissance 8).</span>
+      <span class="l">On regroupe les coefficients numériques d'un côté et les puissances de 10 de l'autre : B = (4 x 5) x (10 puissance moins 3 x 10 puissance 8).</span>
       <span class="l">On calcule le coefficient : 4 x 5 = 20.</span>
       <span class="l">On calcule la puissance de 10 en additionnant les exposants : moins 3 + 8 = 5, donc 10 puissance moins 3 x 10 puissance 8 = 10 puissance 5.</span>
-      <span class="l">On obtient B = 20 x 10 puissance 5, qu il faut ajuster car 20 n est pas compris entre 1 et 10 : 20 = 2 x 10, donc B = 2 x 10 puissance 6.</span>
-      <span class="l"><span class="hi">Le resultat final est B = 2 x 10 puissance 6.</span></span>
+      <span class="l">On obtient B = 20 x 10 puissance 5, qu'il faut ajuster car 20 n'est pas compris entre 1 et 10 : 20 = 2 x 10, donc B = 2 x 10 puissance 6.</span>
+      <span class="l"><span class="hi">Le résultat final est B = 2 x 10 puissance 6.</span></span>
     </div></div>
   </div>
 
@@ -566,15 +566,15 @@ Comme la virgule a ete deplacee vers la droite, l exposant est negatif : 0,00258
     <div class="cehd"><div class="cen cen2">Exercice 4 — Problème concret</div><div class="cpts cpts2">5 pts</div></div>
     
     <div class="csub">
-      <b> — 5 pts</b>Une entreprise produit 3,2 x 10 puissance 4 objets par jour. Calcule le nombre d objets produits en 100 jours, en donnant le resultat en notation scientifique.
+      <b> — 5 pts</b>Une entreprise produit 3,2 x 10 puissance 4 objets par jour. Calcule le nombre d'objets produits en 100 jours, en donnant le résultat en notation scientifique.
       <div class="ans tall">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc4')">📋 Correction </button>
-    <div class="cco" id="cc4"><div class="ccoh">✔ Correction — Barème : 2 pts mise en equation, 3 pts calcul et ecriture scientifique</div><div class="ccob">
-      <span class="l">On multiplie la production journaliere par le nombre de jours : total = 3,2 x 10 puissance 4 x 100.</span>
-      <span class="l">On ecrit 100 en notation scientifique : 100 = 10 puissance 2.</span>
+    <div class="cco" id="cc4"><div class="ccoh">✔ Correction — Barème : 2 pts mise en équation, 3 pts calcul et écriture scientifique</div><div class="ccob">
+      <span class="l">On multiplie la production journalière par le nombre de jours : total = 3,2 x 10 puissance 4 x 100.</span>
+      <span class="l">On écrit 100 en notation scientifique : 100 = 10 puissance 2.</span>
       <span class="l">On calcule : total = 3,2 x 10 puissance 4 x 10 puissance 2 = 3,2 x 10 puissance 6.</span>
-      <span class="l"><span class="hi">L entreprise produit 3,2 x 10 puissance 6 objets en 100 jours.</span></span>
+      <span class="l"><span class="hi">L'entreprise produit 3,2 x 10 puissance 6 objets en 100 jours.</span></span>
     </div></div>
   </div>
 </div>

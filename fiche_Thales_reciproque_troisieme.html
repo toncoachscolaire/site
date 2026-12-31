@@ -228,7 +228,7 @@ function check(id,cor,ex,s){
   const ch=document.getElementsByName(id);let sel=null;
   for(let c of ch)if(c.checked)sel=c.value;
   const r=document.getElementById(id+'-r');
-  if(!sel){r.innerHTML="<span class='bad-l'>&#9888; Choisis une reponse !</span>";r.className='res bad';r.style.display='block';return;}
+  if(!sel){r.innerHTML="<span class='bad-l'>&#9888; Choisis une réponse !</span>";r.className='res bad';r.style.display='block';return;}
   if(ans[id])return;ans[id]=true;tot[s]++;ta++;
   if(sel===cor){sc[s]++;tc2++;r.innerHTML="<span class='ok-l'>&#10004; Correct !</span><div class='expl'>"+ex+"</div>";r.className='res ok';}
   else{r.innerHTML="<span class='bad-l'>&#10008; Incorrect. Consulte la correction.</span><div class='expl'>"+ex+"</div>";r.className='res bad';}
@@ -238,7 +238,7 @@ function checkF(id,cor,ex,s){
   const inp=document.getElementById(id+'-i'),r=document.getElementById(id+'-r');
   const val=inp.value.trim().toLowerCase().replace(/\s+/g,'').replace(/,/g,'.');
   const a=cor.split('|').map(v=>v.trim().toLowerCase().replace(/\s+/g,'').replace(/,/g,'.'));
-  if(!val){r.innerHTML="<span class='bad-l'>&#9888; Ecris ta reponse !</span>";r.className='res bad';r.style.display='block';return;}
+  if(!val){r.innerHTML="<span class='bad-l'>&#9888; Écris ta réponse !</span>";r.className='res bad';r.style.display='block';return;}
   if(ans[id])return;ans[id]=true;tot[s]++;ta++;
   if(a.includes(val)){sc[s]++;tc2++;r.innerHTML="<span class='ok-l'>&#10004; Correct !</span><div class='expl'>"+ex+"</div>";r.className='res ok';}
   else{r.innerHTML="<span class='bad-l'>&#10008; Incorrect. Consulte la correction ci-dessous.</span><div class='expl'>"+ex+"</div>";r.className='res bad';}
@@ -309,21 +309,21 @@ window.onload=()=>showTab('t1');
 
   <div class="cours c1">
     <div class="clbl">📖 À quoi sert le théorème de Thalès ?</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Le theoreme de Thales permet de calculer une longueur manquante dans une figure, lorsque deux droites secantes sont coupees par deux droites paralleles. C est l un des theoremes les plus utilises au brevet, avec celui de Pythagore.</p>
-    <div class="pt">"On utilise le theoreme de Thales chaque fois qu on connait des droites paralleles et qu il manque une longueur a calculer dans la figure."</div>
+    <p style="font-size:.89rem;margin-bottom:8px">Le théorème de Thalès permet de calculer une longueur manquante dans une figure, lorsque deux droites sécantes sont coupées par deux droites parallèles. C'est l'un des théorèmes les plus utilisés au brevet, avec celui de Pythagore.</p>
+    <div class="pt">"On utilise le théorème de Thalès chaque fois qu'on connaît des droites parallèles et qu'il manque une longueur à calculer dans la figure."</div>
   </div>
 
   <div class="cours c1">
     <div class="clbl">📖 Énoncé du théorème</div>
-    <p style="font-size:.89rem;margin-bottom:8px">On considere deux droites (AB) et (AC) secantes en A. Si D appartient a la droite (AB), E appartient a la droite (AC), et si les droites (DE) et (BC) sont paralleles, alors les longueurs des cotes des deux triangles ADE et ABC sont proportionnelles.</p>
+    <p style="font-size:.89rem;margin-bottom:8px">On considère deux droites (AB) et (AC) sécantes en A. Si D'appartient à la droite (AB), E appartient à la droite (AC), et si les droites (DE) et (BC) sont parallèles, alors les longueurs des côtés des deux triangles ADE et ABC sont proportionnelles.</p>
     <span class="form f1">AD/AB = AE/AC = DE/BC</span>
     <table class="ctbl">
-      <tr><th>Configuration</th><th>Points alignes</th><th>Ou trouver le parallelisme</th></tr>
-      <tr><td class="lab">Triangle (points emboites)</td><td>A,D,B et A,E,C</td><td>(DE) parallele a (BC), donnee dans l enonce</td></tr>
-      <tr><td class="lab">Papillon (points croises)</td><td>D,A,B et E,A,C (croise en A)</td><td>(DE) parallele a (BC), meme formule</td></tr>
+      <tr><th>Configuration</th><th>Points alignés</th><th>Ou trouver le parallélisme</th></tr>
+      <tr><td class="lab">Triangle (points emboîtés)</td><td>A,D,B et A,E,C</td><td>(DE) parallèle à (BC), donnée dans l'énoncé</td></tr>
+      <tr><td class="lab">Papillon (points croisés)</td><td>D,A,B et E,A,C (croisé en A)</td><td>(DE) parallèle à (BC), même formule</td></tr>
     </table>
-    <div class="tip"><b>Piège fréquent</b>Le rapport se lit toujours depuis le sommet commun A. Ne jamais melanger un cote du petit triangle avec un cote different du grand triangle : AD va avec AB (meme droite), AE va avec AC (meme droite).</div>
-    <div class="pt">"Les droites (AB) et (AC) sont secantes en A, et les droites (DE) et (BC) sont paralleles. D apres le theoreme de Thales, on a AD/AB = AE/AC = DE/BC."</div>
+    <div class="tip"><b>Piège fréquent</b>Le rapport se lit toujours depuis le sommet commun A. Ne jamais mélanger un côté du petit triangle avec un côté différent du grand triangle : AD va avec AB (même droite), AE va avec AC (même droite).</div>
+    <div class="pt">"Les droites (AB) et (AC) sont sécantes en A, et les droites (DE) et (BC) sont parallèles. D'après le théorème de Thalès, on a AD/AB = AE/AC = DE/BC."</div>
   </div>
 
   <div class="cours c1">
@@ -331,40 +331,40 @@ window.onload=()=>showTab('t1');
     <div class="methode">
       <div class="mlbl">🔢 Méthode en 4 étapes</div>
       <ul class="steps">
-        <li>Verifier que les droites sont bien secantes en un point commun, et que le parallelisme est donne ou deja demontre</li>
-        <li>Ecrire l egalite des trois rapports donnee par le theoreme de Thales</li>
-        <li>Identifier les longueurs connues et la longueur inconnue dans cette egalite</li>
-        <li>Isoler l inconnue par un produit en croix, puis calculer</li>
+        <li>Vérifier que les droites sont bien sécantes en un point commun, et que le parallélisme est donné ou déjà démontre</li>
+        <li>Écrire l'égalité des trois rapports donnée par le théorème de Thalès</li>
+        <li>Identifier les longueurs connues et la longueur inconnue dans cette égalité</li>
+        <li>Isoler l'inconnue par un produit en croix, puis calculer</li>
       </ul>
     </div>
     <div class="ex"><b>Exemple résolu — calculer AC et DE</b>
-Donnees : AD=6cm, AB=9cm, AE=8cm, BC=12cm, (DE)//(BC)
-On ecrit : AD/AB = AE/AC = DE/BC, soit 6/9 = 8/AC = DE/12
+Données : AD=6cm, AB=9cm, AE=8cm, BC=12cm, (DE)//(BC)
+On écrit : AD/AB = AE/AC = DE/BC, soit 6/9 = 8/AC = DE/12
 Pour AC : 6/9 = 8/AC donc AC = (8x9)/6 = 12 cm
 Pour DE : 6/9 = DE/12 donc DE = (6x12)/9 = 8 cm</div>
   </div>
 
   <div class="cours c1">
     <div class="clbl">📖 Application concrète : mesurer sans grimper</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Le theoreme de Thales permet de calculer la hauteur d un objet trop grand pour etre mesure directement, comme un arbre, grâce aux ombres portees par le soleil (les rayons du soleil sont consideres comme paralleles).</p>
+    <p style="font-size:.89rem;margin-bottom:8px">Le théorème de Thalès permet de calculer la hauteur d'un objet trop grand pour être mesuré directement, comme un arbre, grâce aux ombres portées par le soleil (les rayons du soleil sont considérés comme parallèles).</p>
     <div class="ex"><b>Exemple — hauteur d'un arbre par les ombres</b>
-Un baton de 1,5 m plante verticalement projette une ombre de 2 m
-Au meme moment, un arbre projette une ombre de 12 m
-Les rayons du soleil etant paralleles, on applique Thales : 1,5/h = 2/12
-h = (1,5 x 12)/2 = 9 m : l arbre mesure 9 metres</div>
+Un bâton de 1,5 m planté verticalement projette une ombre de 2 m
+Au même moment, un arbre projette une ombre de 12 m
+Les rayons du soleil étant parallèles, on applique Thalès : 1,5/h = 2/12
+h = (1,5 x 12)/2 = 9 m : l'arbre mesure 9 mètres</div>
   </div>
 
   <div class="pr"><div class="pb"><div class="pf pf1" id="pb-t1"></div></div><div class="pt2" id="pt-t1">0 / 0</div></div>
   <div class="div">⭐ Facile</div>
 <div class="exo">
     <div class="exo-hd">Q1 <span class="lvl le">Facile</span></div>
-    <p>Dans un triangle ABC, D appartient à [AB] et E appartient à [AC], avec (DE) parallèle à (BC). Quelle égalité donne le théorème de Thalès ?</p>
+    <p>Dans un triangle ABC, D'appartient à [AB] et E appartient à [AC], avec (DE) parallèle à (BC). Quelle égalité donne le théorème de Thalès ?</p>
     <div class="opts">
       <label><input type="radio" name="q11" value="A"> AD/AB = AE/AC = DE/BC</label>
       <label><input type="radio" name="q11" value="B"> AD x AB = AE x AC</label>
       <label><input type="radio" name="q11" value="C"> AD + AB = AE + AC</label>
     </div>
-    <button class="btn b1" onclick="check('q11','A','Le theoreme de Thales donne l egalite de trois rapports de longueurs, tous lus depuis le sommet commun A : AD/AB = AE/AC = DE/BC.','t1')">Vérifier</button>
+    <button class="btn b1" onclick="check('q11','A','Le théorème de Thalès donne l’égalité de trois rapports de longueurs, tous lus depuis le sommet commun A : AD/AB = AE/AC = DE/BC.','t1')">Vérifier</button>
     <div class="res" id="q11-r"></div>
   </div>
 <div class="exo">
@@ -372,20 +372,20 @@ h = (1,5 x 12)/2 = 9 m : l arbre mesure 9 metres</div>
     <div class="ctx">Dans un triangle ABC, D sur [AB] et E sur [AC], avec (DE)//(BC). On donne AD=6cm, AB=9cm, AC=12cm.</div>
     <p>Calcule la longueur AE (en cm, sans unité dans la réponse).</p>
     <input class="fi" id="q12-i" placeholder="Ta réponse…">
-    <button class="btn b1" onclick="checkF('q12','8','D apres Thales : AD/AB = AE/AC, soit 6/9 = AE/12, donc AE = (6x12)/9 = 8 cm.','t1')">Vérifier</button>
+    <button class="btn b1" onclick="checkF('q12','8','D’après Thalès : AD/AB = AE/AC, soit 6/9 = AE/12, donc AE = (6x12)/9 = 8 cm.','t1')">Vérifier</button>
     <div class="res" id="q12-r"></div>
   </div>
 <div class="div">⭐⭐ Intermédiaire</div>
 <div class="exo">
     <div class="exo-hd">Q3 <span class="lvl lm">Intermédiaire</span></div>
-    <div class="ctx">Un poteau de 2 m de haut projette une ombre de 3 m. Au meme moment, un immeuble projette une ombre de 45 m.</div>
+    <div class="ctx">Un poteau de 2 m de haut projette une ombre de 3 m. Au même moment, un immeuble projette une ombre de 45 m.</div>
     <p>Calcule la hauteur de l'immeuble, en détaillant la méthode.</p>
     <button class="bg btn" onclick="toggle('q13')">📋 Correction</button>
     <div class="corr" id="q13">
-      <div class="s">Les rayons du soleil etant paralleles, on peut appliquer le theoreme de Thales avec le poteau et l immeuble.</div>
+      <div class="s">Les rayons du soleil étant parallèles, on peut appliquer le théorème de Thalès avec le poteau et l'immeuble.</div>
       <div class="s">On pose le rapport : hauteur poteau / ombre poteau = hauteur immeuble / ombre immeuble, soit 2/3 = h/45</div>
-      <div class="s">On isole h par produit en croix : h = (2 x 45)/3 = <span class="hi">30 metres</span></div>
-      <div class="s">L immeuble mesure 30 metres.</div>
+      <div class="s">On isole h par produit en croix : h = (2 x 45)/3 = <span class="hi">30 mètres</span></div>
+      <div class="s">L'immeuble mesure 30 mètres.</div>
     </div>
   </div>
 </div>
@@ -397,23 +397,23 @@ h = (1,5 x 12)/2 = 9 m : l arbre mesure 9 metres</div>
 
   <div class="cours c2">
     <div class="clbl">📖 À quoi sert la réciproque ?</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Le theoreme de Thales permet de calculer une longueur quand on sait deja que deux droites sont paralleles. La reciproque fait l inverse : elle permet de PROUVER que deux droites sont paralleles, a partir de longueurs connues.</p>
-    <div class="pt">"On utilise la reciproque du theoreme de Thales quand on nous demande de demontrer un parallelisme, et jamais pour calculer une longueur."</div>
+    <p style="font-size:.89rem;margin-bottom:8px">Le théorème de Thalès permet de calculer une longueur quand on sait déjà que deux droites sont parallèles. La réciproque fait l'inverse : elle permet de PROUVER que deux droites sont parallèles, à partir de longueurs connues.</p>
+    <div class="pt">"On utilise la réciproque du théorème de Thalès quand on nous demande de démontrer un parallélisme, et jamais pour calculer une longueur."</div>
   </div>
 
   <div class="cours c2">
     <div class="clbl">📖 Énoncé de la réciproque</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Dans la configuration de Thales, si les rapports AD/AB et AE/AC sont egaux, et si les points sont alignes dans le meme ordre (A,D,B et A,E,C), alors les droites (DE) et (BC) sont paralleles.</p>
-    <span class="form f2">Si AD/AB = AE/AC (memes rapports) alors (DE) // (BC)</span>
+    <p style="font-size:.89rem;margin-bottom:8px">Dans la configuration de Thalès, si les rapports AD/AB et AE/AC sont égaux, et si les points sont alignés dans le même ordre (A,D,B et A,E,C), alors les droites (DE) et (BC) sont parallèles.</p>
+    <span class="form f2">Si AD/AB = AE/AC (mêmes rapports) alors (DE) // (BC)</span>
     <div class="methode">
       <div class="mlbl">🔢 Méthode en 3 étapes</div>
       <ul class="steps">
-        <li>Calculer separement les deux rapports AD/AB et AE/AC</li>
-        <li>Comparer les deux resultats obtenus</li>
-        <li>Conclure : rapports egaux -&gt; droites paralleles ; rapports differents -&gt; droites non paralleles</li>
+        <li>Calculer séparément les deux rapports AD/AB et AE/AC</li>
+        <li>Comparer les deux résultats obtenus</li>
+        <li>Conclure : rapports égaux -&gt; droites parallèles ; rapports différents -&gt; droites non parallèles</li>
       </ul>
     </div>
-    <div class="tip"><b>Erreur fréquente à éviter</b>La reciproque exige aussi que les points soient alignes DANS LE MEME ORDRE sur chaque droite (A,D,B et A,E,C). Sans cette condition d alignement, on ne peut pas conclure meme si les rapports sont egaux.</div>
+    <div class="tip"><b>Erreur fréquente à éviter</b>La réciproque exige aussi que les points soient alignés DANS LE MÊME ORDRE sur chaque droite (A,D,B et A,E,C). Sans cette condition d'alignement, on ne peut pas conclure même si les rapports sont égaux.</div>
   </div>
 
   <div class="cours c2">
@@ -437,7 +437,7 @@ Les rapports sont égaux et les points A, D, B et A, E, C sont alignés dans le 
       <label><input type="radio" name="q21" value="B"> Que le triangle est rectangle</label>
       <label><input type="radio" name="q21" value="C"> Que les longueurs sont en centimètres</label>
     </div>
-    <button class="btn b2" onclick="check('q21','A','La reciproque de Thales exige deux conditions : l egalite des rapports ET l alignement des points dans le meme ordre sur chaque droite. Sans cette deuxieme condition, la reciproque ne peut pas s appliquer.','t2')">Vérifier</button>
+    <button class="btn b2" onclick="check('q21','A','La réciproque de Thalès exige deux conditions : l’égalité des rapports ET l’alignement des points dans le même ordre sur chaque droite. Sans cette deuxième condition, la réciproque ne peut pas s’appliquer.','t2')">Vérifier</button>
     <div class="res" id="q21-r"></div>
   </div>
 <div class="div">⭐⭐ Intermédiaire</div>
@@ -449,7 +449,7 @@ Les rapports sont égaux et les points A, D, B et A, E, C sont alignés dans le 
     <div class="corr" id="q22">
       <div class="s">On calcule AD/AB = 4/6 = 2/3 (environ 0,667)</div>
       <div class="s">On calcule AE/AC = 5/8 = 0,625</div>
-      <div class="s">Comme 2/3 est different de 5/8 (0,667 ≠ 0,625), les rapports ne sont pas egaux.</div>
+      <div class="s">Comme 2/3 est différent de 5/8 (0,667 ≠ 0,625), les rapports ne sont pas égaux.</div>
       <div class="s"><span class="hi">Les droites (DE) et (BC) ne sont donc PAS parallèles</span>, d'après la contraposée du théorème de Thalès.</div>
     </div>
   </div>
@@ -466,11 +466,11 @@ Les rapports sont égaux et les points A, D, B et A, E, C sont alignés dans le 
     <p>Deux droites (BM) et (PC) sont sécantes en A, avec (BP) parallèle à (MC). On donne : AB=7cm, AM=4cm, AP=6cm. Calcule la longueur AC.</p>
     <button class="bg btn" onclick="toggle('pb1')">📋 Correction</button>
     <div class="corr" id="pb1">
-      <div class="s">Les droites (BM) et (PC) sont secantes en A. Comme (BP) est parallele a (MC), on peut appliquer le theoreme de Thales dans la configuration papillon, en ecrivant les rapports depuis le sommet commun A.</div>
-      <div class="s">Le theoreme de Thales donne : AB/AM = AP/AC (on associe chaque côté du triangle ABP au côté correspondant du triangle AMC, tous deux partant de A ; ici ABP est le plus grand des deux, donc ces rapports sont supérieurs à 1).</div>
+      <div class="s">Les droites (BM) et (PC) sont sécantes en A. Comme (BP) est parallèle à (MC), on peut appliquer le théorème de Thalès dans la configuration papillon, en écrivant les rapports depuis le sommet commun A.</div>
+      <div class="s">Le théorème de Thalès donne : AB/AM = AP/AC (on associe chaque côté du triangle ABP au côté correspondant du triangle AMC, tous deux partant de A ; ici ABP est le plus grand des deux, donc ces rapports sont supérieurs à 1).</div>
       <div class="s">On remplace par les valeurs connues : 7/4 = 6/AC</div>
-      <div class="s">On resout par produit en croix : AC = (6 x 4)/7</div>
-      <div class="s"><span class="hi">AC = 24/7 ≈ 3,43 cm</span> (on peut arrondir au centieme, ou laisser la fraction exacte 24/7 cm selon la consigne du professeur).</div>
+      <div class="s">On résout par produit en croix : AC = (6 x 4)/7</div>
+      <div class="s"><span class="hi">AC = 24/7 ≈ 3,43 cm</span> (on peut arrondir au centième, ou laisser la fraction exacte 24/7 cm selon la consigne du professeur).</div>
     </div>
   </div>
 <div class="div">Problème 2 — Agrandir une photo</div>
@@ -479,9 +479,9 @@ Les rapports sont égaux et les points A, D, B et A, E, C sont alignés dans le 
     <p>Une photo rectangulaire mesure 10 cm de largeur et 15 cm de hauteur. On souhaite l'agrandir en conservant les mêmes proportions (pour ne pas la déformer), de façon à obtenir une largeur de 18 cm. Calcule la hauteur de la photo agrandie.</p>
     <button class="bg btn" onclick="toggle('pb2')">📋 Correction</button>
     <div class="corr" id="pb2">
-      <div class="s">Conserver les proportions d une photo lors d un agrandissement revient a appliquer une situation de proportionnalite, exactement comme dans la configuration du theoreme de Thales : le rapport largeur/hauteur doit rester constant.</div>
-      <div class="s">On pose le rapport de proportionnalite entre la largeur et la hauteur : largeur originale / hauteur originale = largeur agrandie / hauteur agrandie, soit 10/15 = 18/h.</div>
-      <div class="s">On resout par produit en croix : 10 x h = 15 x 18, donc h = (15 x 18)/10</div>
+      <div class="s">Conserver les proportions d'une photo lors d'un agrandissement revient à appliquer une situation de proportionnalité, exactement comme dans la configuration du théorème de Thalès : le rapport largeur/hauteur doit rester constant.</div>
+      <div class="s">On pose le rapport de proportionnalité entre la largeur et la hauteur : largeur originale / hauteur originale = largeur agrandie / hauteur agrandie, soit 10/15 = 18/h.</div>
+      <div class="s">On résout par produit en croix : 10 x h = 15 x 18, donc h = (15 x 18)/10</div>
       <div class="s"><span class="hi">h = 270/10 = 27 cm</span>. La photo agrandie mesure 18 cm de largeur sur 27 cm de hauteur.</div>
     </div>
   </div>
@@ -491,24 +491,24 @@ Les rapports sont égaux et les points A, D, B et A, E, C sont alignés dans le 
     <p>Dans un triangle EFG, le point H appartient au segment [EF] et le point I appartient au segment [EG]. On donne : EH=3cm, EF=7,5cm, EI=4cm, EG=10cm. Les droites (HI) et (FG) sont-elles parallèles ? Rédige une réponse complète et justifiée.</p>
     <button class="bg btn" onclick="toggle('pb3')">📋 Correction</button>
     <div class="corr" id="pb3">
-      <div class="s">Pour repondre a cette question, on utilise la reciproque du theoreme de Thales, qui permet de demontrer un parallelisme a partir de longueurs connues.</div>
+      <div class="s">Pour répondre à cette question, on utilise la réciproque du théorème de Thalès, qui permet de démontrer un parallélisme à partir de longueurs connues.</div>
       <div class="s">On calcule le premier rapport : EH/EF = 3/7,5 = 0,4</div>
       <div class="s">On calcule le second rapport : EI/EG = 4/10 = 0,4</div>
-      <div class="s">On compare les deux rapports obtenus : EH/EF = EI/EG = 0,4, les rapports sont bien egaux.</div>
-      <div class="s">On verifie egalement que les points sont alignes dans le meme ordre : E, H, F d une part et E, I, G d autre part, ce qui est bien le cas d apres l enonce.</div>
-      <div class="s"><span class="hi">D apres la reciproque du theoreme de Thales, les deux conditions etant reunies (rapports egaux et alignement dans le meme ordre), les droites (HI) et (FG) sont paralleles.</span></div>
+      <div class="s">On compare les deux rapports obtenus : EH/EF = EI/EG = 0,4, les rapports sont bien égaux.</div>
+      <div class="s">On vérifie également que les points sont alignés dans le même ordre : E, H, F d'une part et E, I, G d'autre part, ce qui est bien le cas d'après l'énoncé.</div>
+      <div class="s"><span class="hi">D'après la réciproque du théorème de Thalès, les deux conditions étant réunies (rapports égaux et alignement dans le même ordre), les droites (HI) et (FG) sont parallèles.</span></div>
     </div>
   </div>
 <div class="div">Problème 4 — Distance réelle sur un plan</div>
 <div class="exo">
     <div class="exo-hd"> <span class="lvl lh">Avancé</span></div>
-    <p>Sur un plan a l echelle, deux points A et B representant des lieux reels sont espaces de 8 cm sur le papier, ce qui correspond a une distance reelle de 240 m. Sur ce meme plan, deux autres points C et D sont espaces de 3 cm. En considerant que l echelle du plan est constante (situation de proportionnalite, comme dans le theoreme de Thales), calcule la distance reelle entre C et D.</p>
+    <p>Sur un plan à l'échelle, deux points A et B représentant des lieux réels sont espacés de 8 cm sur le papier, ce qui correspond à une distance réelle de 240 m. Sur ce même plan, deux autres points C et D sont espacés de 3 cm. En considérant que l'échelle du plan est constante (situation de proportionnalité, comme dans le théorème de Thalès), calcule la distance réelle entre C et D.</p>
     <button class="bg btn" onclick="toggle('pb4')">📋 Correction</button>
     <div class="corr" id="pb4">
-      <div class="s">Un plan a l echelle constante repose sur le meme principe de proportionnalite que le theoreme de Thales : le rapport entre une distance sur le plan et la distance reelle correspondante est toujours le meme.</div>
-      <div class="s">On calcule d abord l echelle du plan, c est-a-dire le nombre de metres reels que represente 1 cm sur le papier : echelle = distance reelle / distance sur le plan = 240/8 = 30. Chaque centimetre sur le plan represente donc 30 metres dans la realite.</div>
-      <div class="s">On applique cette echelle a la distance CD mesuree sur le plan : distance reelle CD = distance sur le plan x echelle = 3 x 30</div>
-      <div class="s"><span class="hi">La distance reelle entre C et D est de 90 metres.</span></div>
+      <div class="s">Un plan à l'échelle constante repose sur le même principe de proportionnalité que le théorème de Thalès : le rapport entre une distance sur le plan et la distance réelle correspondante est toujours le même.</div>
+      <div class="s">On calcule d'abord l'échelle du plan, c'est-à-dire le nombre de mètres réels que représente 1 cm sur le papier : échelle = distance réelle / distance sur le plan = 240/8 = 30. Chaque centimètre sur le plan représente donc 30 mètres dans la réalité.</div>
+      <div class="s">On applique cette échelle à la distance CD mesurée sur le plan : distance réelle CD = distance sur le plan x échelle = 3 x 30</div>
+      <div class="s"><span class="hi">La distance réelle entre C et D est de 90 mètres.</span></div>
     </div>
   </div>
 </div>
@@ -539,8 +539,8 @@ Les rapports sont égaux et les points A, D, B et A, E, C sont alignés dans le 
     </div>
     <button class="btn bc1" onclick="showCorr('cc1')">📋 Correction </button>
     <div class="cco" id="cc1"><div class="ccoh">✔ Correction — Barème : 5 points : 2 pts pour AB, 3 pts pour EC</div><div class="ccob">
-      <span class="l">On calcule d abord AB = AD + DB = 2 + 3 = 5 cm.</span>
-      <span class="l">D apres Thales : AD/AB = AE/AC, soit 2/5 = 4/AC, donc AC = (4x5)/2 = 10 cm.</span>
+      <span class="l">On calcule d'abord AB = AD + DB = 2 + 3 = 5 cm.</span>
+      <span class="l">D'après Thalès : AD/AB = AE/AC, soit 2/5 = 4/AC, donc AC = (4x5)/2 = 10 cm.</span>
       <span class="l"><span class="hi">EC = AC - AE = 10 - 4 = 6 cm</span>.</span>
     </div></div>
   </div>
@@ -554,11 +554,11 @@ Les rapports sont égaux et les points A, D, B et A, E, C sont alignés dans le 
     </div>
     <button class="btn bc1" onclick="showCorr('cc2')">📋 Correction </button>
     <div class="cco" id="cc2"><div class="ccoh">✔ Correction — Barème : 5 points : 2 pts mise en équation, 3 pts calcul</div><div class="ccob">
-      <span class="l">Les rayons du soleil, tres eloignes, peuvent etre consideres comme paralleles entre eux. Le baton et le mat, plantes verticalement, sont donc coupes par deux rayons paralleles issus du soleil : on retrouve exactement la situation du theoreme de Thales, ou le sommet commun est le point du sol d ou partent les deux ombres.</span>
-      <span class="l">On pose le rapport de proportionnalite entre la hauteur et l ombre de chaque objet : hauteur baton / ombre baton = hauteur mat / ombre mat, soit 1,2/1,8 = h/9</span>
-      <span class="l">On resout cette equation par un produit en croix : 1,2 x 9 = 1,8 x h, soit 10,8 = 1,8 x h</span>
+      <span class="l">Les rayons du soleil, très éloignés, peuvent être considérés comme parallèles entre eux. Le bâton et le mât, plantés verticalement, sont donc coupés par deux rayons parallèles issus du soleil : on retrouve exactement la situation du théorème de Thalès, où le sommet commun est le point du sol d'où partent les deux ombres.</span>
+      <span class="l">On pose le rapport de proportionnalité entre la hauteur et l'ombre de chaque objet : hauteur bâton / ombre bâton = hauteur mât / ombre mât, soit 1,2/1,8 = h/9</span>
+      <span class="l">On résout cette équation par un produit en croix : 1,2 x 9 = 1,8 x h, soit 10,8 = 1,8 x h</span>
       <span class="l">On isole h en divisant les deux membres par 1,8 : h = 10,8/1,8</span>
-      <span class="l"><span class="hi">h = 6 metres. Le mat mesure 6 metres de haut.</span></span>
+      <span class="l"><span class="hi">h = 6 mètres. Le mât mesure 6 mètres de haut.</span></span>
     </div></div>
   </div>
 
@@ -573,7 +573,7 @@ Les rapports sont égaux et les points A, D, B et A, E, C sont alignés dans le 
     <div class="cco" id="cc3"><div class="ccoh">✔ Correction — Barème : 6 points : 2 pts par rapport calculé, 2 pts conclusion</div><div class="ccob">
       <span class="l">On calcule AD/AB = 3/4,5 = 2/3</span>
       <span class="l">On calcule AE/AC = 5/7,5 = 2/3</span>
-      <span class="l">Les deux rapports sont egaux (2/3 = 2/3), et les points A, D, B et A, E, C sont alignés dans le même ordre.</span>
+      <span class="l">Les deux rapports sont égaux (2/3 = 2/3), et les points A, D, B et A, E, C sont alignés dans le même ordre.</span>
       <span class="l"><span class="hi">D'après la réciproque du théorème de Thalès, les droites (DE) et (BC) sont parallèles.</span></span>
     </div></div>
   </div>
@@ -587,12 +587,12 @@ Les rapports sont égaux et les points A, D, B et A, E, C sont alignés dans le 
     </div>
     <button class="btn bc1" onclick="showCorr('cc4')">📋 Correction </button>
     <div class="cco" id="cc4"><div class="ccoh">✔ Correction — Barème : 4 points : 2 pts rapports, 2 pts conclusion</div><div class="ccob">
-      <span class="l">Pour montrer que deux droites sont paralleles a partir de longueurs connues, on utilise la reciproque du theoreme de Thales, qui necessite de verifier deux conditions : l egalite de deux rapports et l alignement des points dans le meme ordre.</span>
+      <span class="l">Pour montrer que deux droites sont parallèles à partir de longueurs connues, on utilise la réciproque du théorème de Thalès, qui nécessite de vérifier deux conditions : l'égalité de deux rapports et l'alignement des points dans le même ordre.</span>
       <span class="l">On calcule le premier rapport, associant les longueurs sur la droite (SA) : SM/SA = 4/10 = 0,4</span>
       <span class="l">On calcule le second rapport, associant les longueurs sur la droite (SB) : SN/SB = 6/15 = 0,4</span>
-      <span class="l">On compare les deux rapports obtenus : SM/SA = SN/SB = 0,4, ils sont bien egaux.</span>
-      <span class="l">On verifie egalement l ordre des points : S, M, A sont alignes dans cet ordre sur la premiere droite, et S, N, B sont alignes dans le meme ordre sur la seconde droite. Les deux conditions de la reciproque sont donc reunies.</span>
-      <span class="l"><span class="hi">D apres la reciproque du theoreme de Thales, les droites (MN) et (AB) sont paralleles.</span></span>
+      <span class="l">On compare les deux rapports obtenus : SM/SA = SN/SB = 0,4, ils sont bien égaux.</span>
+      <span class="l">On vérifie également l'ordre des points : S, M, A sont alignés dans cet ordre sur la première droite, et S, N, B sont alignés dans le même ordre sur la seconde droite. Les deux conditions de la réciproque sont donc réunies.</span>
+      <span class="l"><span class="hi">D'après la réciproque du théorème de Thalès, les droites (MN) et (AB) sont parallèles.</span></span>
     </div></div>
   </div>
 </div>

@@ -228,7 +228,7 @@ function check(id,cor,ex,s){
   const ch=document.getElementsByName(id);let sel=null;
   for(let c of ch)if(c.checked)sel=c.value;
   const r=document.getElementById(id+'-r');
-  if(!sel){r.innerHTML="<span class='bad-l'>&#9888; Choisis une reponse !</span>";r.className='res bad';r.style.display='block';return;}
+  if(!sel){r.innerHTML="<span class='bad-l'>&#9888; Choisis une réponse !</span>";r.className='res bad';r.style.display='block';return;}
   if(ans[id])return;ans[id]=true;tot[s]++;ta++;
   if(sel===cor){sc[s]++;tc2++;r.innerHTML="<span class='ok-l'>&#10004; Correct !</span><div class='expl'>"+ex+"</div>";r.className='res ok';}
   else{r.innerHTML="<span class='bad-l'>&#10008; Incorrect. Consulte la correction.</span><div class='expl'>"+ex+"</div>";r.className='res bad';}
@@ -238,7 +238,7 @@ function checkF(id,cor,ex,s){
   const inp=document.getElementById(id+'-i'),r=document.getElementById(id+'-r');
   const val=inp.value.trim().toLowerCase().replace(/\s+/g,'').replace(/,/g,'.');
   const a=cor.split('|').map(v=>v.trim().toLowerCase().replace(/\s+/g,'').replace(/,/g,'.'));
-  if(!val){r.innerHTML="<span class='bad-l'>&#9888; Ecris ta reponse !</span>";r.className='res bad';r.style.display='block';return;}
+  if(!val){r.innerHTML="<span class='bad-l'>&#9888; Écris ta réponse !</span>";r.className='res bad';r.style.display='block';return;}
   if(ans[id])return;ans[id]=true;tot[s]++;ta++;
   if(a.includes(val)){sc[s]++;tc2++;r.innerHTML="<span class='ok-l'>&#10004; Correct !</span><div class='expl'>"+ex+"</div>";r.className='res ok';}
   else{r.innerHTML="<span class='bad-l'>&#10008; Incorrect. Consulte la correction ci-dessous.</span><div class='expl'>"+ex+"</div>";r.className='res bad';}
@@ -307,30 +307,30 @@ window.onload=()=>showTab('t1');
 
   <div class="cours c1">
     <div class="clbl">📖 Fonction linéaire et fonction affine</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Une fonction, c est une machine a transformer les nombres : on lui donne un nombre x, elle renvoie un nombre f(x).</p>
-    <span class="form f1">Fonction lineaire : f(x) = a x  (la droite passe par l origine)</span>
-    <span class="form f1">Fonction affine : f(x) = a x + b  (a = coefficient directeur, b = ordonnee a l origine)</span>
-    <div class="tip"><b>À retenir</b>Toute fonction lineaire est une fonction affine particuliere, avec b=0. Si a=0, la fonction est constante : f(x)=b.</div>
-    <div class="pt">"La fonction f est une fonction affine de la forme f(x) = ax + b, avec a le coefficient directeur et b l ordonnee a l origine."</div>
+    <p style="font-size:.89rem;margin-bottom:8px">Une fonction, c'est une machine à transformer les nombres : on lui donne un nombre x, elle renvoie un nombre f(x).</p>
+    <span class="form f1">Fonction linéaire : f(x) = a x  (la droite passe par l'origine)</span>
+    <span class="form f1">Fonction affine : f(x) = a x + b  (a = coefficient directeur, b = ordonnée à l'origine)</span>
+    <div class="tip"><b>À retenir</b>Toute fonction linéaire est une fonction affine particulière, avec b=0. Si a=0, la fonction est constante : f(x)=b.</div>
+    <div class="pt">"La fonction f est une fonction affine de la forme f(x) = ax + b, avec a le coefficient directeur et b l'ordonnée à l'origine."</div>
   </div>
 
   <div class="cours c1">
     <div class="clbl">📖 Calculer une image</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Calculer l image d un nombre par une fonction, c est remplacer x par ce nombre dans l expression de la fonction et calculer le resultat.</p>
+    <p style="font-size:.89rem;margin-bottom:8px">Calculer l'image d'un nombre par une fonction, c'est remplacer x par ce nombre dans l'expression de la fonction et calculer le résultat.</p>
     <div class="ex"><b>Exemple avec f(x) = 5x + 2</b>
 Image de 4 : f(4) = 5x4 + 2 = 20 + 2 = 22
-L image de 4 par f est 22</div>
+L'image de 4 par f est 22</div>
   </div>
 
   <div class="cours c1">
     <div class="clbl">📖 Calculer un antécédent</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Calculer l antecedent d un nombre, c est resoudre l equation f(x) = ce nombre.</p>
+    <p style="font-size:.89rem;margin-bottom:8px">Calculer l'antécédent d'un nombre, c'est résoudre l'équation f(x) = ce nombre.</p>
     <div class="methode">
       <div class="mlbl">🔢 Méthode</div>
       <ul class="steps">
-        <li>Ecrire l equation f(x) = valeur donnee</li>
+        <li>Écrire l'équation f(x) = valeur donnée</li>
         <li>Remplacer f(x) par son expression ax+b</li>
-        <li>Isoler x en resolvant l equation</li>
+        <li>Isoler x en résolvant l'équation</li>
       </ul>
     </div>
     <div class="ex"><b>Exemple — antécédent de 22 par f(x) = 5x + 2</b>
@@ -353,7 +353,7 @@ x = 4</div>
     <div class="exo-hd">Q2 <span class="lvl lm">Intermédiaire</span></div>
     <p>Soit la fonction affine f telle que f(x) = 5x + 2. Calcule l'antécédent de -28 par f.</p>
     <input class="fi" id="q12-i" placeholder="Ta réponse…">
-    <button class="btn b1" onclick="checkF('q12','-6','On resout 5x+2=-28, soit 5x=-30, donc x=-6. L antecedent de -28 par f est -6.','t1')">Vérifier</button>
+    <button class="btn b1" onclick="checkF('q12','-6','On résout 5x+2=-28, soit 5x=-30, donc x=-6. L’antécédent de -28 par f est -6.','t1')">Vérifier</button>
     <div class="res" id="q12-r"></div>
   </div>
 </div>
@@ -365,14 +365,14 @@ x = 4</div>
 
   <div class="cours c2">
     <div class="clbl">📖 Calculer le coefficient directeur</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Si on connait deux points A(xA;yA) et B(xB;yB) de la droite representant une fonction affine, on peut calculer le coefficient directeur a.</p>
-    <span class="form f2">a = (yB - yA) / (xB - xA)  (variation des ordonnees / variation des abscisses)</span>
+    <p style="font-size:.89rem;margin-bottom:8px">Si on connaît deux points A(xA;yA) et B(xB;yB) de la droite représentant une fonction affine, on peut calculer le coefficient directeur a.</p>
+    <span class="form f2">a = (yB - yA) / (xB - xA)  (variation des ordonnées / variation des abscisses)</span>
     <div class="methode">
       <div class="mlbl">🔢 Méthode en 3 étapes</div>
       <ul class="steps">
         <li>Calculer a avec la formule des deux points</li>
         <li>Utiliser un des deux points pour calculer b : remplacer x et y dans y=ax+b</li>
-        <li>Ecrire l expression finale de la fonction f(x)=ax+b</li>
+        <li>Écrire l'expression finale de la fonction f(x)=ax+b</li>
       </ul>
     </div>
   </div>
@@ -395,7 +395,7 @@ f(x) = 3x + 1</div>
     <div class="corr" id="q21">
       <div class="s">Calcul du coefficient directeur : a = (yB-yA)/(xB-xA) = (16-7)/(5-2) = 9/3 = 3</div>
       <div class="s">On utilise le point A(2;7) pour trouver b : 7 = 3x2 + b, soit 7 = 6+b, donc b = 1</div>
-      <div class="s"><span class="hi">L expression de f est : f(x) = 3x + 1</span></div>
+      <div class="s"><span class="hi">L'expression de f est : f(x) = 3x + 1</span></div>
     </div>
   </div>
 </div>
@@ -408,14 +408,14 @@ f(x) = 3x + 1</div>
   <div class="div">Problème 1 — Cartouches d'encre</div>
 <div class="exo">
     <div class="exo-hd"> <span class="lvl lh">Avancé</span></div>
-    <p>Dans un magasin, une cartouche d encre coute 15€. Sur un site Internet, la meme cartouche coute 10€, avec des frais de livraison fixes de 40€ quel que soit le nombre de cartouches. On note PA(x) le prix a payer au magasin pour x cartouches, et PB(x) le prix a payer sur Internet pour x cartouches. 1) Exprime PA(x) et PB(x). 2) Pour quelle quantite de cartouches les deux prix sont-ils egaux ? 3) A partir de combien de cartouches Internet devient-il plus avantageux ?</p>
+    <p>Dans un magasin, une cartouche d'encre coûte 15€. Sur un site Internet, la même cartouche coûte 10€, avec des frais de livraison fixes de 40€ quel que soit le nombre de cartouches. On note PA(x) le prix à payer au magasin pour x cartouches, et PB(x) le prix à payer sur Internet pour x cartouches. 1) Exprime PA(x) et PB(x). 2) Pour quelle quantité de cartouches les deux prix sont-ils égaux ? 3) A partir de combien de cartouches Internet devient-il plus avantageux ?</p>
     <button class="bg btn" onclick="toggle('pb1')">📋 Correction</button>
     <div class="corr" id="pb1">
-      <div class="s">1) Au magasin, le prix est proportionnel au nombre de cartouches : <span class="hi">PA(x) = 15x</span> (fonction lineaire).</div>
+      <div class="s">1) Au magasin, le prix est proportionnel au nombre de cartouches : <span class="hi">PA(x) = 15x</span> (fonction linéaire).</div>
       <div class="s">Sur Internet, il y a un prix par cartouche plus des frais fixes : <span class="hi">PB(x) = 10x + 40</span> (fonction affine).</div>
       <div class="s">2) On cherche x tel que PA(x) = PB(x) : 15x = 10x + 40, soit 5x = 40, donc x = 8.</div>
-      <div class="s">Pour 8 cartouches, les deux prix sont egaux : PA(8) = 15x8 = 120€ et PB(8) = 10x8+40 = 120€. <span class="hi">Les deux prix sont egaux pour 8 cartouches.</span></div>
-      <div class="s">3) Au-dela de 8 cartouches, Internet devient plus avantageux (le prix par cartouche etant plus faible, 10€ contre 15€, l ecart se creuse en faveur d Internet).</div>
+      <div class="s">Pour 8 cartouches, les deux prix sont égaux : PA(8) = 15x8 = 120€ et PB(8) = 10x8+40 = 120€. <span class="hi">Les deux prix sont égaux pour 8 cartouches.</span></div>
+      <div class="s">3) Au-delà de 8 cartouches, Internet devient plus avantageux (le prix par cartouche étant plus faible, 10€ contre 15€, l'écart se creuse en faveur d'Internet).</div>
     </div>
   </div>
 </div>

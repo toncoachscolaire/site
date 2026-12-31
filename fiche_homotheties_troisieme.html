@@ -228,7 +228,7 @@ function check(id,cor,ex,s){
   const ch=document.getElementsByName(id);let sel=null;
   for(let c of ch)if(c.checked)sel=c.value;
   const r=document.getElementById(id+'-r');
-  if(!sel){r.innerHTML="<span class='bad-l'>&#9888; Choisis une reponse !</span>";r.className='res bad';r.style.display='block';return;}
+  if(!sel){r.innerHTML="<span class='bad-l'>&#9888; Choisis une réponse !</span>";r.className='res bad';r.style.display='block';return;}
   if(ans[id])return;ans[id]=true;tot[s]++;ta++;
   if(sel===cor){sc[s]++;tc2++;r.innerHTML="<span class='ok-l'>&#10004; Correct !</span><div class='expl'>"+ex+"</div>";r.className='res ok';}
   else{r.innerHTML="<span class='bad-l'>&#10008; Incorrect. Consulte la correction.</span><div class='expl'>"+ex+"</div>";r.className='res bad';}
@@ -238,7 +238,7 @@ function checkF(id,cor,ex,s){
   const inp=document.getElementById(id+'-i'),r=document.getElementById(id+'-r');
   const val=inp.value.trim().toLowerCase().replace(/\s+/g,'').replace(/,/g,'.');
   const a=cor.split('|').map(v=>v.trim().toLowerCase().replace(/\s+/g,'').replace(/,/g,'.'));
-  if(!val){r.innerHTML="<span class='bad-l'>&#9888; Ecris ta reponse !</span>";r.className='res bad';r.style.display='block';return;}
+  if(!val){r.innerHTML="<span class='bad-l'>&#9888; Écris ta réponse !</span>";r.className='res bad';r.style.display='block';return;}
   if(ans[id])return;ans[id]=true;tot[s]++;ta++;
   if(a.includes(val)){sc[s]++;tc2++;r.innerHTML="<span class='ok-l'>&#10004; Correct !</span><div class='expl'>"+ex+"</div>";r.className='res ok';}
   else{r.innerHTML="<span class='bad-l'>&#10008; Incorrect. Consulte la correction ci-dessous.</span><div class='expl'>"+ex+"</div>";r.className='res bad';}
@@ -308,24 +308,24 @@ window.onload=()=>showTab('t1');
 
   <div class="cours c1">
     <div class="clbl">📖 Définition de l'homothétie</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Une homothetie est une transformation du plan definie par un point fixe appele centre, et par un nombre appele rapport (souvent note k). Elle transforme un point M en un point M' situe sur la droite (OM), tel que la distance OM' soit egale a la distance OM multipliee par la valeur absolue du rapport k.</p>
-    <span class="form f1">Si M(xM;yM) est transforme par l homothetie de centre O(xO;yO) et de rapport k, alors M'(xM';yM') avec : xM' = xO + k×(xM - xO) et yM' = yO + k×(yM - yO)</span>
+    <p style="font-size:.89rem;margin-bottom:8px">Une homothétie est une transformation du plan définie par un point fixe appelé centre, et par un nombre appelé rapport (souvent noté k). Elle transforme un point M en un point M' situé sur la droite (OM), tel que la distance OM' soit égale à la distance OM multipliée par la valeur absolue du rapport k.</p>
+    <span class="form f1">Si M(xM;yM) est transformé par l'homothétie de centre O(xO;yO) et de rapport k, alors M'(xM';yM') avec : xM' = xO + k×(xM - xO) et yM' = yO + k×(yM - yO)</span>
     <div class="ex"><b>Exemple résolu : homothétie de centre O(0;0) et rapport 2</b>
 On donne M(3;4). Le centre O(0;0) et le rapport k=2.
-Coordonnee en x de l image : 0 + 2×(3-0) = 6
-Coordonnee en y de l image : 0 + 2×(4-0) = 8
-L image de M par cette homothetie est M'(6;8).</div>
-    <div class="tip"><b>Le sens du rapport k</b>Si k est superieur a 1, l homothetie est un agrandissement. Si k est compris entre 0 et 1, c est une reduction. Si k est negatif, l image se trouve de l autre cote du centre par rapport au point de depart.</div>
+Coordonnée en x de l'image : 0 + 2×(3-0) = 6
+Coordonnée en y de l'image : 0 + 2×(4-0) = 8
+L'image de M par cette homothétie est M'(6;8).</div>
+    <div class="tip"><b>Le sens du rapport k</b>Si k est supérieur à 1, l'homothétie est un agrandissement. Si k est compris entre 0 et 1, c'est une réduction. Si k est négatif, l'image se trouve de l'autre côté du centre par rapport au point de départ.</div>
   </div>
 
   <div class="cours c1">
     <div class="clbl">📖 Effet du rapport négatif</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Quand le rapport k d une homothetie est negatif, l image du point se trouve du cote oppose au centre par rapport au point de depart, contrairement a un rapport positif ou l image reste du meme cote.</p>
+    <p style="font-size:.89rem;margin-bottom:8px">Quand le rapport k d'une homothétie est négatif, l'image du point se trouve du côté opposé au centre par rapport au point de départ, contrairement à un rapport positif où l'image reste du même côté.</p>
     <div class="ex"><b>Exemple résolu : homothétie de rapport négatif</b>
 On donne M(3;4), centre O(0;0), rapport k=-1.
-Coordonnee en x : 0 + (-1)×(3-0) = -3
-Coordonnee en y : 0 + (-1)×(4-0) = -4
-L image de M est M'(-3;-4), symetrique de M par rapport au centre O.</div>
+Coordonnée en x : 0 + (-1)×(3-0) = -3
+Coordonnée en y : 0 + (-1)×(4-0) = -4
+L'image de M est M'(-3;-4), symétrique de M par rapport au centre O.</div>
   </div>
 
   <div class="pr"><div class="pb"><div class="pf pf1" id="pb-t1"></div></div><div class="pt2" id="pt-t1">0 / 0</div></div>
@@ -334,11 +334,11 @@ L image de M est M'(-3;-4), symetrique de M par rapport au centre O.</div>
     <div class="exo-hd">Q1 <span class="lvl le">Facile</span></div>
     <p>Une homothétie de rapport k = 0,5 correspond à :</p>
     <div class="opts">
-      <label><input type="radio" name="q11" value="A"> Une reduction</label>
+      <label><input type="radio" name="q11" value="A"> Une réduction</label>
       <label><input type="radio" name="q11" value="B"> Un agrandissement</label>
-      <label><input type="radio" name="q11" value="C"> Une symetrie</label>
+      <label><input type="radio" name="q11" value="C"> Une symétrie</label>
     </div>
-    <button class="btn b1" onclick="check('q11','A','Un rapport k compris entre 0 et 1 (comme 0,5) correspond a une reduction : la figure image est plus petite que la figure de depart.','t1')">Vérifier</button>
+    <button class="btn b1" onclick="check('q11','A','Un rapport k compris entre 0 et 1 (comme 0,5) correspond à une réduction : la figure image est plus petite que la figure de départ.','t1')">Vérifier</button>
     <div class="res" id="q11-r"></div>
   </div>
 <div class="div">⭐⭐ Intermédiaire</div>
@@ -354,9 +354,9 @@ L image de M est M'(-3;-4), symetrique de M par rapport au centre O.</div>
     <p>On applique une homothétie de centre O(1;1) et de rapport 3 au point M(4;3). Calcule les coordonnées du point image M', en détaillant chaque étape.</p>
     <button class="bg btn" onclick="toggle('q13')">📋 Correction</button>
     <div class="corr" id="q13">
-      <div class="s">On applique la formule pour la coordonnee en x : xM' = xO + k×(xM-xO) = 1 + 3×(4-1) = 1 + 3×3 = 1 + 9 = 10.</div>
-      <div class="s">On applique la formule pour la coordonnee en y : yM' = yO + k×(yM-yO) = 1 + 3×(3-1) = 1 + 3×2 = 1 + 6 = 7.</div>
-      <div class="s"><span class="hi">L image du point M par cette homothetie est M'(10 ; 7).</span></div>
+      <div class="s">On applique la formule pour la coordonnée en x : xM' = xO + k×(xM-xO) = 1 + 3×(4-1) = 1 + 3×3 = 1 + 9 = 10.</div>
+      <div class="s">On applique la formule pour la coordonnée en y : yM' = yO + k×(yM-yO) = 1 + 3×(3-1) = 1 + 3×2 = 1 + 6 = 7.</div>
+      <div class="s"><span class="hi">L'image du point M par cette homothétie est M'(10 ; 7).</span></div>
     </div>
   </div>
 </div>
@@ -368,23 +368,23 @@ L image de M est M'(-3;-4), symetrique de M par rapport au centre O.</div>
 
   <div class="cours c2">
     <div class="clbl">📖 Effet sur les longueurs</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Une homothetie de rapport k multiplie toutes les longueurs de la figure par la valeur absolue de k. Les angles, eux, restent inchanges : une homothetie conserve la forme de la figure, elle en change seulement la taille (et eventuellement l orientation si k est negatif).</p>
-    <span class="form f2">Longueur de l image = |k| × longueur de la figure de depart</span>
-    <span class="form f2">Aire de l image = k² × aire de la figure de depart</span>
+    <p style="font-size:.89rem;margin-bottom:8px">Une homothétie de rapport k multiplie toutes les longueurs de la figure par la valeur absolue de k. Les angles, eux, restent inchangés : une homothétie conserve la forme de la figure, elle en change seulement la taille (et éventuellement l'orientation si k est négatif).</p>
+    <span class="form f2">Longueur de l'image = |k| × longueur de la figure de départ</span>
+    <span class="form f2">Aire de l'image = k² × aire de la figure de départ</span>
     <div class="methode">
       <div class="mlbl">🔢 Méthode pour calculer l'effet sur une aire</div>
       <ul class="steps">
-        <li>Identifier le rapport k de l homothetie appliquee.</li>
-        <li>Elever ce rapport au carre pour obtenir le coefficient multiplicateur des aires.</li>
-        <li>Multiplier l aire de la figure de depart par ce coefficient pour obtenir l aire de la figure image.</li>
+        <li>Identifier le rapport k de l'homothétie appliquée.</li>
+        <li>Élever ce rapport au carré pour obtenir le coefficient multiplicateur des aires.</li>
+        <li>Multiplier l'aire de la figure de départ par ce coefficient pour obtenir l'aire de la figure image.</li>
       </ul>
     </div>
     <div class="ex"><b>Exemple résolu : agrandissement d'une photo</b>
 Une photo mesure 10 cm sur 15 cm, pour une aire de 150 cm².
-On applique une homothetie de rapport k=2 (un agrandissement).
+On applique une homothétie de rapport k=2 (un agrandissement).
 Les nouvelles dimensions sont 10×2=20 cm sur 15×2=30 cm.
 La nouvelle aire est 150 × 2² = 150 × 4 = 600 cm².</div>
-    <div class="tip"><b>Piège fréquent sur les aires</b>Ne jamais multiplier directement l aire par k : il faut toujours multiplier par k au carre. Une erreur frequente est de croire qu un agrandissement de rapport 2 double l aire, alors qu il la multiplie en realite par 4.</div>
+    <div class="tip"><b>Piège fréquent sur les aires</b>Ne jamais multiplier directement l'aire par k : il faut toujours multiplier par k au carré. Une erreur fréquente est de croire qu'un agrandissement de rapport 2 double l'aire, alors qu'il la multiplie en réalité par 4.</div>
   </div>
 
   <div class="pr"><div class="pb"><div class="pf pf2" id="pb-t2"></div></div><div class="pt2" id="pt-t2">0 / 0</div></div>
@@ -397,7 +397,7 @@ La nouvelle aire est 150 × 2² = 150 × 4 = 600 cm².</div>
       <label><input type="radio" name="q21" value="B"> 3</label>
       <label><input type="radio" name="q21" value="C"> 6</label>
     </div>
-    <button class="btn b2" onclick="check('q21','A','L aire d une figure transformee par une homothetie de rapport k est multipliee par k au carre. Ici, k=3, donc l aire est multipliee par 3²=9.','t2')">Vérifier</button>
+    <button class="btn b2" onclick="check('q21','A','L’aire d’une figure transformée par une homothétie de rapport k est multipliée par k au carré. Ici, k=3, donc l’aire est multipliée par 3²=9.','t2')">Vérifier</button>
     <div class="res" id="q21-r"></div>
   </div>
 <div class="div">⭐⭐ Intermédiaire</div>
@@ -407,8 +407,8 @@ La nouvelle aire est 150 × 2² = 150 × 4 = 600 cm².</div>
     <button class="bg btn" onclick="toggle('q22')">📋 Correction</button>
     <div class="corr" id="q22">
       <div class="s">On calcule le coefficient multiplicateur des aires : k² = 1,5² = 2,25.</div>
-      <div class="s">On multiplie l aire de depart par ce coefficient : 24 × 2,25 = 54.</div>
-      <div class="s"><span class="hi">L aire du triangle image est 54 cm².</span></div>
+      <div class="s">On multiplie l'aire de départ par ce coefficient : 24 × 2,25 = 54.</div>
+      <div class="s"><span class="hi">L'aire du triangle image est 54 cm².</span></div>
     </div>
   </div>
 </div>
@@ -424,32 +424,32 @@ La nouvelle aire est 150 × 2² = 150 × 4 = 600 cm².</div>
     <p>Un plan de maison est dessiné à une certaine échelle. Une pièce mesure 4 cm sur 3 cm sur le plan. On souhaite créer une version agrandie de ce plan avec une homothétie de rapport 5. Calcule les nouvelles dimensions de cette pièce sur le plan agrandi, ainsi que le rapport entre les aires.</p>
     <button class="bg btn" onclick="toggle('pb1')">📋 Correction</button>
     <div class="corr" id="pb1">
-      <div class="s">On multiplie chaque dimension par le rapport de l homothetie (5) : nouvelle longueur = 4×5 = 20 cm, nouvelle largeur = 3×5 = 15 cm.</div>
-      <div class="s">Le rapport entre les aires est egal au carre du rapport des longueurs : 5² = 25.</div>
-      <div class="s"><span class="hi">La piece agrandie mesure 20 cm sur 15 cm sur le nouveau plan, et son aire est 25 fois plus grande que sur le plan initial.</span></div>
+      <div class="s">On multiplie chaque dimension par le rapport de l'homothétie (5) : nouvelle longueur = 4×5 = 20 cm, nouvelle largeur = 3×5 = 15 cm.</div>
+      <div class="s">Le rapport entre les aires est égal au carré du rapport des longueurs : 5² = 25.</div>
+      <div class="s"><span class="hi">La pièce agrandie mesure 20 cm sur 15 cm sur le nouveau plan, et son aire est 25 fois plus grande que sur le plan initial.</span></div>
     </div>
   </div>
 <div class="div">Problème 2 — Réduction d'un logo</div>
 <div class="exo">
     <div class="exo-hd"> <span class="lvl lm">Intermédiaire</span></div>
-    <p>Un logo d entreprise a une aire de 80 cm². Pour l imprimer sur une carte de visite, on applique une homothetie de rapport 0,25. Calcule l aire du logo reduit.</p>
+    <p>Un logo d'entreprise a une aire de 80 cm². Pour l'imprimer sur une carte de visite, on applique une homothétie de rapport 0,25. Calcule l'aire du logo réduit.</p>
     <button class="bg btn" onclick="toggle('pb2')">📋 Correction</button>
     <div class="corr" id="pb2">
       <div class="s">On calcule le coefficient multiplicateur des aires : k² = 0,25² = 0,0625.</div>
-      <div class="s">On multiplie l aire de depart par ce coefficient : 80 × 0,0625 = 5.</div>
-      <div class="s"><span class="hi">L aire du logo reduit est de 5 cm².</span></div>
+      <div class="s">On multiplie l'aire de départ par ce coefficient : 80 × 0,0625 = 5.</div>
+      <div class="s"><span class="hi">L'aire du logo réduit est de 5 cm².</span></div>
     </div>
   </div>
 <div class="div">Problème 3 — Retrouver le rapport d'une homothétie</div>
 <div class="exo">
     <div class="exo-hd"> <span class="lvl lh">Avancé</span></div>
-    <p>Un triangle a une aire de 12 cm². Son image par une homothetie a une aire de 108 cm². Calcule le rapport k de cette homothetie (on precise que k est positif).</p>
+    <p>Un triangle a une aire de 12 cm². Son image par une homothétie a une aire de 108 cm². Calcule le rapport k de cette homothétie (on précise que k est positif).</p>
     <button class="bg btn" onclick="toggle('pb3')">📋 Correction</button>
     <div class="corr" id="pb3">
-      <div class="s">On sait que l aire de l image est egale a k² fois l aire de depart : 108 = k² × 12.</div>
+      <div class="s">On sait que l'aire de l'image est égale à k² fois l'aire de départ : 108 = k² × 12.</div>
       <div class="s">On isole k² en divisant les deux membres par 12 : k² = 108/12 = 9.</div>
-      <div class="s">On calcule k en prenant la racine carree de 9 (on garde la solution positive car k est precise positif) : k = 3.</div>
-      <div class="s"><span class="hi">Le rapport de cette homothetie est k = 3.</span></div>
+      <div class="s">On calcule k en prenant la racine carrée de 9 (on garde la solution positive car k est précise positif) : k = 3.</div>
+      <div class="s"><span class="hi">Le rapport de cette homothétie est k = 3.</span></div>
     </div>
   </div>
 <div class="div">Problème 4 — Construction d'une figure homothétique</div>
@@ -487,14 +487,14 @@ La nouvelle aire est 150 × 2² = 150 × 4 = 600 cm².</div>
     <div class="cehd"><div class="cen cen2">Exercice 1 — Coordonnées de l'image</div><div class="cpts cpts2">5 pts</div></div>
     
     <div class="csub">
-      <b> — 5 pts</b>On applique une homothetie de centre O(0;0) et de rapport 4 au point M(2;-3). Calcule les coordonnees du point image M'.
+      <b> — 5 pts</b>On applique une homothétie de centre O(0;0) et de rapport 4 au point M(2;-3). Calcule les coordonnées du point image M'.
       <div class="ans tall">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc1')">📋 Correction </button>
-    <div class="cco" id="cc1"><div class="ccoh">✔ Correction — Barème : 2 pts par coordonnee, 1 pt presentation</div><div class="ccob">
-      <span class="l">Coordonnee en x : xM' = 0 + 4×(2-0) = 8.</span>
-      <span class="l">Coordonnee en y : yM' = 0 + 4×(-3-0) = -12.</span>
-      <span class="l"><span class="hi">L image de M par cette homothetie est M'(8 ; -12).</span></span>
+    <div class="cco" id="cc1"><div class="ccoh">✔ Correction — Barème : 2 pts par coordonnée, 1 pt présentation</div><div class="ccob">
+      <span class="l">Coordonnée en x : xM' = 0 + 4×(2-0) = 8.</span>
+      <span class="l">Coordonnée en y : yM' = 0 + 4×(-3-0) = -12.</span>
+      <span class="l"><span class="hi">L'image de M par cette homothétie est M'(8 ; -12).</span></span>
     </div></div>
   </div>
 
@@ -502,14 +502,14 @@ La nouvelle aire est 150 × 2² = 150 × 4 = 600 cm².</div>
     <div class="cehd"><div class="cen cen2">Exercice 2 — Homothétie avec centre différent de l'origine</div><div class="cpts cpts2">6 pts</div></div>
     
     <div class="csub">
-      <b> — 6 pts</b>On applique une homothetie de centre O(2;3) et de rapport 2 au point M(5;7). Calcule les coordonnees du point image M'.
+      <b> — 6 pts</b>On applique une homothétie de centre O(2;3) et de rapport 2 au point M(5;7). Calcule les coordonnées du point image M'.
       <div class="ans xt">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc2')">📋 Correction </button>
-    <div class="cco" id="cc2"><div class="ccoh">✔ Correction — Barème : 3 pts par coordonnee</div><div class="ccob">
-      <span class="l">Coordonnee en x : xM' = xO + k×(xM-xO) = 2 + 2×(5-2) = 2 + 2×3 = 2+6 = 8.</span>
-      <span class="l">Coordonnee en y : yM' = yO + k×(yM-yO) = 3 + 2×(7-3) = 3 + 2×4 = 3+8 = 11.</span>
-      <span class="l"><span class="hi">L image de M par cette homothetie est M'(8 ; 11).</span></span>
+    <div class="cco" id="cc2"><div class="ccoh">✔ Correction — Barème : 3 pts par coordonnée</div><div class="ccob">
+      <span class="l">Coordonnée en x : xM' = xO + k×(xM-xO) = 2 + 2×(5-2) = 2 + 2×3 = 2+6 = 8.</span>
+      <span class="l">Coordonnée en y : yM' = yO + k×(yM-yO) = 3 + 2×(7-3) = 3 + 2×4 = 3+8 = 11.</span>
+      <span class="l"><span class="hi">L'image de M par cette homothétie est M'(8 ; 11).</span></span>
     </div></div>
   </div>
 
@@ -517,14 +517,14 @@ La nouvelle aire est 150 × 2² = 150 × 4 = 600 cm².</div>
     <div class="cehd"><div class="cen cen2">Exercice 3 — Effet sur une aire</div><div class="cpts cpts2">5 pts</div></div>
     
     <div class="csub">
-      <b> — 5 pts</b>Un rectangle a une aire de 40 cm². On lui applique une homothetie de rapport 2,5. Calcule l aire du rectangle image.
+      <b> — 5 pts</b>Un rectangle a une aire de 40 cm². On lui applique une homothétie de rapport 2,5. Calcule l'aire du rectangle image.
       <div class="ans tall">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc3')">📋 Correction </button>
-    <div class="cco" id="cc3"><div class="ccoh">✔ Correction — Barème : 2 pts calcul de k au carre, 3 pts calcul de l aire</div><div class="ccob">
+    <div class="cco" id="cc3"><div class="ccoh">✔ Correction — Barème : 2 pts calcul de k au carré, 3 pts calcul de l'aire</div><div class="ccob">
       <span class="l">On calcule le coefficient multiplicateur des aires : k² = 2,5² = 6,25.</span>
-      <span class="l">On multiplie l aire de depart par ce coefficient : 40 × 6,25 = 250.</span>
-      <span class="l"><span class="hi">L aire du rectangle image est 250 cm².</span></span>
+      <span class="l">On multiplie l'aire de départ par ce coefficient : 40 × 6,25 = 250.</span>
+      <span class="l"><span class="hi">L'aire du rectangle image est 250 cm².</span></span>
     </div></div>
   </div>
 
@@ -532,14 +532,14 @@ La nouvelle aire est 150 × 2² = 150 × 4 = 600 cm².</div>
     <div class="cehd"><div class="cen cen2">Exercice 4 — Retrouver un rapport</div><div class="cpts cpts2">4 pts</div></div>
     
     <div class="csub">
-      <b> — 4 pts</b>Un cercle a une aire de 20 cm². Son image par une homothetie a une aire de 180 cm². Calcule le rapport k de cette homothetie (k est positif).
+      <b> — 4 pts</b>Un cercle a une aire de 20 cm². Son image par une homothétie a une aire de 180 cm². Calcule le rapport k de cette homothétie (k est positif).
       <div class="ans tall">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc4')">📋 Correction </button>
-    <div class="cco" id="cc4"><div class="ccoh">✔ Correction — Barème : 2 pts equation, 2 pts resolution</div><div class="ccob">
-      <span class="l">On pose l equation : 180 = k² × 20, soit k² = 180/20 = 9.</span>
-      <span class="l">On calcule k en prenant la racine carree positive de 9 : k = 3.</span>
-      <span class="l"><span class="hi">Le rapport de cette homothetie est k = 3.</span></span>
+    <div class="cco" id="cc4"><div class="ccoh">✔ Correction — Barème : 2 pts équation, 2 pts résolution</div><div class="ccob">
+      <span class="l">On pose l'équation : 180 = k² × 20, soit k² = 180/20 = 9.</span>
+      <span class="l">On calcule k en prenant la racine carrée positive de 9 : k = 3.</span>
+      <span class="l"><span class="hi">Le rapport de cette homothétie est k = 3.</span></span>
     </div></div>
   </div>
 </div>

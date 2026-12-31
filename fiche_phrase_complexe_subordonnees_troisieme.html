@@ -228,7 +228,7 @@ function check(id,cor,ex,s){
   const ch=document.getElementsByName(id);let sel=null;
   for(let c of ch)if(c.checked)sel=c.value;
   const r=document.getElementById(id+'-r');
-  if(!sel){r.innerHTML="<span class='bad-l'>&#9888; Choisis une reponse !</span>";r.className='res bad';r.style.display='block';return;}
+  if(!sel){r.innerHTML="<span class='bad-l'>&#9888; Choisis une réponse !</span>";r.className='res bad';r.style.display='block';return;}
   if(ans[id])return;ans[id]=true;tot[s]++;ta++;
   if(sel===cor){sc[s]++;tc2++;r.innerHTML="<span class='ok-l'>&#10004; Correct !</span><div class='expl'>"+ex+"</div>";r.className='res ok';}
   else{r.innerHTML="<span class='bad-l'>&#10008; Incorrect. Consulte la correction.</span><div class='expl'>"+ex+"</div>";r.className='res bad';}
@@ -238,7 +238,7 @@ function checkF(id,cor,ex,s){
   const inp=document.getElementById(id+'-i'),r=document.getElementById(id+'-r');
   const val=inp.value.trim().toLowerCase().replace(/\s+/g,'').replace(/,/g,'.');
   const a=cor.split('|').map(v=>v.trim().toLowerCase().replace(/\s+/g,'').replace(/,/g,'.'));
-  if(!val){r.innerHTML="<span class='bad-l'>&#9888; Ecris ta reponse !</span>";r.className='res bad';r.style.display='block';return;}
+  if(!val){r.innerHTML="<span class='bad-l'>&#9888; Écris ta réponse !</span>";r.className='res bad';r.style.display='block';return;}
   if(ans[id])return;ans[id]=true;tot[s]++;ta++;
   if(a.includes(val)){sc[s]++;tc2++;r.innerHTML="<span class='ok-l'>&#10004; Correct !</span><div class='expl'>"+ex+"</div>";r.className='res ok';}
   else{r.innerHTML="<span class='bad-l'>&#10008; Incorrect. Consulte la correction ci-dessous.</span><div class='expl'>"+ex+"</div>";r.className='res bad';}
@@ -308,32 +308,32 @@ window.onload=()=>showTab('t1');
 
   <div class="cours c1">
     <div class="clbl">📖 Phrase simple et phrase complexe</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Une phrase simple ne contient qu UNE seule proposition, donc UN seul verbe conjugue. Une phrase complexe contient PLUSIEURS propositions, donc plusieurs verbes conjugues. Pour compter le nombre de propositions d une phrase, il suffit de compter le nombre de verbes conjugues qu elle contient.</p>
-    <span class="form f1">Nombre de propositions = nombre de verbes conjugues dans la phrase</span>
+    <p style="font-size:.89rem;margin-bottom:8px">Une phrase simple ne contient qu'UNE seule proposition, donc UN seul verbe conjugué. Une phrase complexe contient PLUSIEURS propositions, donc plusieurs verbes conjugués. Pour compter le nombre de propositions d'une phrase, il suffit de compter le nombre de verbes conjugués qu'elle contient.</p>
+    <span class="form f1">Nombre de propositions = nombre de verbes conjugués dans la phrase</span>
     <div class="ex"><b>Exemple résolu : compter les propositions</b>
-Phrase : 'L automne arrive, les feuilles tombent et le froid reprend.'
-On compte 3 verbes conjugues : arrive, tombent, reprend.
-Cette phrase contient donc 3 propositions : c est une phrase complexe.</div>
+Phrase : 'L'automne arrive, les feuilles tombent et le froid reprend.'
+On compte 3 verbes conjugués : arrive, tombent, reprend.
+Cette phrase contient donc 3 propositions : c'est une phrase complexe.</div>
   </div>
 
   <div class="cours c1">
     <div class="clbl">📖 Propositions indépendantes : juxtaposées ou coordonnées</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Une proposition independante peut fonctionner seule, sans avoir besoin d une autre proposition pour avoir du sens. Deux propositions independantes peuvent être liees de deux facons.</p>
+    <p style="font-size:.89rem;margin-bottom:8px">Une proposition indépendante peut fonctionner seule, sans avoir besoin d'une autre proposition pour avoir du sens. Deux propositions indépendantes peuvent être liées de deux façons.</p>
     <table class="ctbl">
       <tr><th>Type de lien</th><th>Comment les reconnaître</th></tr>
-      <tr><td class="lab">Juxtaposées</td><td>Separees par une virgule ou un point-virgule, sans mot de liaison</td></tr>
-      <tr><td class="lab">Coordonnées</td><td>Reliees par une conjonction de coordination (mais, ou, et, donc, or, ni, car) ou un adverbe de liaison (puis, alors, pourtant...)</td></tr>
+      <tr><td class="lab">Juxtaposées</td><td>Séparées par une virgule ou un point-virgule, sans mot de liaison</td></tr>
+      <tr><td class="lab">Coordonnées</td><td>Reliées par une conjonction de coordination (mais, ou, et, donc, or, ni, car) ou un adverbe de liaison (puis, alors, pourtant...)</td></tr>
     </table>
     <div class="ex"><b>Exemple résolu : juxtaposition et coordination</b>
-'L automne arrive, // les feuilles tombent // et le froid reprend.'
-Les deux premières propositions sont juxtaposees (separees par une virgule).
-La troisieme est coordonnee a la precedente par la conjonction de coordination 'et'.</div>
+'L'automne arrive, // les feuilles tombent // et le froid reprend.'
+Les deux premières propositions sont juxtaposées (séparées par une virgule).
+La troisième est coordonnée à la précédente par la conjonction de coordination 'et'.</div>
   </div>
 
   <div class="cours c1">
     <div class="clbl">📖 Les propositions subordonnées</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Contrairement a une proposition independante, une proposition SUBORDONNEE ne peut pas fonctionner seule : elle depend d une proposition PRINCIPALE, a laquelle elle est rattachee. Il existe plusieurs types de subordonnees, chacune introduite par un mot différent.</p>
-    <div class="tip"><b>Repérer une subordonnée</b>Une proposition subordonnee commence généralement par un mot subordonnant (conjonction de subordination comme 'que', 'quand', 'si', ou pronom relatif comme 'qui', 'que', 'dont'). Sans ce mot, elle ne pourrait pas se rattacher a la principale et n aurait pas de sens complet toute seule.</div>
+    <p style="font-size:.89rem;margin-bottom:8px">Contrairement à une proposition indépendante, une proposition SUBORDONNÉE ne peut pas fonctionner seule : elle dépend d'une proposition PRINCIPALE, à laquelle elle est rattachée. Il existe plusieurs types de subordonnées, chacune introduite par un mot différent.</p>
+    <div class="tip"><b>Repérer une subordonnée</b>Une proposition subordonnée commence généralement par un mot subordonnant (conjonction de subordination comme 'que', 'quand', 'si', ou pronom relatif comme 'qui', 'que', 'dont'). Sans ce mot, elle ne pourrait pas se rattacher à la principale et n'aurait pas de sens complet toute seule.</div>
   </div>
 
   <div class="pr"><div class="pb"><div class="pf pf1" id="pb-t1"></div></div><div class="pt2" id="pt-t1">0 / 0</div></div>
@@ -342,22 +342,22 @@ La troisieme est coordonnee a la precedente par la conjonction de coordination '
     <div class="exo-hd">Q1 <span class="lvl le">Facile</span></div>
     <p>Comment compte-t-on le nombre de propositions dans une phrase ?</p>
     <div class="opts">
-      <label><input type="radio" name="q11" value="A"> En comptant le nombre de verbes conjugues</label>
+      <label><input type="radio" name="q11" value="A"> En comptant le nombre de verbes conjugués</label>
       <label><input type="radio" name="q11" value="B"> En comptant le nombre de virgules</label>
       <label><input type="radio" name="q11" value="C"> En comptant le nombre de mots</label>
     </div>
-    <button class="btn b1" onclick="check('q11','A','Le nombre de propositions dans une phrase correspond exactement au nombre de verbes conjugues qu elle contient.','t1')">Vérifier</button>
+    <button class="btn b1" onclick="check('q11','A','Le nombre de propositions dans une phrase correspond exactement au nombre de verbes conjugués qu’elle contient.','t1')">Vérifier</button>
     <div class="res" id="q11-r"></div>
   </div>
 <div class="exo">
     <div class="exo-hd">Q2 <span class="lvl le">Facile</span></div>
     <p>Quand deux propositions sont séparées par une simple virgule sans mot de liaison, comment les appelle-t-on ?</p>
     <div class="opts">
-      <label><input type="radio" name="q12" value="A"> Juxtaposees</label>
-      <label><input type="radio" name="q12" value="B"> Coordonnees</label>
-      <label><input type="radio" name="q12" value="C"> Subordonnees</label>
+      <label><input type="radio" name="q12" value="A"> Juxtaposées</label>
+      <label><input type="radio" name="q12" value="B"> Coordonnées</label>
+      <label><input type="radio" name="q12" value="C"> Subordonnées</label>
     </div>
-    <button class="btn b1" onclick="check('q12','A','Des propositions separees par une virgule (ou un point-virgule) sans mot de liaison sont dites juxtaposees.','t1')">Vérifier</button>
+    <button class="btn b1" onclick="check('q12','A','Des propositions séparées par une virgule (ou un point-virgule) sans mot de liaison sont dites juxtaposées.','t1')">Vérifier</button>
     <div class="res" id="q12-r"></div>
   </div>
 <div class="div">⭐⭐ Intermédiaire</div>
@@ -373,8 +373,8 @@ La troisieme est coordonnee a la precedente par la conjonction de coordination '
     <p>Explique pourquoi une proposition subordonnée ne peut pas fonctionner seule, contrairement à une proposition indépendante.</p>
     <button class="bg btn" onclick="toggle('q14')">📋 Correction</button>
     <div class="corr" id="q14">
-      <div class="s">Une proposition independante a un sens complet a elle seule : on peut la lire isolement et elle reste comprehensible (par exemple 'Il pleut.').</div>
-      <div class="s"><span class="hi">Une proposition subordonnee, elle, DEPEND d une proposition principale a laquelle elle est rattachee : elle commence généralement par un mot subordonnant (comme 'que' ou 'qui') qui n a de sens que par rapport a la principale. Isolee, elle serait incomplete ou incomprehensible (exemple : 'qui est arrive hier' seul, sans savoir de qui on parle).</span></div>
+      <div class="s">Une proposition indépendante a un sens complet à elle seule : on peut la lire isolement et elle reste compréhensible (par exemple 'Il pleut.').</div>
+      <div class="s"><span class="hi">Une proposition subordonnée, elle, DÉPEND d'une proposition principale à laquelle elle est rattachée : elle commence généralement par un mot subordonnant (comme 'que' ou 'qui') qui n'a de sens que par rapport à la principale. Isolée, elle serait incomplète ou incompréhensible (exemple : 'qui est arrivé hier' seul, sans savoir de qui on parle).</span></div>
     </div>
   </div>
 </div>
@@ -386,34 +386,34 @@ La troisieme est coordonnee a la precedente par la conjonction de coordination '
 
   <div class="cours c2">
     <div class="clbl">📖 La proposition subordonnée relative</div>
-    <p style="font-size:.89rem;margin-bottom:8px">La subordonnee relative est introduite par un PRONOM RELATIF (qui, que, dont, ou, ou des formes composees comme lequel, auquel...). Elle complete toujours un NOM qu on appelle l antecedent, et n a qu une seule fonction possible : complement de l antecedent.</p>
-    <span class="form f2">Antecedent (un nom) + pronom relatif + subordonnee relative</span>
+    <p style="font-size:.89rem;margin-bottom:8px">La subordonnée relative est introduite par un PRONOM RELATIF (qui, que, dont, ou, ou des formes composées comme lequel, auquel...). Elle complète toujours un NOM qu'on appelle l'antécédent, et n'a qu'une seule fonction possible : complément de l'antécédent.</p>
+    <span class="form f2">Antécédent (un nom) + pronom relatif + subordonnée relative</span>
     <div class="ex"><b>Exemple résolu : identifier une relative</b>
-'J ai apporte des fleurs que j ai cueillies dans notre jardin.'
-'que' est un pronom relatif, dont l antecedent est 'des fleurs'.
-'que j ai cueillies dans notre jardin' est donc une proposition subordonnee relative, complement de l antecedent 'fleurs'.</div>
-    <div class="tip"><b>Choisir le bon pronom relatif</b>Le choix du pronom depend de sa fonction dans la subordonnee : 'qui' est toujours sujet, 'que' est généralement COD, 'dont' remplace 'de + nom' (verbe construit avec 'de'), 'ou' indique un lieu ou un moment.</div>
+'J'ai apporté des fleurs que j'ai cueillies dans notre jardin.'
+'que' est un pronom relatif, dont l'antécédent est 'des fleurs'.
+'que j'ai cueillies dans notre jardin' est donc une proposition subordonnée relative, complément de l'antécédent 'fleurs'.</div>
+    <div class="tip"><b>Choisir le bon pronom relatif</b>Le choix du pronom dépend de sa fonction dans la subordonnée : 'qui' est toujours sujet, 'que' est généralement COD, 'dont' remplace 'de + nom' (verbe construit avec 'de'), 'ou' indique un lieu ou un moment.</div>
   </div>
 
   <div class="cours c2">
     <div class="clbl">📖 La proposition subordonnée conjonctive</div>
-    <p style="font-size:.89rem;margin-bottom:8px">La subordonnee conjonctive est introduite par une CONJONCTION DE SUBORDINATION (que, parce que, quand, si, pendant que...). Il en existe deux types principaux, selon leur fonction.</p>
+    <p style="font-size:.89rem;margin-bottom:8px">La subordonnée conjonctive est introduite par une CONJONCTION DE SUBORDINATION (que, parce que, quand, si, pendant que...). Il en existe deux types principaux, selon leur fonction.</p>
     <table class="ctbl">
       <tr><th>Type de conjonctive</th><th>Introduite par</th><th>Fonction</th></tr>
-      <tr><td class="lab">Complétive</td><td>Toujours 'que'</td><td>Complement d objet du verbe principal</td></tr>
-      <tr><td class="lab">Circonstancielle</td><td>que, parce que, quand, si, pendant que...</td><td>Complement circonstanciel (cause, temps, condition...)</td></tr>
+      <tr><td class="lab">Complétive</td><td>Toujours 'que'</td><td>Complément d'objet du verbe principal</td></tr>
+      <tr><td class="lab">Circonstancielle</td><td>que, parce que, quand, si, pendant que...</td><td>Complément circonstanciel (cause, temps, condition...)</td></tr>
     </table>
     <div class="ex"><b>Exemple résolu : distinguer complétive et circonstancielle</b>
-'Je pense que tu as raison.' -&gt; 'que tu as raison' est COD du verbe 'pense' : c est une completive.
-'Je suis parti parce qu il pleuvait.' -&gt; 'parce qu il pleuvait' exprime la cause : c est une circonstancielle.</div>
+'Je pense que tu as raison.' -&gt; 'que tu as raison' est COD du verbe 'pense' : c'est une complétive.
+'Je suis parti parce qu'il pleuvait.' -&gt; 'parce qu'il pleuvait' exprime la cause : c'est une circonstancielle.</div>
   </div>
 
   <div class="cours c2">
     <div class="clbl">📖 La proposition subordonnée interrogative indirecte</div>
-    <p style="font-size:.89rem;margin-bottom:8px">La subordonnee interrogative indirecte rapporte une question, sans utiliser de point d interrogation. Elle est introduite par un mot interrogatif (qui, que, ou, quand, si, pourquoi...) et a toujours la fonction de complement d objet direct.</p>
+    <p style="font-size:.89rem;margin-bottom:8px">La subordonnée interrogative indirecte rapporte une question, sans utiliser de point d'interrogation. Elle est introduite par un mot interrogatif (qui, que, ou, quand, si, pourquoi...) et a toujours la fonction de complément d'objet direct.</p>
     <div class="ex"><b>Exemple résolu : interrogative indirecte</b>
 'Je me demande si les élèves seront attentifs.'
-'si les élèves seront attentifs' est une subordonnee interrogative indirecte, COD du verbe 'demande'.</div>
+'si les élèves seront attentifs' est une subordonnée interrogative indirecte, COD du verbe 'demande'.</div>
   </div>
 
   <div class="pr"><div class="pb"><div class="pf pf2" id="pb-t2"></div></div><div class="pt2" id="pt-t2">0 / 0</div></div>
@@ -426,7 +426,7 @@ La troisieme est coordonnee a la precedente par la conjonction de coordination '
       <label><input type="radio" name="q21" value="B"> Une conjonction de coordination</label>
       <label><input type="radio" name="q21" value="C"> Un adverbe de liaison</label>
     </div>
-    <button class="btn b2" onclick="check('q21','A','La subordonnee relative est toujours introduite par un pronom relatif, qui renvoie a un antecedent (un nom).','t2')">Vérifier</button>
+    <button class="btn b2" onclick="check('q21','A','La subordonnée relative est toujours introduite par un pronom relatif, qui renvoie à un antécédent (un nom).','t2')">Vérifier</button>
     <div class="res" id="q21-r"></div>
   </div>
 <div class="div">⭐⭐ Intermédiaire</div>
@@ -435,8 +435,8 @@ La troisieme est coordonnee a la precedente par la conjonction de coordination '
     <p>Identifie le type de subordonnée et sa fonction dans : 'Le héros qui se nomme Hercule est un demi-dieu.'</p>
     <button class="bg btn" onclick="toggle('q22')">📋 Correction</button>
     <div class="corr" id="q22">
-      <div class="s">'qui' est un pronom relatif, sujet du verbe 'se nomme'. Son antecedent est 'Le heros'.</div>
-      <div class="s"><span class="hi">'qui se nomme Hercule' est donc une proposition subordonnee relative, complement de l antecedent 'heros' (sa seule fonction possible).</span></div>
+      <div class="s">'qui' est un pronom relatif, sujet du verbe 'se nomme'. Son antécédent est 'Le héros'.</div>
+      <div class="s"><span class="hi">'qui se nomme Hercule' est donc une proposition subordonnée relative, complément de l'antécédent 'héros' (sa seule fonction possible).</span></div>
     </div>
   </div>
 </div>
@@ -452,9 +452,9 @@ La troisieme est coordonnee a la precedente par la conjonction de coordination '
     <p>Analyse cette phrase en identifiant le nombre de propositions et leur nature : 'Il ne parvient toujours pas à parler d'amour à la jeune femme qui est déçue.'</p>
     <button class="bg btn" onclick="toggle('pb1')">📋 Correction</button>
     <div class="corr" id="pb1">
-      <div class="s">On compte 2 verbes conjugues : 'parvient' et 'est'. La phrase contient donc 2 propositions.</div>
-      <div class="s">'Il ne parvient toujours pas a parler d amour a la jeune femme' est la proposition principale.</div>
-      <div class="s"><span class="hi">'qui est deçue' est une proposition subordonnee relative, introduite par le pronom relatif 'qui', dont l antecedent est 'la jeune femme'.</span></div>
+      <div class="s">On compte 2 verbes conjugués : 'parvient' et 'est'. La phrase contient donc 2 propositions.</div>
+      <div class="s">'Il ne parvient toujours pas à parler d'amour à la jeune femme' est la proposition principale.</div>
+      <div class="s"><span class="hi">'qui est deçue' est une proposition subordonnée relative, introduite par le pronom relatif 'qui', dont l'antécédent est 'la jeune femme'.</span></div>
     </div>
   </div>
 <div class="div">Étude 2 — Distinguer complétive et circonstancielle</div>
@@ -463,8 +463,8 @@ La troisieme est coordonnee a la precedente par la conjonction de coordination '
     <p>Identifie le type exact de chaque subordonnée en 'que' : A) 'Il affirme que tout va bien.' B) 'Il travaille dur, si bien qu'il réussit tout.'</p>
     <button class="bg btn" onclick="toggle('pb2')">📋 Correction</button>
     <div class="corr" id="pb2">
-      <div class="s">Phrase A : 'que tout va bien' est COD du verbe 'affirme' (il affirme QUOI ? que tout va bien) : c est une subordonnee conjonctive completive.</div>
-      <div class="s"><span class="hi">Phrase B : 'si bien qu il reussit tout' exprime la conséquence de l action decrite dans la principale : c est une subordonnee conjonctive circonstancielle de conséquence, pas une completive (elle n est pas COD du verbe).</span></div>
+      <div class="s">Phrase A : 'que tout va bien' est COD du verbe 'affirme' (il affirme QUOI ? que tout va bien) : c'est une subordonnée conjonctive complétive.</div>
+      <div class="s"><span class="hi">Phrase B : 'si bien qu'il réussit tout' exprime la conséquence de l'action décrite dans la principale : c'est une subordonnée conjonctive circonstancielle de conséquence, pas une complétive (elle n'est pas COD du verbe).</span></div>
     </div>
   </div>
 <div class="div">Étude 3 — Choisir le bon pronom relatif</div>
@@ -473,7 +473,7 @@ La troisieme est coordonnee a la precedente par la conjonction de coordination '
     <p>Complète avec le pronom relatif qui convient et justifie ton choix : 'Le livre ___ je parle est passionnant.' (le verbe est 'parler DE quelque chose')</p>
     <button class="bg btn" onclick="toggle('pb3')">📋 Correction</button>
     <div class="corr" id="pb3">
-      <div class="s">Le verbe 'parler' se construit avec la preposition 'de' (parler DE quelque chose).</div>
+      <div class="s">Le verbe 'parler' se construit avec la préposition 'de' (parler DE quelque chose).</div>
       <div class="s"><span class="hi">On utilise donc le pronom relatif 'dont', qui remplace précisément 'de + nom' : 'Le livre dont je parle est passionnant.'</span></div>
     </div>
   </div>
@@ -483,10 +483,10 @@ La troisieme est coordonnee a la precedente par la conjonction de coordination '
     <p>Analyse entièrement cette phrase (nombre de propositions, nature de chacune) : 'Quand la pluie s'arrête, les enfants sortent jouer dans le jardin qui borde la maison.'</p>
     <button class="bg btn" onclick="toggle('pb4')">📋 Correction</button>
     <div class="corr" id="pb4">
-      <div class="s">On compte 3 verbes conjugues : 's arrete', 'sortent', 'borde'. La phrase contient donc 3 propositions.</div>
-      <div class="s">'Quand la pluie s arrete' est une subordonnee conjonctive circonstancielle de temps, introduite par 'quand'.</div>
+      <div class="s">On compte 3 verbes conjugués : 's'arrête', 'sortent', 'borde'. La phrase contient donc 3 propositions.</div>
+      <div class="s">'Quand la pluie s'arrête' est une subordonnée conjonctive circonstancielle de temps, introduite par 'quand'.</div>
       <div class="s">'les enfants sortent jouer dans le jardin' est la proposition principale.</div>
-      <div class="s"><span class="hi">'qui borde la maison' est une subordonnee relative, introduite par le pronom relatif 'qui', dont l antecedent est 'le jardin'.</span></div>
+      <div class="s"><span class="hi">'qui borde la maison' est une subordonnée relative, introduite par le pronom relatif 'qui', dont l'antécédent est 'le jardin'.</span></div>
     </div>
   </div>
 </div>
@@ -512,12 +512,12 @@ La troisieme est coordonnee a la precedente par la conjonction de coordination '
     <div class="cehd"><div class="cen cen2">Exercice 1 — Compter les propositions</div><div class="cpts cpts2">4 pts</div></div>
     
     <div class="csub">
-      <b> — 4 pts</b>Compte le nombre de propositions dans : 'Le vent souffle, la pluie tombe et les feuilles s envolent.' Justifie ta réponse.
+      <b> — 4 pts</b>Compte le nombre de propositions dans : 'Le vent souffle, la pluie tombe et les feuilles s'envolent.' Justifie ta réponse.
       <div class="ans tall">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc1')">📋 Correction </button>
     <div class="cco" id="cc1"><div class="ccoh">✔ Correction — Barème : 2 pts identification des verbes, 2 pts conclusion</div><div class="ccob">
-      <span class="l">On identifie 3 verbes conjugues : souffle, tombe, s envolent.</span>
+      <span class="l">On identifie 3 verbes conjugués : souffle, tombe, s'envolent.</span>
       <span class="l"><span class="hi">La phrase contient donc 3 propositions.</span></span>
     </div></div>
   </div>
@@ -526,13 +526,13 @@ La troisieme est coordonnee a la precedente par la conjonction de coordination '
     <div class="cehd"><div class="cen cen2">Exercice 2 — Type de proposition</div><div class="cpts cpts2">5 pts</div></div>
     
     <div class="csub">
-      <b> — 5 pts</b>Identifie le type de proposition (juxtaposee, coordonnee ou subordonnee relative) dans chaque cas : a) 'Il pleut, je reste a la maison.'  b) 'Le chat que j ai adopte est très joueur.'
+      <b> — 5 pts</b>Identifie le type de proposition (juxtaposée, coordonnée ou subordonnée relative) dans chaque cas : a) 'Il pleut, je reste à la maison.'  b) 'Le chat que j'ai adopté est très joueur.'
       <div class="ans tall">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc2')">📋 Correction </button>
     <div class="cco" id="cc2"><div class="ccoh">✔ Correction — Barème : un peu plus de 2 pts par identification correcte</div><div class="ccob">
-      <span class="l">a) Les deux propositions sont separees par une virgule sans mot de liaison : elles sont juxtaposees.</span>
-      <span class="l"><span class="hi">b) 'que j ai adopte' est introduite par le pronom relatif 'que' (antecedent : 'le chat') : c est une proposition subordonnee relative.</span></span>
+      <span class="l">a) Les deux propositions sont séparées par une virgule sans mot de liaison : elles sont juxtaposées.</span>
+      <span class="l"><span class="hi">b) 'que j'ai adopté' est introduite par le pronom relatif 'que' (antécédent : 'le chat') : c'est une proposition subordonnée relative.</span></span>
     </div></div>
   </div>
 
@@ -540,13 +540,13 @@ La troisieme est coordonnee a la precedente par la conjonction de coordination '
     <div class="cehd"><div class="cen cen2">Exercice 3 — Complétive ou circonstancielle</div><div class="cpts cpts2">6 pts</div></div>
     
     <div class="csub">
-      <b> — 6 pts</b>Identifie le type exact de chaque subordonnee et sa fonction : a) 'Je crois que tu as tort.'  b) 'Nous partirons quand tu seras pret.'
+      <b> — 6 pts</b>Identifie le type exact de chaque subordonnée et sa fonction : a) 'Je crois que tu as tort.'  b) 'Nous partirons quand tu seras prêt.'
       <div class="ans xt">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc3')">📋 Correction </button>
     <div class="cco" id="cc3"><div class="ccoh">✔ Correction — Barème : un peu plus de 2 pts par phrase (type + fonction)</div><div class="ccob">
-      <span class="l">a) 'que tu as tort' est COD du verbe 'crois' : c est une subordonnee conjonctive completive.</span>
-      <span class="l"><span class="hi">b) 'quand tu seras pret' exprime le temps (complement circonstanciel de temps) : c est une subordonnee conjonctive circonstancielle de temps.</span></span>
+      <span class="l">a) 'que tu as tort' est COD du verbe 'crois' : c'est une subordonnée conjonctive complétive.</span>
+      <span class="l"><span class="hi">b) 'quand tu seras prêt' exprime le temps (complément circonstanciel de temps) : c'est une subordonnée conjonctive circonstancielle de temps.</span></span>
     </div></div>
   </div>
 
@@ -554,13 +554,13 @@ La troisieme est coordonnee a la precedente par la conjonction de coordination '
     <div class="cehd"><div class="cen cen2">Exercice 4 — Pronom relatif</div><div class="cpts cpts2">5 pts</div></div>
     
     <div class="csub">
-      <b> — 5 pts</b>Complete avec le bon pronom relatif et justifie : 'La ville ___ je suis ne s appelle Lyon.' (le verbe est 'naitre A un endroit')
+      <b> — 5 pts</b>Complète avec le bon pronom relatif et justifie : 'La ville ___ je suis ne s'appelle Lyon.' (le verbe est 'naître A un endroit')
       <div class="ans tall">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc4')">📋 Correction </button>
     <div class="cco" id="cc4"><div class="ccoh">✔ Correction — Barème : 2 pts choix du pronom, 3 pts justification</div><div class="ccob">
-      <span class="l">Le verbe 'naitre' indique un lieu ('naitre a un endroit'), ce qui correspond a l usage du pronom relatif 'ou' (pour un lieu ou un moment).</span>
-      <span class="l"><span class="hi">'La ville ou je suis ne s appelle Lyon.'</span></span>
+      <span class="l">Le verbe 'naître' indique un lieu ('naître à un endroit'), ce qui correspond à l'usage du pronom relatif 'ou' (pour un lieu ou un moment).</span>
+      <span class="l"><span class="hi">'La ville où je suis ne s'appelle Lyon.'</span></span>
     </div></div>
   </div>
 </div>

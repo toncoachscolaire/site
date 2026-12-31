@@ -228,7 +228,7 @@ function check(id,cor,ex,s){
   const ch=document.getElementsByName(id);let sel=null;
   for(let c of ch)if(c.checked)sel=c.value;
   const r=document.getElementById(id+'-r');
-  if(!sel){r.innerHTML="<span class='bad-l'>&#9888; Choisis une reponse !</span>";r.className='res bad';r.style.display='block';return;}
+  if(!sel){r.innerHTML="<span class='bad-l'>&#9888; Choisis une réponse !</span>";r.className='res bad';r.style.display='block';return;}
   if(ans[id])return;ans[id]=true;tot[s]++;ta++;
   if(sel===cor){sc[s]++;tc2++;r.innerHTML="<span class='ok-l'>&#10004; Correct !</span><div class='expl'>"+ex+"</div>";r.className='res ok';}
   else{r.innerHTML="<span class='bad-l'>&#10008; Incorrect. Consulte la correction.</span><div class='expl'>"+ex+"</div>";r.className='res bad';}
@@ -238,7 +238,7 @@ function checkF(id,cor,ex,s){
   const inp=document.getElementById(id+'-i'),r=document.getElementById(id+'-r');
   const val=inp.value.trim().toLowerCase().replace(/\s+/g,'').replace(/,/g,'.');
   const a=cor.split('|').map(v=>v.trim().toLowerCase().replace(/\s+/g,'').replace(/,/g,'.'));
-  if(!val){r.innerHTML="<span class='bad-l'>&#9888; Ecris ta reponse !</span>";r.className='res bad';r.style.display='block';return;}
+  if(!val){r.innerHTML="<span class='bad-l'>&#9888; Écris ta réponse !</span>";r.className='res bad';r.style.display='block';return;}
   if(ans[id])return;ans[id]=true;tot[s]++;ta++;
   if(a.includes(val)){sc[s]++;tc2++;r.innerHTML="<span class='ok-l'>&#10004; Correct !</span><div class='expl'>"+ex+"</div>";r.className='res ok';}
   else{r.innerHTML="<span class='bad-l'>&#10008; Incorrect. Consulte la correction ci-dessous.</span><div class='expl'>"+ex+"</div>";r.className='res bad';}
@@ -308,7 +308,7 @@ window.onload=()=>showTab('t1');
 
   <div class="cours c1">
     <div class="clbl">📖 Qu'est-ce qu'une grandeur composée ?</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Une grandeur composee est une grandeur obtenue en divisant (ou en multipliant) deux autres grandeurs de nature differente. La vitesse est l exemple le plus courant : elle s obtient en divisant une distance parcourue par la duree du trajet.</p>
+    <p style="font-size:.89rem;margin-bottom:8px">Une grandeur composée est une grandeur obtenue en divisant (ou en multipliant) deux autres grandeurs de nature différente. La vitesse est l'exemple le plus courant : elle s'obtient en divisant une distance parcourue par la durée du trajet.</p>
     <span class="form f1">Vitesse = distance / temps</span>
     <span class="form f1">Distance = vitesse × temps</span>
     <span class="form f1">Temps = distance / vitesse</span>
@@ -316,20 +316,20 @@ window.onload=()=>showTab('t1');
 Une voiture parcourt 150 km en 2 heures.
 Vitesse = distance / temps = 150 / 2 = 75
 La vitesse moyenne de la voiture est donc 75 km/h.</div>
-    <div class="tip"><b>Bien identifier l'unité de la vitesse</b>L unite de la vitesse depend directement des unites utilisees pour la distance et le temps : une distance en km divisee par un temps en heures donne une vitesse en km/h. Il faut toujours verifier que les deux grandeurs sont exprimees dans des unites coherentes avant de diviser.</div>
+    <div class="tip"><b>Bien identifier l'unité de la vitesse</b>L'unité de la vitesse dépend directement des unités utilisées pour la distance et le temps : une distance en km divisée par un temps en heures donne une vitesse en km/h. Il faut toujours vérifier que les deux grandeurs sont exprimées dans des unités cohérentes avant de diviser.</div>
   </div>
 
   <div class="cours c1">
     <div class="clbl">📖 Convertir une vitesse entre km/h et m/s</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Il est souvent necessaire de convertir une vitesse exprimee en km/h vers des m/s, ou inversement, notamment pour comparer des vitesses exprimees dans des unites differentes.</p>
+    <p style="font-size:.89rem;margin-bottom:8px">Il est souvent nécessaire de convertir une vitesse exprimée en km/h vers des m/s, ou inversement, notamment pour comparer des vitesses exprimées dans des unités différentes.</p>
     <span class="form f1">Pour passer de km/h à m/s : multiplier par 1000 et diviser par 3600 (ou diviser par 3,6)</span>
     <span class="form f1">Pour passer de m/s à km/h : multiplier par 3600 et diviser par 1000 (ou multiplier par 3,6)</span>
     <div class="methode">
       <div class="mlbl">🔢 Méthode de conversion km/h vers m/s</div>
       <ul class="steps">
-        <li>Convertir la partie kilometres en metres : multiplier par 1000.</li>
-        <li>Convertir la partie heures en secondes : multiplier par 3600 (au denominateur, donc diviser par 3600).</li>
-        <li>Simplifier l expression obtenue, ce qui revient a diviser la valeur en km/h par 3,6.</li>
+        <li>Convertir la partie kilomètres en mètres : multiplier par 1000.</li>
+        <li>Convertir la partie heures en secondes : multiplier par 3600 (au dénominateur, donc diviser par 3600).</li>
+        <li>Simplifier l'expression obtenue, ce qui revient à diviser la valeur en km/h par 3,6.</li>
       </ul>
     </div>
     <table class="ctbl">
@@ -339,7 +339,7 @@ La vitesse moyenne de la voiture est donc 75 km/h.</div>
     </table>
     <div class="ex"><b>Exemple résolu : convertir 90 km/h en m/s</b>
 On divise la valeur par 3,6 : 90 / 3,6 = 25
-90 km/h correspond donc a 25 m/s.</div>
+90 km/h correspond donc à 25 m/s.</div>
   </div>
 
   <div class="pr"><div class="pb"><div class="pf pf1" id="pb-t1"></div></div><div class="pt2" id="pt-t1">0 / 0</div></div>
@@ -352,7 +352,7 @@ On divise la valeur par 3,6 : 90 / 3,6 = 25
       <label><input type="radio" name="q11" value="B"> Vitesse = distance × temps</label>
       <label><input type="radio" name="q11" value="C"> Vitesse = temps / distance</label>
     </div>
-    <button class="btn b1" onclick="check('q11','A','La vitesse s obtient toujours en divisant la distance parcourue par la duree du trajet : vitesse = distance / temps.','t1')">Vérifier</button>
+    <button class="btn b1" onclick="check('q11','A','La vitesse s’obtient toujours en divisant la distance parcourue par la durée du trajet : vitesse = distance / temps.','t1')">Vérifier</button>
     <div class="res" id="q11-r"></div>
   </div>
 <div class="exo">
@@ -370,7 +370,7 @@ On divise la valeur par 3,6 : 90 / 3,6 = 25
     <div class="corr" id="q13">
       <div class="s">Pour convertir une vitesse de km/h vers m/s, on divise la valeur par 3,6.</div>
       <div class="s">On calcule : 300 / 3,6 ≈ 83,33.</div>
-      <div class="s"><span class="hi">La vitesse du TGV est donc d environ 83,33 m/s.</span></div>
+      <div class="s"><span class="hi">La vitesse du TGV est donc d'environ 83,33 m/s.</span></div>
     </div>
   </div>
 </div>
@@ -382,33 +382,33 @@ On divise la valeur par 3,6 : 90 / 3,6 = 25
 
   <div class="cours c2">
     <div class="clbl">📖 Le débit</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Le debit d un liquide (ou d un gaz) est une grandeur composee qui s obtient en divisant un volume ecoule par la duree de cet ecoulement. Il s exprime generalement en litres par minute (L/min), en litres par heure (L/h) ou en metres cube par seconde (m3/s).</p>
+    <p style="font-size:.89rem;margin-bottom:8px">Le débit d'un liquide (ou d'un gaz) est une grandeur composée qui s'obtient en divisant un volume écoulé par la durée de cet écoulement. Il s'exprime généralement en litres par minute (L/min), en litres par heure (L/h) ou en mètres cube par seconde (m3/s).</p>
     <span class="form f2">Débit = volume / temps</span>
     <span class="form f2">Volume = débit × temps</span>
     <div class="ex"><b>Exemple résolu : calculer un débit</b>
-Un robinet remplit un seau de 300 L de capacite en 5 minutes.
-Debit = volume / temps = 300 / 5 = 60
-Le debit du robinet est donc 60 L/min.</div>
+Un robinet remplit un seau de 300 L de capacité en 5 minutes.
+Débit = volume / temps = 300 / 5 = 60
+Le débit du robinet est donc 60 L/min.</div>
   </div>
 
   <div class="cours c2">
     <div class="clbl">📖 La densité</div>
-    <p style="font-size:.89rem;margin-bottom:8px">La densite (ou masse volumique dans certains contextes) est une grandeur composee qui s obtient en divisant la masse d un objet par son volume. Elle permet de comparer la compacite de differents materiaux.</p>
+    <p style="font-size:.89rem;margin-bottom:8px">La densité (ou masse volumique dans certains contextes) est une grandeur composée qui s'obtient en divisant la masse d'un objet par son volume. Elle permet de comparer la compacité de différents matériaux.</p>
     <span class="form f2">Densité = masse / volume</span>
     <div class="methode">
       <div class="mlbl">🔢 Méthode pour utiliser une grandeur composée</div>
       <ul class="steps">
-        <li>Identifier clairement les deux grandeurs simples en jeu (par exemple masse et volume pour la densite).</li>
-        <li>Verifier que ces deux grandeurs sont exprimees dans des unites coherentes (convertir si necessaire).</li>
-        <li>Appliquer la formule de la grandeur composee (division ou multiplication selon ce qui est demande).</li>
-        <li>Verifier que l unite du resultat final est coherente avec les unites utilisees dans le calcul.</li>
+        <li>Identifier clairement les deux grandeurs simples en jeu (par exemple masse et volume pour la densité).</li>
+        <li>Vérifier que ces deux grandeurs sont exprimées dans des unités cohérentes (convertir si nécessaire).</li>
+        <li>Appliquer la formule de la grandeur composée (division ou multiplication selon ce qui est demandé).</li>
+        <li>Vérifier que l'unité du résultat final est cohérente avec les unités utilisées dans le calcul.</li>
       </ul>
     </div>
     <div class="ex"><b>Exemple résolu : calculer une densité</b>
 Un objet a une masse de 500 g pour un volume de 250 cm³.
-Densite = masse / volume = 500 / 250 = 2
-La densite de cet objet est donc 2 g/cm³.</div>
-    <div class="tip"><b>Piège fréquent sur les unités composées</b>Une grandeur composee comme le debit ou la densite change de valeur numerique si on change les unites des deux grandeurs simples qui la composent. Toujours preciser l unite complete du resultat (comme L/min ou g/cm³), et ne jamais donner un nombre seul sans unite.</div>
+Densité = masse / volume = 500 / 250 = 2
+La densité de cet objet est donc 2 g/cm³.</div>
+    <div class="tip"><b>Piège fréquent sur les unités composées</b>Une grandeur composée comme le débit ou la densité change de valeur numérique si on change les unités des deux grandeurs simples qui la composent. Toujours préciser l'unité complète du résultat (comme L/min ou g/cm³), et ne jamais donner un nombre seul sans unité.</div>
   </div>
 
   <div class="pr"><div class="pb"><div class="pf pf2" id="pb-t2"></div></div><div class="pt2" id="pt-t2">0 / 0</div></div>
@@ -421,19 +421,19 @@ La densite de cet objet est donc 2 g/cm³.</div>
       <label><input type="radio" name="q21" value="B"> Densité = volume / masse</label>
       <label><input type="radio" name="q21" value="C"> Densité = masse × volume</label>
     </div>
-    <button class="btn b2" onclick="check('q21','A','La densite s obtient toujours en divisant la masse d un objet par son volume : densite = masse / volume.','t2')">Vérifier</button>
+    <button class="btn b2" onclick="check('q21','A','La densité s’obtient toujours en divisant la masse d’un objet par son volume : densité = masse / volume.','t2')">Vérifier</button>
     <div class="res" id="q21-r"></div>
   </div>
 <div class="div">⭐⭐ Intermédiaire</div>
 <div class="exo">
     <div class="exo-hd">Q2 <span class="lvl lm">Intermédiaire</span></div>
-    <p>Un robinet fuit avec un débit de 2 litres par heure. Calcule le volume d eau perdu en un an (365 jours), en détaillant ton calcul, et donne le résultat en m³.</p>
+    <p>Un robinet fuit avec un débit de 2 litres par heure. Calcule le volume d'eau perdu en un an (365 jours), en détaillant ton calcul, et donne le résultat en m³.</p>
     <button class="bg btn" onclick="toggle('q22')">📋 Correction</button>
     <div class="corr" id="q22">
-      <div class="s">On calcule d abord le nombre total d heures dans une annee : 24 heures × 365 jours = 8760 heures.</div>
-      <div class="s">On utilise la formule : volume = debit × temps = 2 × 8760 = 17 520 litres.</div>
+      <div class="s">On calcule d'abord le nombre total d'heures dans une année : 24 heures × 365 jours = 8760 heures.</div>
+      <div class="s">On utilise la formule : volume = débit × temps = 2 × 8760 = 17 520 litres.</div>
       <div class="s">On convertit en m³ en sachant que 1 m³ = 1000 L : 17 520 / 1000 = 17,52 m³.</div>
-      <div class="s"><span class="hi">Le robinet qui fuit gaspille environ 17,52 m³ d eau en un an.</span></div>
+      <div class="s"><span class="hi">Le robinet qui fuit gaspille environ 17,52 m³ d'eau en un an.</span></div>
     </div>
   </div>
 </div>
@@ -450,44 +450,44 @@ La densite de cet objet est donc 2 g/cm³.</div>
     <button class="bg btn" onclick="toggle('pb1')">📋 Correction</button>
     <div class="corr" id="pb1">
       <div class="s">On utilise la formule : temps = distance / vitesse = 450 / 120 = 3,75 heures.</div>
-      <div class="s">On convertit la partie decimale en minutes : 0,75 heure correspond a 0,75 × 60 = 45 minutes.</div>
+      <div class="s">On convertit la partie décimale en minutes : 0,75 heure correspond à 0,75 × 60 = 45 minutes.</div>
       <div class="s"><span class="hi">Le trajet dure 3,75 heures, soit 3 heures et 45 minutes.</span></div>
     </div>
   </div>
 <div class="div">Problème 2 — Remplissage d'une piscine</div>
 <div class="exo">
     <div class="exo-hd"> <span class="lvl lm">Intermédiaire</span></div>
-    <p>Une piscine a un volume de 45 m³. Elle est remplie à l aide d un tuyau ayant un débit de 500 litres par heure. Calcule le temps necessaire pour remplir completement la piscine, en heures.</p>
+    <p>Une piscine a un volume de 45 m³. Elle est remplie à l'aide d'un tuyau ayant un débit de 500 litres par heure. Calcule le temps nécessaire pour remplir complètement la piscine, en heures.</p>
     <button class="bg btn" onclick="toggle('pb2')">📋 Correction</button>
     <div class="corr" id="pb2">
-      <div class="s">On convertit d abord le volume de la piscine en litres, sachant que 1 m³ = 1000 L : 45 × 1000 = 45 000 litres.</div>
-      <div class="s">On utilise la formule : temps = volume / debit = 45 000 / 500 = 90 heures.</div>
-      <div class="s"><span class="hi">Il faut 90 heures pour remplir completement cette piscine avec ce debit.</span></div>
+      <div class="s">On convertit d'abord le volume de la piscine en litres, sachant que 1 m³ = 1000 L : 45 × 1000 = 45 000 litres.</div>
+      <div class="s">On utilise la formule : temps = volume / débit = 45 000 / 500 = 90 heures.</div>
+      <div class="s"><span class="hi">Il faut 90 heures pour remplir complètement cette piscine avec ce débit.</span></div>
     </div>
   </div>
 <div class="div">Problème 3 — Densité d'un métal</div>
 <div class="exo">
     <div class="exo-hd"> <span class="lvl lh">Avancé</span></div>
-    <p>Un bloc d aluminium a une masse de 270 g pour un volume de 100 cm³. Un bloc de fer a une masse de 789 g pour un volume de 100 cm³. Calcule la densité de chaque métal, puis indique lequel est le plus dense.</p>
+    <p>Un bloc d'aluminium a une masse de 270 g pour un volume de 100 cm³. Un bloc de fer a une masse de 789 g pour un volume de 100 cm³. Calcule la densité de chaque métal, puis indique lequel est le plus dense.</p>
     <button class="bg btn" onclick="toggle('pb3')">📋 Correction</button>
     <div class="corr" id="pb3">
-      <div class="s">On calcule la densite de l aluminium : densite = masse / volume = 270 / 100 = 2,7 g/cm³.</div>
-      <div class="s">On calcule la densite du fer : densite = masse / volume = 789 / 100 = 7,89 g/cm³.</div>
-      <div class="s"><span class="hi">Le fer est plus dense que l aluminium (7,89 g/cm³ contre 2,7 g/cm³) : a volume egal, le fer est nettement plus lourd.</span></div>
+      <div class="s">On calcule la densité de l'aluminium : densité = masse / volume = 270 / 100 = 2,7 g/cm³.</div>
+      <div class="s">On calcule la densité du fer : densité = masse / volume = 789 / 100 = 7,89 g/cm³.</div>
+      <div class="s"><span class="hi">Le fer est plus dense que l'aluminium (7,89 g/cm³ contre 2,7 g/cm³) : à volume égal, le fer est nettement plus lourd.</span></div>
     </div>
   </div>
 <div class="div">Problème 4 — Vitesse moyenne sur un trajet en deux parties</div>
 <div class="exo">
     <div class="exo-hd"> <span class="lvl lh">Avancé</span></div>
-    <p>Un automobiliste parcourt 100 km à 50 km/h, puis 150 km à 100 km/h. Calcule la vitesse moyenne sur l ensemble du trajet (attention : ce n est pas la moyenne simple des deux vitesses).</p>
+    <p>Un automobiliste parcourt 100 km à 50 km/h, puis 150 km à 100 km/h. Calcule la vitesse moyenne sur l'ensemble du trajet (attention : ce n'est pas la moyenne simple des deux vitesses).</p>
     <button class="bg btn" onclick="toggle('pb4')">📋 Correction</button>
     <div class="corr" id="pb4">
       <div class="s">Pour calculer une vitesse moyenne sur un trajet en plusieurs parties, il faut diviser la distance totale par le temps total, et non faire la moyenne simple des vitesses.</div>
-      <div class="s">On calcule le temps de la premiere partie : temps1 = distance / vitesse = 100 / 50 = 2 heures.</div>
+      <div class="s">On calcule le temps de la première partie : temps1 = distance / vitesse = 100 / 50 = 2 heures.</div>
       <div class="s">On calcule le temps de la seconde partie : temps2 = distance / vitesse = 150 / 100 = 1,5 heure.</div>
       <div class="s">On calcule la distance totale : 100 + 150 = 250 km. On calcule le temps total : 2 + 1,5 = 3,5 heures.</div>
       <div class="s">On calcule la vitesse moyenne : vitesse = distance totale / temps total = 250 / 3,5 ≈ 71,43 km/h.</div>
-      <div class="s"><span class="hi">La vitesse moyenne sur l ensemble du trajet est d environ 71,43 km/h (et non 75 km/h, qui serait la moyenne simple incorrecte des deux vitesses).</span></div>
+      <div class="s"><span class="hi">La vitesse moyenne sur l'ensemble du trajet est d'environ 71,43 km/h (et non 75 km/h, qui serait la moyenne simple incorrecte des deux vitesses).</span></div>
     </div>
   </div>
 </div>
@@ -513,12 +513,12 @@ La densite de cet objet est donc 2 g/cm³.</div>
     <div class="cehd"><div class="cen cen2">Exercice 1 — Calcul de vitesse</div><div class="cpts cpts2">4 pts</div></div>
     
     <div class="csub">
-      <b> — 4 pts</b>Un coureur parcourt 21 km en 1 heure et 30 minutes. Calcule sa vitesse moyenne en km/h (convertis d abord le temps en heure decimale).
+      <b> — 4 pts</b>Un coureur parcourt 21 km en 1 heure et 30 minutes. Calcule sa vitesse moyenne en km/h (convertis d'abord le temps en heure décimale).
       <div class="ans tall">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc1')">📋 Correction </button>
     <div class="cco" id="cc1"><div class="ccoh">✔ Correction — Barème : 2 pts conversion du temps, 2 pts calcul de la vitesse</div><div class="ccob">
-      <span class="l">On convertit 1 heure 30 minutes en heure decimale : 30 minutes = 0,5 heure, donc 1h30 = 1,5 heure.</span>
+      <span class="l">On convertit 1 heure 30 minutes en heure décimale : 30 minutes = 0,5 heure, donc 1h30 = 1,5 heure.</span>
       <span class="l">On calcule la vitesse : vitesse = distance / temps = 21 / 1,5 = 14 km/h.</span>
       <span class="l"><span class="hi">La vitesse moyenne du coureur est 14 km/h.</span></span>
     </div></div>
@@ -528,14 +528,14 @@ La densite de cet objet est donc 2 g/cm³.</div>
     <div class="cehd"><div class="cen cen2">Exercice 2 — Conversion d'unités</div><div class="cpts cpts2">4 pts</div></div>
     
     <div class="csub">
-      <b> — 4 pts</b>Convertis 54 km/h en m/s, en detaillant ta methode.
+      <b> — 4 pts</b>Convertis 54 km/h en m/s, en détaillant ta méthode.
       <div class="ans tall">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc2')">📋 Correction </button>
-    <div class="cco" id="cc2"><div class="ccoh">✔ Correction — Barème : 2 pts methode, 2 pts calcul</div><div class="ccob">
+    <div class="cco" id="cc2"><div class="ccoh">✔ Correction — Barème : 2 pts méthode, 2 pts calcul</div><div class="ccob">
       <span class="l">Pour convertir une vitesse de km/h vers m/s, on divise la valeur par 3,6.</span>
       <span class="l">On calcule : 54 / 3,6 = 15.</span>
-      <span class="l"><span class="hi">54 km/h correspond a 15 m/s.</span></span>
+      <span class="l"><span class="hi">54 km/h correspond à 15 m/s.</span></span>
     </div></div>
   </div>
 
@@ -543,12 +543,12 @@ La densite de cet objet est donc 2 g/cm³.</div>
     <div class="cehd"><div class="cen cen2">Exercice 3 — Débit</div><div class="cpts cpts2">6 pts</div></div>
     
     <div class="csub">
-      <b> — 6 pts</b>Une station de pompage delivre un debit de 2500 litres par heure. Calcule le volume d eau pompe en 8 heures, puis convertis ce volume en m³.
+      <b> — 6 pts</b>Une station de pompage délivre un débit de 2500 litres par heure. Calcule le volume d'eau pompe en 8 heures, puis convertis ce volume en m³.
       <div class="ans xt">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc3')">📋 Correction </button>
     <div class="cco" id="cc3"><div class="ccoh">✔ Correction — Barème : 3 pts calcul du volume en litres, 3 pts conversion en m³</div><div class="ccob">
-      <span class="l">On applique la formule : volume = debit × temps = 2500 × 8 = 20 000 litres.</span>
+      <span class="l">On applique la formule : volume = débit × temps = 2500 × 8 = 20 000 litres.</span>
       <span class="l">On convertit en m³ sachant que 1 m³ = 1000 L : 20 000 / 1000 = 20 m³.</span>
       <span class="l"><span class="hi">Le volume pompe en 8 heures est de 20 000 litres, soit 20 m³.</span></span>
     </div></div>
@@ -558,14 +558,14 @@ La densite de cet objet est donc 2 g/cm³.</div>
     <div class="cehd"><div class="cen cen2">Exercice 4 — Densité</div><div class="cpts cpts2">6 pts</div></div>
     
     <div class="csub">
-      <b> — 6 pts</b>Un bloc de bois a une masse de 60 g pour un volume de 100 cm³. Calcule sa densite. Ce bloc de bois flottera-t-il dans l eau, sachant que la densite de l eau est 1 g/cm³ ?
+      <b> — 6 pts</b>Un bloc de bois a une masse de 60 g pour un volume de 100 cm³. Calcule sa densité. Ce bloc de bois flottera-t-il dans l'eau, sachant que la densité de l'eau est 1 g/cm³ ?
       <div class="ans xt">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc4')">📋 Correction </button>
-    <div class="cco" id="cc4"><div class="ccoh">✔ Correction — Barème : 3 pts calcul de la densite, 3 pts conclusion justifiee</div><div class="ccob">
-      <span class="l">On calcule la densite du bois : densite = masse / volume = 60 / 100 = 0,6 g/cm³.</span>
-      <span class="l">On compare cette densite a celle de l eau (1 g/cm³) : 0,6 est inferieur a 1.</span>
-      <span class="l"><span class="hi">Un objet moins dense que l eau flotte. Comme la densite du bois (0,6 g/cm³) est inferieure a celle de l eau (1 g/cm³), ce bloc de bois flottera dans l eau.</span></span>
+    <div class="cco" id="cc4"><div class="ccoh">✔ Correction — Barème : 3 pts calcul de la densité, 3 pts conclusion justifiée</div><div class="ccob">
+      <span class="l">On calcule la densité du bois : densité = masse / volume = 60 / 100 = 0,6 g/cm³.</span>
+      <span class="l">On compare cette densité à celle de l'eau (1 g/cm³) : 0,6 est inférieur à 1.</span>
+      <span class="l"><span class="hi">Un objet moins dense que l'eau flotte. Comme la densité du bois (0,6 g/cm³) est inférieure à celle de l'eau (1 g/cm³), ce bloc de bois flottera dans l'eau.</span></span>
     </div></div>
   </div>
 </div>

@@ -228,7 +228,7 @@ function check(id,cor,ex,s){
   const ch=document.getElementsByName(id);let sel=null;
   for(let c of ch)if(c.checked)sel=c.value;
   const r=document.getElementById(id+'-r');
-  if(!sel){r.innerHTML="<span class='bad-l'>&#9888; Choisis une reponse !</span>";r.className='res bad';r.style.display='block';return;}
+  if(!sel){r.innerHTML="<span class='bad-l'>&#9888; Choisis une réponse !</span>";r.className='res bad';r.style.display='block';return;}
   if(ans[id])return;ans[id]=true;tot[s]++;ta++;
   if(sel===cor){sc[s]++;tc2++;r.innerHTML="<span class='ok-l'>&#10004; Correct !</span><div class='expl'>"+ex+"</div>";r.className='res ok';}
   else{r.innerHTML="<span class='bad-l'>&#10008; Incorrect. Consulte la correction.</span><div class='expl'>"+ex+"</div>";r.className='res bad';}
@@ -238,7 +238,7 @@ function checkF(id,cor,ex,s){
   const inp=document.getElementById(id+'-i'),r=document.getElementById(id+'-r');
   const val=inp.value.trim().toLowerCase().replace(/\s+/g,'').replace(/,/g,'.');
   const a=cor.split('|').map(v=>v.trim().toLowerCase().replace(/\s+/g,'').replace(/,/g,'.'));
-  if(!val){r.innerHTML="<span class='bad-l'>&#9888; Ecris ta reponse !</span>";r.className='res bad';r.style.display='block';return;}
+  if(!val){r.innerHTML="<span class='bad-l'>&#9888; Écris ta réponse !</span>";r.className='res bad';r.style.display='block';return;}
   if(ans[id])return;ans[id]=true;tot[s]++;ta++;
   if(a.includes(val)){sc[s]++;tc2++;r.innerHTML="<span class='ok-l'>&#10004; Correct !</span><div class='expl'>"+ex+"</div>";r.className='res ok';}
   else{r.innerHTML="<span class='bad-l'>&#10008; Incorrect. Consulte la correction ci-dessous.</span><div class='expl'>"+ex+"</div>";r.className='res bad';}
@@ -308,7 +308,7 @@ window.onload=()=>showTab('t1');
 
   <div class="cours c1">
     <div class="clbl">📖 Les identités remarquables</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Les trois identites remarquables sont des egalites a connaitre par coeur : elles permettent de developper ou de factoriser rapidement de nombreuses expressions, sans repasser par un développement terme a terme.</p>
+    <p style="font-size:.89rem;margin-bottom:8px">Les trois identités remarquables sont des égalités à connaître par cœur : elles permettent de développer ou de factoriser rapidement de nombreuses expressions, sans repasser par un développement terme à terme.</p>
     <span class="form f1">(a+b)² = a² + 2ab + b²</span>
     <span class="form f1">(a-b)² = a² - 2ab + b²</span>
     <span class="form f1">(a+b)(a-b) = a² - b²</span>
@@ -318,21 +318,21 @@ window.onload=()=>showTab('t1');
 
   <div class="cours c1">
     <div class="clbl">📖 Les stratégies de factorisation</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Factoriser une expression consiste a la transformer en un produit de facteurs. Il existe plusieurs strategies selon la forme de l expression de depart.</p>
+    <p style="font-size:.89rem;margin-bottom:8px">Factoriser une expression consiste à la transformer en un produit de facteurs. Il existe plusieurs stratégies selon la forme de l'expression de départ.</p>
     <div class="methode">
       <div class="mlbl">🔢 Méthode pour choisir sa stratégie de factorisation</div>
       <ul class="steps">
-        <li>Chercher d abord un facteur commun a tous les termes (ka + kb = k(a+b)).</li>
-        <li>Si aucun facteur commun evident, reconnaitre une identite remarquable (a²+2ab+b², a²-2ab+b², ou a²-b²).</li>
-        <li>Pour une expression a 4 termes, essayer un regroupement par paires.</li>
-        <li>Verifier le résultat en redeveloppant la factorisation obtenue.</li>
+        <li>Chercher d'abord un facteur commun à tous les termes (ka + kb = k(a+b)).</li>
+        <li>Si aucun facteur commun évident, reconnaître une identité remarquable (a²+2ab+b², a²-2ab+b², ou a²-b²).</li>
+        <li>Pour une expression à 4 termes, essayer un regroupement par paires.</li>
+        <li>Vérifier le résultat en redéveloppant la factorisation obtenue.</li>
       </ul>
     </div>
     <div class="ex"><b>Exemple résolu : factorisation par regroupement</b>
 ax + ay + bx + by
 = a(x+y) + b(x+y)
 = (a+b)(x+y)</div>
-    <div class="tip"><b>Le facteur commun caché</b>Parfois, le facteur commun n est pas immédiatement visible. Exemple : (x+1)(x-2)+(x+1)(3x-5) a pour facteur commun (x+1), qui peut être mis en evidence : (x+1)[(x-2)+(3x-5)] = (x+1)(4x-7).</div>
+    <div class="tip"><b>Le facteur commun caché</b>Parfois, le facteur commun n'est pas immédiatement visible. Exemple : (x+1)(x-2)+(x+1)(3x-5) a pour facteur commun (x+1), qui peut être mis en évidence : (x+1)[(x-2)+(3x-5)] = (x+1)(4x-7).</div>
   </div>
 
   <div class="pr"><div class="pb"><div class="pf pf1" id="pb-t1"></div></div><div class="pt2" id="pt-t1">0 / 0</div></div>
@@ -345,7 +345,7 @@ ax + ay + bx + by
       <label><input type="radio" name="q11" value="B"> a² + 2ab + b²</label>
       <label><input type="radio" name="q11" value="C"> a² - b²</label>
     </div>
-    <button class="btn b1" onclick="check('q11','A','L identite (a-b)² se développe en a² - 2ab + b², avec un signe moins devant le terme du milieu.','t1')">Vérifier</button>
+    <button class="btn b1" onclick="check('q11','A','L’identité (a-b)² se développe en a² - 2ab + b², avec un signe moins devant le terme du milieu.','t1')">Vérifier</button>
     <div class="res" id="q11-r"></div>
   </div>
 <div class="div">⭐⭐ Intermédiaire</div>
@@ -353,7 +353,7 @@ ax + ay + bx + by
     <div class="exo-hd">Q2 <span class="lvl lm">Intermédiaire</span></div>
     <p>Factorise l'expression 9x²-4 en utilisant une identité remarquable. Donne le résultat sous la forme '(...)(...)' (exemple de format: (x-2)(x+2)).</p>
     <input class="fi" id="q12-i" placeholder="Ta réponse…">
-    <button class="btn b1" onclick="checkF('q12','(3x-2)(3x+2)','9x²-4 = (3x)² - 2² est une différence de deux carres, qui se factorise en (3x-2)(3x+2).','t1')">Vérifier</button>
+    <button class="btn b1" onclick="checkF('q12','(3x-2)(3x+2)','9x²-4 = (3x)² - 2² est une différence de deux carrés, qui se factorise en (3x-2)(3x+2).','t1')">Vérifier</button>
     <div class="res" id="q12-r"></div>
   </div>
 <div class="div">⭐⭐⭐ Avancé</div>
@@ -362,9 +362,9 @@ ax + ay + bx + by
     <p>Factorise l'expression (x-3)(2x+1) + (x-3)(x+4), en identifiant le facteur commun.</p>
     <button class="bg btn" onclick="toggle('q13')">📋 Correction</button>
     <div class="corr" id="q13">
-      <div class="s">On repere le facteur commun aux deux termes : (x-3), présent dans les deux produits.</div>
-      <div class="s">On met ce facteur en evidence : (x-3)[(2x+1)+(x+4)].</div>
-      <div class="s"><span class="hi">On simplifie l interieur des crochets : (x-3)(3x+5).</span></div>
+      <div class="s">On repère le facteur commun aux deux termes : (x-3), présent dans les deux produits.</div>
+      <div class="s">On met ce facteur en évidence : (x-3)[(2x+1)+(x+4)].</div>
+      <div class="s"><span class="hi">On simplifie l'intérieur des crochets : (x-3)(3x+5).</span></div>
     </div>
   </div>
 </div>
@@ -376,7 +376,7 @@ ax + ay + bx + by
 
   <div class="cours c2">
     <div class="clbl">📖 L'équation-produit</div>
-    <p style="font-size:.89rem;margin-bottom:8px">La propriété fondamentale des equations-produits permet de résoudre facilement une equation ecrite sous forme d un produit de facteurs egal a zero.</p>
+    <p style="font-size:.89rem;margin-bottom:8px">La propriété fondamentale des équations-produits permet de résoudre facilement une équation écrite sous forme d'un produit de facteurs égal à zéro.</p>
     <span class="form f2">A × B = 0 ⟺ A = 0 ou B = 0</span>
     <div class="ex"><b>Exemple résolu : équation-produit</b>
 résoudre (x-3)(2x+5) = 0
@@ -386,13 +386,13 @@ x = 3 ou x = -5/2</div>
 
   <div class="cours c2">
     <div class="clbl">📖 L'équation-quotient</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Une equation-quotient (une fraction egale a zero) nécessite une precaution supplementaire : il faut d abord identifier les valeurs interdites (celles qui annulent le denominateur), avant de résoudre.</p>
+    <p style="font-size:.89rem;margin-bottom:8px">Une équation-quotient (une fraction égale à zéro) nécessite une précaution supplémentaire : il faut d'abord identifier les valeurs interdites (celles qui annulent le dénominateur), avant de résoudre.</p>
     <div class="methode">
       <div class="mlbl">🔢 Méthode pour résoudre une équation-quotient</div>
       <ul class="steps">
-        <li>Identifier la ou les valeurs interdites : celles qui annulent le denominateur.</li>
-        <li>résoudre l equation numerateur = 0.</li>
-        <li>Verifier que la ou les solutions trouvees ne sont pas des valeurs interdites.</li>
+        <li>Identifier la ou les valeurs interdites : celles qui annulent le dénominateur.</li>
+        <li>résoudre l'équation numérateur = 0.</li>
+        <li>Vérifier que la ou les solutions trouvées ne sont pas des valeurs interdites.</li>
         <li>Conclure en excluant explicitement toute solution qui serait une valeur interdite.</li>
       </ul>
     </div>
@@ -400,16 +400,16 @@ x = 3 ou x = -5/2</div>
 résoudre (x-3)/(2x+1) = 0
 Valeur interdite : 2x+1=0, soit x=-1/2
 x-3=0, soit x=3. Comme 3 ≠ -1/2, la solution est x=3.</div>
-    <div class="tip"><b>Piège classique</b>Oublier de verifier les valeurs interdites peut mener a accepter a tort une solution qui rendrait le denominateur nul, ce qui est mathematiquement impossible.</div>
+    <div class="tip"><b>Piège classique</b>Oublier de vérifier les valeurs interdites peut mener à accepter à tort une solution qui rendrait le dénominateur nul, ce qui est mathématiquement impossible.</div>
   </div>
 
   <div class="cours c2">
     <div class="clbl">📖 Les inéquations et le tableau de signes</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Pour résoudre une inequation-produit ou quotient, on etudie le signe de l expression grace a un tableau de signes, qui regroupe les signes de chaque facteur puis leur produit.</p>
-    <span class="form f2">Multiplier/diviser par un nombre négatif : le sens de l inegalite s inverse</span>
+    <p style="font-size:.89rem;margin-bottom:8px">Pour résoudre une inéquation-produit ou quotient, on étudie le signe de l'expression grâce à un tableau de signes, qui regroupe les signes de chaque facteur puis leur produit.</p>
+    <span class="form f2">Multiplier/diviser par un nombre négatif : le sens de l'inégalité s'inverse</span>
     <div class="ex"><b>Exemple résolu : tableau de signes</b>
-Etudier le signe de (x-2)(x+3)
-x+3 s annule en -3, x-2 s annule en 2
+Étudier le signe de (x-2)(x+3)
+x+3 s'annule en -3, x-2 s'annule en 2
 Produit positif avant -3, négatif entre -3 et 2, positif après 2</div>
   </div>
 
@@ -441,8 +441,8 @@ Produit positif avant -3, négatif entre -3 et 2, positif après 2</div>
     <button class="bg btn" onclick="toggle('q23')">📋 Correction</button>
     <div class="corr" id="q23">
       <div class="s">On identifie la valeur interdite : x+1=0, soit x=-1.</div>
-      <div class="s">On resout le numerateur : 2x-6=0, soit x=3.</div>
-      <div class="s"><span class="hi">Comme 3 ≠ -1, la solution 3 n est pas interdite : l equation admet donc x=3 comme unique solution.</span></div>
+      <div class="s">On résout le numérateur : 2x-6=0, soit x=3.</div>
+      <div class="s"><span class="hi">Comme 3 ≠ -1, la solution 3 n'est pas interdite : l'équation admet donc x=3 comme unique solution.</span></div>
     </div>
   </div>
 </div>
@@ -459,7 +459,7 @@ Produit positif avant -3, négatif entre -3 et 2, positif après 2</div>
     <button class="bg btn" onclick="toggle('pb1')">📋 Correction</button>
     <div class="corr" id="pb1">
       <div class="s">Aire = (x+2)(x+5) = x² + 5x + 2x + 10 = x² + 7x + 10.</div>
-      <div class="s"><span class="hi">Pour x=3 : 3² + 7×3 + 10 = 9+21+10 = 40. L aire vaut 40 (unites au carre).</span></div>
+      <div class="s"><span class="hi">Pour x=3 : 3² + 7×3 + 10 = 9+21+10 = 40. L'aire vaut 40 (unités au carré).</span></div>
     </div>
   </div>
 <div class="div">Problème 2 — Un tarif avec condition</div>
@@ -468,9 +468,9 @@ Produit positif avant -3, négatif entre -3 et 2, positif après 2</div>
     <p>Un club sportif facture 15€ par mois plus 3€ par séance. Résous l'inéquation pour savoir à partir de combien de séances mensuelles le coût total dépasse 45€.</p>
     <button class="bg btn" onclick="toggle('pb2')">📋 Correction</button>
     <div class="corr" id="pb2">
-      <div class="s">On pose l inequation : 15 + 3x > 45, ou x représente le nombre de seances.</div>
-      <div class="s">On resout : 3x > 30, soit x > 10.</div>
-      <div class="s"><span class="hi">A partir de 11 seances dans le mois, le cout total depasse 45€.</span></div>
+      <div class="s">On pose l'inéquation : 15 + 3x > 45, ou x représente le nombre de séances.</div>
+      <div class="s">On résout : 3x > 30, soit x > 10.</div>
+      <div class="s"><span class="hi">A partir de 11 séances dans le mois, le coût total dépasse 45€.</span></div>
     </div>
   </div>
 <div class="div">Problème 3 — Résoudre une équation-produit à trois facteurs</div>
@@ -479,9 +479,9 @@ Produit positif avant -3, négatif entre -3 et 2, positif après 2</div>
     <p>Résous l'équation x(x-4)(2x+7) = 0.</p>
     <button class="bg btn" onclick="toggle('pb3')">📋 Correction</button>
     <div class="corr" id="pb3">
-      <div class="s">Le produit de trois facteurs est nul si l un des trois facteurs est nul.</div>
+      <div class="s">Le produit de trois facteurs est nul si l'un des trois facteurs est nul.</div>
       <div class="s">x=0, ou x-4=0 (donc x=4), ou 2x+7=0 (donc x=-7/2).</div>
-      <div class="s"><span class="hi">L equation admet trois solutions : x=0, x=4, ou x=-7/2.</span></div>
+      <div class="s"><span class="hi">L'équation admet trois solutions : x=0, x=4, ou x=-7/2.</span></div>
     </div>
   </div>
 <div class="div">Problème 4 — Étude de signe pour une inéquation-produit</div>
@@ -490,9 +490,9 @@ Produit positif avant -3, négatif entre -3 et 2, positif après 2</div>
     <p>Résous l'inéquation (x-1)(x+4) ≤ 0, en construisant un tableau de signes.</p>
     <button class="bg btn" onclick="toggle('pb4')">📋 Correction</button>
     <div class="corr" id="pb4">
-      <div class="s">x-1 s annule en 1, x+4 s annule en -4.</div>
-      <div class="s">Le produit est négatif entre les deux racines (car les facteurs sont de signes opposes), positif a l exterieur.</div>
-      <div class="s"><span class="hi">L ensemble solution de (x-1)(x+4) ≤ 0 est l intervalle [-4;1] (bornes incluses car l inegalite est large).</span></div>
+      <div class="s">x-1 s'annule en 1, x+4 s'annule en -4.</div>
+      <div class="s">Le produit est négatif entre les deux racines (car les facteurs sont de signes opposés), positif à l'extérieur.</div>
+      <div class="s"><span class="hi">L'ensemble solution de (x-1)(x+4) ≤ 0 est l'intervalle [-4;1] (bornes incluses car l'inégalité est large).</span></div>
     </div>
   </div>
 </div>
@@ -518,11 +518,11 @@ Produit positif avant -3, négatif entre -3 et 2, positif après 2</div>
     <div class="cehd"><div class="cen cen2">Exercice 1 — Développement</div><div class="cpts cpts2">5 pts</div></div>
     
     <div class="csub">
-      <b> — 5 pts</b>Développe (3x-2)² en utilisant l identite remarquable adaptee.
+      <b> — 5 pts</b>Développe (3x-2)² en utilisant l'identité remarquable adaptée.
       <div class="ans tall">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc1')">📋 Correction </button>
-    <div class="cco" id="cc1"><div class="ccoh">✔ Correction — Barème : 2 pts identite, 3 pts calcul</div><div class="ccob">
+    <div class="cco" id="cc1"><div class="ccoh">✔ Correction — Barème : 2 pts identité, 3 pts calcul</div><div class="ccob">
       <span class="l">On utilise (a-b)² = a²-2ab+b² avec a=3x et b=2.</span>
       <span class="l"><span class="hi">(3x-2)² = 9x² - 12x + 4.</span></span>
     </div></div>
@@ -532,12 +532,12 @@ Produit positif avant -3, négatif entre -3 et 2, positif après 2</div>
     <div class="cehd"><div class="cen cen2">Exercice 2 — Factorisation</div><div class="cpts cpts2">5 pts</div></div>
     
     <div class="csub">
-      <b> — 5 pts</b>Factorise l expression 4x²-25.
+      <b> — 5 pts</b>Factorise l'expression 4x²-25.
       <div class="ans tall">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc2')">📋 Correction </button>
     <div class="cco" id="cc2"><div class="ccoh">✔ Correction — Barème : 2 pts identification, 3 pts factorisation</div><div class="ccob">
-      <span class="l">4x²-25 = (2x)² - 5² est une différence de deux carres.</span>
+      <span class="l">4x²-25 = (2x)² - 5² est une différence de deux carrés.</span>
       <span class="l"><span class="hi">4x²-25 = (2x-5)(2x+5).</span></span>
     </div></div>
   </div>
@@ -546,13 +546,13 @@ Produit positif avant -3, négatif entre -3 et 2, positif après 2</div>
     <div class="cehd"><div class="cen cen2">Exercice 3 — Équation-quotient</div><div class="cpts cpts2">6 pts</div></div>
     
     <div class="csub">
-      <b> — 6 pts</b>Résous l équation (3x+9)/(x-2) = 0, en detaillant toutes les étapes.
+      <b> — 6 pts</b>Résous l'équation (3x+9)/(x-2) = 0, en détaillant toutes les étapes.
       <div class="ans xt">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc3')">📋 Correction </button>
     <div class="cco" id="cc3"><div class="ccoh">✔ Correction — Barème : 2 pts valeur interdite, 2 pts résolution, 2 pts vérification</div><div class="ccob">
       <span class="l">Valeur interdite : x-2=0, soit x=2.</span>
-      <span class="l">Numerateur nul : 3x+9=0, soit x=-3.</span>
+      <span class="l">Numérateur nul : 3x+9=0, soit x=-3.</span>
       <span class="l"><span class="hi">Comme -3 ≠ 2, la solution est valide : x=-3.</span></span>
     </div></div>
   </div>
@@ -561,14 +561,14 @@ Produit positif avant -3, négatif entre -3 et 2, positif après 2</div>
     <div class="cehd"><div class="cen cen2">Exercice 4 — Inéquation avec tableau de signes</div><div class="cpts cpts2">6 pts</div></div>
     
     <div class="csub">
-      <b> — 6 pts</b>Résous l inequation (x+2)(x-5) > 0, en detaillant le raisonnement avec un tableau de signes.
+      <b> — 6 pts</b>Résous l'inéquation (x+2)(x-5) > 0, en détaillant le raisonnement avec un tableau de signes.
       <div class="ans xt">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc4')">📋 Correction </button>
     <div class="cco" id="cc4"><div class="ccoh">✔ Correction — Barème : 3 pts identification des racines, 3 pts conclusion</div><div class="ccob">
-      <span class="l">x+2 s annule en -2, x-5 s annule en 5.</span>
-      <span class="l">Le produit est positif a l exterieur des racines, négatif entre elles.</span>
-      <span class="l"><span class="hi">L ensemble solution de (x+2)(x-5) > 0 est x < -2 ou x > 5.</span></span>
+      <span class="l">x+2 s'annule en -2, x-5 s'annule en 5.</span>
+      <span class="l">Le produit est positif à l'extérieur des racines, négatif entre elles.</span>
+      <span class="l"><span class="hi">L'ensemble solution de (x+2)(x-5) > 0 est x < -2 ou x > 5.</span></span>
     </div></div>
   </div>
 </div>

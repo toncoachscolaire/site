@@ -228,7 +228,7 @@ function check(id,cor,ex,s){
   const ch=document.getElementsByName(id);let sel=null;
   for(let c of ch)if(c.checked)sel=c.value;
   const r=document.getElementById(id+'-r');
-  if(!sel){r.innerHTML="<span class='bad-l'>&#9888; Choisis une reponse !</span>";r.className='res bad';r.style.display='block';return;}
+  if(!sel){r.innerHTML="<span class='bad-l'>&#9888; Choisis une réponse !</span>";r.className='res bad';r.style.display='block';return;}
   if(ans[id])return;ans[id]=true;tot[s]++;ta++;
   if(sel===cor){sc[s]++;tc2++;r.innerHTML="<span class='ok-l'>&#10004; Correct !</span><div class='expl'>"+ex+"</div>";r.className='res ok';}
   else{r.innerHTML="<span class='bad-l'>&#10008; Incorrect. Consulte la correction.</span><div class='expl'>"+ex+"</div>";r.className='res bad';}
@@ -238,7 +238,7 @@ function checkF(id,cor,ex,s){
   const inp=document.getElementById(id+'-i'),r=document.getElementById(id+'-r');
   const val=inp.value.trim().toLowerCase().replace(/\s+/g,'').replace(/,/g,'.');
   const a=cor.split('|').map(v=>v.trim().toLowerCase().replace(/\s+/g,'').replace(/,/g,'.'));
-  if(!val){r.innerHTML="<span class='bad-l'>&#9888; Ecris ta reponse !</span>";r.className='res bad';r.style.display='block';return;}
+  if(!val){r.innerHTML="<span class='bad-l'>&#9888; Écris ta réponse !</span>";r.className='res bad';r.style.display='block';return;}
   if(ans[id])return;ans[id]=true;tot[s]++;ta++;
   if(a.includes(val)){sc[s]++;tc2++;r.innerHTML="<span class='ok-l'>&#10004; Correct !</span><div class='expl'>"+ex+"</div>";r.className='res ok';}
   else{r.innerHTML="<span class='bad-l'>&#10008; Incorrect. Consulte la correction ci-dessous.</span><div class='expl'>"+ex+"</div>";r.className='res bad';}
@@ -306,28 +306,28 @@ window.onload=()=>showTab('t1');
 
   <div class="cours c1">
     <div class="clbl">📖 Définition de la fonction affine</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Une fonction affine f est définie sur R par f(x) = ax + b, ou a et b sont deux nombres reels constants. C est le chapitre fondateur de l analyse au lycee : il sert de base a de nombreux chapitres suivants (second degre, derivation, suites arithmetiques).</p>
+    <p style="font-size:.89rem;margin-bottom:8px">Une fonction affine f est définie sur R par f(x) = ax + b, où a et b sont deux nombres réels constants. C'est le chapitre fondateur de l'analyse au lycée : il sert de base à de nombreux chapitres suivants (second degré, dérivation, suites arithmétiques).</p>
     <span class="form f1">f(x) = ax + b</span>
     <span class="form f1">a : coefficient directeur (pente de la droite)</span>
-    <span class="form f1">b : ordonnee a l origine</span>
+    <span class="form f1">b : ordonnée à l'origine</span>
     <table class="ctbl">
       <tr><th>Cas particulier</th><th>Nom</th></tr>
       <tr><td class="lab">a = 0 (f(x)=b)</td><td>Fonction constante</td></tr>
-      <tr><td class="lab">b = 0 (f(x)=ax)</td><td>Fonction lineaire</td></tr>
+      <tr><td class="lab">b = 0 (f(x)=ax)</td><td>Fonction linéaire</td></tr>
     </table>
-    <div class="tip"><b>Reconnaître une fonction NON affine</b>f(x)=x²+3 n est pas affine (polynome de degre 2). f(x)=1/x+2 n est pas affine (fonction rationnelle). f(x)=√x n est pas affine. Une fonction est affine seulement si son expression est EXACTEMENT de la forme ax+b.</div>
+    <div class="tip"><b>Reconnaître une fonction NON affine</b>f(x)=x²+3 n'est pas affine (polynôme de degré 2). f(x)=1/x+2 n'est pas affine (fonction rationnelle). f(x)=√x n'est pas affine. Une fonction est affine seulement si son expression est EXACTEMENT de la forme ax+b.</div>
   </div>
 
   <div class="cours c1">
     <div class="clbl">📖 Représentation graphique</div>
-    <p style="font-size:.89rem;margin-bottom:8px">La représentation graphique d une fonction affine f(x)=ax+b est une droite. Cette droite coupe l axe des ordonnees au point de coordonnees (0;b), et son inclinaison est donnee par le coefficient directeur a.</p>
+    <p style="font-size:.89rem;margin-bottom:8px">La représentation graphique d'une fonction affine f(x)=ax+b est une droite. Cette droite coupe l'axe des ordonnées au point de coordonnées (0;b), et son inclinaison est donnée par le coefficient directeur a.</p>
     <div class="methode">
       <div class="mlbl">🔢 Méthode pour tracer une droite affine</div>
       <ul class="steps">
-        <li>Calculer l image de deux valeurs de x différentes (par exemple x=0 et une autre valeur simple).</li>
-        <li>Placer les deux points obtenus dans un repere.</li>
+        <li>Calculer l'image de deux valeurs de x différentes (par exemple x=0 et une autre valeur simple).</li>
+        <li>Placer les deux points obtenus dans un repère.</li>
         <li>Tracer la droite passant par ces deux points.</li>
-        <li>Verifier que la droite passe bien par le point (0;b), l ordonnee a l origine.</li>
+        <li>Vérifier que la droite passe bien par le point (0;b), l'ordonnée à l'origine.</li>
       </ul>
     </div>
     <div class="ex"><b>Exemple résolu : tracer f(x)=2x-3</b>
@@ -353,7 +353,7 @@ On trace la droite passant par A et B</div>
     <div class="exo-hd">Q2 <span class="lvl le">Facile</span></div>
     <p>Soit f(x)=3x+7. Calcule f(0), qui donne directement l'ordonnée à l'origine.</p>
     <input class="fi" id="q12-i" placeholder="Ta réponse…">
-    <button class="btn b1" onclick="checkF('q12','7','f(0) = 3×0+7 = 7. L ordonnee a l origine correspond toujours a f(0), soit ici 7.','t1')">Vérifier</button>
+    <button class="btn b1" onclick="checkF('q12','7','f(0) = 3×0+7 = 7. L’ordonnée à l’origine correspond toujours à f(0), soit ici 7.','t1')">Vérifier</button>
     <div class="res" id="q12-r"></div>
   </div>
 <div class="div">⭐⭐ Intermédiaire</div>
@@ -362,8 +362,8 @@ On trace la droite passant par A et B</div>
     <p>Explique pourquoi la fonction f(x) = 1/x + 2 n'est PAS une fonction affine.</p>
     <button class="bg btn" onclick="toggle('q13')">📋 Correction</button>
     <div class="corr" id="q13">
-      <div class="s">Une fonction affine doit s ecrire EXACTEMENT sous la forme ax+b, avec a et b des constantes.</div>
-      <div class="s"><span class="hi">Ici, l expression contient 1/x, qui n est pas de la forme ax (x est au denominateur, pas multiplie par une constante) : c est une fonction rationnelle (fonction inverse decalee), pas une fonction affine.</span></div>
+      <div class="s">Une fonction affine doit s'écrire EXACTEMENT sous la forme ax+b, avec a et b des constantes.</div>
+      <div class="s"><span class="hi">Ici, l'expression contient 1/x, qui n'est pas de la forme ax (x est au dénominateur, pas multiplie par une constante) : c'est une fonction rationnelle (fonction inverse décalée), pas une fonction affine.</span></div>
     </div>
   </div>
 </div>
@@ -375,36 +375,36 @@ On trace la droite passant par A et B</div>
 
   <div class="cours c2">
     <div class="clbl">📖 Le sens de variation</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Le sens de variation d une fonction affine depend uniquement du signe de son coefficient directeur a.</p>
+    <p style="font-size:.89rem;margin-bottom:8px">Le sens de variation d'une fonction affine dépend uniquement du signe de son coefficient directeur a.</p>
     <table class="ctbl">
       <tr><th>Signe de a</th><th>Sens de variation</th></tr>
       <tr><td class="lab">a &gt; 0</td><td>Fonction croissante (la droite monte)</td></tr>
-      <tr><td class="lab">a &lt; 0</td><td>Fonction decroissante (la droite descend)</td></tr>
+      <tr><td class="lab">a &lt; 0</td><td>Fonction décroissante (la droite descend)</td></tr>
       <tr><td class="lab">a = 0</td><td>Fonction constante (droite horizontale)</td></tr>
     </table>
-    <div class="tip"><b>Droites parallèles</b>Deux droites sont paralleles si et seulement si elles ont le même coefficient directeur (a1=a2). Leur ordonnee a l origine peut être différente.</div>
+    <div class="tip"><b>Droites parallèles</b>Deux droites sont parallèles si et seulement si elles ont le même coefficient directeur (a1=a2). Leur ordonnée à l'origine peut être différente.</div>
   </div>
 
   <div class="cours c2">
     <div class="clbl">📖 Calculer le coefficient directeur à partir de deux points</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Si on connait deux points de la droite representative d une fonction affine, on peut calculer son coefficient directeur sans connaitre directement l expression de la fonction.</p>
+    <p style="font-size:.89rem;margin-bottom:8px">Si on connaît deux points de la droite représentative d'une fonction affine, on peut calculer son coefficient directeur sans connaître directement l'expression de la fonction.</p>
     <span class="form f2">a = (yB - yA) / (xB - xA) = (f(xB) - f(xA)) / (xB - xA)</span>
     <div class="ex"><b>Exemple résolu : calculer a à partir de deux points</b>
-A(1;-1) et B(0;3) sont deux points d une droite.
+A(1;-1) et B(0;3) sont deux points d'une droite.
 a = (3-(-1))/(0-1) = 4/(-1) = -4
 Le coefficient directeur est -4.</div>
   </div>
 
   <div class="cours c2">
     <div class="clbl">📖 Déterminer entièrement une fonction affine</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Connaissant deux valeurs de la fonction (par exemple f(2)=3 et f(5)=4), on peut retrouver entierement l expression de la fonction affine, en calculant d abord a, puis b.</p>
+    <p style="font-size:.89rem;margin-bottom:8px">Connaissant deux valeurs de la fonction (par exemple f(2)=3 et f(5)=4), on peut retrouver entièrement l'expression de la fonction affine, en calculant d'abord a, puis b.</p>
     <div class="methode">
       <div class="mlbl">🔢 Méthode pour déterminer f(x)=ax+b</div>
       <ul class="steps">
         <li>Calculer le coefficient directeur a avec la formule des accroissements : a = (f(x2)-f(x1))/(x2-x1).</li>
-        <li>Utiliser une des deux valeurs connues pour poser l equation et isoler b.</li>
-        <li>Ecrire l expression finale de f(x) = ax+b.</li>
-        <li>Verifier le résultat en recalculant les deux valeurs de depart.</li>
+        <li>Utiliser une des deux valeurs connues pour poser l'équation et isoler b.</li>
+        <li>Écrire l'expression finale de f(x) = ax+b.</li>
+        <li>Vérifier le résultat en recalculant les deux valeurs de départ.</li>
       </ul>
     </div>
     <div class="ex"><b>Exemple résolu : déterminer f entièrement</b>
@@ -420,11 +420,11 @@ f(x) = (1/3)x + 7/3</div>
     <div class="exo-hd">Q1 <span class="lvl le">Facile</span></div>
     <p>Si a < 0, la fonction affine est :</p>
     <div class="opts">
-      <label><input type="radio" name="q21" value="A"> Decroissante</label>
+      <label><input type="radio" name="q21" value="A"> Décroissante</label>
       <label><input type="radio" name="q21" value="B"> Croissante</label>
       <label><input type="radio" name="q21" value="C"> Constante</label>
     </div>
-    <button class="btn b2" onclick="check('q21','A','Un coefficient directeur négatif signifie que la droite descend : la fonction est decroissante.','t2')">Vérifier</button>
+    <button class="btn b2" onclick="check('q21','A','Un coefficient directeur négatif signifie que la droite descend : la fonction est décroissante.','t2')">Vérifier</button>
     <div class="res" id="q21-r"></div>
   </div>
 <div class="div">⭐⭐ Intermédiaire</div>
@@ -450,8 +450,8 @@ f(x) = (1/3)x + 7/3</div>
     <p>Un taxi facture 3€ de prise en charge, puis 1,50€ par kilomètre parcouru. Exprime le prix total P en fonction du nombre de kilomètres x, puis calcule le prix pour un trajet de 8 km.</p>
     <button class="bg btn" onclick="toggle('pb1')">📋 Correction</button>
     <div class="corr" id="pb1">
-      <div class="s">On exprime P(x) = 1,5x + 3 (coefficient directeur 1,5, ordonnee a l origine 3, la prise en charge fixe).</div>
-      <div class="s"><span class="hi">Pour x=8 : P(8) = 1,5×8+3 = 12+3 = 15. Le trajet de 8 km coute 15€.</span></div>
+      <div class="s">On exprime P(x) = 1,5x + 3 (coefficient directeur 1,5, ordonnée à l'origine 3, la prise en charge fixe).</div>
+      <div class="s"><span class="hi">Pour x=8 : P(8) = 1,5×8+3 = 12+3 = 15. Le trajet de 8 km coûte 15€.</span></div>
     </div>
   </div>
 <div class="div">Problème 2 — Déterminer une fonction à partir de deux relevés</div>
@@ -472,9 +472,9 @@ f(x) = (1/3)x + 7/3</div>
     <p>Une salle de sport propose l'offre A : 30€/mois fixe, et l'offre B : 10€/mois + 4€ par séance. Détermine à partir de combien de séances mensuelles l'offre A devient plus avantageuse que l'offre B.</p>
     <button class="bg btn" onclick="toggle('pb3')">📋 Correction</button>
     <div class="corr" id="pb3">
-      <div class="s">On pose l inequation : offre A < offre B, soit 30 < 10 + 4x.</div>
-      <div class="s">On resout : 20 < 4x, soit x > 5.</div>
-      <div class="s"><span class="hi">A partir de 6 seances par mois, l offre A (fixe) devient plus avantageuse que l offre B.</span></div>
+      <div class="s">On pose l'inéquation : offre A < offre B, soit 30 < 10 + 4x.</div>
+      <div class="s">On résout : 20 < 4x, soit x > 5.</div>
+      <div class="s"><span class="hi">A partir de 6 séances par mois, l'offre A (fixe) devient plus avantageuse que l'offre B.</span></div>
     </div>
   </div>
 <div class="div">Problème 4 — Vérifier le parallélisme de deux droites</div>
@@ -484,8 +484,8 @@ f(x) = (1/3)x + 7/3</div>
     <button class="bg btn" onclick="toggle('pb4')">📋 Correction</button>
     <div class="corr" id="pb4">
       <div class="s">On calcule le coefficient directeur de (d1) : a1 = (8-2)/(3-1) = 6/2 = 3.</div>
-      <div class="s">Le coefficient directeur de (d2) est directement lisible dans son equation : a2 = 3.</div>
-      <div class="s"><span class="hi">Comme a1 = a2 = 3, les deux droites sont bien paralleles.</span></div>
+      <div class="s">Le coefficient directeur de (d2) est directement lisible dans son équation : a2 = 3.</div>
+      <div class="s"><span class="hi">Comme a1 = a2 = 3, les deux droites sont bien parallèles.</span></div>
     </div>
   </div>
 </div>
@@ -511,12 +511,12 @@ f(x) = (1/3)x + 7/3</div>
     <div class="cehd"><div class="cen cen2">Exercice 1 — Coefficients</div><div class="cpts cpts2">4 pts</div></div>
     
     <div class="csub">
-      <b> — 4 pts</b>Pour f(x)=-4x+9, indique le coefficient directeur et l ordonnee a l origine, et precise le sens de variation.
+      <b> — 4 pts</b>Pour f(x)=-4x+9, indique le coefficient directeur et l'ordonnée à l'origine, et précise le sens de variation.
       <div class="ans tall">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc1')">📋 Correction </button>
     <div class="cco" id="cc1"><div class="ccoh">✔ Correction — Barème : 2 pts coefficients, 2 pts sens de variation</div><div class="ccob">
-      <span class="l">Coefficient directeur : -4. Ordonnee a l origine : 9.</span>
+      <span class="l">Coefficient directeur : -4. Ordonnée à l'origine : 9.</span>
       <span class="l"><span class="hi">Comme -4 < 0, la fonction est decroissante.</span></span>
     </div></div>
   </div>
@@ -539,7 +539,7 @@ f(x) = (1/3)x + 7/3</div>
     <div class="cehd"><div class="cen cen2">Exercice 3 — Déterminer une fonction affine</div><div class="cpts cpts2">6 pts</div></div>
     
     <div class="csub">
-      <b> — 6 pts</b>Une fonction affine f vérifie f(1)=5 et f(4)=14. Determine son expression f(x)=ax+b.
+      <b> — 6 pts</b>Une fonction affine f vérifie f(1)=5 et f(4)=14. Détermine son expression f(x)=ax+b.
       <div class="ans xt">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc3')">📋 Correction </button>
@@ -554,7 +554,7 @@ f(x) = (1/3)x + 7/3</div>
     <div class="cehd"><div class="cen cen2">Exercice 4 — Problème concret</div><div class="cpts cpts2">5 pts</div></div>
     
     <div class="csub">
-      <b> — 5 pts</b>Un artisan facture 40€ de deplacement, plus 25€ par heure de travail. Exprime le prix P en fonction du nombre d heures x, puis calcule le prix pour 3h30 de travail.
+      <b> — 5 pts</b>Un artisan facture 40€ de déplacement, plus 25€ par heure de travail. Exprime le prix P en fonction du nombre d'heures x, puis calcule le prix pour 3h30 de travail.
       <div class="ans tall">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc4')">📋 Correction </button>

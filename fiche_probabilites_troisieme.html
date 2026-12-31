@@ -228,7 +228,7 @@ function check(id,cor,ex,s){
   const ch=document.getElementsByName(id);let sel=null;
   for(let c of ch)if(c.checked)sel=c.value;
   const r=document.getElementById(id+'-r');
-  if(!sel){r.innerHTML="<span class='bad-l'>&#9888; Choisis une reponse !</span>";r.className='res bad';r.style.display='block';return;}
+  if(!sel){r.innerHTML="<span class='bad-l'>&#9888; Choisis une réponse !</span>";r.className='res bad';r.style.display='block';return;}
   if(ans[id])return;ans[id]=true;tot[s]++;ta++;
   if(sel===cor){sc[s]++;tc2++;r.innerHTML="<span class='ok-l'>&#10004; Correct !</span><div class='expl'>"+ex+"</div>";r.className='res ok';}
   else{r.innerHTML="<span class='bad-l'>&#10008; Incorrect. Consulte la correction.</span><div class='expl'>"+ex+"</div>";r.className='res bad';}
@@ -238,7 +238,7 @@ function checkF(id,cor,ex,s){
   const inp=document.getElementById(id+'-i'),r=document.getElementById(id+'-r');
   const val=inp.value.trim().toLowerCase().replace(/\s+/g,'').replace(/,/g,'.');
   const a=cor.split('|').map(v=>v.trim().toLowerCase().replace(/\s+/g,'').replace(/,/g,'.'));
-  if(!val){r.innerHTML="<span class='bad-l'>&#9888; Ecris ta reponse !</span>";r.className='res bad';r.style.display='block';return;}
+  if(!val){r.innerHTML="<span class='bad-l'>&#9888; Écris ta réponse !</span>";r.className='res bad';r.style.display='block';return;}
   if(ans[id])return;ans[id]=true;tot[s]++;ta++;
   if(a.includes(val)){sc[s]++;tc2++;r.innerHTML="<span class='ok-l'>&#10004; Correct !</span><div class='expl'>"+ex+"</div>";r.className='res ok';}
   else{r.innerHTML="<span class='bad-l'>&#10008; Incorrect. Consulte la correction ci-dessous.</span><div class='expl'>"+ex+"</div>";r.className='res bad';}
@@ -308,34 +308,34 @@ window.onload=()=>showTab('t1');
 
   <div class="cours c1">
     <div class="clbl">📖 Vocabulaire des probabilités</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Une experience aleatoire est une experience dont on ne peut pas prevoir le resultat a l avance (lancer un de, tirer une carte, tourner une roue de loterie). L ensemble de tous les resultats possibles s appelle l univers de l experience. Un evenement est un ensemble de resultats possibles verifiant une certaine condition.</p>
-    <span class="form f1">Probabilite d un evenement = (nombre de resultats favorables) / (nombre de resultats possibles)</span>
-    <div class="tip"><b>Cas d'équiprobabilité</b>Cette formule ne s applique que dans une situation d equiprobabilite, c est-a-dire quand tous les resultats possibles ont exactement la meme chance de se produire (de par exemple, chaque face a autant de chances de sortir).</div>
+    <p style="font-size:.89rem;margin-bottom:8px">Une expérience aléatoire est une expérience dont on ne peut pas prévoir le résultat à l'avance (lancer un de, tirer une carte, tourner une roue de loterie). L'ensemble de tous les résultats possibles s'appelle l'univers de l'expérience. Un événement est un ensemble de résultats possibles vérifiant une certaine condition.</p>
+    <span class="form f1">Probabilité d'un événement = (nombre de résultats favorables) / (nombre de résultats possibles)</span>
+    <div class="tip"><b>Cas d'équiprobabilité</b>Cette formule ne s'applique que dans une situation d'équiprobabilité, c'est-à-dire quand tous les résultats possibles ont exactement la même chance de se produire (de par exemple, chaque face a autant de chances de sortir).</div>
   </div>
 
   <div class="cours c1">
     <div class="clbl">📖 Calculer une probabilité simple</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Pour calculer la probabilite d un evenement dans une situation d equiprobabilite, on compte le nombre de resultats favorables a cet evenement, puis on le divise par le nombre total de resultats possibles.</p>
+    <p style="font-size:.89rem;margin-bottom:8px">Pour calculer la probabilité d'un événement dans une situation d'équiprobabilité, on compte le nombre de résultats favorables à cet événement, puis on le divise par le nombre total de résultats possibles.</p>
     <div class="methode">
       <div class="mlbl">🔢 Méthode pour calculer une probabilité</div>
       <ul class="steps">
-        <li>Determiner l univers de l experience, c est-a-dire tous les resultats possibles, et compter leur nombre total.</li>
-        <li>Identifier les resultats qui verifient la condition de l evenement etudie, et les compter.</li>
-        <li>Diviser le nombre de resultats favorables par le nombre total de resultats possibles.</li>
-        <li>Simplifier la fraction obtenue si possible pour donner le resultat sous forme irreductible.</li>
+        <li>Déterminer l'univers de l'expérience, c'est-à-dire tous les résultats possibles, et compter leur nombre total.</li>
+        <li>Identifier les résultats qui vérifient la condition de l'événement étudié, et les compter.</li>
+        <li>Diviser le nombre de résultats favorables par le nombre total de résultats possibles.</li>
+        <li>Simplifier la fraction obtenue si possible pour donner le résultat sous forme irréductible.</li>
       </ul>
     </div>
     <table class="ctbl">
-      <tr><th>Valeur de la probabilité</th><th>Interpretation</th></tr>
-      <tr><td class="lab">0</td><td>Evenement impossible</td></tr>
-      <tr><td class="lab">1</td><td>Evenement certain</td></tr>
-      <tr><td class="lab">Entre 0 et 1</td><td>Evenement possible mais pas certain</td></tr>
+      <tr><th>Valeur de la probabilité</th><th>Interprétation</th></tr>
+      <tr><td class="lab">0</td><td>Événement impossible</td></tr>
+      <tr><td class="lab">1</td><td>Événement certain</td></tr>
+      <tr><td class="lab">Entre 0 et 1</td><td>Événement possible mais pas certain</td></tr>
     </table>
     <div class="ex"><b>Exemple résolu : lancer d'un dé à 6 faces</b>
-On lance un de equilibre a 6 faces. On cherche la probabilite d obtenir un nombre pair.
-L univers contient 6 resultats possibles : 1, 2, 3, 4, 5, 6.
-Les resultats favorables (nombres pairs) sont 2, 4, 6, soit 3 resultats.
-La probabilite est donc 3/6, que l on simplifie en 1/2.</div>
+On lance un dé équilibré à 6 faces. On cherche la probabilité d'obtenir un nombre pair.
+L'univers contient 6 résultats possibles : 1, 2, 3, 4, 5, 6.
+Les résultats favorables (nombres pairs) sont 2, 4, 6, soit 3 résultats.
+La probabilité est donc 3/6, que l'on simplifie en 1/2.</div>
   </div>
 
   <div class="pr"><div class="pb"><div class="pf pf1" id="pb-t1"></div></div><div class="pt2" id="pt-t1">0 / 0</div></div>
@@ -348,26 +348,26 @@ La probabilite est donc 3/6, que l on simplifie en 1/2.</div>
       <label><input type="radio" name="q11" value="B"> 1/6</label>
       <label><input type="radio" name="q11" value="C"> 1/2</label>
     </div>
-    <button class="btn b1" onclick="check('q11','A','Les multiples de 3 entre 1 et 6 sont 3 et 6, soit 2 resultats favorables sur 6 resultats possibles. La probabilite est 2/6, qui se simplifie en 1/3.','t1')">Vérifier</button>
+    <button class="btn b1" onclick="check('q11','A','Les multiples de 3 entre 1 et 6 sont 3 et 6, soit 2 résultats favorables sur 6 résultats possibles. La probabilité est 2/6, qui se simplifie en 1/3.','t1')">Vérifier</button>
     <div class="res" id="q11-r"></div>
   </div>
 <div class="exo">
     <div class="exo-hd">Q2 <span class="lvl le">Facile</span></div>
-    <p>Une urne contient 10 boules indiscernables au toucher : 5 rouges, 3 bleues et 2 vertes. Quelle est la probabilité de tirer une boule rouge ? Donne le resultat sous forme de fraction irreductible (exemple de format: 1/2).</p>
+    <p>Une urne contient 10 boules indiscernables au toucher : 5 rouges, 3 bleues et 2 vertes. Quelle est la probabilité de tirer une boule rouge ? Donne le résultat sous forme de fraction irréductible (exemple de format: 1/2).</p>
     <input class="fi" id="q12-i" placeholder="Ta réponse…">
-    <button class="btn b1" onclick="checkF('q12','1/2','Il y a 5 boules rouges sur 10 boules au total. La probabilite est 5/10, qui se simplifie en 1/2.','t1')">Vérifier</button>
+    <button class="btn b1" onclick="checkF('q12','1/2','Il y a 5 boules rouges sur 10 boules au total. La probabilité est 5/10, qui se simplifie en 1/2.','t1')">Vérifier</button>
     <div class="res" id="q12-r"></div>
   </div>
 <div class="div">⭐⭐ Intermédiaire</div>
 <div class="exo">
     <div class="exo-hd">Q3 <span class="lvl lm">Intermédiaire</span></div>
-    <p>Un jeu de 32 cartes contient 4 rois. On tire une carte au hasard. Calcule la probabilite de tirer un roi, en detaillant ta methode.</p>
+    <p>Un jeu de 32 cartes contient 4 rois. On tire une carte au hasard. Calcule la probabilité de tirer un roi, en détaillant ta méthode.</p>
     <button class="bg btn" onclick="toggle('q13')">📋 Correction</button>
     <div class="corr" id="q13">
-      <div class="s">L univers de cette experience contient 32 resultats possibles (les 32 cartes du jeu), toutes ayant la meme chance d etre tirees.</div>
-      <div class="s">Les resultats favorables sont les 4 rois du jeu.</div>
-      <div class="s">La probabilite est donc egale au nombre de resultats favorables divise par le nombre total de resultats : 4/32.</div>
-      <div class="s"><span class="hi">On simplifie cette fraction : 4/32 = 1/8. La probabilite de tirer un roi est donc 1/8.</span></div>
+      <div class="s">L'univers de cette expérience contient 32 résultats possibles (les 32 cartes du jeu), toutes ayant la même chance d'être tirées.</div>
+      <div class="s">Les résultats favorables sont les 4 rois du jeu.</div>
+      <div class="s">La probabilité est donc égale au nombre de résultats favorables divisé par le nombre total de résultats : 4/32.</div>
+      <div class="s"><span class="hi">On simplifie cette fraction : 4/32 = 1/8. La probabilité de tirer un roi est donc 1/8.</span></div>
     </div>
   </div>
 </div>
@@ -379,31 +379,31 @@ La probabilite est donc 3/6, que l on simplifie en 1/2.</div>
 
   <div class="cours c2">
     <div class="clbl">📖 L'événement contraire</div>
-    <p style="font-size:.89rem;margin-bottom:8px">L evenement contraire d un evenement A est l evenement qui se realise exactement quand A ne se realise pas. La somme des probabilites d un evenement et de son contraire vaut toujours 1, ce qui permet parfois de calculer une probabilite plus facilement en passant par son contraire.</p>
-    <span class="form f2">P(evenement contraire de A) = 1 - P(A)</span>
+    <p style="font-size:.89rem;margin-bottom:8px">L'événement contraire d'un événement A est l'événement qui se réalise exactement quand A ne se réalise pas. La somme des probabilités d'un événement et de son contraire vaut toujours 1, ce qui permet parfois de calculer une probabilité plus facilement en passant par son contraire.</p>
+    <span class="form f2">P(événement contraire de A) = 1 - P(A)</span>
     <div class="ex"><b>Exemple résolu : utiliser l'événement contraire</b>
-Une roue de loterie a 8 secteurs identiques, dont 2 sont gagnants.
+Une roue de loterie à 8 secteurs identiques, dont 2 sont gagnants.
 P(gagner) = 2/8 = 1/4
 P(ne pas gagner) = 1 - 1/4 = 3/4</div>
-    <div class="tip"><b>Quand utiliser l'événement contraire</b>Il est souvent plus simple de calculer la probabilite de l evenement contraire quand l evenement etudie correspond a beaucoup de cas favorables, alors que son contraire correspond a peu de cas (par exemple obtenir au moins un 6 en lancant plusieurs des).</div>
+    <div class="tip"><b>Quand utiliser l'événement contraire</b>Il est souvent plus simple de calculer la probabilité de l'événement contraire quand l'événement étudié correspond à beaucoup de cas favorables, alors que son contraire correspond à peu de cas (par exemple obtenir au moins un 6 en lancant plusieurs des).</div>
   </div>
 
   <div class="cours c2">
     <div class="clbl">📖 Combiner deux expériences aléatoires</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Quand on realise deux experiences aleatoires l une apres l autre (par exemple lancer deux des), on peut representer tous les resultats possibles dans un tableau a double entree, pour compter facilement les resultats favorables a un evenement portant sur les deux experiences.</p>
+    <p style="font-size:.89rem;margin-bottom:8px">Quand on réalise deux experiences aléatoires l'une après l'autre (par exemple lancer deux des), on peut représenter tous les résultats possibles dans un tableau à double entrée, pour compter facilement les résultats favorables a un événement portant sur les deux experiences.</p>
     <div class="methode">
       <div class="mlbl">🔢 Méthode avec un tableau à double entrée</div>
       <ul class="steps">
-        <li>Construire un tableau dont les lignes representent les resultats de la premiere experience et les colonnes ceux de la seconde.</li>
-        <li>Remplir chaque case du tableau avec le resultat combine correspondant (par exemple la somme des deux des).</li>
-        <li>Compter le nombre total de cases du tableau : cela donne le nombre total de resultats possibles.</li>
-        <li>Compter les cases qui verifient la condition de l evenement etudie, pour obtenir le nombre de resultats favorables.</li>
+        <li>Construire un tableau dont les lignes représentent les résultats de la première expérience et les colonnes ceux de la seconde.</li>
+        <li>Remplir chaque case du tableau avec le résultat combiné correspondant (par exemple la somme des deux des).</li>
+        <li>Compter le nombre total de cases du tableau : cela donne le nombre total de résultats possibles.</li>
+        <li>Compter les cases qui vérifient la condition de l'événement étudié, pour obtenir le nombre de résultats favorables.</li>
       </ul>
     </div>
     <div class="ex"><b>Exemple résolu : somme de deux dés égale à 7</b>
-On lance deux des a 6 faces. Le tableau des sommes possibles contient 36 cases au total (6x6).
+On lance deux dés à 6 faces. Le tableau des sommes possibles contient 36 cases au total (6x6).
 Les combinaisons donnant une somme de 7 sont : (1,6), (2,5), (3,4), (4,3), (5,2), (6,1), soit 6 cas favorables.
-La probabilite d obtenir une somme de 7 est donc 6/36, qui se simplifie en 1/6.</div>
+La probabilité d'obtenir une somme de 7 est donc 6/36, qui se simplifie en 1/6.</div>
   </div>
 
   <div class="pr"><div class="pb"><div class="pf pf2" id="pb-t2"></div></div><div class="pt2" id="pt-t2">0 / 0</div></div>
@@ -416,19 +416,19 @@ La probabilite d obtenir une somme de 7 est donc 6/36, qui se simplifie en 1/6.<
       <label><input type="radio" name="q21" value="B"> 1/4</label>
       <label><input type="radio" name="q21" value="C"> 1/2</label>
     </div>
-    <button class="btn b2" onclick="check('q21','A','La probabilite de l evenement contraire (ne pas gagner) est 1 moins la probabilite de gagner : 1 - 1/4 = 3/4.','t2')">Vérifier</button>
+    <button class="btn b2" onclick="check('q21','A','La probabilité de l’événement contraire (ne pas gagner) est 1 moins la probabilité de gagner : 1 - 1/4 = 3/4.','t2')">Vérifier</button>
     <div class="res" id="q21-r"></div>
   </div>
 <div class="div">⭐⭐ Intermédiaire</div>
 <div class="exo">
     <div class="exo-hd">Q2 <span class="lvl lm">Intermédiaire</span></div>
-    <p>On lance deux dés équilibrés à 6 faces. Calcule la probabilité que la somme des deux dés soit égale à 4, en detaillant ta methode.</p>
+    <p>On lance deux dés équilibrés à 6 faces. Calcule la probabilité que la somme des deux dés soit égale à 4, en détaillant ta méthode.</p>
     <button class="bg btn" onclick="toggle('q22')">📋 Correction</button>
     <div class="corr" id="q22">
-      <div class="s">Le nombre total de resultats possibles en lancant deux des est 6 x 6 = 36 (chaque de a 6 faces, et les deux lancers sont independants).</div>
+      <div class="s">Le nombre total de résultats possibles en lancant deux des est 6 x 6 = 36 (chaque dé à 6 faces, et les deux lancers sont indépendants).</div>
       <div class="s">On cherche les combinaisons de deux des dont la somme vaut 4 : (1,3), (2,2), (3,1), soit 3 combinaisons favorables.</div>
-      <div class="s">La probabilite est donc 3/36.</div>
-      <div class="s"><span class="hi">On simplifie cette fraction : 3/36 = 1/12. La probabilite d obtenir une somme de 4 est donc 1/12.</span></div>
+      <div class="s">La probabilité est donc 3/36.</div>
+      <div class="s"><span class="hi">On simplifie cette fraction : 3/36 = 1/12. La probabilité d'obtenir une somme de 4 est donc 1/12.</span></div>
     </div>
   </div>
 </div>
@@ -441,36 +441,36 @@ La probabilite d obtenir une somme de 7 est donc 6/36, qui se simplifie en 1/6.<
   <div class="div">Problème 1 — Loterie de la kermesse</div>
 <div class="exo">
     <div class="exo-hd"> <span class="lvl lm">Intermédiaire</span></div>
-    <p>Une roue de loterie comporte 20 secteurs identiques : 4 secteurs rouges (gain d un lot), 6 secteurs bleus (gain d un ticket gratuit) et 10 secteurs blancs (rien). On tourne la roue une fois. Calcule la probabilité de gagner quelque chose (un lot ou un ticket gratuit).</p>
+    <p>Une roue de loterie comporte 20 secteurs identiques : 4 secteurs rouges (gain d'un lot), 6 secteurs bleus (gain d'un ticket gratuit) et 10 secteurs blancs (rien). On tourne la roue une fois. Calcule la probabilité de gagner quelque chose (un lot ou un ticket gratuit).</p>
     <button class="bg btn" onclick="toggle('pb1')">📋 Correction</button>
     <div class="corr" id="pb1">
-      <div class="s">L evenement gagner quelque chose correspond aux secteurs rouges ou bleus, soit 4 + 6 = 10 secteurs favorables sur 20 secteurs au total.</div>
-      <div class="s">La probabilite est donc 10/20.</div>
-      <div class="s"><span class="hi">On simplifie cette fraction : 10/20 = 1/2. La probabilite de gagner quelque chose est donc 1/2.</span></div>
+      <div class="s">L'événement gagner quelque chose correspond aux secteurs rouges ou bleus, soit 4 + 6 = 10 secteurs favorables sur 20 secteurs au total.</div>
+      <div class="s">La probabilité est donc 10/20.</div>
+      <div class="s"><span class="hi">On simplifie cette fraction : 10/20 = 1/2. La probabilité de gagner quelque chose est donc 1/2.</span></div>
     </div>
   </div>
 <div class="div">Problème 2 — Tirage de deux boules</div>
 <div class="exo">
     <div class="exo-hd"> <span class="lvl lh">Avancé</span></div>
-    <p>Une urne contient 3 boules rouges et 2 boules vertes, indiscernables au toucher. On tire une boule, on note sa couleur, on la remet dans l urne, puis on tire une seconde boule. Calcule la probabilité que les deux boules tirées soient de couleurs différentes.</p>
+    <p>Une urne contient 3 boules rouges et 2 boules vertes, indiscernables au toucher. On tire une boule, on note sa couleur, on la remet dans l'urne, puis on tire une seconde boule. Calcule la probabilité que les deux boules tirées soient de couleurs différentes.</p>
     <button class="bg btn" onclick="toggle('pb2')">📋 Correction</button>
     <div class="corr" id="pb2">
-      <div class="s">On peut representer les resultats possibles avec un tableau a double entree : 5 resultats possibles pour le premier tirage, 5 pour le second, soit 25 combinaisons au total (car la boule est remise, les deux tirages sont independants).</div>
-      <div class="s">Les combinaisons de couleurs differentes sont : rouge puis verte, ou verte puis rouge.</div>
+      <div class="s">On peut représenter les résultats possibles avec un tableau à double entrée : 5 résultats possibles pour le premier tirage, 5 pour le second, soit 25 combinaisons au total (car la boule est remise, les deux tirages sont indépendants).</div>
+      <div class="s">Les combinaisons de couleurs différentes sont : rouge puis verte, ou verte puis rouge.</div>
       <div class="s">Nombre de combinaisons rouge puis verte : 3 x 2 = 6. Nombre de combinaisons verte puis rouge : 2 x 3 = 6. Total : 12 combinaisons favorables.</div>
-      <div class="s"><span class="hi">La probabilite est 12/25. Cette fraction est deja irreductible (12 et 25 n ont pas de diviseur commun autre que 1).</span></div>
+      <div class="s"><span class="hi">La probabilité est 12/25. Cette fraction est déjà irréductible (12 et 25 n'ont pas de diviseur commun autre que 1).</span></div>
     </div>
   </div>
 <div class="div">Problème 3 — Jeu de fléchettes</div>
 <div class="exo">
     <div class="exo-hd"> <span class="lvl lm">Intermédiaire</span></div>
-    <p>Une cible de fléchettes est divisée en 3 zones : le centre (probabilité 1/10 de toucher), l anneau intermédiaire (probabilité 3/10) et l extérieur (le reste). Calcule la probabilité de toucher la zone extérieure.</p>
+    <p>Une cible de fléchettes est divisée en 3 zones : le centre (probabilité 1/10 de toucher), l'anneau intermédiaire (probabilité 3/10) et l'extérieur (le reste). Calcule la probabilité de toucher la zone extérieure.</p>
     <button class="bg btn" onclick="toggle('pb3')">📋 Correction</button>
     <div class="corr" id="pb3">
-      <div class="s">La somme de toutes les probabilites d une experience aleatoire vaut toujours 1.</div>
-      <div class="s">On calcule la probabilite de toucher le centre ou l anneau intermediaire : 1/10 + 3/10 = 4/10.</div>
-      <div class="s">La probabilite de toucher la zone exterieure est l evenement contraire de toucher le centre ou l anneau : 1 - 4/10 = 6/10.</div>
-      <div class="s"><span class="hi">On simplifie : 6/10 = 3/5. La probabilite de toucher la zone exterieure est donc 3/5.</span></div>
+      <div class="s">La somme de toutes les probabilités d'une expérience aléatoire vaut toujours 1.</div>
+      <div class="s">On calcule la probabilité de toucher le centre ou l'anneau intermédiaire : 1/10 + 3/10 = 4/10.</div>
+      <div class="s">La probabilité de toucher la zone extérieure est l'événement contraire de toucher le centre ou l'anneau : 1 - 4/10 = 6/10.</div>
+      <div class="s"><span class="hi">On simplifie : 6/10 = 3/5. La probabilité de toucher la zone extérieure est donc 3/5.</span></div>
     </div>
   </div>
 <div class="div">Problème 4 — Contrôle qualité en usine</div>
@@ -479,9 +479,9 @@ La probabilite d obtenir une somme de 7 est donc 6/36, qui se simplifie en 1/6.<
     <p>Dans une usine, une machine produit des pièces dont 2% sont défectueuses. Sur un lot de 500 pièces, combien de pièces peut-on estimer être défectueuses, en utilisant la probabilité comme fréquence attendue ?</p>
     <button class="bg btn" onclick="toggle('pb4')">📋 Correction</button>
     <div class="corr" id="pb4">
-      <div class="s">La probabilite qu une piece soit defectueuse est de 2%, soit 2/100 = 0,02.</div>
-      <div class="s">Pour estimer le nombre de pieces defectueuses sur un lot de 500, on multiplie cette probabilite par l effectif total : 0,02 x 500.</div>
-      <div class="s"><span class="hi">On calcule : 0,02 x 500 = 10. On peut donc estimer qu environ 10 pieces sur les 500 seront defectueuses.</span></div>
+      <div class="s">La probabilité qu'une pièce soit défectueuse est de 2%, soit 2/100 = 0,02.</div>
+      <div class="s">Pour estimer le nombre de pièces défectueuses sur un lot de 500, on multiplie cette probabilité par l'effectif total : 0,02 x 500.</div>
+      <div class="s"><span class="hi">On calcule : 0,02 x 500 = 10. On peut donc estimer qu'environ 10 pièces sur les 500 seront défectueuses.</span></div>
     </div>
   </div>
 </div>
@@ -507,14 +507,14 @@ La probabilite d obtenir une somme de 7 est donc 6/36, qui se simplifie en 1/6.<
     <div class="cehd"><div class="cen cen2">Exercice 1 — Probabilité simple</div><div class="cpts cpts2">4 pts</div></div>
     
     <div class="csub">
-      <b> — 4 pts</b>On tire une carte au hasard dans un jeu de 32 cartes. Calcule la probabilite de tirer un as (il y a 4 as dans un jeu de 32 cartes).
+      <b> — 4 pts</b>On tire une carte au hasard dans un jeu de 32 cartes. Calcule la probabilité de tirer un as (il y a 4 as dans un jeu de 32 cartes).
       <div class="ans tall">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc1')">📋 Correction </button>
-    <div class="cco" id="cc1"><div class="ccoh">✔ Correction — Barème : 2 pts identification des resultats favorables et possibles, 2 pts calcul</div><div class="ccob">
+    <div class="cco" id="cc1"><div class="ccoh">✔ Correction — Barème : 2 pts identification des résultats favorables et possibles, 2 pts calcul</div><div class="ccob">
       <span class="l">Il y a 4 as favorables sur 32 cartes possibles au total.</span>
-      <span class="l">La probabilite est 4/32, qui se simplifie en 1/8.</span>
-      <span class="l"><span class="hi">La probabilite de tirer un as est 1/8.</span></span>
+      <span class="l">La probabilité est 4/32, qui se simplifie en 1/8.</span>
+      <span class="l"><span class="hi">La probabilité de tirer un as est 1/8.</span></span>
     </div></div>
   </div>
 
@@ -522,14 +522,14 @@ La probabilite d obtenir une somme de 7 est donc 6/36, qui se simplifie en 1/6.<
     <div class="cehd"><div class="cen cen2">Exercice 2 — Événement contraire</div><div class="cpts cpts2">4 pts</div></div>
     
     <div class="csub">
-      <b> — 4 pts</b>La probabilité qu il pleuve demain est estimee a 3/10. Quelle est la probabilite qu il ne pleuve pas ?
+      <b> — 4 pts</b>La probabilité qu'il pleuve demain est estimée à 3/10. Quelle est la probabilité qu'il ne pleuve pas ?
       <div class="ans tall">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc2')">📋 Correction </button>
-    <div class="cco" id="cc2"><div class="ccoh">✔ Correction — Barème : 2 pts formule de l evenement contraire, 2 pts calcul</div><div class="ccob">
-      <span class="l">La probabilite de l evenement contraire (ne pas pleuvoir) est 1 moins la probabilite de l evenement (pleuvoir).</span>
+    <div class="cco" id="cc2"><div class="ccoh">✔ Correction — Barème : 2 pts formule de l'événement contraire, 2 pts calcul</div><div class="ccob">
+      <span class="l">La probabilité de l'événement contraire (ne pas pleuvoir) est 1 moins la probabilité de l'événement (pleuvoir).</span>
       <span class="l">On calcule : 1 - 3/10 = 7/10.</span>
-      <span class="l"><span class="hi">La probabilite qu il ne pleuve pas est 7/10.</span></span>
+      <span class="l"><span class="hi">La probabilité qu'il ne pleuve pas est 7/10.</span></span>
     </div></div>
   </div>
 
@@ -537,15 +537,15 @@ La probabilite d obtenir une somme de 7 est donc 6/36, qui se simplifie en 1/6.<
     <div class="cehd"><div class="cen cen2">Exercice 3 — Tableau à double entrée</div><div class="cpts cpts2">8 pts</div></div>
     
     <div class="csub">
-      <b> — 8 pts</b>On lance deux dés équilibrés à 6 faces. Calcule la probabilite que la somme des deux des soit egale a 9, en detaillant les combinaisons favorables.
+      <b> — 8 pts</b>On lance deux dés équilibrés à 6 faces. Calcule la probabilité que la somme des deux des soit égale à 9, en détaillant les combinaisons favorables.
       <div class="ans xt">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc3')">📋 Correction </button>
-    <div class="cco" id="cc3"><div class="ccoh">✔ Correction — Barème : 4 pts identification des combinaisons, 4 pts calcul de la probabilite</div><div class="ccob">
-      <span class="l">Le nombre total de resultats possibles est 6 x 6 = 36.</span>
+    <div class="cco" id="cc3"><div class="ccoh">✔ Correction — Barème : 4 pts identification des combinaisons, 4 pts calcul de la probabilité</div><div class="ccob">
+      <span class="l">Le nombre total de résultats possibles est 6 x 6 = 36.</span>
       <span class="l">On cherche les combinaisons de deux des dont la somme vaut 9 : (3,6), (4,5), (5,4), (6,3), soit 4 combinaisons favorables.</span>
-      <span class="l">La probabilite est donc 4/36.</span>
-      <span class="l"><span class="hi">On simplifie : 4/36 = 1/9. La probabilite d obtenir une somme de 9 est donc 1/9.</span></span>
+      <span class="l">La probabilité est donc 4/36.</span>
+      <span class="l"><span class="hi">On simplifie : 4/36 = 1/9. La probabilité d'obtenir une somme de 9 est donc 1/9.</span></span>
     </div></div>
   </div>
 
@@ -553,14 +553,14 @@ La probabilite d obtenir une somme de 7 est donc 6/36, qui se simplifie en 1/6.<
     <div class="cehd"><div class="cen cen2">Exercice 4 — Problème avec urne</div><div class="cpts cpts2">4 pts</div></div>
     
     <div class="csub">
-      <b> — 4 pts</b>Une urne contient 15 boules numerotees de 1 a 15. On tire une boule au hasard. Calcule la probabilite d obtenir un nombre multiple de 5.
+      <b> — 4 pts</b>Une urne contient 15 boules numérotées de 1 à 15. On tire une boule au hasard. Calcule la probabilité d'obtenir un nombre multiple de 5.
       <div class="ans tall">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc4')">📋 Correction </button>
     <div class="cco" id="cc4"><div class="ccoh">✔ Correction — Barème : 2 pts identification des multiples, 2 pts calcul</div><div class="ccob">
-      <span class="l">Les multiples de 5 entre 1 et 15 sont 5, 10 et 15, soit 3 resultats favorables sur 15 resultats possibles.</span>
-      <span class="l">La probabilite est 3/15, qui se simplifie en 1/5.</span>
-      <span class="l"><span class="hi">La probabilite d obtenir un multiple de 5 est 1/5.</span></span>
+      <span class="l">Les multiples de 5 entre 1 et 15 sont 5, 10 et 15, soit 3 résultats favorables sur 15 résultats possibles.</span>
+      <span class="l">La probabilité est 3/15, qui se simplifie en 1/5.</span>
+      <span class="l"><span class="hi">La probabilité d'obtenir un multiple de 5 est 1/5.</span></span>
     </div></div>
   </div>
 </div>

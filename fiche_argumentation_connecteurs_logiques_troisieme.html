@@ -228,7 +228,7 @@ function check(id,cor,ex,s){
   const ch=document.getElementsByName(id);let sel=null;
   for(let c of ch)if(c.checked)sel=c.value;
   const r=document.getElementById(id+'-r');
-  if(!sel){r.innerHTML="<span class='bad-l'>&#9888; Choisis une reponse !</span>";r.className='res bad';r.style.display='block';return;}
+  if(!sel){r.innerHTML="<span class='bad-l'>&#9888; Choisis une réponse !</span>";r.className='res bad';r.style.display='block';return;}
   if(ans[id])return;ans[id]=true;tot[s]++;ta++;
   if(sel===cor){sc[s]++;tc2++;r.innerHTML="<span class='ok-l'>&#10004; Correct !</span><div class='expl'>"+ex+"</div>";r.className='res ok';}
   else{r.innerHTML="<span class='bad-l'>&#10008; Incorrect. Consulte la correction.</span><div class='expl'>"+ex+"</div>";r.className='res bad';}
@@ -238,7 +238,7 @@ function checkF(id,cor,ex,s){
   const inp=document.getElementById(id+'-i'),r=document.getElementById(id+'-r');
   const val=inp.value.trim().toLowerCase().replace(/\s+/g,'').replace(/,/g,'.');
   const a=cor.split('|').map(v=>v.trim().toLowerCase().replace(/\s+/g,'').replace(/,/g,'.'));
-  if(!val){r.innerHTML="<span class='bad-l'>&#9888; Ecris ta reponse !</span>";r.className='res bad';r.style.display='block';return;}
+  if(!val){r.innerHTML="<span class='bad-l'>&#9888; Écris ta réponse !</span>";r.className='res bad';r.style.display='block';return;}
   if(ans[id])return;ans[id]=true;tot[s]++;ta++;
   if(a.includes(val)){sc[s]++;tc2++;r.innerHTML="<span class='ok-l'>&#10004; Correct !</span><div class='expl'>"+ex+"</div>";r.className='res ok';}
   else{r.innerHTML="<span class='bad-l'>&#10008; Incorrect. Consulte la correction ci-dessous.</span><div class='expl'>"+ex+"</div>";r.className='res bad';}
@@ -308,30 +308,30 @@ window.onload=()=>showTab('t1');
 
   <div class="cours c1">
     <div class="clbl">📖 La thèse : l'idée que l'on défend</div>
-    <p style="font-size:.89rem;margin-bottom:8px">La these est l idée principale que l on cherche a faire admettre a son destinataire. Argumenter, c est chercher a convaincre ou persuader quelqu un que cette these est juste, en s appuyant sur un raisonnement structure.</p>
-    <span class="form f1">Pour reperer la these, se demander : 'Qu est-ce que l auteur cherche a me faire admettre ?'</span>
+    <p style="font-size:.89rem;margin-bottom:8px">La thèse est l'idée principale que l'on cherche à faire admettre à son destinataire. Argumenter, c'est chercher à convaincre ou persuader quelqu'un que cette thèse est juste, en s'appuyant sur un raisonnement structure.</p>
+    <span class="form f1">Pour repérer la thèse, se demander : 'Qu'est-ce que l'auteur cherche à me faire admettre ?'</span>
   </div>
 
   <div class="cours c1">
     <div class="clbl">📖 Les arguments et les exemples : le mémo ARGEX</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Un argument est une idée qui prouve la validite de la these. Un exemple est un fait concret qui illustre cet argument, pour le rendre plus clair et plus convaincant. Un bon développement argumentatif combine toujours les deux.</p>
+    <p style="font-size:.89rem;margin-bottom:8px">Un argument est une idée qui prouve la validité de la thèse. Un exemple est un fait concret qui illustre cet argument, pour le rendre plus clair et plus convaincant. Un bon développement argumentatif combine toujours les deux.</p>
     <div class="ex"><b>Exemple résolu : construire un couple argument/exemple</b>
-These : 'Le sport est benefique pour les élèves.'
-Argument : 'Le sport ameliore la concentration.'
-Exemple : 'Des études montrent que les élèves pratiquant un sport régulier obtiennent de meilleurs resultats scolaires.'</div>
-    <div class="tip"><b>Le mémo ARGEX</b>ARGuments + EXemples = ARGEX. Un argument SANS exemple reste abstrait et peu convaincant. Un exemple SANS argument n est qu une simple anecdote, sans force demonstrative. Il faut toujours associer les deux pour construire un raisonnement solide.</div>
+Thèse : 'Le sport est bénéfique pour les élèves.'
+Argument : 'Le sport améliore la concentration.'
+Exemple : 'Des études montrent que les élèves pratiquant un sport régulier obtiennent de meilleurs résultats scolaires.'</div>
+    <div class="tip"><b>Le mémo ARGEX</b>ARGuments + EXemples = ARGEX. Un argument SANS exemple reste abstrait et peu convaincant. Un exemple SANS argument n'est qu'une simple anecdote, sans force démonstrative. Il faut toujours associer les deux pour construire un raisonnement solide.</div>
   </div>
 
   <div class="cours c1">
     <div class="clbl">📖 Organiser la progression des idées</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Dans un paragraphe argumentatif, il est important de baliser la progression des idées avec des indices d ordre, pour aider le lecteur a suivre le raisonnement étape par étape.</p>
+    <p style="font-size:.89rem;margin-bottom:8px">Dans un paragraphe argumentatif, il est important de baliser la progression des idées avec des indices d'ordre, pour aider le lecteur à suivre le raisonnement étape par étape.</p>
     <div class="methode">
       <div class="mlbl">🔢 Méthode pour structurer un paragraphe argumentatif</div>
       <ul class="steps">
-        <li>Annoncer la these ou l idée principale du paragraphe.</li>
-        <li>Utiliser des connecteurs d ordre (d abord, ensuite, enfin) pour presenter plusieurs arguments successifs.</li>
+        <li>Annoncer la thèse ou l'idée principale du paragraphe.</li>
+        <li>Utiliser des connecteurs d'ordre (d'abord, ensuite, enfin) pour présenter plusieurs arguments successifs.</li>
         <li>Illustrer chaque argument par un exemple concret.</li>
-        <li>Conclure en reformulant l idée principale ou en ouvrant vers une conséquence.</li>
+        <li>Conclure en reformulant l'idée principale ou en ouvrant vers une conséquence.</li>
       </ul>
     </div>
   </div>
@@ -355,8 +355,8 @@ Exemple : 'Des études montrent que les élèves pratiquant un sport régulier o
     <p>Explique pourquoi 'Il a plu hier' n'est pas un bon argument tout seul pour défendre la thèse 'Il faut protéger l'environnement.'</p>
     <button class="bg btn" onclick="toggle('q12')">📋 Correction</button>
     <div class="corr" id="q12">
-      <div class="s">'Il a plu hier' est un simple fait isole, sans lien logique clairement explique avec la these sur l environnement.</div>
-      <div class="s"><span class="hi">Pour être un veritable argument, il faudrait expliquer POURQUOI ce fait soutient la these (par exemple : la frequence de pluies extremes s explique par le rechauffement climatique, ce qui justifie la nécessité de proteger l environnement). Un fait seul, sans raisonnement qui le relie a la these, n est pas un argument.</span></div>
+      <div class="s">'Il a plu hier' est un simple fait isolé, sans lien logique clairement expliqué avec la thèse sur l'environnement.</div>
+      <div class="s"><span class="hi">Pour être un véritable argument, il faudrait expliquer POURQUOI ce fait soutient la thèse (par exemple : la fréquence de pluies extrêmes s'explique par le réchauffement climatique, ce qui justifie la nécessité de protéger l'environnement). Un fait seul, sans raisonnement qui le relie à la thèse, n'est pas un argument.</span></div>
     </div>
   </div>
 </div>
@@ -368,28 +368,28 @@ Exemple : 'Des études montrent que les élèves pratiquant un sport régulier o
 
   <div class="cours c2">
     <div class="clbl">📖 Les connecteurs de cause et de conséquence</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Les connecteurs de cause introduisent la RAISON d un fait. Les connecteurs de conséquence introduisent le RESULTAT de ce fait. Il ne faut jamais les confondre, car cela inverserait le sens logique du raisonnement.</p>
+    <p style="font-size:.89rem;margin-bottom:8px">Les connecteurs de cause introduisent la RAISON d'un fait. Les connecteurs de conséquence introduisent le RÉSULTAT de ce fait. Il ne faut jamais les confondre, car cela inverserait le sens logique du raisonnement.</p>
     <table class="ctbl">
       <tr><th>Type</th><th>Connecteurs</th><th>Exemple</th></tr>
-      <tr><td class="lab">Cause</td><td>car, parce que, puisque, etant donne que</td><td>'Il a réussi car il a beaucoup travaille.'</td></tr>
-      <tr><td class="lab">Conséquence</td><td>donc, par consequent, ainsi, c est pourquoi</td><td>'Il a beaucoup travaille, donc il a réussi.'</td></tr>
+      <tr><td class="lab">Cause</td><td>car, parce que, puisque, étant donné que</td><td>'Il a réussi car il a beaucoup travaille.'</td></tr>
+      <tr><td class="lab">Conséquence</td><td>donc, par conséquent, ainsi, c'est pourquoi</td><td>'Il a beaucoup travaille, donc il a réussi.'</td></tr>
     </table>
-    <div class="tip"><b>Le piège de 'à cause de' et 'grâce à'</b>Les deux expriment la cause, mais avec une connotation différente. 'A cause de' introduit une cause négative (conséquence facheuse) : 'Il a echoue a cause de sa paresse.' 'Grace a' introduit une cause POSITIVE (conséquence heureuse) : 'Il a réussi grace a son travail.'</div>
+    <div class="tip"><b>Le piège de 'à cause de' et 'grâce à'</b>Les deux expriment la cause, mais avec une connotation différente. 'A cause de' introduit une cause négative (conséquence fâcheuse) : 'Il a échoue à cause de sa paresse.' 'Grâce à' introduit une cause POSITIVE (conséquence heureuse) : 'Il a réussi grâce à son travail.'</div>
   </div>
 
   <div class="cours c2">
     <div class="clbl">📖 Les connecteurs d'opposition et de concession</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Les connecteurs d opposition introduisent un contraste. Les connecteurs de concession, eux, admettent d abord un argument adverse avant de le depasser : c est une technique très efficace dans une argumentation pour montrer qu on a considere l avis oppose.</p>
+    <p style="font-size:.89rem;margin-bottom:8px">Les connecteurs d'opposition introduisent un contraste. Les connecteurs de concession, eux, admettent d'abord un argument adverse avant de le dépasser : c'est une technique très efficace dans une argumentation pour montrer qu'on a considéré l'avis opposé.</p>
     <table class="ctbl">
       <tr><th>Type</th><th>Connecteurs</th><th>Exemple</th></tr>
-      <tr><td class="lab">Opposition</td><td>mais, cependant, pourtant, en revanche</td><td>'Il est jeune, mais très experimente.'</td></tr>
-      <tr><td class="lab">Concession</td><td>certes...mais, bien que, même si</td><td>'Certes le prix est élève, mais la qualite compense.'</td></tr>
+      <tr><td class="lab">Opposition</td><td>mais, cependant, pourtant, en revanche</td><td>'Il est jeune, mais très expérimenté.'</td></tr>
+      <tr><td class="lab">Concession</td><td>certes...mais, bien que, même si</td><td>'Certes le prix est élève, mais la qualité compense.'</td></tr>
     </table>
   </div>
 
   <div class="cours c2">
     <div class="clbl">📖 Les connecteurs d'addition et de conclusion</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Les connecteurs d addition permettent d ajouter des arguments de même sens, pour renforcer une idée sans repeter systematiquement 'et'. Les connecteurs de conclusion signalent la synthese finale du raisonnement.</p>
+    <p style="font-size:.89rem;margin-bottom:8px">Les connecteurs d'addition permettent d'ajouter des arguments de même sens, pour renforcer une idée sans répéter systématiquement 'et'. Les connecteurs de conclusion signalent la synthèse finale du raisonnement.</p>
     <table class="ctbl">
       <tr><th>Type</th><th>Connecteurs</th></tr>
       <tr><td class="lab">Addition</td><td>de plus, en outre, par ailleurs, également</td></tr>
@@ -416,8 +416,8 @@ Exemple : 'Des études montrent que les élèves pratiquant un sport régulier o
     <p>Explique la différence de connotation entre 'à cause de' et 'grâce à' dans ces deux phrases : A) 'Il a raté son bus à cause des embouteillages.' B) 'Il a réussi grâce à son sérieux.'</p>
     <button class="bg btn" onclick="toggle('q22')">📋 Correction</button>
     <div class="corr" id="q22">
-      <div class="s">'A cause de' (phrase A) introduit une cause négative : les embouteillages ont provoque une conséquence facheuse (rater le bus).</div>
-      <div class="s"><span class="hi">'Grace a' (phrase B) introduit une cause POSITIVE : le serieux a provoque une conséquence heureuse (la réussite). Le choix entre ces deux expressions n est donc jamais neutre : il porte un jugement implicite sur la cause evoquee.</span></div>
+      <div class="s">'A cause de' (phrase A) introduit une cause négative : les embouteillages ont provoqué une conséquence fâcheuse (rater le bus).</div>
+      <div class="s"><span class="hi">'Grâce à' (phrase B) introduit une cause POSITIVE : le sérieux a provoqué une conséquence heureuse (la réussite). Le choix entre ces deux expressions n'est donc jamais neutre : il porte un jugement implicite sur la cause évoquée.</span></div>
     </div>
   </div>
 </div>
@@ -433,8 +433,8 @@ Exemple : 'Des études montrent que les élèves pratiquant un sport régulier o
     <p>Pour défendre la thèse 'La lecture est essentielle pour les jeunes', propose un argument accompagné d'un exemple concret (méthode ARGEX).</p>
     <button class="bg btn" onclick="toggle('pb1')">📋 Correction</button>
     <div class="corr" id="pb1">
-      <div class="s">Argument : la lecture enrichit le vocabulaire et développe l imagination.</div>
-      <div class="s"><span class="hi">Exemple : les élèves qui lisent regulierement obtiennent généralement de meilleurs resultats en redaction, car ils disposent d un vocabulaire plus riche et varie pour s exprimer.</span></div>
+      <div class="s">Argument : la lecture enrichit le vocabulaire et développe l'imagination.</div>
+      <div class="s"><span class="hi">Exemple : les élèves qui lisent régulièrement obtiennent généralement de meilleurs résultats en rédaction, car ils disposent d'un vocabulaire plus riche et varié pour s'exprimer.</span></div>
     </div>
   </div>
 <div class="div">Étude 2 — Choisir le bon connecteur de cause/conséquence</div>
@@ -443,8 +443,8 @@ Exemple : 'Des études montrent que les élèves pratiquant un sport régulier o
     <p>Complète avec le connecteur approprié (cause ou conséquence) : 'Il a beaucoup révisé, ___ il a obtenu une excellente note.'</p>
     <button class="bg btn" onclick="toggle('pb2')">📋 Correction</button>
     <div class="corr" id="pb2">
-      <div class="s">La deuxieme partie de la phrase (obtenir une excellente note) est le RESULTAT de la première (avoir revise).</div>
-      <div class="s"><span class="hi">Il faut donc un connecteur de conséquence : 'Il a beaucoup revise, donc il a obtenu une excellente note.' (ou 'par consequent', 'ainsi')</span></div>
+      <div class="s">La deuxième partie de la phrase (obtenir une excellente note) est le RÉSULTAT de la première (avoir révisé).</div>
+      <div class="s"><span class="hi">Il faut donc un connecteur de conséquence : 'Il a beaucoup révisé, donc il a obtenu une excellente note.' (ou 'par conséquent', 'ainsi')</span></div>
     </div>
   </div>
 <div class="div">Étude 3 — Utiliser la concession dans un débat</div>
@@ -453,8 +453,8 @@ Exemple : 'Des études montrent que les élèves pratiquant un sport régulier o
     <p>Dans un débat sur les réseaux sociaux, construis une phrase utilisant un connecteur de concession pour admettre un point adverse avant de le dépasser.</p>
     <button class="bg btn" onclick="toggle('pb3')">📋 Correction</button>
     <div class="corr" id="pb3">
-      <div class="s">La concession admet d abord un argument oppose avant de le depasser par un contre-argument plus fort.</div>
-      <div class="s"><span class="hi">Exemple : 'Certes, les reseaux sociaux permettent de rester en contact avec ses amis, mais ils exposent aussi les jeunes a de nombreux risques (harcelement, desinformation) qu il ne faut pas negliger.'</span></div>
+      <div class="s">La concession admet d'abord un argument opposé avant de le dépasser par un contre-argument plus fort.</div>
+      <div class="s"><span class="hi">Exemple : 'Certes, les réseaux sociaux permettent de rester en contact avec ses amis, mais ils exposent aussi les jeunes a de nombreux risques (harcèlement, désinformation) qu'il ne faut pas négliger.'</span></div>
     </div>
   </div>
 <div class="div">Étude 4 — Analyser un paragraphe argumentatif complet</div>
@@ -463,9 +463,9 @@ Exemple : 'Des études montrent que les élèves pratiquant un sport régulier o
     <p>Identifie la thèse, un argument, un exemple et un connecteur logique dans ce paragraphe : 'Le sport scolaire devrait être renforcé. En effet, il améliore la santé physique des élèves. Par exemple, une étude récente montre que les élèves sportifs ont moins de problèmes de concentration en classe.'</p>
     <button class="bg btn" onclick="toggle('pb4')">📋 Correction</button>
     <div class="corr" id="pb4">
-      <div class="s">These : 'Le sport scolaire devrait être renforce.'</div>
-      <div class="s">Argument : 'il ameliore la sante physique des élèves', introduit par le connecteur 'en effet' (qui sert ici a justifier/illustrer).</div>
-      <div class="s"><span class="hi">Exemple : 'une étude recente montre que les élèves sportifs ont moins de problèmes de concentration', introduit par le connecteur 'par exemple'. Ce paragraphe suit bien la structure these + argument + exemple, articules par des connecteurs logiques precis.</span></div>
+      <div class="s">Thèse : 'Le sport scolaire devrait être renforcé.'</div>
+      <div class="s">Argument : 'il améliore la santé physique des élèves', introduit par le connecteur 'en effet' (qui sert ici à justifier/illustrer).</div>
+      <div class="s"><span class="hi">Exemple : 'une étude récente montre que les élèves sportifs ont moins de problèmes de concentration', introduit par le connecteur 'par exemple'. Ce paragraphe suit bien la structure thèse + argument + exemple, articules par des connecteurs logiques précis.</span></div>
     </div>
   </div>
 </div>
@@ -491,13 +491,13 @@ Exemple : 'Des études montrent que les élèves pratiquant un sport régulier o
     <div class="cehd"><div class="cen cen2">Exercice 1 — Vocabulaire de l'argumentation</div><div class="cpts cpts2">4 pts</div></div>
     
     <div class="csub">
-      <b> — 4 pts</b>Definis les termes these, argument et exemple, en une phrase chacun.
+      <b> — 4 pts</b>Définis les termes thèse, argument et exemple, en une phrase chacun.
       <div class="ans tall">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc1')">📋 Correction </button>
-    <div class="cco" id="cc1"><div class="ccoh">✔ Correction — Barème : un peu plus de 1 pt par definition</div><div class="ccob">
-      <span class="l">These : l idée principale que l on cherche a faire admettre.</span>
-      <span class="l"><span class="hi">Argument : une idée qui prouve la validite de la these. Exemple : un fait concret qui illustre l argument.</span></span>
+    <div class="cco" id="cc1"><div class="ccoh">✔ Correction — Barème : un peu plus de 1 pt par définition</div><div class="ccob">
+      <span class="l">Thèse : l'idée principale que l'on cherche à faire admettre.</span>
+      <span class="l"><span class="hi">Argument : une idée qui prouve la validité de la thèse. Exemple : un fait concret qui illustre l'argument.</span></span>
     </div></div>
   </div>
 
@@ -505,13 +505,13 @@ Exemple : 'Des études montrent que les élèves pratiquant un sport régulier o
     <div class="cehd"><div class="cen cen2">Exercice 2 — Cause ou conséquence</div><div class="cpts cpts2">5 pts</div></div>
     
     <div class="csub">
-      <b> — 5 pts</b>Identifie le rapport logique (cause ou conséquence) exprime par le connecteur en gras, en justifiant : 'Il pleuvait, PAR CONSEQUENT le match a ete annule.'
+      <b> — 5 pts</b>Identifie le rapport logique (cause ou conséquence) exprimé par le connecteur en gras, en justifiant : 'Il pleuvait, PAR CONSÉQUENT le match a été annulé.'
       <div class="ans tall">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc2')">📋 Correction </button>
     <div class="cco" id="cc2"><div class="ccoh">✔ Correction — Barème : 2 pts identification, 3 pts justification</div><div class="ccob">
-      <span class="l">'Par consequent' introduit une conséquence.</span>
-      <span class="l"><span class="hi">L annulation du match est le RESULTAT direct de la pluie, ce qui confirme le rapport de conséquence entre les deux idées.</span></span>
+      <span class="l">'Par conséquent' introduit une conséquence.</span>
+      <span class="l"><span class="hi">L'annulation du match est le RÉSULTAT direct de la pluie, ce qui confirme le rapport de conséquence entre les deux idées.</span></span>
     </div></div>
   </div>
 
@@ -519,13 +519,13 @@ Exemple : 'Des études montrent que les élèves pratiquant un sport régulier o
     <div class="cehd"><div class="cen cen2">Exercice 3 — Construction ARGEX</div><div class="cpts cpts2">6 pts</div></div>
     
     <div class="csub">
-      <b> — 6 pts</b>Pour la these 'Les devoirs a la maison sont utiles', construis un argument accompagne d un exemple concret.
+      <b> — 6 pts</b>Pour la thèse 'Les devoirs à la maison sont utiles', construis un argument accompagné d'un exemple concret.
       <div class="ans xt">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc3')">📋 Correction </button>
     <div class="cco" id="cc3"><div class="ccoh">✔ Correction — Barème : 3 pts argument pertinent, 3 pts exemple concret</div><div class="ccob">
       <span class="l">Argument : les devoirs permettent de consolider les notions vues en classe.</span>
-      <span class="l"><span class="hi">Exemple : un élève qui refait des exercices de mathematiques chez lui memorise mieux les methodes de calcul et progresse plus rapidement.</span></span>
+      <span class="l"><span class="hi">Exemple : un élève qui refait des exercices de mathématiques chez lui mémorise mieux les méthodes de calcul et progresse plus rapidement.</span></span>
     </div></div>
   </div>
 
@@ -533,13 +533,13 @@ Exemple : 'Des études montrent que les élèves pratiquant un sport régulier o
     <div class="cehd"><div class="cen cen2">Exercice 4 — Concession</div><div class="cpts cpts2">5 pts</div></div>
     
     <div class="csub">
-      <b> — 5 pts</b>Utilise un connecteur de concession pour construire une phrase qui admet un point adverse avant de le depasser, sur le theme des ecrans.
+      <b> — 5 pts</b>Utilise un connecteur de concession pour construire une phrase qui admet un point adverse avant de le dépasser, sur le thème des écrans.
       <div class="ans tall">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc4')">📋 Correction </button>
-    <div class="cco" id="cc4"><div class="ccoh">✔ Correction — Barème : 2 pts connecteur adapte, 3 pts construction complete</div><div class="ccob">
-      <span class="l">La concession admet d abord un point positif ou neutre de la these adverse avant de la depasser par un argument plus fort.</span>
-      <span class="l"><span class="hi">Exemple : 'Certes, les ecrans permettent d acceder facilement a l information, mais un usage excessif nuit a la concentration et au sommeil des jeunes.'</span></span>
+    <div class="cco" id="cc4"><div class="ccoh">✔ Correction — Barème : 2 pts connecteur adapté, 3 pts construction complète</div><div class="ccob">
+      <span class="l">La concession admet d'abord un point positif ou neutre de la thèse adverse avant de la dépasser par un argument plus fort.</span>
+      <span class="l"><span class="hi">Exemple : 'Certes, les écrans permettent d'accéder facilement à l'information, mais un usage excessif nuit à la concentration et au sommeil des jeunes.'</span></span>
     </div></div>
   </div>
 </div>

@@ -228,7 +228,7 @@ function check(id,cor,ex,s){
   const ch=document.getElementsByName(id);let sel=null;
   for(let c of ch)if(c.checked)sel=c.value;
   const r=document.getElementById(id+'-r');
-  if(!sel){r.innerHTML="<span class='bad-l'>&#9888; Choisis une reponse !</span>";r.className='res bad';r.style.display='block';return;}
+  if(!sel){r.innerHTML="<span class='bad-l'>&#9888; Choisis une réponse !</span>";r.className='res bad';r.style.display='block';return;}
   if(ans[id])return;ans[id]=true;tot[s]++;ta++;
   if(sel===cor){sc[s]++;tc2++;r.innerHTML="<span class='ok-l'>&#10004; Correct !</span><div class='expl'>"+ex+"</div>";r.className='res ok';}
   else{r.innerHTML="<span class='bad-l'>&#10008; Incorrect. Consulte la correction.</span><div class='expl'>"+ex+"</div>";r.className='res bad';}
@@ -238,7 +238,7 @@ function checkF(id,cor,ex,s){
   const inp=document.getElementById(id+'-i'),r=document.getElementById(id+'-r');
   const val=inp.value.trim().toLowerCase().replace(/\s+/g,'').replace(/,/g,'.');
   const a=cor.split('|').map(v=>v.trim().toLowerCase().replace(/\s+/g,'').replace(/,/g,'.'));
-  if(!val){r.innerHTML="<span class='bad-l'>&#9888; Ecris ta reponse !</span>";r.className='res bad';r.style.display='block';return;}
+  if(!val){r.innerHTML="<span class='bad-l'>&#9888; Écris ta réponse !</span>";r.className='res bad';r.style.display='block';return;}
   if(ans[id])return;ans[id]=true;tot[s]++;ta++;
   if(a.includes(val)){sc[s]++;tc2++;r.innerHTML="<span class='ok-l'>&#10004; Correct !</span><div class='expl'>"+ex+"</div>";r.className='res ok';}
   else{r.innerHTML="<span class='bad-l'>&#10008; Incorrect. Consulte la correction ci-dessous.</span><div class='expl'>"+ex+"</div>";r.className='res bad';}
@@ -308,33 +308,33 @@ window.onload=()=>showTab('t1');
 
   <div class="cours c1">
     <div class="clbl">📖 Le discours direct</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Le discours direct rapporte les paroles ou les pensees d un personnage exactement TELLES QU ELLES ONT ETE PRONONCEES, sans les modifier. On le reconnait a la presence de GUILLEMETS, precedes d un verbe introducteur (dire, declarer, murmurer, s exclamer...).</p>
+    <p style="font-size:.89rem;margin-bottom:8px">Le discours direct rapporte les paroles ou les pensées d'un personnage exactement TELLES QU ELLES ONT ÉTÉ PRONONCÉES, sans les modifier. On le reconnaît à la présence de GUILLEMETS, précédés d'un verbe introducteur (dire, déclarer, murmurer, s'exclamer...).</p>
     <span class="form f1">Verbe introducteur + deux points + guillemets + paroles exactes</span>
     <div class="ex"><b>Exemple résolu : discours direct</b>
-'Philippe a dit : "Je pars bientot."'
+'Philippe a dit : "Je pars bientôt."'
 Les guillemets encadrent les paroles exactes de Philippe, introduites par le verbe 'a dit'.</div>
-    <div class="tip"><b>L'inversion du sujet</b>Quand le verbe introducteur est place après les paroles rapportees, ou A L INTERIEUR de celles-ci (entre deux virgules), il y a inversion du sujet et du verbe. Exemple : '"J aimerais que tu viennes", me dit Claire.'</div>
+    <div class="tip"><b>L'inversion du sujet</b>Quand le verbe introducteur est placé après les paroles rapportées, où A L'INTÉRIEUR de celles-ci (entre deux virgules), il y a inversion du sujet et du verbe. Exemple : '"J'aimerais que tu viennes", me dit Claire.'</div>
   </div>
 
   <div class="cours c1">
     <div class="clbl">📖 Le discours indirect</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Le discours indirect rapporte les mêmes paroles SANS les citer mot pour mot : elles sont integrees dans une proposition subordonnee completive, introduite par 'que' après le verbe introducteur. Il n y a PLUS de guillemets ni de deux points.</p>
-    <span class="form f1">Verbe introducteur + que + paroles reformulees (subordonnee completive)</span>
+    <p style="font-size:.89rem;margin-bottom:8px">Le discours indirect rapporte les mêmes paroles SANS les citer mot pour mot : elles sont intégrées dans une proposition subordonnée complétive, introduite par 'que' après le verbe introducteur. Il n'y a PLUS de guillemets ni de deux points.</p>
+    <span class="form f1">Verbe introducteur + que + paroles reformulées (subordonnée complétive)</span>
     <div class="ex"><b>Exemple résolu : transformer en discours indirect</b>
-Discours direct : 'Marie dit : "Je vais au cinema ce soir."'
-Discours indirect : 'Marie dit qu elle va au cinema ce soir.'
-Les guillemets disparaissent, 'Je' devient 'elle', et la phrase devient une subordonnee introduite par 'que'.</div>
+Discours direct : 'Marie dit : "Je vais au cinéma ce soir."'
+Discours indirect : 'Marie dit qu'elle va au cinéma ce soir.'
+Les guillemets disparaissent, 'Je' devient 'elle', et la phrase devient une subordonnée introduite par 'que'.</div>
   </div>
 
   <div class="cours c1">
     <div class="clbl">📖 Les verbes introducteurs</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Le verbe introducteur (aussi appele verbe declaratif) permet de rapporter les paroles. Le choix du verbe peut influencer legerement le sens ou la nuance du message rapporte.</p>
+    <p style="font-size:.89rem;margin-bottom:8px">Le verbe introducteur (aussi appelé verbe déclaratif) permet de rapporter les paroles. Le choix du verbe peut influencer légèrement le sens ou la nuance du message rapporte.</p>
     <table class="ctbl">
       <tr><th>Verbe introducteur</th><th>Nuance apportée</th></tr>
       <tr><td class="lab">dire</td><td>Le plus neutre, sans jugement</td></tr>
-      <tr><td class="lab">affirmer / declarer</td><td>Implique une certaine conviction</td></tr>
+      <tr><td class="lab">affirmer / déclarer</td><td>Implique une certaine conviction</td></tr>
       <tr><td class="lab">penser / croire</td><td>Indique une opinion, une supposition</td></tr>
-      <tr><td class="lab">s exclamer / crier</td><td>Indique une intensite, une emotion forte</td></tr>
+      <tr><td class="lab">s'exclamer / crier</td><td>Indique une intensité, une émotion forte</td></tr>
     </table>
   </div>
 
@@ -344,11 +344,11 @@ Les guillemets disparaissent, 'Je' devient 'elle', et la phrase devient une subo
     <div class="exo-hd">Q1 <span class="lvl le">Facile</span></div>
     <p>Comment reconnaît-on le discours direct dans un texte ?</p>
     <div class="opts">
-      <label><input type="radio" name="q11" value="A"> Par la presence de guillemets et de deux points</label>
-      <label><input type="radio" name="q11" value="B"> Par la presence du mot 'que'</label>
-      <label><input type="radio" name="q11" value="C"> Par l absence de tout verbe introducteur</label>
+      <label><input type="radio" name="q11" value="A"> Par la présence de guillemets et de deux points</label>
+      <label><input type="radio" name="q11" value="B"> Par la présence du mot 'que'</label>
+      <label><input type="radio" name="q11" value="C"> Par l'absence de tout verbe introducteur</label>
     </div>
-    <button class="btn b1" onclick="check('q11','A','Le discours direct se reconnait a la presence de guillemets (qui encadrent les paroles exactes) precedes généralement d un verbe introducteur suivi de deux points.','t1')">Vérifier</button>
+    <button class="btn b1" onclick="check('q11','A','Le discours direct se reconnaît à la présence de guillemets (qui encadrent les paroles exactes) précédés généralement d’un verbe introducteur suivi de deux points.','t1')">Vérifier</button>
     <div class="res" id="q11-r"></div>
   </div>
 <div class="exo">
@@ -375,9 +375,9 @@ Les guillemets disparaissent, 'Je' devient 'elle', et la phrase devient une subo
     <p>Explique les changements nécessaires pour passer de 'Il a dit : "Je pars bientôt."' à 'Il a dit qu'il partait bientôt.'</p>
     <button class="bg btn" onclick="toggle('q14')">📋 Correction</button>
     <div class="corr" id="q14">
-      <div class="s">Les guillemets et les deux points disparaissent, remplaces par le mot 'que'.</div>
-      <div class="s">Le pronom 'Je' devient 'il' (on passe de la 1ere a la 3eme personne, puisque c est desormais le narrateur qui rapporte).</div>
-      <div class="s"><span class="hi">Le verbe 'pars' (présent) devient 'partait' (imparfait), car le verbe introducteur 'a dit' est au passe : c est la règle de la concordance des temps.</span></div>
+      <div class="s">Les guillemets et les deux points disparaissent, remplacés par le mot 'que'.</div>
+      <div class="s">Le pronom 'Je' devient 'il' (on passe de la 1ère à la 3ème personne, puisque c'est désormais le narrateur qui rapporte).</div>
+      <div class="s"><span class="hi">Le verbe 'pars' (présent) devient 'partait' (imparfait), car le verbe introducteur 'a dit' est au passé : c'est la règle de la concordance des temps.</span></div>
     </div>
   </div>
 </div>
@@ -389,41 +389,41 @@ Les guillemets disparaissent, 'Je' devient 'elle', et la phrase devient une subo
 
   <div class="cours c2">
     <div class="clbl">📖 La règle de la concordance des temps</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Quand le verbe introducteur est a un temps du PASSE (passe compose, imparfait, passe simple...), les temps de la phrase rapportee doivent être transposes selon des règles precises. Si le verbe introducteur est au présent, en revanche, aucun changement de temps n est nécessaire.</p>
+    <p style="font-size:.89rem;margin-bottom:8px">Quand le verbe introducteur est à un temps du PASSÉ (passe composé, imparfait, passe simple...), les temps de la phrase rapportée doivent être transposes selon des règles précises. Si le verbe introducteur est au présent, en revanche, aucun changement de temps n'est nécessaire.</p>
     <span class="form f2">Présent -&gt; Imparfait</span>
     <span class="form f2">Passé composé -&gt; Plus-que-parfait</span>
     <span class="form f2">Futur simple -&gt; Conditionnel présent</span>
     <table class="ctbl">
       <tr><th>Discours direct</th><th>Discours indirect (verbe introducteur au passé)</th></tr>
-      <tr><td class="lab">'Je veux partir.' (présent)</td><td>Il a dit qu il voulait partir. (imparfait)</td></tr>
-      <tr><td class="lab">'J ai mangé.' (passé composé)</td><td>Il a dit qu il avait mangé. (plus-que-parfait)</td></tr>
-      <tr><td class="lab">'Je viendrai.' (futur)</td><td>Il a dit qu il viendrait. (conditionnel)</td></tr>
+      <tr><td class="lab">'Je veux partir.' (présent)</td><td>Il a dit qu'il voulait partir. (imparfait)</td></tr>
+      <tr><td class="lab">'J'ai mangé.' (passé composé)</td><td>Il a dit qu'il avait mangé. (plus-que-parfait)</td></tr>
+      <tr><td class="lab">'Je viendrai.' (futur)</td><td>Il a dit qu'il viendrait. (conditionnel)</td></tr>
     </table>
-    <div class="tip"><b>Les temps qui ne changent pas</b>Les temps déjà recules (imparfait, plus-que-parfait, conditionnel) ne changent plus, même avec un verbe introducteur au passe : ils sont déjà au bon niveau de la concordance.</div>
+    <div class="tip"><b>Les temps qui ne changent pas</b>Les temps déjà recules (imparfait, plus-que-parfait, conditionnel) ne changent plus, même avec un verbe introducteur au passé : ils sont déjà au bon niveau de la concordance.</div>
   </div>
 
   <div class="cours c2">
     <div class="clbl">📖 Les indicateurs de temps et de lieu</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Quand le verbe introducteur est au passe, les indicateurs de temps et de lieu doivent aussi être adaptes, car ils ne sont plus ancres dans le même moment d enonciation.</p>
+    <p style="font-size:.89rem;margin-bottom:8px">Quand le verbe introducteur est au passé, les indicateurs de temps et de lieu doivent aussi être adaptés, car ils ne sont plus ancres dans le même moment d'énonciation.</p>
     <table class="ctbl">
       <tr><th>Discours direct</th><th>Discours indirect</th></tr>
-      <tr><td class="lab">aujourd hui</td><td>ce jour-là</td></tr>
+      <tr><td class="lab">aujourd'hui</td><td>ce jour-là</td></tr>
       <tr><td class="lab">hier</td><td>la veille</td></tr>
       <tr><td class="lab">demain</td><td>le lendemain</td></tr>
       <tr><td class="lab">ici</td><td>là</td></tr>
     </table>
     <div class="ex"><b>Exemple résolu : transformer avec un indicateur de temps</b>
-Discours direct : Il annonca : 'Je viendrai demain.'
-Le verbe introducteur 'annonca' est au passe, donc le futur devient conditionnel, et 'demain' change.
-Discours indirect : Il annonca qu il viendrait le lendemain.</div>
+Discours direct : Il annonça : 'Je viendrai demain.'
+Le verbe introducteur 'annonça' est au passé, donc le futur devient conditionnel, et 'demain' change.
+Discours indirect : Il annonça qu'il viendrait le lendemain.</div>
   </div>
 
   <div class="cours c2">
     <div class="clbl">📖 Rapporter une question</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Pour rapporter une question au discours indirect, le point d interrogation disparait et on utilise 'si' pour une question fermee (oui/non), ou le mot interrogatif d origine pour une question avec mot interrogatif (ou, quand, pourquoi...).</p>
+    <p style="font-size:.89rem;margin-bottom:8px">Pour rapporter une question au discours indirect, le point d'interrogation disparaît et on utilise 'si' pour une question fermée (oui/non), ou le mot interrogatif d'origine pour une question avec mot interrogatif (ou, quand, pourquoi...).</p>
     <div class="ex"><b>Exemple résolu : rapporter une question fermée</b>
-Discours direct : Il a demande : 'Viens-tu demain ?'
-Discours indirect : Il a demande si elle venait le lendemain.</div>
+Discours direct : Il a demandé : 'Viens-tu demain ?'
+Discours indirect : Il a demandé si elle venait le lendemain.</div>
   </div>
 
   <div class="pr"><div class="pb"><div class="pf pf2" id="pb-t2"></div></div><div class="pt2" id="pt-t2">0 / 0</div></div>
@@ -432,11 +432,11 @@ Discours indirect : Il a demande si elle venait le lendemain.</div>
     <div class="exo-hd">Q1 <span class="lvl le">Facile</span></div>
     <p>Quand le verbe introducteur est au passé, que devient le présent dans la phrase rapportée ?</p>
     <div class="opts">
-      <label><input type="radio" name="q21" value="A"> L imparfait</label>
+      <label><input type="radio" name="q21" value="A"> L'imparfait</label>
       <label><input type="radio" name="q21" value="B"> Le futur</label>
       <label><input type="radio" name="q21" value="C"> Le conditionnel</label>
     </div>
-    <button class="btn b2" onclick="check('q21','A','Selon la règle de la concordance des temps, le présent devient l imparfait quand le verbe introducteur est au passe.','t2')">Vérifier</button>
+    <button class="btn b2" onclick="check('q21','A','Selon la règle de la concordance des temps, le présent devient l’imparfait quand le verbe introducteur est au passé.','t2')">Vérifier</button>
     <div class="res" id="q21-r"></div>
   </div>
 <div class="div">⭐⭐ Intermédiaire</div>
@@ -445,9 +445,9 @@ Discours indirect : Il a demande si elle venait le lendemain.</div>
     <p>Transforme au discours indirect : Lucie nous avait annoncé : 'Je me marierai en juin.'</p>
     <button class="bg btn" onclick="toggle('q22')">📋 Correction</button>
     <div class="corr" id="q22">
-      <div class="s">Le verbe introducteur 'avait annonce' est au passe. Le futur 'me marierai' doit donc devenir un conditionnel : 'se marierait'.</div>
+      <div class="s">Le verbe introducteur 'avait annoncé' est au passé. Le futur 'me marierai' doit donc devenir un conditionnel : 'se marierait'.</div>
       <div class="s">Le pronom 'Je' devient 'elle' (Lucie).</div>
-      <div class="s"><span class="hi">Lucie nous avait annoncé qu elle se marierait en juin.</span></div>
+      <div class="s"><span class="hi">Lucie nous avait annoncé qu'elle se marierait en juin.</span></div>
     </div>
   </div>
 </div>
@@ -463,9 +463,9 @@ Discours indirect : Il a demande si elle venait le lendemain.</div>
     <p>Zoé a dit hier à son ami : 'Je t'invite à ma soirée d'anniversaire demain.' Transforme cette phrase au discours indirect en imaginant qu'on la rapporte aujourd'hui avec 'Zoé lui a dit que...'</p>
     <button class="bg btn" onclick="toggle('pb1')">📋 Correction</button>
     <div class="corr" id="pb1">
-      <div class="s">Le verbe introducteur 'a dit' est au passe : le présent 'invite' devient l imparfait 'invitait'.</div>
-      <div class="s">L indicateur de temps 'demain' doit être adapte : il devient 'le lendemain'.</div>
-      <div class="s"><span class="hi">Zoé lui a dit qu elle l invitait à sa soirée d anniversaire le lendemain.</span></div>
+      <div class="s">Le verbe introducteur 'a dit' est au passé : le présent 'invite' devient l'imparfait 'invitait'.</div>
+      <div class="s">L'indicateur de temps 'demain' doit être adapté : il devient 'le lendemain'.</div>
+      <div class="s"><span class="hi">Zoé lui a dit qu'elle l'invitait à sa soirée d'anniversaire le lendemain.</span></div>
     </div>
   </div>
 <div class="div">Étude 2 — Rapporter les paroles d'un témoin</div>
@@ -474,9 +474,9 @@ Discours indirect : Il a demande si elle venait le lendemain.</div>
     <p>Un témoin a déclaré : 'J'ai vu la scène hier, près d'ici.' Transforme au discours indirect avec 'Le témoin a déclaré que...'</p>
     <button class="bg btn" onclick="toggle('pb2')">📋 Correction</button>
     <div class="corr" id="pb2">
-      <div class="s">Le verbe introducteur 'a declare' est au passe : le passe compose 'j ai vu' devient le plus-que-parfait 'il avait vu'.</div>
-      <div class="s">'hier' devient 'la veille', et 'ici' devient 'la'.</div>
-      <div class="s"><span class="hi">Le témoin a déclaré qu il avait vu la scène la veille, près de là.</span></div>
+      <div class="s">Le verbe introducteur 'a déclaré' est au passé : le passé composé 'j'ai vu' devient le plus-que-parfait 'il avait vu'.</div>
+      <div class="s">'hier' devient 'la veille', et 'ici' devient 'là'.</div>
+      <div class="s"><span class="hi">Le témoin a déclaré qu'il avait vu la scène la veille, près de là.</span></div>
     </div>
   </div>
 <div class="div">Étude 3 — Rapporter une question</div>
@@ -485,9 +485,9 @@ Discours indirect : Il a demande si elle venait le lendemain.</div>
     <p>Mes parents m'ont demandé : 'Peut-on compter sur toi ?' Transforme cette question au discours indirect.</p>
     <button class="bg btn" onclick="toggle('pb3')">📋 Correction</button>
     <div class="corr" id="pb3">
-      <div class="s">Pour une question fermee (oui/non), on utilise 'si' pour l introduire, sans point d interrogation.</div>
-      <div class="s">Le présent 'peut-on' devient l imparfait 'pouvait-on' (ou 'pouvaient-ils'), et le verbe introducteur 'ont demande' impose la concordance des temps.</div>
-      <div class="s"><span class="hi">Mes parents m ont demandé si on pouvait compter sur moi.</span></div>
+      <div class="s">Pour une question fermée (oui/non), on utilise 'si' pour l'introduire, sans point d'interrogation.</div>
+      <div class="s">Le présent 'peut-on' devient l'imparfait 'pouvait-on' (ou 'pouvaient-ils'), et le verbe introducteur 'ont demandé' impose la concordance des temps.</div>
+      <div class="s"><span class="hi">Mes parents m'ont demandé si on pouvait compter sur moi.</span></div>
     </div>
   </div>
 <div class="div">Étude 4 — Comparer verbe introducteur présent et passé</div>
@@ -496,8 +496,8 @@ Discours indirect : Il a demande si elle venait le lendemain.</div>
     <p>Compare ces deux transformations et explique la différence : A) 'Il dit : "Je pars."' → 'Il dit qu'il part.' B) 'Il a dit : "Je pars."' → 'Il a dit qu'il partait.'</p>
     <button class="bg btn" onclick="toggle('pb4')">📋 Correction</button>
     <div class="corr" id="pb4">
-      <div class="s">Dans la phrase A, le verbe introducteur 'dit' est au présent : aucune concordance des temps n est nécessaire, le présent 'pars' reste au présent 'part'.</div>
-      <div class="s"><span class="hi">Dans la phrase B, le verbe introducteur 'a dit' est au PASSE : la règle de concordance des temps s applique, et le présent 'pars' recule vers l imparfait 'partait'. Cette comparaison illustre bien la règle cle : c est le TEMPS DU VERBE INTRODUCTEUR qui declenche (ou non) la transformation des temps dans la subordonnee.</span></div>
+      <div class="s">Dans la phrase A, le verbe introducteur 'dit' est au présent : aucune concordance des temps n'est nécessaire, le présent 'pars' reste au présent 'part'.</div>
+      <div class="s"><span class="hi">Dans la phrase B, le verbe introducteur 'a dit' est au PASSÉ : la règle de concordance des temps s'applique, et le présent 'pars' recule vers l'imparfait 'partait'. Cette comparaison illustre bien la règle clé : c'est le TEMPS DU VERBE INTRODUCTEUR qui déclenche (ou non) la transformation des temps dans la subordonnée.</span></div>
     </div>
   </div>
 </div>
@@ -523,13 +523,13 @@ Discours indirect : Il a demande si elle venait le lendemain.</div>
     <div class="cehd"><div class="cen cen2">Exercice 1 — Reconnaître les discours</div><div class="cpts cpts2">4 pts</div></div>
     
     <div class="csub">
-      <b> — 4 pts</b>Indique si chaque phrase est au discours direct ou indirect, en justifiant : a) 'Marie s exclama : "C est incroyable !"'  b) 'Marie s exclama que c etait incroyable.'
+      <b> — 4 pts</b>Indique si chaque phrase est au discours direct ou indirect, en justifiant : a) 'Marie s'exclama : "C'est incroyable !"'  b) 'Marie s'exclama que c'était incroyable.'
       <div class="ans tall">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc1')">📋 Correction </button>
-    <div class="cco" id="cc1"><div class="ccoh">✔ Correction — Barème : 2 pts par identification justifiee</div><div class="ccob">
-      <span class="l">a) Discours direct : presence de guillemets et de deux points, les paroles sont citees exactement.</span>
-      <span class="l"><span class="hi">b) Discours indirect : pas de guillemets, les paroles sont integrees dans une subordonnee introduite par 'que'.</span></span>
+    <div class="cco" id="cc1"><div class="ccoh">✔ Correction — Barème : 2 pts par identification justifiée</div><div class="ccob">
+      <span class="l">a) Discours direct : présence de guillemets et de deux points, les paroles sont citées exactement.</span>
+      <span class="l"><span class="hi">b) Discours indirect : pas de guillemets, les paroles sont intégrées dans une subordonnée introduite par 'que'.</span></span>
     </div></div>
   </div>
 
@@ -537,13 +537,13 @@ Discours indirect : Il a demande si elle venait le lendemain.</div>
     <div class="cehd"><div class="cen cen2">Exercice 2 — Concordance des temps</div><div class="cpts cpts2">6 pts</div></div>
     
     <div class="csub">
-      <b> — 6 pts</b>Transforme au discours indirect : Il a declare : "Je suis fatigue et je rentrerai tot."
+      <b> — 6 pts</b>Transforme au discours indirect : Il a déclaré : "Je suis fatigué et je rentrerai tôt."
       <div class="ans xt">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc2')">📋 Correction </button>
     <div class="cco" id="cc2"><div class="ccoh">✔ Correction — Barème : 3 pts par verbe correctement transpose</div><div class="ccob">
-      <span class="l">Le verbe introducteur 'a declare' est au passe : le présent 'suis' devient l imparfait 'etait', et le futur 'rentrerai' devient le conditionnel 'rentrerait'.</span>
-      <span class="l"><span class="hi">Il a declaré qu il était fatigué et qu il rentrerait tôt.</span></span>
+      <span class="l">Le verbe introducteur 'a déclaré' est au passé : le présent 'suis' devient l'imparfait 'était', et le futur 'rentrerai' devient le conditionnel 'rentrerait'.</span>
+      <span class="l"><span class="hi">Il a declaré qu'il était fatigué et qu'il rentrerait tôt.</span></span>
     </div></div>
   </div>
 
@@ -551,13 +551,13 @@ Discours indirect : Il a demande si elle venait le lendemain.</div>
     <div class="cehd"><div class="cen cen2">Exercice 3 — Indicateurs de temps</div><div class="cpts cpts2">5 pts</div></div>
     
     <div class="csub">
-      <b> — 5 pts</b>Transforme au discours indirect en adaptant l indicateur de temps : Elle a annonce : "Je pars demain."
+      <b> — 5 pts</b>Transforme au discours indirect en adaptant l'indicateur de temps : Elle a annoncé : "Je pars demain."
       <div class="ans tall">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc3')">📋 Correction </button>
     <div class="cco" id="cc3"><div class="ccoh">✔ Correction — Barème : 2 pts changement de temps, 3 pts changement de 'demain'</div><div class="ccob">
-      <span class="l">Le présent 'pars' devient l imparfait 'partait' (verbe introducteur au passe).</span>
-      <span class="l"><span class="hi">'demain' devient 'le lendemain' : Elle a annoncé qu elle partait le lendemain.</span></span>
+      <span class="l">Le présent 'pars' devient l'imparfait 'partait' (verbe introducteur au passé).</span>
+      <span class="l"><span class="hi">'demain' devient 'le lendemain' : Elle a annoncé qu'elle partait le lendemain.</span></span>
     </div></div>
   </div>
 
@@ -565,12 +565,12 @@ Discours indirect : Il a demande si elle venait le lendemain.</div>
     <div class="cehd"><div class="cen cen2">Exercice 4 — Question rapportée</div><div class="cpts cpts2">5 pts</div></div>
     
     <div class="csub">
-      <b> — 5 pts</b>Transforme cette question au discours indirect : Le professeur a demande : "Avez-vous compris la leçon ?"
+      <b> — 5 pts</b>Transforme cette question au discours indirect : Le professeur a demandé : "Avez-vous compris la leçon ?"
       <div class="ans tall">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc4')">📋 Correction </button>
     <div class="cco" id="cc4"><div class="ccoh">✔ Correction — Barème : 2 pts utilisation de 'si', 3 pts concordance des temps</div><div class="ccob">
-      <span class="l">Pour une question fermee, on utilise 'si'. Le présent 'avez compris' devient le plus-que-parfait 'avaient compris' (concordance des temps).</span>
+      <span class="l">Pour une question fermée, on utilise 'si'. Le présent 'avez compris' devient le plus-que-parfait 'avaient compris' (concordance des temps).</span>
       <span class="l"><span class="hi">Le professeur a demandé si nous avions compris la leçon.</span></span>
     </div></div>
   </div>

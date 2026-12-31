@@ -228,7 +228,7 @@ function check(id,cor,ex,s){
   const ch=document.getElementsByName(id);let sel=null;
   for(let c of ch)if(c.checked)sel=c.value;
   const r=document.getElementById(id+'-r');
-  if(!sel){r.innerHTML="<span class='bad-l'>&#9888; Choisis une reponse !</span>";r.className='res bad';r.style.display='block';return;}
+  if(!sel){r.innerHTML="<span class='bad-l'>&#9888; Choisis une réponse !</span>";r.className='res bad';r.style.display='block';return;}
   if(ans[id])return;ans[id]=true;tot[s]++;ta++;
   if(sel===cor){sc[s]++;tc2++;r.innerHTML="<span class='ok-l'>&#10004; Correct !</span><div class='expl'>"+ex+"</div>";r.className='res ok';}
   else{r.innerHTML="<span class='bad-l'>&#10008; Incorrect. Consulte la correction.</span><div class='expl'>"+ex+"</div>";r.className='res bad';}
@@ -238,7 +238,7 @@ function checkF(id,cor,ex,s){
   const inp=document.getElementById(id+'-i'),r=document.getElementById(id+'-r');
   const val=inp.value.trim().toLowerCase().replace(/\s+/g,'').replace(/,/g,'.');
   const a=cor.split('|').map(v=>v.trim().toLowerCase().replace(/\s+/g,'').replace(/,/g,'.'));
-  if(!val){r.innerHTML="<span class='bad-l'>&#9888; Ecris ta reponse !</span>";r.className='res bad';r.style.display='block';return;}
+  if(!val){r.innerHTML="<span class='bad-l'>&#9888; Écris ta réponse !</span>";r.className='res bad';r.style.display='block';return;}
   if(ans[id])return;ans[id]=true;tot[s]++;ta++;
   if(a.includes(val)){sc[s]++;tc2++;r.innerHTML="<span class='ok-l'>&#10004; Correct !</span><div class='expl'>"+ex+"</div>";r.className='res ok';}
   else{r.innerHTML="<span class='bad-l'>&#10008; Incorrect. Consulte la correction ci-dessous.</span><div class='expl'>"+ex+"</div>";r.className='res bad';}
@@ -308,13 +308,13 @@ window.onload=()=>showTab('t1');
 
   <div class="cours c1">
     <div class="clbl">📖 Énoncé du théorème</div>
-    <p style="font-size:.89rem;margin-bottom:8px">On considère deux droites (AB) et (AC) secantes en A. Si M appartient a la droite (AB), N appartient a la droite (AC), et si les droites (MN) et (BC) sont paralleles, alors les longueurs des cotes des deux triangles AMN et ABC sont proportionnelles.</p>
+    <p style="font-size:.89rem;margin-bottom:8px">On considère deux droites (AB) et (AC) sécantes en A. Si M appartient à la droite (AB), N appartient à la droite (AC), et si les droites (MN) et (BC) sont parallèles, alors les longueurs des côtés des deux triangles AMN et ABC sont proportionnelles.</p>
     <span class="form f1">AM/AB = AN/AC = MN/BC</span>
     <div class="ex"><b>Exemple — Configuration triangle</b>
 AM = 4 cm, AB = 10 cm, AC = 15 cm, BC = 12 cm, (MN)//(BC)
 AN = (AM x AC) / AB = (4 x 15) / 10 = 6 cm
 MN = (AM x BC) / AB = (4 x 12) / 10 = 4,8 cm</div>
-    <div class="pt">"Les droites (AB) et (AC) sont secantes en A, et les droites (MN) et (BC) sont paralleles. D apres le theoreme de Thales, on a AM/AB = AN/AC = MN/BC."</div>
+    <div class="pt">"Les droites (AB) et (AC) sont sécantes en A, et les droites (MN) et (BC) sont parallèles. D'après le théorème de Thalès, on a AM/AB = AN/AC = MN/BC."</div>
   </div>
 
   <div class="cours c1">
@@ -322,10 +322,10 @@ MN = (AM x BC) / AB = (4 x 12) / 10 = 4,8 cm</div>
     <div class="methode">
       <div class="mlbl">🔢 Méthode en 4 étapes</div>
       <ul class="steps">
-        <li>Verifier que les droites sont bien secantes en un point commun</li>
-        <li>Verifier que les deux autres droites sont paralleles (donnee de l enonce)</li>
-        <li>Ecrire l egalite des rapports donnee par le theoreme de Thales</li>
-        <li>Substituer les longueurs connues et calculer la longueur cherchee</li>
+        <li>Vérifier que les droites sont bien sécantes en un point commun</li>
+        <li>Vérifier que les deux autres droites sont parallèles (donnée de l'énoncé)</li>
+        <li>Écrire l'égalité des rapports donnée par le théorème de Thalès</li>
+        <li>Substituer les longueurs connues et calculer la longueur cherchée</li>
       </ul>
     </div>
   </div>
@@ -334,34 +334,34 @@ MN = (AM x BC) / AB = (4 x 12) / 10 = 4,8 cm</div>
   <div class="div">⭐ Facile</div>
 <div class="exo">
     <div class="exo-hd">Q1 <span class="lvl le">Facile</span></div>
-    <p>Dans un triangle ABC, M appartient a [AB] et N appartient a [AC]. Les droites (MN) et (BC) sont paralleles. Quelle egalite donne le theoreme de Thales ?</p>
+    <p>Dans un triangle ABC, M appartient à [AB] et N appartient à [AC]. Les droites (MN) et (BC) sont parallèles. Quelle égalité donne le théorème de Thalès ?</p>
     <div class="opts">
       <label><input type="radio" name="q11" value="A"> AM/AB = AN/AC = MN/BC</label>
       <label><input type="radio" name="q11" value="B"> AM x AB = AN x AC</label>
       <label><input type="radio" name="q11" value="C"> AM + AB = AN + AC</label>
     </div>
-    <button class="btn b1" onclick="check('q11','A','Le theoreme de Thales donne l egalite des rapports de longueurs correspondantes dans les deux triangles emboites : AM/AB = AN/AC = MN/BC.','t1')">Vérifier</button>
+    <button class="btn b1" onclick="check('q11','A','Le théorème de Thalès donne l’égalité des rapports de longueurs correspondantes dans les deux triangles emboîtés : AM/AB = AN/AC = MN/BC.','t1')">Vérifier</button>
     <div class="res" id="q11-r"></div>
   </div>
 <div class="div">⭐⭐ Intermédiaire</div>
 <div class="exo">
     <div class="exo-hd">Q2 <span class="lvl lm">Intermédiaire</span></div>
-    <div class="ctx">Dans un triangle ABC, M appartient a [AB] et N appartient a [AC]. Les droites (MN) et (BC) sont paralleles. On donne : AM = 4 cm, AB = 10 cm, AC = 15 cm.</div>
+    <div class="ctx">Dans un triangle ABC, M appartient à [AB] et N appartient à [AC]. Les droites (MN) et (BC) sont parallèles. On donne : AM = 4 cm, AB = 10 cm, AC = 15 cm.</div>
     <p>Calcule la longueur AN.</p>
     <input class="fi" id="q12-i" placeholder="Ta réponse…">
-    <button class="btn b1" onclick="checkF('q12','6|6cm','D apres le theoreme de Thales : AM/AB = AN/AC, donc 4/10 = AN/15. On calcule AN = (4 x 15)/10 = 6 cm.','t1')">Vérifier</button>
+    <button class="btn b1" onclick="checkF('q12','6|6cm','D’après le théorème de Thalès : AM/AB = AN/AC, donc 4/10 = AN/15. On calcule AN = (4 x 15)/10 = 6 cm.','t1')">Vérifier</button>
     <div class="res" id="q12-r"></div>
   </div>
 <div class="div">⭐⭐⭐ Avancé</div>
 <div class="exo">
     <div class="exo-hd">Q3 <span class="lvl lh">Avancé</span></div>
-    <div class="ctx">Dans un triangle ABC, M appartient a [AB] et N appartient a [AC]. Les droites (MN) et (BC) sont paralleles. On donne : AM = 4 cm, AB = 10 cm, AC = 15 cm, BC = 12 cm.</div>
-    <p>Calcule les longueurs AN et MN en detaillant toutes les etapes.</p>
+    <div class="ctx">Dans un triangle ABC, M appartient à [AB] et N appartient à [AC]. Les droites (MN) et (BC) sont parallèles. On donne : AM = 4 cm, AB = 10 cm, AC = 15 cm, BC = 12 cm.</div>
+    <p>Calcule les longueurs AN et MN en détaillant toutes les étapes.</p>
     <button class="bg btn" onclick="toggle('q13')">📋 Correction</button>
     <div class="corr" id="q13">
-      <div class="s">D apres le theoreme de Thales, dans le triangle ABC avec (MN)//(BC), on a : AM/AB = AN/AC = MN/BC</div>
-      <div class="s">Calcul de AN : AM/AB = AN/AC donc 4/10 = AN/15, d ou AN = (4x15)/10 = 6 cm</div>
-      <div class="s">Calcul de MN : AM/AB = MN/BC donc 4/10 = MN/12, d ou MN = (4x12)/10 = 4,8 cm</div>
+      <div class="s">D'après le théorème de Thalès, dans le triangle ABC avec (MN)//(BC), on a : AM/AB = AN/AC = MN/BC</div>
+      <div class="s">Calcul de AN : AM/AB = AN/AC donc 4/10 = AN/15, d'où AN = (4x15)/10 = 6 cm</div>
+      <div class="s">Calcul de MN : AM/AB = MN/BC donc 4/10 = MN/12, d'où MN = (4x12)/10 = 4,8 cm</div>
       <div class="s"><span class="hi">AN = 6 cm et MN = 4,8 cm</span></div>
     </div>
   </div>
@@ -374,43 +374,43 @@ MN = (AM x BC) / AB = (4 x 12) / 10 = 4,8 cm</div>
 
   <div class="cours c2">
     <div class="clbl">📖 La configuration papillon</div>
-    <p style="font-size:.89rem;margin-bottom:8px">La configuration papillon correspond a deux droites secantes en un point A, avec les points places de part et d autre du point de croisement (au lieu d etre embotes comme dans la configuration triangle). Le theoreme de Thales s applique de la meme facon.</p>
-    <span class="form f2">Si (AD) et (CE) secantes en A, avec B sur (AD), et C, A, E alignes, et (BC)//(DE) : AB/AD = AC/AE = BC/DE</span>
+    <p style="font-size:.89rem;margin-bottom:8px">La configuration papillon correspond à deux droites sécantes en un point A, avec les points placés de part et d'autre du point de croisement (au lieu d'être emboîtés comme dans la configuration triangle). Le théorème de Thalès s'applique de la même façon.</p>
+    <span class="form f2">Si (AD) et (CE) sécantes en A, avec B sur (AD), et C, A, E alignés, et (BC)//(DE) : AB/AD = AC/AE = BC/DE</span>
     <div class="ex"><b>Exemple — Configuration papillon</b>
 CA = 4 cm, CD = 6 cm, CB = 3 cm, AB = 5 cm, (AB)//(DE), C sommet commun
 CE = (CD x CB) / CA = (6 x 3) / 4 = 4,5 cm</div>
-    <div class="pt">"Dans la configuration papillon, les droites sont secantes en C, et les droites (AB) et (DE) sont paralleles. D apres le theoreme de Thales, on ecrit les rapports a partir du sommet commun C."</div>
+    <div class="pt">"Dans la configuration papillon, les droites sont sécantes en C, et les droites (AB) et (DE) sont parallèles. D'après le théorème de Thalès, on écrit les rapports à partir du sommet commun C."</div>
   </div>
 
   <div class="cours c2">
     <div class="clbl">📖 Piège à éviter</div>
-    <div class="tip"><b>Attention à l ordre des points</b>Dans la configuration papillon, il faut bien verifier que les points sont alignes dans le bon ordre sur chaque droite secante avant d appliquer le theoreme. Une erreur d ordre des points est une des erreurs les plus frequentes au brevet.</div>
+    <div class="tip"><b>Attention à l'ordre des points</b>Dans la configuration papillon, il faut bien vérifier que les points sont alignés dans le bon ordre sur chaque droite sécante avant d'appliquer le théorème. Une erreur d'ordre des points est une des erreurs les plus fréquentes au brevet.</div>
   </div>
 
   <div class="pr"><div class="pb"><div class="pf pf2" id="pb-t2"></div></div><div class="pt2" id="pt-t2">0 / 0</div></div>
   <div class="div">⭐ Facile</div>
 <div class="exo">
     <div class="exo-hd">Q1 <span class="lvl le">Facile</span></div>
-    <p>Dans une configuration papillon, deux droites sont secantes en un point commun. Ce point sert de :</p>
+    <p>Dans une configuration papillon, deux droites sont sécantes en un point commun. Ce point sert de :</p>
     <div class="opts">
-      <label><input type="radio" name="q21" value="A"> Sommet pour ecrire les rapports de Thales</label>
-      <label><input type="radio" name="q21" value="B"> Milieu d un segment</label>
-      <label><input type="radio" name="q21" value="C"> Point d intersection sans utilite pour le calcul</label>
+      <label><input type="radio" name="q21" value="A"> Sommet pour écrire les rapports de Thalès</label>
+      <label><input type="radio" name="q21" value="B"> Milieu d'un segment</label>
+      <label><input type="radio" name="q21" value="C"> Point d'intersection sans utilité pour le calcul</label>
     </div>
-    <button class="btn b2" onclick="check('q21','A','Le point d intersection des deux droites secantes est le sommet a partir duquel on ecrit tous les rapports du theoreme de Thales, exactement comme dans la configuration triangle.','t2')">Vérifier</button>
+    <button class="btn b2" onclick="check('q21','A','Le point d’intersection des deux droites sécantes est le sommet à partir duquel on écrit tous les rapports du théorème de Thalès, exactement comme dans la configuration triangle.','t2')">Vérifier</button>
     <div class="res" id="q21-r"></div>
   </div>
 <div class="div">⭐⭐ Intermédiaire</div>
 <div class="exo">
     <div class="exo-hd">Q2 <span class="lvl lm">Intermédiaire</span></div>
-    <div class="ctx">Les droites (DC) et (EG) se coupent en A. Le point F est sur [AG] et le point B est sur [AC]. Les droites (BF) et (CG) sont paralleles. On donne : AB = 5 cm, BC = 4 cm, AF = 3 cm.</div>
+    <div class="ctx">Les droites (DC) et (EG) se coupent en A. Le point F est sur [AG] et le point B est sur [AC]. Les droites (BF) et (CG) sont parallèles. On donne : AB = 5 cm, BC = 4 cm, AF = 3 cm.</div>
     <p>Calcule les longueurs AG et FG.</p>
     <button class="bg btn" onclick="toggle('q22')">📋 Correction</button>
     <div class="corr" id="q22">
-      <div class="s">Les droites (DC) et (EG) sont secantes en A, et (BF)//(CG), donc on applique le theoreme de Thales dans le triangle ACG.</div>
-      <div class="s">AB/AC = AF/AG. On calcule d abord AC = AB + BC = 5 + 4 = 9 cm.</div>
+      <div class="s">Les droites (DC) et (EG) sont sécantes en A, et (BF)//(CG), donc on applique le théorème de Thalès dans le triangle ACG.</div>
+      <div class="s">AB/AC = AF/AG. On calcule d'abord AC = AB + BC = 5 + 4 = 9 cm.</div>
       <div class="s">5/9 = 3/AG, donc AG = (3x9)/5 = 5,4 cm</div>
-      <div class="s">Pour FG, on utilise le meme rapport : AB/AC = BF/CG, mais on cherche FG = AG - AF = 5,4 - 3 = 2,4 cm</div>
+      <div class="s">Pour FG, on utilise le même rapport : AB/AC = BF/CG, mais on cherche FG = AG - AF = 5,4 - 3 = 2,4 cm</div>
       <div class="s"><span class="hi">AG = 5,4 cm et FG = 2,4 cm</span></div>
     </div>
   </div>
@@ -424,13 +424,13 @@ CE = (CD x CB) / CA = (6 x 3) / 4 = 4,5 cm</div>
   <div class="div">Problème 1 — Vérifier le parallélisme</div>
 <div class="exo">
     <div class="exo-hd"> <span class="lvl lm">Intermédiaire</span></div>
-    <p>Dans un triangle ABC, M est un point de [AB] et N est un point de [AC]. On donne : AM = 4 cm, MB = 6 cm, AN = 3,6 cm, NC = 5,4 cm. Les droites (MN) et (BC) sont-elles paralleles ? Justifie en utilisant la reciproque du theoreme de Thales.</p>
+    <p>Dans un triangle ABC, M est un point de [AB] et N est un point de [AC]. On donne : AM = 4 cm, MB = 6 cm, AN = 3,6 cm, NC = 5,4 cm. Les droites (MN) et (BC) sont-elles parallèles ? Justifie en utilisant la réciproque du théorème de Thalès.</p>
     <button class="bg btn" onclick="toggle('pb1')">📋 Correction</button>
     <div class="corr" id="pb1">
       <div class="s">On calcule AB = AM + MB = 4 + 6 = 10 cm et AC = AN + NC = 3,6 + 5,4 = 9 cm.</div>
       <div class="s">On compare les rapports AM/AB et AN/AC : AM/AB = 4/10 = 0,4 et AN/AC = 3,6/9 = 0,4</div>
-      <div class="s">Les rapports sont egaux et les points sont alignes dans le meme ordre (A, M, B et A, N, C).</div>
-      <div class="s"><span class="hi">D apres la reciproque du theoreme de Thales, les droites (MN) et (BC) sont paralleles.</span></div>
+      <div class="s">Les rapports sont égaux et les points sont alignés dans le même ordre (A, M, B et A, N, C).</div>
+      <div class="s"><span class="hi">D'après la réciproque du théorème de Thalès, les droites (MN) et (BC) sont parallèles.</span></div>
     </div>
   </div>
 </div>

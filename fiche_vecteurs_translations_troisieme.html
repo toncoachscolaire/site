@@ -228,7 +228,7 @@ function check(id,cor,ex,s){
   const ch=document.getElementsByName(id);let sel=null;
   for(let c of ch)if(c.checked)sel=c.value;
   const r=document.getElementById(id+'-r');
-  if(!sel){r.innerHTML="<span class='bad-l'>&#9888; Choisis une reponse !</span>";r.className='res bad';r.style.display='block';return;}
+  if(!sel){r.innerHTML="<span class='bad-l'>&#9888; Choisis une réponse !</span>";r.className='res bad';r.style.display='block';return;}
   if(ans[id])return;ans[id]=true;tot[s]++;ta++;
   if(sel===cor){sc[s]++;tc2++;r.innerHTML="<span class='ok-l'>&#10004; Correct !</span><div class='expl'>"+ex+"</div>";r.className='res ok';}
   else{r.innerHTML="<span class='bad-l'>&#10008; Incorrect. Consulte la correction.</span><div class='expl'>"+ex+"</div>";r.className='res bad';}
@@ -238,7 +238,7 @@ function checkF(id,cor,ex,s){
   const inp=document.getElementById(id+'-i'),r=document.getElementById(id+'-r');
   const val=inp.value.trim().toLowerCase().replace(/\s+/g,'').replace(/,/g,'.');
   const a=cor.split('|').map(v=>v.trim().toLowerCase().replace(/\s+/g,'').replace(/,/g,'.'));
-  if(!val){r.innerHTML="<span class='bad-l'>&#9888; Ecris ta reponse !</span>";r.className='res bad';r.style.display='block';return;}
+  if(!val){r.innerHTML="<span class='bad-l'>&#9888; Écris ta réponse !</span>";r.className='res bad';r.style.display='block';return;}
   if(ans[id])return;ans[id]=true;tot[s]++;ta++;
   if(a.includes(val)){sc[s]++;tc2++;r.innerHTML="<span class='ok-l'>&#10004; Correct !</span><div class='expl'>"+ex+"</div>";r.className='res ok';}
   else{r.innerHTML="<span class='bad-l'>&#10008; Incorrect. Consulte la correction ci-dessous.</span><div class='expl'>"+ex+"</div>";r.className='res bad';}
@@ -308,34 +308,34 @@ window.onload=()=>showTab('t1');
 
   <div class="cours c1">
     <div class="clbl">📖 Qu'est-ce qu'un vecteur ?</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Un vecteur represente un deplacement, caracterise par une direction, un sens et une longueur. Le vecteur AB (note avec une fleche au dessus) represente le deplacement qui envoie le point A sur le point B. Deux vecteurs sont egaux s ils ont la meme direction, le meme sens et la meme longueur.</p>
-    <span class="form f1">Coordonnees du vecteur AB avec A(xA;yA) et B(xB;yB) : AB (xB - xA ; yB - yA)</span>
+    <p style="font-size:.89rem;margin-bottom:8px">Un vecteur représente un déplacement, caractérisé par une direction, un sens et une longueur. Le vecteur AB (noté avec une flèche au dessus) représente le déplacement qui envoie le point A sur le point B. Deux vecteurs sont égaux s'ils ont la même direction, le même sens et la même longueur.</p>
+    <span class="form f1">Coordonnées du vecteur AB avec A(xA;yA) et B(xB;yB) : AB (xB - xA ; yB - yA)</span>
     <div class="ex"><b>Exemple résolu : coordonnées du vecteur AB</b>
 On donne A(2;3) et B(5;7).
-Coordonnee en x : 5 - 2 = 3
-Coordonnee en y : 7 - 3 = 4
-Le vecteur AB a pour coordonnees (3;4).</div>
-    <div class="tip"><b>Attention à l'ordre de la soustraction</b>Pour les coordonnees du vecteur AB, on soustrait toujours les coordonnees du point de DEPART (A) a celles du point d ARRIVEE (B) : coordonnees de B moins coordonnees de A. L ordre est important : le vecteur BA aurait des coordonnees opposees a celles du vecteur AB.</div>
+Coordonnée en x : 5 - 2 = 3
+Coordonnée en y : 7 - 3 = 4
+Le vecteur AB a pour coordonnées (3;4).</div>
+    <div class="tip"><b>Attention à l'ordre de la soustraction</b>Pour les coordonnées du vecteur AB, on soustrait toujours les coordonnées du point de DÉPART (A) à celles du point d'ARRIVÉE (B) : coordonnées de B moins coordonnées de A. L'ordre est important : le vecteur BA aurait des coordonnées opposées à celles du vecteur AB.</div>
   </div>
 
   <div class="cours c1">
     <div class="clbl">📖 Somme de deux vecteurs</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Pour additionner deux vecteurs donnes par leurs coordonnees, on additionne separement leurs coordonnees en x et leurs coordonnees en y.</p>
-    <span class="form f1">Si u a pour coordonnees (xu;yu) et v a pour coordonnees (xv;yv), alors u+v a pour coordonnees (xu+xv ; yu+yv)</span>
+    <p style="font-size:.89rem;margin-bottom:8px">Pour additionner deux vecteurs donnés par leurs coordonnées, on additionne séparément leurs coordonnées en x et leurs coordonnées en y.</p>
+    <span class="form f1">Si u a pour coordonnées (xu;yu) et v a pour coordonnées (xv;yv), alors u+v a pour coordonnées (xu+xv ; yu+yv)</span>
     <div class="methode">
       <div class="mlbl">🔢 Méthode pour additionner deux vecteurs</div>
       <ul class="steps">
-        <li>Identifier les coordonnees de chaque vecteur.</li>
-        <li>Additionner separement les deux coordonnees en x.</li>
-        <li>Additionner separement les deux coordonnees en y.</li>
-        <li>Ecrire les coordonnees du vecteur somme obtenu.</li>
+        <li>Identifier les coordonnées de chaque vecteur.</li>
+        <li>Additionner séparément les deux coordonnées en x.</li>
+        <li>Additionner séparément les deux coordonnées en y.</li>
+        <li>Écrire les coordonnées du vecteur somme obtenu.</li>
       </ul>
     </div>
     <div class="ex"><b>Exemple résolu : somme de deux vecteurs</b>
 On donne u(3;1) et v(-2;4).
-Coordonnee en x du vecteur somme : 3 + (-2) = 1
-Coordonnee en y du vecteur somme : 1 + 4 = 5
-Le vecteur u+v a pour coordonnees (1;5).</div>
+Coordonnée en x du vecteur somme : 3 + (-2) = 1
+Coordonnée en y du vecteur somme : 1 + 4 = 5
+Le vecteur u+v a pour coordonnées (1;5).</div>
   </div>
 
   <div class="pr"><div class="pb"><div class="pf pf1" id="pb-t1"></div></div><div class="pt2" id="pt-t1">0 / 0</div></div>
@@ -348,14 +348,14 @@ Le vecteur u+v a pour coordonnees (1;5).</div>
       <label><input type="radio" name="q11" value="B"> (xA - xB ; yA - yB)</label>
       <label><input type="radio" name="q11" value="C"> (xA + xB ; yA + yB)</label>
     </div>
-    <button class="btn b1" onclick="check('q11','A','Les coordonnees du vecteur AB s obtiennent en soustrayant les coordonnees du point de depart (A) a celles du point d arrivee (B) : (xB - xA ; yB - yA).','t1')">Vérifier</button>
+    <button class="btn b1" onclick="check('q11','A','Les coordonnées du vecteur AB s’obtiennent en soustrayant les coordonnées du point de départ (A) à celles du point d’arrivée (B) : (xB - xA ; yB - yA).','t1')">Vérifier</button>
     <div class="res" id="q11-r"></div>
   </div>
 <div class="exo">
     <div class="exo-hd">Q2 <span class="lvl le">Facile</span></div>
-    <p>On donne les points C(1;4) et D(6;4). Quelle est la coordonnee en x du vecteur CD ?</p>
+    <p>On donne les points C(1;4) et D(6;4). Quelle est la coordonnée en x du vecteur CD ?</p>
     <input class="fi" id="q12-i" placeholder="Ta réponse…">
-    <button class="btn b1" onclick="checkF('q12','5','On calcule la coordonnee en x : xD - xC = 6 - 1 = 5.','t1')">Vérifier</button>
+    <button class="btn b1" onclick="checkF('q12','5','On calcule la coordonnée en x : xD - xC = 6 - 1 = 5.','t1')">Vérifier</button>
     <div class="res" id="q12-r"></div>
   </div>
 <div class="div">⭐⭐ Intermédiaire</div>
@@ -364,9 +364,9 @@ Le vecteur u+v a pour coordonnees (1;5).</div>
     <p>On donne les points E(-3;2) et F(4;-1). Calcule les coordonnées du vecteur EF, en détaillant chaque étape.</p>
     <button class="bg btn" onclick="toggle('q13')">📋 Correction</button>
     <div class="corr" id="q13">
-      <div class="s">On calcule la coordonnee en x du vecteur EF : xF - xE = 4 - (-3) = 4 + 3 = 7.</div>
-      <div class="s">On calcule la coordonnee en y du vecteur EF : yF - yE = -1 - 2 = -3.</div>
-      <div class="s"><span class="hi">Le vecteur EF a pour coordonnees (7 ; -3).</span></div>
+      <div class="s">On calcule la coordonnée en x du vecteur EF : xF - xE = 4 - (-3) = 4 + 3 = 7.</div>
+      <div class="s">On calcule la coordonnée en y du vecteur EF : yF - yE = -1 - 2 = -3.</div>
+      <div class="s"><span class="hi">Le vecteur EF a pour coordonnées (7 ; -3).</span></div>
     </div>
   </div>
 </div>
@@ -378,29 +378,29 @@ Le vecteur u+v a pour coordonnees (1;5).</div>
 
   <div class="cours c2">
     <div class="clbl">📖 La translation par un vecteur</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Une translation deplace tous les points du plan de la meme facon, selon un vecteur donne. Si M' est l image du point M par la translation de vecteur u, alors le vecteur MM' est egal au vecteur u.</p>
-    <span class="form f2">Si M(xM;yM) est translate par le vecteur u(xu;yu), alors son image M' a pour coordonnees (xM + xu ; yM + yu)</span>
+    <p style="font-size:.89rem;margin-bottom:8px">Une translation déplace tous les points du plan de la même façon, selon un vecteur donne. Si M' est l'image du point M par la translation de vecteur u, alors le vecteur MM' est égal au vecteur u.</p>
+    <span class="form f2">Si M(xM;yM) est translate par le vecteur u(xu;yu), alors son image M' a pour coordonnées (xM + xu ; yM + yu)</span>
     <div class="methode">
       <div class="mlbl">🔢 Méthode pour calculer l'image d'un point par translation</div>
       <ul class="steps">
-        <li>Identifier les coordonnees du point de depart et celles du vecteur de translation.</li>
-        <li>Additionner la coordonnee en x du point avec la coordonnee en x du vecteur.</li>
-        <li>Additionner la coordonnee en y du point avec la coordonnee en y du vecteur.</li>
-        <li>Ecrire les coordonnees du point image obtenu.</li>
+        <li>Identifier les coordonnées du point de départ et celles du vecteur de translation.</li>
+        <li>Additionner la coordonnée en x du point avec la coordonnée en x du vecteur.</li>
+        <li>Additionner la coordonnée en y du point avec la coordonnée en y du vecteur.</li>
+        <li>Écrire les coordonnées du point image obtenu.</li>
       </ul>
     </div>
     <table class="ctbl">
       <tr><th>Propriété conservée par translation</th><th>Détail</th></tr>
-      <tr><td class="lab">Longueurs</td><td>Toutes les distances sont conservees</td></tr>
-      <tr><td class="lab">Angles</td><td>Tous les angles sont conserves</td></tr>
-      <tr><td class="lab">Parallélisme</td><td>Deux droites paralleles restent paralleles apres translation</td></tr>
+      <tr><td class="lab">Longueurs</td><td>Toutes les distances sont conservées</td></tr>
+      <tr><td class="lab">Angles</td><td>Tous les angles sont conservés</td></tr>
+      <tr><td class="lab">Parallélisme</td><td>Deux droites parallèles restent parallèles après translation</td></tr>
     </table>
     <div class="ex"><b>Exemple résolu : translation d'un point</b>
 On translate le point M(1;2) par le vecteur t(4;-3).
-Coordonnee en x de l image : 1 + 4 = 5
-Coordonnee en y de l image : 2 + (-3) = -1
-L image de M par cette translation est M'(5;-1).</div>
-    <div class="tip"><b>Une translation conserve les figures</b>Une translation transforme une figure en une figure superposable a la figure de depart (meme forme, meme taille), simplement deplacee. C est pour cela qu on dit qu une translation conserve les longueurs et les angles.</div>
+Coordonnée en x de l'image : 1 + 4 = 5
+Coordonnée en y de l'image : 2 + (-3) = -1
+L'image de M par cette translation est M'(5;-1).</div>
+    <div class="tip"><b>Une translation conserve les figures</b>Une translation transforme une figure en une figure superposable à la figure de départ (même forme, même taille), simplement déplacée. C'est pour cela qu'on dit qu'une translation conserve les longueurs et les angles.</div>
   </div>
 
   <div class="pr"><div class="pb"><div class="pf pf2" id="pb-t2"></div></div><div class="pt2" id="pt-t2">0 / 0</div></div>
@@ -411,9 +411,9 @@ L image de M par cette translation est M'(5;-1).</div>
     <div class="opts">
       <label><input type="radio" name="q21" value="A"> Les longueurs et les angles</label>
       <label><input type="radio" name="q21" value="B"> Uniquement les longueurs</label>
-      <label><input type="radio" name="q21" value="C"> Rien, la figure change completement</label>
+      <label><input type="radio" name="q21" value="C"> Rien, la figure change complètement</label>
     </div>
-    <button class="btn b2" onclick="check('q21','A','Une translation conserve a la fois les longueurs et les angles : la figure image est superposable a la figure de depart, simplement deplacee dans le plan.','t2')">Vérifier</button>
+    <button class="btn b2" onclick="check('q21','A','Une translation conserve à la fois les longueurs et les angles : la figure image est superposable à la figure de départ, simplement déplacée dans le plan.','t2')">Vérifier</button>
     <div class="res" id="q21-r"></div>
   </div>
 <div class="div">⭐⭐ Intermédiaire</div>
@@ -422,9 +422,9 @@ L image de M par cette translation est M'(5;-1).</div>
     <p>On translate le point P(-2;5) par le vecteur v(3;-6). Calcule les coordonnées du point image P', en détaillant chaque étape.</p>
     <button class="bg btn" onclick="toggle('q22')">📋 Correction</button>
     <div class="corr" id="q22">
-      <div class="s">On calcule la coordonnee en x de l image : xP + xv = -2 + 3 = 1.</div>
-      <div class="s">On calcule la coordonnee en y de l image : yP + yv = 5 + (-6) = -1.</div>
-      <div class="s"><span class="hi">L image du point P par cette translation est P'(1 ; -1).</span></div>
+      <div class="s">On calcule la coordonnée en x de l'image : xP + xv = -2 + 3 = 1.</div>
+      <div class="s">On calcule la coordonnée en y de l'image : yP + yv = 5 + (-6) = -1.</div>
+      <div class="s"><span class="hi">L'image du point P par cette translation est P'(1 ; -1).</span></div>
     </div>
   </div>
 </div>
@@ -440,8 +440,8 @@ L image de M par cette translation est M'(5;-1).</div>
     <p>Un robot se trouve au point de coordonnées A(3;2) dans un repère. Il se déplace selon le vecteur de déplacement u(5;-2) pour atteindre un point B, puis selon le vecteur v(-1;4) pour atteindre un point C. Calcule les coordonnées des points B et C.</p>
     <button class="bg btn" onclick="toggle('pb1')">📋 Correction</button>
     <div class="corr" id="pb1">
-      <div class="s">Pour calculer B, on ajoute les coordonnees du vecteur u a celles de A : xB = 3+5 = 8 et yB = 2+(-2) = 0. Donc B(8;0).</div>
-      <div class="s">Pour calculer C, on ajoute les coordonnees du vecteur v a celles de B : xC = 8+(-1) = 7 et yC = 0+4 = 4.</div>
+      <div class="s">Pour calculer B, on ajoute les coordonnées du vecteur u à celles de A : xB = 3+5 = 8 et yB = 2+(-2) = 0. Donc B(8;0).</div>
+      <div class="s">Pour calculer C, on ajoute les coordonnées du vecteur v à celles de B : xC = 8+(-1) = 7 et yC = 0+4 = 4.</div>
       <div class="s"><span class="hi">Le robot atteint le point B(8;0), puis le point C(7;4).</span></div>
     </div>
   </div>
@@ -451,21 +451,21 @@ L image de M par cette translation est M'(5;-1).</div>
     <p>On donne les points A(0;0), B(4;1), C(6;5) et D(2;4). Montre que ABCD est un parallélogramme en comparant les vecteurs AB et DC.</p>
     <button class="bg btn" onclick="toggle('pb2')">📋 Correction</button>
     <div class="corr" id="pb2">
-      <div class="s">Un quadrilatere ABCD est un parallelogramme si les vecteurs AB et DC sont egaux (memes coordonnees).</div>
-      <div class="s">On calcule le vecteur AB : coordonnees (xB-xA ; yB-yA) = (4-0 ; 1-0) = (4;1).</div>
-      <div class="s">On calcule le vecteur DC : coordonnees (xC-xD ; yC-yD) = (6-2 ; 5-4) = (4;1).</div>
-      <div class="s"><span class="hi">Les vecteurs AB et DC sont egaux, tous deux de coordonnees (4;1). Le quadrilatere ABCD est donc bien un parallelogramme.</span></div>
+      <div class="s">Un quadrilatère ABCD est un parallélogramme si les vecteurs AB et DC sont égaux (mêmes coordonnées).</div>
+      <div class="s">On calcule le vecteur AB : coordonnées (xB-xA ; yB-yA) = (4-0 ; 1-0) = (4;1).</div>
+      <div class="s">On calcule le vecteur DC : coordonnées (xC-xD ; yC-yD) = (6-2 ; 5-4) = (4;1).</div>
+      <div class="s"><span class="hi">Les vecteurs AB et DC sont égaux, tous deux de coordonnées (4;1). Le quadrilatère ABCD est donc bien un parallélogramme.</span></div>
     </div>
   </div>
 <div class="div">Problème 3 — Trajet d'un randonneur</div>
 <div class="exo">
     <div class="exo-hd"> <span class="lvl lm">Intermédiaire</span></div>
-    <p>Un randonneur part d un point de départ D(0;0) et effectue une translation selon le vecteur w(6;8) pour atteindre un refuge. Calcule la distance en ligne droite (à vol d oiseau) entre le point de départ et le refuge, sachant que cette distance correspond à la longueur du vecteur w.</p>
+    <p>Un randonneur part d'un point de départ D(0;0) et effectue une translation selon le vecteur w(6;8) pour atteindre un refuge. Calcule la distance en ligne droite (à vol d'oiseau) entre le point de départ et le refuge, sachant que cette distance correspond à la longueur du vecteur w.</p>
     <button class="bg btn" onclick="toggle('pb3')">📋 Correction</button>
     <div class="corr" id="pb3">
-      <div class="s">La longueur (ou norme) d un vecteur (x;y) se calcule avec la formule racine carree de (x carre + y carre), comme pour une hypotenuse dans le theoreme de Pythagore.</div>
-      <div class="s">On calcule : longueur = racine carree de (6² + 8²) = racine carree de (36+64) = racine carree de 100.</div>
-      <div class="s"><span class="hi">La distance en ligne droite entre le depart et le refuge est de 10 km (racine carree de 100 = 10).</span></div>
+      <div class="s">La longueur (ou norme) d'un vecteur (x;y) se calcule avec la formule racine carrée de (x carré + y carré), comme pour une hypoténuse dans le théorème de Pythagore.</div>
+      <div class="s">On calcule : longueur = racine carrée de (6² + 8²) = racine carrée de (36+64) = racine carrée de 100.</div>
+      <div class="s"><span class="hi">La distance en ligne droite entre le départ et le refuge est de 10 km (racine carrée de 100 = 10).</span></div>
     </div>
   </div>
 <div class="div">Problème 4 — Construction d'une figure translatée</div>
@@ -503,14 +503,14 @@ L image de M par cette translation est M'(5;-1).</div>
     <div class="cehd"><div class="cen cen2">Exercice 1 — Coordonnées d'un vecteur</div><div class="cpts cpts2">4 pts</div></div>
     
     <div class="csub">
-      <b> — 4 pts</b>On donne les points A(-1;3) et B(4;-2). Calcule les coordonnees du vecteur AB.
+      <b> — 4 pts</b>On donne les points A(-1;3) et B(4;-2). Calcule les coordonnées du vecteur AB.
       <div class="ans tall">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc1')">📋 Correction </button>
-    <div class="cco" id="cc1"><div class="ccoh">✔ Correction — Barème : 2 pts par coordonnee correcte</div><div class="ccob">
-      <span class="l">Coordonnee en x : xB - xA = 4 - (-1) = 5.</span>
-      <span class="l">Coordonnee en y : yB - yA = -2 - 3 = -5.</span>
-      <span class="l"><span class="hi">Le vecteur AB a pour coordonnees (5 ; -5).</span></span>
+    <div class="cco" id="cc1"><div class="ccoh">✔ Correction — Barème : 2 pts par coordonnée correcte</div><div class="ccob">
+      <span class="l">Coordonnée en x : xB - xA = 4 - (-1) = 5.</span>
+      <span class="l">Coordonnée en y : yB - yA = -2 - 3 = -5.</span>
+      <span class="l"><span class="hi">Le vecteur AB a pour coordonnées (5 ; -5).</span></span>
     </div></div>
   </div>
 
@@ -518,14 +518,14 @@ L image de M par cette translation est M'(5;-1).</div>
     <div class="cehd"><div class="cen cen2">Exercice 2 — Somme de vecteurs</div><div class="cpts cpts2">4 pts</div></div>
     
     <div class="csub">
-      <b> — 4 pts</b>On donne les vecteurs u(2;-5) et v(-3;7). Calcule les coordonnees du vecteur u+v.
+      <b> — 4 pts</b>On donne les vecteurs u(2;-5) et v(-3;7). Calcule les coordonnées du vecteur u+v.
       <div class="ans tall">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc2')">📋 Correction </button>
-    <div class="cco" id="cc2"><div class="ccoh">✔ Correction — Barème : 2 pts par coordonnee correcte</div><div class="ccob">
-      <span class="l">Coordonnee en x : 2 + (-3) = -1.</span>
-      <span class="l">Coordonnee en y : -5 + 7 = 2.</span>
-      <span class="l"><span class="hi">Le vecteur u+v a pour coordonnees (-1 ; 2).</span></span>
+    <div class="cco" id="cc2"><div class="ccoh">✔ Correction — Barème : 2 pts par coordonnée correcte</div><div class="ccob">
+      <span class="l">Coordonnée en x : 2 + (-3) = -1.</span>
+      <span class="l">Coordonnée en y : -5 + 7 = 2.</span>
+      <span class="l"><span class="hi">Le vecteur u+v a pour coordonnées (-1 ; 2).</span></span>
     </div></div>
   </div>
 
@@ -533,14 +533,14 @@ L image de M par cette translation est M'(5;-1).</div>
     <div class="cehd"><div class="cen cen2">Exercice 3 — Image par translation</div><div class="cpts cpts2">6 pts</div></div>
     
     <div class="csub">
-      <b> — 6 pts</b>On translate le point M(5;-3) par le vecteur w(-2;6). Calcule les coordonnees du point image M'.
+      <b> — 6 pts</b>On translate le point M(5;-3) par le vecteur w(-2;6). Calcule les coordonnées du point image M'.
       <div class="ans tall">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc3')">📋 Correction </button>
-    <div class="cco" id="cc3"><div class="ccoh">✔ Correction — Barème : 3 pts par coordonnee correcte</div><div class="ccob">
-      <span class="l">Coordonnee en x de M' : xM + xw = 5 + (-2) = 3.</span>
-      <span class="l">Coordonnee en y de M' : yM + yw = -3 + 6 = 3.</span>
-      <span class="l"><span class="hi">L image de M par cette translation est M'(3 ; 3).</span></span>
+    <div class="cco" id="cc3"><div class="ccoh">✔ Correction — Barème : 3 pts par coordonnée correcte</div><div class="ccob">
+      <span class="l">Coordonnée en x de M' : xM + xw = 5 + (-2) = 3.</span>
+      <span class="l">Coordonnée en y de M' : yM + yw = -3 + 6 = 3.</span>
+      <span class="l"><span class="hi">L'image de M par cette translation est M'(3 ; 3).</span></span>
     </div></div>
   </div>
 
@@ -548,14 +548,14 @@ L image de M par cette translation est M'(5;-1).</div>
     <div class="cehd"><div class="cen cen2">Exercice 4 — Parallélogramme</div><div class="cpts cpts2">6 pts</div></div>
     
     <div class="csub">
-      <b> — 6 pts</b>On donne les points E(1;1), F(5;2), G(6;5) et H(2;4). Montre que EFGH est un parallelogramme en comparant les vecteurs EF et HG.
+      <b> — 6 pts</b>On donne les points E(1;1), F(5;2), G(6;5) et H(2;4). Montre que EFGH est un parallélogramme en comparant les vecteurs EF et HG.
       <div class="ans xt">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc4')">📋 Correction </button>
     <div class="cco" id="cc4"><div class="ccoh">✔ Correction — Barème : 2 pts calcul de EF, 2 pts calcul de HG, 2 pts conclusion</div><div class="ccob">
-      <span class="l">On calcule le vecteur EF : coordonnees (xF-xE ; yF-yE) = (5-1 ; 2-1) = (4;1).</span>
-      <span class="l">On calcule le vecteur HG : coordonnees (xG-xH ; yG-yH) = (6-2 ; 5-4) = (4;1).</span>
-      <span class="l"><span class="hi">Les vecteurs EF et HG sont egaux, tous deux de coordonnees (4;1) : le quadrilatere EFGH est donc bien un parallelogramme.</span></span>
+      <span class="l">On calcule le vecteur EF : coordonnées (xF-xE ; yF-yE) = (5-1 ; 2-1) = (4;1).</span>
+      <span class="l">On calcule le vecteur HG : coordonnées (xG-xH ; yG-yH) = (6-2 ; 5-4) = (4;1).</span>
+      <span class="l"><span class="hi">Les vecteurs EF et HG sont égaux, tous deux de coordonnées (4;1) : le quadrilatère EFGH est donc bien un parallélogramme.</span></span>
     </div></div>
   </div>
 </div>

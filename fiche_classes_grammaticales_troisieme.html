@@ -228,7 +228,7 @@ function check(id,cor,ex,s){
   const ch=document.getElementsByName(id);let sel=null;
   for(let c of ch)if(c.checked)sel=c.value;
   const r=document.getElementById(id+'-r');
-  if(!sel){r.innerHTML="<span class='bad-l'>&#9888; Choisis une reponse !</span>";r.className='res bad';r.style.display='block';return;}
+  if(!sel){r.innerHTML="<span class='bad-l'>&#9888; Choisis une réponse !</span>";r.className='res bad';r.style.display='block';return;}
   if(ans[id])return;ans[id]=true;tot[s]++;ta++;
   if(sel===cor){sc[s]++;tc2++;r.innerHTML="<span class='ok-l'>&#10004; Correct !</span><div class='expl'>"+ex+"</div>";r.className='res ok';}
   else{r.innerHTML="<span class='bad-l'>&#10008; Incorrect. Consulte la correction.</span><div class='expl'>"+ex+"</div>";r.className='res bad';}
@@ -238,7 +238,7 @@ function checkF(id,cor,ex,s){
   const inp=document.getElementById(id+'-i'),r=document.getElementById(id+'-r');
   const val=inp.value.trim().toLowerCase().replace(/\s+/g,'').replace(/,/g,'.');
   const a=cor.split('|').map(v=>v.trim().toLowerCase().replace(/\s+/g,'').replace(/,/g,'.'));
-  if(!val){r.innerHTML="<span class='bad-l'>&#9888; Ecris ta reponse !</span>";r.className='res bad';r.style.display='block';return;}
+  if(!val){r.innerHTML="<span class='bad-l'>&#9888; Écris ta réponse !</span>";r.className='res bad';r.style.display='block';return;}
   if(ans[id])return;ans[id]=true;tot[s]++;ta++;
   if(a.includes(val)){sc[s]++;tc2++;r.innerHTML="<span class='ok-l'>&#10004; Correct !</span><div class='expl'>"+ex+"</div>";r.className='res ok';}
   else{r.innerHTML="<span class='bad-l'>&#10008; Incorrect. Consulte la correction ci-dessous.</span><div class='expl'>"+ex+"</div>";r.className='res bad';}
@@ -308,20 +308,20 @@ window.onload=()=>showTab('t1');
 
   <div class="cours c1">
     <div class="clbl">📖 Qu'est-ce qu'une classe grammaticale ?</div>
-    <p style="font-size:.89rem;margin-bottom:8px">La classe grammaticale d un mot (aussi appelee sa nature) est son identite grammaticale : c est ce qu il EST, independamment de son role dans la phrase. Il existe neuf classes grammaticales en francais, reparties en deux categories : les mots VARIABLES et les mots INVARIABLES.</p>
-    <span class="form f1">Classe grammaticale = nature du mot (ce qu il est)</span>
-    <span class="form f1">Fonction grammaticale = role du mot dans la phrase (a ne pas confondre avec la classe)</span>
-    <div class="tip"><b>Ne jamais confondre classe et fonction</b>Dans 'Le petit chat dort', 'chat' est un NOM (sa classe grammaticale, qui ne change jamais) et il est SUJET du verbe (sa fonction dans cette phrase precise). Un même mot garde toujours la même classe, mais sa fonction change selon la phrase.</div>
+    <p style="font-size:.89rem;margin-bottom:8px">La classe grammaticale d'un mot (aussi appelée sa nature) est son identité grammaticale : c'est ce qu'il EST, indépendamment de son rôle dans la phrase. Il existe neuf classes grammaticales en français, réparties en deux catégories : les mots VARIABLES et les mots INVARIABLES.</p>
+    <span class="form f1">Classe grammaticale = nature du mot (ce qu'il est)</span>
+    <span class="form f1">Fonction grammaticale = rôle du mot dans la phrase (a ne pas confondre avec la classe)</span>
+    <div class="tip"><b>Ne jamais confondre classe et fonction</b>Dans 'Le petit chat dort', 'chat' est un NOM (sa classe grammaticale, qui ne change jamais) et il est SUJET du verbe (sa fonction dans cette phrase précise). Un même mot garde toujours la même classe, mais sa fonction change selon la phrase.</div>
   </div>
 
   <div class="cours c1">
     <div class="clbl">📖 Les classes variables</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Les mots variables changent de forme selon le genre (masculin/feminin), le nombre (singulier/pluriel), ou pour le verbe, selon le mode/temps/personne.</p>
+    <p style="font-size:.89rem;margin-bottom:8px">Les mots variables changent de forme selon le genre (masculin/féminin), le nombre (singulier/pluriel), ou pour le verbe, selon le mode/temps/personne.</p>
     <table class="ctbl">
       <tr><th>Classe variable</th><th>Exemple</th></tr>
       <tr><td class="lab">Le nom</td><td>chat, chats, chatte</td></tr>
       <tr><td class="lab">Le déterminant</td><td>le, la, les, un, une</td></tr>
-      <tr><td class="lab">L adjectif</td><td>grand, grande, grands</td></tr>
+      <tr><td class="lab">L'adjectif</td><td>grand, grande, grands</td></tr>
       <tr><td class="lab">Le pronom</td><td>il, elle, celui-ci, qui</td></tr>
       <tr><td class="lab">Le verbe</td><td>je parle, tu parles, il parlait</td></tr>
     </table>
@@ -332,12 +332,12 @@ window.onload=()=>showTab('t1');
     <p style="font-size:.89rem;margin-bottom:8px">Les mots invariables gardent TOUJOURS la même forme, quel que soit le genre, le nombre ou le contexte.</p>
     <table class="ctbl">
       <tr><th>Classe invariable</th><th>Exemple</th></tr>
-      <tr><td class="lab">L adverbe</td><td>vite, rapidement, très</td></tr>
+      <tr><td class="lab">L'adverbe</td><td>vite, rapidement, très</td></tr>
       <tr><td class="lab">La préposition</td><td>à, de, pour, avec, sans, sous, sur, dans, chez</td></tr>
       <tr><td class="lab">La conjonction</td><td>mais, ou, et, donc, or, ni, car (coordination) / que, quand, si (subordination)</td></tr>
-      <tr><td class="lab">L interjection</td><td>Hélas !, Ouf !, Ho !</td></tr>
+      <tr><td class="lab">L'interjection</td><td>Hélas !, Ouf !, Ho !</td></tr>
     </table>
-    <div class="tip"><b>L'astuce mnémotechnique PIPOC</b>Pour retenir les classes invariables, pense a l acronyme PIPOC : Prepositions, Interjections, Pronoms invariables (comme 'y', 'en'), Conjonctions de coordination.</div>
+    <div class="tip"><b>L'astuce mnémotechnique PIPOC</b>Pour retenir les classes invariables, pense à l'acronyme PIPOC : Prépositions, Interjections, Pronoms invariables (comme 'y', 'en'), Conjonctions de coordination.</div>
   </div>
 
   <div class="pr"><div class="pb"><div class="pf pf1" id="pb-t1"></div></div><div class="pt2" id="pt-t1">0 / 0</div></div>
@@ -350,7 +350,7 @@ window.onload=()=>showTab('t1');
       <label><input type="radio" name="q11" value="B"> 5</label>
       <label><input type="radio" name="q11" value="C"> 12</label>
     </div>
-    <button class="btn b1" onclick="check('q11','A','Il existe neuf classes grammaticales en francais : nom, verbe, adjectif, determinant, pronom (variables), adverbe, preposition, conjonction, interjection (invariables).','t1')">Vérifier</button>
+    <button class="btn b1" onclick="check('q11','A','Il existe neuf classes grammaticales en français : nom, verbe, adjectif, déterminant, pronom (variables), adverbe, préposition, conjonction, interjection (invariables).','t1')">Vérifier</button>
     <div class="res" id="q11-r"></div>
   </div>
 <div class="exo">
@@ -359,7 +359,7 @@ window.onload=()=>showTab('t1');
     <div class="opts">
       <label><input type="radio" name="q12" value="A"> Garde toujours la même forme</label>
       <label><input type="radio" name="q12" value="B"> Change selon le genre et le nombre</label>
-      <label><input type="radio" name="q12" value="C"> N existe qu au pluriel</label>
+      <label><input type="radio" name="q12" value="C"> N'existe qu'au pluriel</label>
     </div>
     <button class="btn b1" onclick="check('q12','A','Un mot invariable garde toujours la même forme, quel que soit le contexte (genre, nombre, personne).','t1')">Vérifier</button>
     <div class="res" id="q12-r"></div>
@@ -370,8 +370,8 @@ window.onload=()=>showTab('t1');
     <p>Explique la différence entre la classe grammaticale et la fonction d'un mot, en donnant un exemple.</p>
     <button class="bg btn" onclick="toggle('q13')">📋 Correction</button>
     <div class="corr" id="q13">
-      <div class="s">La classe grammaticale est l identite du mot (ce qu il EST : nom, verbe, adjectif...), elle ne change jamais.</div>
-      <div class="s"><span class="hi">La fonction est le role que joue ce mot DANS UNE PHRASE PRECISE (sujet, complement...), qui peut varier d une phrase a l autre. Exemple : dans 'Le chien mange', 'chien' est un nom (classe, fixe) et sujet (fonction, propre a cette phrase).</span></div>
+      <div class="s">La classe grammaticale est l'identité du mot (ce qu'il EST : nom, verbe, adjectif...), elle ne change jamais.</div>
+      <div class="s"><span class="hi">La fonction est le rôle que joue ce mot DANS UNE PHRASE PRÉCISE (sujet, complément...), qui peut varier d'une phrase à l'autre. Exemple : dans 'Le chien mange', 'chien' est un nom (classe, fixe) et sujet (fonction, propre à cette phrase).</span></div>
     </div>
   </div>
 </div>
@@ -383,27 +383,27 @@ window.onload=()=>showTab('t1');
 
   <div class="cours c2">
     <div class="clbl">📖 Un même mot peut avoir plusieurs classes possibles</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Contrairement a ce qu on pourrait croire, un mot n a pas toujours UNE seule classe grammaticale possible : selon son emploi dans la phrase, un mot peut changer de nature. C est un piege classique au brevet.</p>
+    <p style="font-size:.89rem;margin-bottom:8px">Contrairement à ce qu'on pourrait croire, un mot n'a pas toujours UNE seule classe grammaticale possible : selon son emploi dans la phrase, un mot peut changer de nature. C'est un piège classique au brevet.</p>
     <div class="ex"><b>Exemple résolu : le mot 'bleu'</b>
-'Un bleu très clair' -&gt; 'bleu' est ici un NOM (precede d un determinant 'un').
-'Des yeux bleus' -&gt; 'bleu' est ici un ADJECTIF (il qualifie le nom 'yeux', s accorde avec lui).</div>
+'Un bleu très clair' -&gt; 'bleu' est ici un NOM (précédé d'un déterminant 'un').
+'Des yeux bleus' -&gt; 'bleu' est ici un ADJECTIF (il qualifie le nom 'yeux', s'accorde avec lui).</div>
   </div>
 
   <div class="cours c2">
     <div class="clbl">📖 Distinguer adjectif et adverbe</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Un adjectif est VARIABLE (il s accorde avec le nom), tandis qu un adverbe est INVARIABLE (il garde toujours la même forme).</p>
+    <p style="font-size:.89rem;margin-bottom:8px">Un adjectif est VARIABLE (il s'accorde avec le nom), tandis qu'un adverbe est INVARIABLE (il garde toujours la même forme).</p>
     <div class="methode">
       <div class="mlbl">🔢 Méthode pour distinguer adjectif et adverbe</div>
       <ul class="steps">
-        <li>Essayer d accorder le mot avec un nom feminin pluriel.</li>
-        <li>Si l accord est possible et naturel, c est un ADJECTIF (variable).</li>
-        <li>Si l accord est impossible (le mot reste identique), c est un ADVERBE (invariable).</li>
+        <li>Essayer d'accorder le mot avec un nom féminin pluriel.</li>
+        <li>Si l'accord est possible et naturel, c'est un ADJECTIF (variable).</li>
+        <li>Si l'accord est impossible (le mot reste identique), c'est un ADVERBE (invariable).</li>
       </ul>
     </div>
     <div class="ex"><b>Exemple résolu : distinguer net (adjectif) et net (adverbe)</b>
-'Une coupure nette' -&gt; 'nette' s accorde au feminin : c est un ADJECTIF.
-'Elle s arreta net' -&gt; 'net' reste invariable ici, il ne peut pas s accorder : c est un ADVERBE.</div>
-    <div class="tip"><b>Identifier un déterminant</b>Un determinant se place TOUJOURS devant un nom et ne peut généralement pas être supprime sans rendre la phrase moins naturelle : 'Le chat' est plus naturel que 'Chat' tout seul.</div>
+'Une coupure nette' -&gt; 'nette' s'accorde au féminin : c'est un ADJECTIF.
+'Elle s'arrêta net' -&gt; 'net' reste invariable ici, il ne peut pas s'accorder : c'est un ADVERBE.</div>
+    <div class="tip"><b>Identifier un déterminant</b>Un déterminant se place TOUJOURS devant un nom et ne peut généralement pas être supprimé sans rendre la phrase moins naturelle : 'Le chat' est plus naturel que 'Chat' tout seul.</div>
   </div>
 
   <div class="pr"><div class="pb"><div class="pf pf2" id="pb-t2"></div></div><div class="pt2" id="pt-t2">0 / 0</div></div>
@@ -416,7 +416,7 @@ window.onload=()=>showTab('t1');
       <label><input type="radio" name="q21" value="B"> Un adjectif</label>
       <label><input type="radio" name="q21" value="C"> Un adverbe</label>
     </div>
-    <button class="btn b2" onclick="check('q21','A','Ici, 'bleu' est precede du determinant 'Un', ce qui indique qu il fonctionne comme un NOM, pas comme un adjectif.','t2')">Vérifier</button>
+    <button class="btn b2" onclick="check('q21','A','Ici, 'bleu' est precede du determinant 'Un', ce qui indique qu’il fonctionne comme un NOM, pas comme un adjectif.','t2')">Vérifier</button>
     <div class="res" id="q21-r"></div>
   </div>
 <div class="div">⭐⭐ Intermédiaire</div>
@@ -425,8 +425,8 @@ window.onload=()=>showTab('t1');
     <p>Dans 'Elle chante bien' et 'Un bon repas', identifie la classe grammaticale de 'bien' et de 'bon', en justifiant.</p>
     <button class="bg btn" onclick="toggle('q22')">📋 Correction</button>
     <div class="corr" id="q22">
-      <div class="s">'Bien' dans 'Elle chante bien' est invariable (il ne peut pas s accorder avec quoi que ce soit) : c est un ADVERBE, qui modifie le verbe 'chante'.</div>
-      <div class="s"><span class="hi">'Bon' dans 'Un bon repas' est variable (on pourrait dire 'une bonne soupe') : c est un ADJECTIF, qui qualifie le nom 'repas'.</span></div>
+      <div class="s">'Bien' dans 'Elle chante bien' est invariable (il ne peut pas s'accorder avec quoi que ce soit) : c'est un ADVERBE, qui modifie le verbe 'chante'.</div>
+      <div class="s"><span class="hi">'Bon' dans 'Un bon repas' est variable (on pourrait dire 'une bonne soupe') : c'est un ADJECTIF, qui qualifie le nom 'repas'.</span></div>
     </div>
   </div>
 </div>
@@ -442,8 +442,8 @@ window.onload=()=>showTab('t1');
     <p>Identifie la classe grammaticale de chaque mot souligné : 'Le petit chien court rapidement vers son maître.' (le, petit, chien, court, rapidement, vers, son, maître)</p>
     <button class="bg btn" onclick="toggle('pb1')">📋 Correction</button>
     <div class="corr" id="pb1">
-      <div class="s">'Le' : determinant. 'petit' : adjectif. 'chien' : nom. 'court' : verbe.</div>
-      <div class="s"><span class="hi">'rapidement' : adverbe (invariable, modifie le verbe). 'vers' : preposition. 'son' : determinant possessif. 'maître' : nom.</span></div>
+      <div class="s">'Le' : déterminant. 'petit' : adjectif. 'chien' : nom. 'court' : verbe.</div>
+      <div class="s"><span class="hi">'rapidement' : adverbe (invariable, modifie le verbe). 'vers' : préposition. 'son' : déterminant possessif. 'maître' : nom.</span></div>
     </div>
   </div>
 <div class="div">Étude 2 — Le mot 'après' dans deux contextes</div>
@@ -452,8 +452,8 @@ window.onload=()=>showTab('t1');
     <p>Identifie la classe grammaticale de 'après' dans : A) 'Il est arrivé après le repas.' B) 'Il est arrivé après.'</p>
     <button class="bg btn" onclick="toggle('pb2')">📋 Correction</button>
     <div class="corr" id="pb2">
-      <div class="s">Dans la phrase A, 'après' est suivi d un nom ('le repas') qu il relie a la phrase : c est une PREPOSITION.</div>
-      <div class="s"><span class="hi">Dans la phrase B, 'après' est employe seul, sans complement : c est un ADVERBE. Ce mot change donc de classe selon son emploi, exactement comme dans le piege classique du mot 'bleu'.</span></div>
+      <div class="s">Dans la phrase A, 'après' est suivi d'un nom ('le repas') qu'il relie à la phrase : c'est une PRÉPOSITION.</div>
+      <div class="s"><span class="hi">Dans la phrase B, 'après' est employé seul, sans complément : c'est un ADVERBE. Ce mot change donc de classe selon son emploi, exactement comme dans le piège classique du mot 'bleu'.</span></div>
     </div>
   </div>
 <div class="div">Étude 3 — Distinguer un pronom d'un déterminant</div>
@@ -462,8 +462,8 @@ window.onload=()=>showTab('t1');
     <p>Identifie la classe grammaticale de 'ce' dans : A) 'Ce livre est passionnant.' B) 'Ce que tu dis est vrai.'</p>
     <button class="bg btn" onclick="toggle('pb3')">📋 Correction</button>
     <div class="corr" id="pb3">
-      <div class="s">Dans la phrase A, 'ce' est place devant le nom 'livre' qu il introduit : c est un DETERMINANT demonstratif.</div>
-      <div class="s"><span class="hi">Dans la phrase B, 'ce' remplace un element et n est suivi d aucun nom qu il introduirait directement : c est un PRONOM demonstratif (dans la locution 'ce que').</span></div>
+      <div class="s">Dans la phrase A, 'ce' est placé devant le nom 'livre' qu'il introduit : c'est un DÉTERMINANT démonstratif.</div>
+      <div class="s"><span class="hi">Dans la phrase B, 'ce' remplace un élément et n'est suivi d'aucun nom qu'il introduirait directement : c'est un PRONOM démonstratif (dans la locution 'ce que').</span></div>
     </div>
   </div>
 <div class="div">Étude 4 — Un texte à analyser entièrement</div>
@@ -474,7 +474,7 @@ window.onload=()=>showTab('t1');
     <div class="corr" id="pb4">
       <div class="s">'Hélas' : interjection (exprime un sentiment, invariable).</div>
       <div class="s">'elle' : pronom personnel (variable selon la personne).</div>
-      <div class="s">'ne...pas' : adverbe de negation (invariable).</div>
+      <div class="s">'ne...pas' : adverbe de négation (invariable).</div>
       <div class="s"><span class="hi">'car' : conjonction de coordination (invariable, exprime la cause). 'malade' : adjectif (variable, qualifie le sujet sous-entendu 'elle').</span></div>
     </div>
   </div>
@@ -505,9 +505,9 @@ window.onload=()=>showTab('t1');
       <div class="ans xt">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc1')">📋 Correction </button>
-    <div class="cco" id="cc1"><div class="ccoh">✔ Correction — Barème : un peu moins de 1 pt par classe correctement citee</div><div class="ccob">
-      <span class="l">Variables : nom, determinant, adjectif, pronom, verbe.</span>
-      <span class="l"><span class="hi">Invariables : adverbe, preposition, conjonction, interjection.</span></span>
+    <div class="cco" id="cc1"><div class="ccoh">✔ Correction — Barème : un peu moins de 1 pt par classe correctement citée</div><div class="ccob">
+      <span class="l">Variables : nom, déterminant, adjectif, pronom, verbe.</span>
+      <span class="l"><span class="hi">Invariables : adverbe, préposition, conjonction, interjection.</span></span>
     </div></div>
   </div>
 
@@ -515,13 +515,13 @@ window.onload=()=>showTab('t1');
     <div class="cehd"><div class="cen cen2">Exercice 2 — Identifier des classes</div><div class="cpts cpts2">6 pts</div></div>
     
     <div class="csub">
-      <b> — 6 pts</b>Identifie la classe grammaticale de chaque mot souligne : 'Malheureusement, le train est arrive en retard.' (Malheureusement, le, train, est arrive, en, retard)
+      <b> — 6 pts</b>Identifie la classe grammaticale de chaque mot souligné : 'Malheureusement, le train est arrivé en retard.' (Malheureusement, le, train, est arrivé, en, retard)
       <div class="ans xt">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc2')">📋 Correction </button>
-    <div class="cco" id="cc2"><div class="ccoh">✔ Correction — Barème : 1 pt par mot correctement identifie</div><div class="ccob">
-      <span class="l">'Malheureusement' : adverbe. 'le' : determinant. 'train' : nom.</span>
-      <span class="l"><span class="hi">'est arrive' : verbe. 'en' : preposition. 'retard' : nom.</span></span>
+    <div class="cco" id="cc2"><div class="ccoh">✔ Correction — Barème : 1 pt par mot correctement identifié</div><div class="ccob">
+      <span class="l">'Malheureusement' : adverbe. 'le' : déterminant. 'train' : nom.</span>
+      <span class="l"><span class="hi">'est arrivé' : verbe. 'en' : préposition. 'retard' : nom.</span></span>
     </div></div>
   </div>
 
@@ -533,9 +533,9 @@ window.onload=()=>showTab('t1');
       <div class="ans tall">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc3')">📋 Correction </button>
-    <div class="cco" id="cc3"><div class="ccoh">✔ Correction — Barème : un peu plus de 2 pts par identification justifiee</div><div class="ccob">
-      <span class="l">A) 'devant' est suivi d un nom ('la maison') : c est une preposition.</span>
-      <span class="l"><span class="hi">B) 'devant' est precede d un determinant ('Le') : c est un nom.</span></span>
+    <div class="cco" id="cc3"><div class="ccoh">✔ Correction — Barème : un peu plus de 2 pts par identification justifiée</div><div class="ccob">
+      <span class="l">A) 'devant' est suivi d'un nom ('la maison') : c'est une préposition.</span>
+      <span class="l"><span class="hi">B) 'devant' est précédé d'un déterminant ('Le') : c'est un nom.</span></span>
     </div></div>
   </div>
 
@@ -543,13 +543,13 @@ window.onload=()=>showTab('t1');
     <div class="cehd"><div class="cen cen2">Exercice 4 — Adjectif ou adverbe</div><div class="cpts cpts2">4 pts</div></div>
     
     <div class="csub">
-      <b> — 4 pts</b>Identifie la classe de 'fort' dans : A) 'Un homme fort.' B) 'Il crie fort.' Justifie en testant l accord.
+      <b> — 4 pts</b>Identifie la classe de 'fort' dans : A) 'Un homme fort.' B) 'Il crie fort.' Justifie en testant l'accord.
       <div class="ans tall">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc4')">📋 Correction </button>
-    <div class="cco" id="cc4"><div class="ccoh">✔ Correction — Barème : 2 pts par identification justifiee</div><div class="ccob">
-      <span class="l">A) 'fort' peut s accorder ('une femme forte') : c est un adjectif.</span>
-      <span class="l"><span class="hi">B) 'fort' reste invariable ici (on ne peut pas dire 'elle crie forte') : c est un adverbe.</span></span>
+    <div class="cco" id="cc4"><div class="ccoh">✔ Correction — Barème : 2 pts par identification justifiée</div><div class="ccob">
+      <span class="l">A) 'fort' peut s'accorder ('une femme forte') : c'est un adjectif.</span>
+      <span class="l"><span class="hi">B) 'fort' reste invariable ici (on ne peut pas dire 'elle crie forte') : c'est un adverbe.</span></span>
     </div></div>
   </div>
 </div>

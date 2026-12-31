@@ -228,7 +228,7 @@ function check(id,cor,ex,s){
   const ch=document.getElementsByName(id);let sel=null;
   for(let c of ch)if(c.checked)sel=c.value;
   const r=document.getElementById(id+'-r');
-  if(!sel){r.innerHTML="<span class='bad-l'>&#9888; Choisis une reponse !</span>";r.className='res bad';r.style.display='block';return;}
+  if(!sel){r.innerHTML="<span class='bad-l'>&#9888; Choisis une réponse !</span>";r.className='res bad';r.style.display='block';return;}
   if(ans[id])return;ans[id]=true;tot[s]++;ta++;
   if(sel===cor){sc[s]++;tc2++;r.innerHTML="<span class='ok-l'>&#10004; Correct !</span><div class='expl'>"+ex+"</div>";r.className='res ok';}
   else{r.innerHTML="<span class='bad-l'>&#10008; Incorrect. Consulte la correction.</span><div class='expl'>"+ex+"</div>";r.className='res bad';}
@@ -238,7 +238,7 @@ function checkF(id,cor,ex,s){
   const inp=document.getElementById(id+'-i'),r=document.getElementById(id+'-r');
   const val=inp.value.trim().toLowerCase().replace(/\s+/g,'').replace(/,/g,'.');
   const a=cor.split('|').map(v=>v.trim().toLowerCase().replace(/\s+/g,'').replace(/,/g,'.'));
-  if(!val){r.innerHTML="<span class='bad-l'>&#9888; Ecris ta reponse !</span>";r.className='res bad';r.style.display='block';return;}
+  if(!val){r.innerHTML="<span class='bad-l'>&#9888; Écris ta réponse !</span>";r.className='res bad';r.style.display='block';return;}
   if(ans[id])return;ans[id]=true;tot[s]++;ta++;
   if(a.includes(val)){sc[s]++;tc2++;r.innerHTML="<span class='ok-l'>&#10004; Correct !</span><div class='expl'>"+ex+"</div>";r.className='res ok';}
   else{r.innerHTML="<span class='bad-l'>&#10008; Incorrect. Consulte la correction ci-dessous.</span><div class='expl'>"+ex+"</div>";r.className='res bad';}
@@ -306,34 +306,34 @@ window.onload=()=>showTab('t1');
 
   <div class="cours c1">
     <div class="clbl">📖 La notion de fonction</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Une fonction f, définie sur une partie D de R, associe a tout x de D un UNIQUE nombre, note f(x). Cette notion, déjà vue en troisieme, est le socle de toute l analyse mathematique du lycee.</p>
+    <p style="font-size:.89rem;margin-bottom:8px">Une fonction f, définie sur une partie D de R, associe à tout x de D'un UNIQUE nombre, note f(x). Cette notion, déjà vue en troisième, est le socle de toute l'analyse mathématique du lycée.</p>
     <span class="form f1">f : D → R, x ↦ f(x)</span>
     <table class="ctbl">
       <tr><th>Terme</th><th>Signification</th></tr>
-      <tr><td class="lab">D (ensemble de définition)</td><td>L ensemble des x pour lesquels f(x) existe</td></tr>
-      <tr><td class="lab">x (antecedent)</td><td>La valeur de depart</td></tr>
-      <tr><td class="lab">f(x) (image)</td><td>Le résultat associe a x</td></tr>
+      <tr><td class="lab">D (ensemble de définition)</td><td>L'ensemble des x pour lesquels f(x) existe</td></tr>
+      <tr><td class="lab">x (antécédent)</td><td>La valeur de départ</td></tr>
+      <tr><td class="lab">f(x) (image)</td><td>Le résultat associe à x</td></tr>
     </table>
-    <div class="tip"><b>Ne jamais confondre image et antécédent</b>L image se lit après avoir applique la fonction (le résultat). L antecedent est la valeur de depart, AVANT application de la fonction. Une même fonction peut avoir plusieurs antecedents pour une même image, mais un antecedent donne n a jamais qu une seule image.</div>
+    <div class="tip"><b>Ne jamais confondre image et antécédent</b>L'image se lit après avoir applique la fonction (le résultat). L'antécédent est la valeur de départ, AVANT application de la fonction. Une même fonction peut avoir plusieurs antécédents pour une même image, mais un antécédent donne n'a jamais qu'une seule image.</div>
   </div>
 
   <div class="cours c1">
     <div class="clbl">📖 Déterminer l'ensemble de définition</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Pour certaines fonctions, il faut exclure certaines valeurs de x qui rendraient le calcul de f(x) impossible : denominateur nul, ou expression négative sous une racine carree.</p>
+    <p style="font-size:.89rem;margin-bottom:8px">Pour certaines fonctions, il faut exclure certaines valeurs de x qui rendraient le calcul de f(x) impossible : dénominateur nul, ou expression négative sous une racine carrée.</p>
     <div class="methode">
       <div class="mlbl">🔢 Méthode pour trouver l'ensemble de définition</div>
       <ul class="steps">
-        <li>Reperer les denominateurs présents dans l expression de f(x).</li>
-        <li>Poser chaque denominateur différent de zero, et résoudre pour trouver les valeurs interdites.</li>
-        <li>Reperer les expressions sous une racine carree.</li>
-        <li>Poser chaque expression sous racine superieure ou egale a zero, et résoudre.</li>
+        <li>Repérer les dénominateurs présents dans l'expression de f(x).</li>
+        <li>Poser chaque dénominateur différent de zéro, et résoudre pour trouver les valeurs interdites.</li>
+        <li>Repérer les expressions sous une racine carrée.</li>
+        <li>Poser chaque expression sous racine supérieure ou égale à zéro, et résoudre.</li>
       </ul>
     </div>
     <table class="ctbl">
       <tr><th>Type de fonction</th><th>Ensemble de définition</th></tr>
-      <tr><td class="lab">Polynome (ex: f(x)=2x+3)</td><td>R (tout reel convient)</td></tr>
+      <tr><td class="lab">Polynôme (ex: f(x)=2x+3)</td><td>R (tout réel convient)</td></tr>
       <tr><td class="lab">Inverse (ex: f(x)=1/x)</td><td>R* = R privé de {0}</td></tr>
-      <tr><td class="lab">Racine carree (ex: f(x)=√x)</td><td>[0;+∞[</td></tr>
+      <tr><td class="lab">Racine carrée (ex: f(x)=√x)</td><td>[0;+∞[</td></tr>
       <tr><td class="lab">Quotient (ex: f(x)=1/(x-3))</td><td>R privé de {3}</td></tr>
     </table>
   </div>
@@ -344,11 +344,11 @@ window.onload=()=>showTab('t1');
     <div class="exo-hd">Q1 <span class="lvl le">Facile</span></div>
     <p>Que représente f(x) par rapport à x ?</p>
     <div class="opts">
-      <label><input type="radio" name="q11" value="A"> L image de x</label>
-      <label><input type="radio" name="q11" value="B"> L antecedent de x</label>
-      <label><input type="radio" name="q11" value="C"> L ensemble de définition</label>
+      <label><input type="radio" name="q11" value="A"> L'image de x</label>
+      <label><input type="radio" name="q11" value="B"> L'antécédent de x</label>
+      <label><input type="radio" name="q11" value="C"> L'ensemble de définition</label>
     </div>
-    <button class="btn b1" onclick="check('q11','A','f(x) est l image de x : c est le résultat obtenu en appliquant la fonction f a la valeur de depart x.','t1')">Vérifier</button>
+    <button class="btn b1" onclick="check('q11','A','f(x) est l’image de x : c’est le résultat obtenu en appliquant la fonction f à la valeur de départ x.','t1')">Vérifier</button>
     <div class="res" id="q11-r"></div>
   </div>
 <div class="div">⭐⭐ Intermédiaire</div>
@@ -356,7 +356,7 @@ window.onload=()=>showTab('t1');
     <div class="exo-hd">Q2 <span class="lvl lm">Intermédiaire</span></div>
     <p>Quel est l'ensemble de définition de la fonction f(x) = 1/(x-5) ? Donne uniquement la valeur interdite.</p>
     <input class="fi" id="q12-i" placeholder="Ta réponse…">
-    <button class="btn b1" onclick="checkF('q12','5','Le denominateur x-5 ne doit pas être nul : x-5≠0, soit x≠5. La valeur interdite est donc 5.','t1')">Vérifier</button>
+    <button class="btn b1" onclick="checkF('q12','5','Le dénominateur x-5 ne doit pas être nul : x-5≠0, soit x≠5. La valeur interdite est donc 5.','t1')">Vérifier</button>
     <div class="res" id="q12-r"></div>
   </div>
 <div class="div">⭐⭐⭐ Avancé</div>
@@ -365,9 +365,9 @@ window.onload=()=>showTab('t1');
     <p>Détermine l'ensemble de définition de f(x) = √(x-2), en détaillant ta méthode.</p>
     <button class="bg btn" onclick="toggle('q13')">📋 Correction</button>
     <div class="corr" id="q13">
-      <div class="s">Pour qu une racine carree existe, l expression sous la racine doit être positive ou nulle.</div>
+      <div class="s">Pour qu'une racine carrée existe, l'expression sous la racine doit être positive ou nulle.</div>
       <div class="s">On pose donc la condition : x-2 ≥ 0.</div>
-      <div class="s"><span class="hi">On resout : x ≥ 2. L ensemble de définition de f est donc [2;+∞[.</span></div>
+      <div class="s"><span class="hi">On résout : x ≥ 2. L'ensemble de définition de f est donc [2;+∞[.</span></div>
     </div>
   </div>
 </div>
@@ -379,24 +379,24 @@ window.onload=()=>showTab('t1');
 
   <div class="cours c2">
     <div class="clbl">📖 Croissance et décroissance</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Une fonction est croissante sur un intervalle si, quand x augmente, f(x) augmente aussi (ou reste egal). Elle est decroissante si, quand x augmente, f(x) diminue.</p>
+    <p style="font-size:.89rem;margin-bottom:8px">Une fonction est croissante sur un intervalle si, quand x augmente, f(x) augmente aussi (ou reste égal). Elle est décroissante si, quand x augmente, f(x) diminue.</p>
     <span class="form f2">f croissante sur I si : x1&lt;x2 ⟹ f(x1)≤f(x2), pour tout x1,x2 dans I</span>
-    <span class="form f2">f decroissante sur I si : x1&lt;x2 ⟹ f(x1)≥f(x2), pour tout x1,x2 dans I</span>
+    <span class="form f2">f décroissante sur I si : x1&lt;x2 ⟹ f(x1)≥f(x2), pour tout x1,x2 dans I</span>
     <div class="ex"><b>Exemple de tableau de variations</b>
-Pour une fonction decroissante puis croissante, avec un minimum en x=0 :
+Pour une fonction décroissante puis croissante, avec un minimum en x=0 :
 x: -∞ ... 0 ... +∞
-f(x): descend jusqu au minimum, puis remonte</div>
+f(x): descend jusqu'au minimum, puis remonte</div>
   </div>
 
   <div class="cours c2">
     <div class="clbl">📖 Les extremums</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Un extremum est une valeur maximale ou minimale prise par la fonction. On distingue les extremums locaux (sur un petit intervalle autour d un point) des extremums globaux (sur tout l ensemble de définition).</p>
-    <div class="tip"><b>Ne pas confondre le maximum et sa position</b>Le maximum est la VALEUR maximale atteinte par f(x). Le x pour lequel cette valeur est atteinte est différent : c est l antecedent du maximum, pas le maximum lui-même.</div>
+    <p style="font-size:.89rem;margin-bottom:8px">Un extremum est une valeur maximale ou minimale prise par la fonction. On distingue les extremums locaux (sur un petit intervalle autour d'un point) des extremums globaux (sur tout l'ensemble de définition).</p>
+    <div class="tip"><b>Ne pas confondre le maximum et sa position</b>Le maximum est la VALEUR maximale atteinte par f(x). Le x pour lequel cette valeur est atteinte est différent : c'est l'antécédent du maximum, pas le maximum lui-même.</div>
   </div>
 
   <div class="cours c2">
     <div class="clbl">📖 La parité d'une fonction</div>
-    <p style="font-size:.89rem;margin-bottom:8px">La parite d une fonction decrit une symetrie particuliere de sa courbe representative. Une fonction paire a une courbe symetrique par rapport a l axe des ordonnees ; une fonction impaire a une courbe symetrique par rapport a l origine du repere.</p>
+    <p style="font-size:.89rem;margin-bottom:8px">La parité d'une fonction décrit une symétrie particulière de sa courbe représentative. Une fonction paire a une courbe symétrique par rapport à l'axe des ordonnées ; une fonction impaire a une courbe symétrique par rapport à l'origine du repère.</p>
     <span class="form f2">f paire : f(-x) = f(x) pour tout x du domaine</span>
     <span class="form f2">f impaire : f(-x) = -f(x) pour tout x du domaine</span>
     <div class="ex"><b>Exemple résolu : tester la parité</b>
@@ -410,11 +410,11 @@ f(x) = x³ : f(-x) = (-x)³ = -x³ = -f(x), donc f est impaire</div>
     <div class="exo-hd">Q1 <span class="lvl le">Facile</span></div>
     <p>Une fonction paire a une courbe symétrique par rapport à :</p>
     <div class="opts">
-      <label><input type="radio" name="q21" value="A"> L axe des ordonnees</label>
-      <label><input type="radio" name="q21" value="B"> L origine du repere</label>
-      <label><input type="radio" name="q21" value="C"> L axe des abscisses</label>
+      <label><input type="radio" name="q21" value="A"> L'axe des ordonnées</label>
+      <label><input type="radio" name="q21" value="B"> L'origine du repère</label>
+      <label><input type="radio" name="q21" value="C"> L'axe des abscisses</label>
     </div>
-    <button class="btn b2" onclick="check('q21','A','Une fonction paire (f(-x)=f(x)) a une courbe symetrique par rapport a l axe des ordonnees (l axe vertical).','t2')">Vérifier</button>
+    <button class="btn b2" onclick="check('q21','A','Une fonction paire (f(-x)=f(x)) a une courbe symétrique par rapport à l’axe des ordonnées (l’axe vertical).','t2')">Vérifier</button>
     <div class="res" id="q21-r"></div>
   </div>
 <div class="div">⭐⭐ Intermédiaire</div>
@@ -441,8 +441,8 @@ f(x) = x³ : f(-x) = (-x)³ = -x³ = -f(x), donc f est impaire</div>
     <p>Une entreprise a un coût de production modélisé par f(x) = 200 + 5x, où x est le nombre d'objets produits. Calcule f(50) et interprète le résultat.</p>
     <button class="bg btn" onclick="toggle('pb1')">📋 Correction</button>
     <div class="corr" id="pb1">
-      <div class="s">On calcule l image de 50 : f(50) = 200 + 5×50 = 200+250 = 450.</div>
-      <div class="s"><span class="hi">Cela signifie que produire 50 objets coute 450 euros a l entreprise.</span></div>
+      <div class="s">On calcule l'image de 50 : f(50) = 200 + 5×50 = 200+250 = 450.</div>
+      <div class="s"><span class="hi">Cela signifie que produire 50 objets coûte 450 euros à l'entreprise.</span></div>
     </div>
   </div>
 <div class="div">Problème 2 — Lecture graphique d'antécédents</div>
@@ -451,8 +451,8 @@ f(x) = x³ : f(-x) = (-x)³ = -x³ = -f(x), donc f est impaire</div>
     <p>Sur le graphique d'une fonction f, la droite horizontale y=3 coupe la courbe en deux points, d'abscisses -2 et 4. Que peut-on en conclure sur les antécédents de 3 ?</p>
     <button class="bg btn" onclick="toggle('pb2')">📋 Correction</button>
     <div class="corr" id="pb2">
-      <div class="s">Les abscisses des points d intersection entre la courbe et la droite y=3 sont les antecedents de 3 par la fonction f.</div>
-      <div class="s"><span class="hi">On peut conclure que 3 a deux antecedents par f : -2 et 4, c est-a-dire que f(-2)=3 et f(4)=3.</span></div>
+      <div class="s">Les abscisses des points d'intersection entre la courbe et la droite y=3 sont les antécédents de 3 par la fonction f.</div>
+      <div class="s"><span class="hi">On peut conclure que 3 a deux antécédents par f : -2 et 4, c'est-à-dire que f(-2)=3 et f(4)=3.</span></div>
     </div>
   </div>
 <div class="div">Problème 3 — Ensemble de définition d'une fonction composée</div>
@@ -461,9 +461,9 @@ f(x) = x³ : f(-x) = (-x)³ = -x³ = -f(x), donc f est impaire</div>
     <p>Détermine l'ensemble de définition de la fonction f(x) = 1/√(x+4), en combinant les deux conditions nécessaires.</p>
     <button class="bg btn" onclick="toggle('pb3')">📋 Correction</button>
     <div class="corr" id="pb3">
-      <div class="s">Il y a deux conditions a respecter : l expression sous la racine doit être positive OU nulle, ET le denominateur ne doit pas être nul.</div>
+      <div class="s">Il y a deux conditions à respecter : l'expression sous la racine doit être positive OU nulle, ET le dénominateur ne doit pas être nul.</div>
       <div class="s">Condition 1 : x+4 ≥ 0, soit x ≥ -4.</div>
-      <div class="s"><span class="hi">Condition 2 : comme la racine est au denominateur, elle ne doit même pas être nulle (division par zero interdite), donc x+4 > 0 strictement, soit x > -4. L ensemble de définition est donc ]-4;+∞[.</span></div>
+      <div class="s"><span class="hi">Condition 2 : comme la racine est au dénominateur, elle ne doit même pas être nulle (division par zéro interdite), donc x+4 > 0 strictement, soit x > -4. L'ensemble de définition est donc ]-4;+∞[.</span></div>
     </div>
   </div>
 <div class="div">Problème 4 — Étudier la parité d'une fonction non paire ni impaire</div>
@@ -473,8 +473,8 @@ f(x) = x³ : f(-x) = (-x)³ = -x³ = -f(x), donc f est impaire</div>
     <button class="bg btn" onclick="toggle('pb4')">📋 Correction</button>
     <div class="corr" id="pb4">
       <div class="s">On calcule f(-x) : f(-x) = (-x)² + (-x) = x² - x.</div>
-      <div class="s">On compare avec f(x) = x²+x : f(-x) ≠ f(x) (car x²-x ≠ x²+x sauf si x=0), donc f n est pas paire.</div>
-      <div class="s"><span class="hi">On compare aussi avec -f(x) = -x²-x : f(-x) = x²-x ≠ -f(x) non plus. La fonction f n est donc NI paire NI impaire.</span></div>
+      <div class="s">On compare avec f(x) = x²+x : f(-x) ≠ f(x) (car x²-x ≠ x²+x sauf si x=0), donc f n'est pas paire.</div>
+      <div class="s"><span class="hi">On compare aussi avec -f(x) = -x²-x : f(-x) = x²-x ≠ -f(x) non plus. La fonction f n'est donc NI paire NI impaire.</span></div>
     </div>
   </div>
 </div>
@@ -500,13 +500,13 @@ f(x) = x³ : f(-x) = (-x)³ = -x³ = -f(x), donc f est impaire</div>
     <div class="cehd"><div class="cen cen2">Exercice 1 — Image et antécédent</div><div class="cpts cpts2">4 pts</div></div>
     
     <div class="csub">
-      <b> — 4 pts</b>Soit f(x) = 3x-2. Calcule f(4), puis determine l antecedent de 10 (resous f(x)=10).
+      <b> — 4 pts</b>Soit f(x) = 3x-2. Calcule f(4), puis détermine l'antécédent de 10 (résous f(x)=10).
       <div class="ans tall">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc1')">📋 Correction </button>
-    <div class="cco" id="cc1"><div class="ccoh">✔ Correction — Barème : 2 pts image, 2 pts antecedent</div><div class="ccob">
+    <div class="cco" id="cc1"><div class="ccoh">✔ Correction — Barème : 2 pts image, 2 pts antécédent</div><div class="ccob">
       <span class="l">f(4) = 3×4-2 = 10.</span>
-      <span class="l"><span class="hi">Pour l antecedent de 10 : 3x-2=10, soit 3x=12, donc x=4. L antecedent de 10 est 4.</span></span>
+      <span class="l"><span class="hi">Pour l'antécédent de 10 : 3x-2=10, soit 3x=12, donc x=4. L'antécédent de 10 est 4.</span></span>
     </div></div>
   </div>
 
@@ -514,13 +514,13 @@ f(x) = x³ : f(-x) = (-x)³ = -x³ = -f(x), donc f est impaire</div>
     <div class="cehd"><div class="cen cen2">Exercice 2 — Ensemble de définition</div><div class="cpts cpts2">5 pts</div></div>
     
     <div class="csub">
-      <b> — 5 pts</b>Détermine l ensemble de définition de f(x) = √(2x-8).
+      <b> — 5 pts</b>Détermine l'ensemble de définition de f(x) = √(2x-8).
       <div class="ans tall">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc2')">📋 Correction </button>
     <div class="cco" id="cc2"><div class="ccoh">✔ Correction — Barème : 2 pts condition, 3 pts résolution</div><div class="ccob">
-      <span class="l">L expression sous la racine doit être positive ou nulle : 2x-8 ≥ 0.</span>
-      <span class="l"><span class="hi">On resout : x ≥ 4. L ensemble de définition est [4;+∞[.</span></span>
+      <span class="l">L'expression sous la racine doit être positive ou nulle : 2x-8 ≥ 0.</span>
+      <span class="l"><span class="hi">On résout : x ≥ 4. L'ensemble de définition est [4;+∞[.</span></span>
     </div></div>
   </div>
 
@@ -528,7 +528,7 @@ f(x) = x³ : f(-x) = (-x)³ = -x³ = -f(x), donc f est impaire</div>
     <div class="cehd"><div class="cen cen2">Exercice 3 — Parité</div><div class="cpts cpts2">6 pts</div></div>
     
     <div class="csub">
-      <b> — 6 pts</b>Étudie la parité de f(x) = x⁴ - 3x², en detaillant le calcul de f(-x).
+      <b> — 6 pts</b>Étudie la parité de f(x) = x⁴ - 3x², en détaillant le calcul de f(-x).
       <div class="ans xt">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc3')">📋 Correction </button>
@@ -543,13 +543,13 @@ f(x) = x³ : f(-x) = (-x)³ = -x³ = -f(x), donc f est impaire</div>
     <div class="cehd"><div class="cen cen2">Exercice 4 — Lecture de tableau de variations</div><div class="cpts cpts2">5 pts</div></div>
     
     <div class="csub">
-      <b> — 5 pts</b>Une fonction f est decroissante sur [-3;1] puis croissante sur [1;5], avec f(1)=-4. Indique s il s agit d un maximum ou d un minimum en x=1, et precise s il est local ou global sur [-3;5].
+      <b> — 5 pts</b>Une fonction f est décroissante sur [-3;1] puis croissante sur [1;5], avec f(1)=-4. Indique s'il s'agit d'un maximum ou d'un minimum en x=1, et précise s'il est local ou global sur [-3;5].
       <div class="ans tall">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc4')">📋 Correction </button>
-    <div class="cco" id="cc4"><div class="ccoh">✔ Correction — Barème : 2 pts type d extremum, 3 pts justification global/local</div><div class="ccob">
-      <span class="l">Comme f decroit puis croit autour de x=1, la valeur f(1)=-4 est un MINIMUM (le point le plus bas de la courbe a cet endroit).</span>
-      <span class="l"><span class="hi">Comme la fonction n est définie que sur [-3;5] et que ce minimum concerne l ensemble de cet intervalle (decroissance avant, croissance après, sur tout le domaine), il s agit d un minimum GLOBAL sur [-3;5].</span></span>
+    <div class="cco" id="cc4"><div class="ccoh">✔ Correction — Barème : 2 pts type d'extremum, 3 pts justification global/local</div><div class="ccob">
+      <span class="l">Comme f décroît puis croît autour de x=1, la valeur f(1)=-4 est un MINIMUM (le point le plus bas de la courbe à cet endroit).</span>
+      <span class="l"><span class="hi">Comme la fonction n'est définie que sur [-3;5] et que ce minimum concerne l'ensemble de cet intervalle (décroissance avant, croissance après, sur tout le domaine), il s'agit d'un minimum GLOBAL sur [-3;5].</span></span>
     </div></div>
   </div>
 </div>

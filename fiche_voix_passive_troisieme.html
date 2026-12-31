@@ -228,7 +228,7 @@ function check(id,cor,ex,s){
   const ch=document.getElementsByName(id);let sel=null;
   for(let c of ch)if(c.checked)sel=c.value;
   const r=document.getElementById(id+'-r');
-  if(!sel){r.innerHTML="<span class='bad-l'>&#9888; Choisis une reponse !</span>";r.className='res bad';r.style.display='block';return;}
+  if(!sel){r.innerHTML="<span class='bad-l'>&#9888; Choisis une réponse !</span>";r.className='res bad';r.style.display='block';return;}
   if(ans[id])return;ans[id]=true;tot[s]++;ta++;
   if(sel===cor){sc[s]++;tc2++;r.innerHTML="<span class='ok-l'>&#10004; Correct !</span><div class='expl'>"+ex+"</div>";r.className='res ok';}
   else{r.innerHTML="<span class='bad-l'>&#10008; Incorrect. Consulte la correction.</span><div class='expl'>"+ex+"</div>";r.className='res bad';}
@@ -238,7 +238,7 @@ function checkF(id,cor,ex,s){
   const inp=document.getElementById(id+'-i'),r=document.getElementById(id+'-r');
   const val=inp.value.trim().toLowerCase().replace(/\s+/g,'').replace(/,/g,'.');
   const a=cor.split('|').map(v=>v.trim().toLowerCase().replace(/\s+/g,'').replace(/,/g,'.'));
-  if(!val){r.innerHTML="<span class='bad-l'>&#9888; Ecris ta reponse !</span>";r.className='res bad';r.style.display='block';return;}
+  if(!val){r.innerHTML="<span class='bad-l'>&#9888; Écris ta réponse !</span>";r.className='res bad';r.style.display='block';return;}
   if(ans[id])return;ans[id]=true;tot[s]++;ta++;
   if(a.includes(val)){sc[s]++;tc2++;r.innerHTML="<span class='ok-l'>&#10004; Correct !</span><div class='expl'>"+ex+"</div>";r.className='res ok';}
   else{r.innerHTML="<span class='bad-l'>&#10008; Incorrect. Consulte la correction ci-dessous.</span><div class='expl'>"+ex+"</div>";r.className='res bad';}
@@ -308,17 +308,17 @@ window.onload=()=>showTab('t1');
 
   <div class="cours c1">
     <div class="clbl">📖 La structure de base</div>
-    <p style="font-size:.89rem;margin-bottom:8px">A la voix active, le sujet de la phrase FAIT l action. A la voix passive, le sujet SUBIT l action : c est l objet de la phrase active qui devient le sujet de la phrase passive. La voix passive se forme toujours avec l auxiliaire BE conjugue, suivi du participe passe du verbe principal.</p>
-    <span class="form f1">Sujet + BE (conjugue au temps voulu) + participe passe + (by + agent, facultatif)</span>
+    <p style="font-size:.89rem;margin-bottom:8px">A la voix active, le sujet de la phrase FAIT l'action. A la voix passive, le sujet SUBIT l'action : c'est l'objet de la phrase active qui devient le sujet de la phrase passive. La voix passive se forme toujours avec l'auxiliaire BE conjugué, suivi du participe passé du verbe principal.</p>
+    <span class="form f1">Sujet + BE (conjugué au temps voulu) + participe passé + (by + agent, facultatif)</span>
     <div class="ex"><b>Exemple résolu : transformer une phrase active en passive</b>
 Voix active : 'JK Rowling wrote the first Harry Potter in 1999.'
-L objet 'the first Harry Potter' devient le sujet de la phrase passive.
+L'objet 'the first Harry Potter' devient le sujet de la phrase passive.
 Voix passive : 'The first Harry Potter was written by JK Rowling in 1999.'</div>
   </div>
 
   <div class="cours c1">
     <div class="clbl">📖 Le passif à différents temps</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Le temps de la phrase passive est entierement porte par l auxiliaire BE, qui se conjugue selon le temps voulu. Le participe passe du verbe principal, lui, ne change JAMAIS.</p>
+    <p style="font-size:.89rem;margin-bottom:8px">Le temps de la phrase passive est entièrement porté par l'auxiliaire BE, qui se conjugue selon le temps voulu. Le participe passé du verbe principal, lui, ne change JAMAIS.</p>
     <table class="ctbl">
       <tr><th>Temps</th><th>Structure</th><th>Exemple (verbe 'fix')</th></tr>
       <tr><td class="lab">Présent simple</td><td>am/is/are + PP</td><td>The car is fixed.</td></tr>
@@ -326,14 +326,14 @@ Voix passive : 'The first Harry Potter was written by JK Rowling in 1999.'</div>
       <tr><td class="lab">présent perfect</td><td>has/have been + PP</td><td>The car has been fixed.</td></tr>
       <tr><td class="lab">Futur (will)</td><td>will be + PP</td><td>The car will be fixed.</td></tr>
     </table>
-    <div class="tip"><b>Le piège des verbes irréguliers</b>Le participe passe d un verbe irregulier est souvent différent de sa forme au preterit. Exemples frequents : write -&gt; written (pas wrote), break -&gt; broken (pas broke), speak -&gt; spoken (pas spoke), take -&gt; taken (pas took). Bien reviser sa liste de participes passes avant d utiliser le passif.</div>
+    <div class="tip"><b>Le piège des verbes irréguliers</b>Le participe passé d'un verbe irrégulier est souvent différent de sa forme au prétérit. Exemples fréquents : write -&gt; written (pas wrote), break -&gt; broken (pas broke), speak -&gt; spoken (pas spoke), take -&gt; taken (pas took). Bien réviser sa liste de participes passés avant d'utiliser le passif.</div>
   </div>
 
   <div class="cours c1">
     <div class="clbl">📖 L'agent de l'action (le complément d'agent)</div>
-    <p style="font-size:.89rem;margin-bottom:8px">L agent, introduit par 'by', indique QUI a realise l action. Il n apparait dans la phrase passive QUE s il apporte une information importante ou nouvelle ; sinon, on peut tout a fait l omettre.</p>
+    <p style="font-size:.89rem;margin-bottom:8px">L'agent, introduit par 'by', indique QUI a réalisé l'action. Il n'apparaît dans la phrase passive QUE s'il apporte une information importante ou nouvelle ; sinon, on peut tout à fait l'omettre.</p>
     <div class="ex"><b>Exemple résolu : agent omis car non pertinent</b>
-'My bike was stolen.' (on ne precise pas 'by someone' car cette information n apporte rien : on ne sait pas qui, et ce n est pas important ici)</div>
+'My bike was stolen.' (on ne précise pas 'by someone' car cette information n'apporte rien : on ne sait pas qui, et ce n'est pas important ici)</div>
   </div>
 
   <div class="pr"><div class="pb"><div class="pf pf1" id="pb-t1"></div></div><div class="pt2" id="pt-t1">0 / 0</div></div>
@@ -342,11 +342,11 @@ Voix passive : 'The first Harry Potter was written by JK Rowling in 1999.'</div>
     <div class="exo-hd">Q1 <span class="lvl le">Facile</span></div>
     <p>Quelle est la structure de base de la voix passive ?</p>
     <div class="opts">
-      <label><input type="radio" name="q11" value="A"> Sujet + BE conjugue + participe passe</label>
+      <label><input type="radio" name="q11" value="A"> Sujet + BE conjugué + participe passé</label>
       <label><input type="radio" name="q11" value="B"> Sujet + verbe + objet</label>
-      <label><input type="radio" name="q11" value="C"> Sujet + HAVE + participe passe</label>
+      <label><input type="radio" name="q11" value="C"> Sujet + HAVE + participe passé</label>
     </div>
-    <button class="btn b1" onclick="check('q11','A','La voix passive se forme toujours avec l auxiliaire BE conjugue au temps voulu, suivi du participe passe du verbe principal.','t1')">Vérifier</button>
+    <button class="btn b1" onclick="check('q11','A','La voix passive se forme toujours avec l’auxiliaire BE conjugué au temps voulu, suivi du participe passé du verbe principal.','t1')">Vérifier</button>
     <div class="res" id="q11-r"></div>
   </div>
 <div class="exo">
@@ -357,7 +357,7 @@ Voix passive : 'The first Harry Potter was written by JK Rowling in 1999.'</div>
       <label><input type="radio" name="q12" value="B"> wrote</label>
       <label><input type="radio" name="q12" value="C"> writed</label>
     </div>
-    <button class="btn b1" onclick="check('q12','A','Le participe passe de 'write' est 'written', différent de sa forme au preterit ('wrote'). C est un piege classique a la voix passive.','t1')">Vérifier</button>
+    <button class="btn b1" onclick="check('q12','A','Le participe passe de 'write' est 'written', différent de sa forme au preterit ('wrote'). C’est un piège classique à la voix passive.','t1')">Vérifier</button>
     <div class="res" id="q12-r"></div>
   </div>
 <div class="div">⭐⭐ Intermédiaire</div>
@@ -373,8 +373,8 @@ Voix passive : 'The first Harry Potter was written by JK Rowling in 1999.'</div>
     <p>Explique pourquoi, dans la phrase 'My bike was stolen', l'agent (celui qui a volé le vélo) n'apparaît pas dans la phrase.</p>
     <button class="bg btn" onclick="toggle('q14')">📋 Correction</button>
     <div class="corr" id="q14">
-      <div class="s">L agent, introduit par 'by', n apparait dans une phrase passive que s il apporte une information importante ou pertinente.</div>
-      <div class="s"><span class="hi">Ici, on ne sait probablement pas qui a vole le velo, et cette information n est de toute facon pas le point important du message (ce qui compte, c est que le velo a ete vole). L agent est donc naturellement omis.</span></div>
+      <div class="s">L'agent, introduit par 'by', n'apparaît dans une phrase passive que s'il apporte une information importante ou pertinente.</div>
+      <div class="s"><span class="hi">Ici, on ne sait probablement pas qui a volé le vélo, et cette information n'est de toute façon pas le point important du message (ce qui compte, c'est que le vélo a été volé). L'agent est donc naturellement omis.</span></div>
     </div>
   </div>
 </div>
@@ -386,33 +386,33 @@ Voix passive : 'The first Harry Potter was written by JK Rowling in 1999.'</div>
 
   <div class="cours c2">
     <div class="clbl">📖 Pourquoi utiliser le passif ?</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Le choix entre voix active et voix passive depend de ce que le locuteur souhaite mettre en avant. La voix passive est particulierement utilisee dans les textes factuels, scientifiques ou journalistiques.</p>
+    <p style="font-size:.89rem;margin-bottom:8px">Le choix entre voix active et voix passive dépend de ce que le locuteur souhaite mettre en avant. La voix passive est particulièrement utilisée dans les textes factuels, scientifiques ou journalistiques.</p>
     <div class="methode">
       <div class="mlbl">🔢 Les principales situations d'usage du passif</div>
       <ul class="steps">
-        <li>Quand l auteur de l action n est pas connu : 'The pyramids were built thousands of years ago.' (on ne sait pas exactement qui les a construites)</li>
-        <li>Quand l auteur de l action n est pas important, seul le resultat compte : 'A new vaccine has been developed.' (l accent est mis sur le vaccin, pas sur les chercheurs)</li>
-        <li>Dans un contexte factuel ou scientifique, ou l on veut rester neutre et objectif, en insistant sur le processus plutot que sur l acteur.</li>
+        <li>Quand l'auteur de l'action n'est pas connu : 'The pyramids were built thousands of years ago.' (on ne sait pas exactement qui les a construites)</li>
+        <li>Quand l'auteur de l'action n'est pas important, seul le résultat compte : 'A new vaccine has been developed.' (l'accent est mis sur le vaccin, pas sur les chercheurs)</li>
+        <li>Dans un contexte factuel ou scientifique, où l'on veut rester neutre et objectif, en insistant sur le processus plutôt que sur l'acteur.</li>
       </ul>
     </div>
-    <div class="tip"><b>Comparer activement le focus de la phrase</b>Voix active : 'The chef cooked the meal.' (l accent est mis sur le chef, celui qui agit). Voix passive : 'The meal was cooked by the chef.' (l accent est mis sur le repas, celui qui subit l action). Le sens factuel reste identique, mais ce qui est mis en avant change.</div>
+    <div class="tip"><b>Comparer activement le focus de la phrase</b>Voix active : 'The chef cooked the meal.' (l'accent est mis sur le chef, celui qui agit). Voix passive : 'The meal was cooked by the chef.' (l'accent est mis sur le repas, celui qui subit l'action). Le sens factuel reste identique, mais ce qui est mis en avant change.</div>
   </div>
 
   <div class="cours c2">
     <div class="clbl">📖 Transformer une phrase active en phrase passive</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Pour transformer une phrase de la voix active vers la voix passive, il faut suivre une methode precise, en particulier pour bien identifier quel element devient le nouveau sujet.</p>
+    <p style="font-size:.89rem;margin-bottom:8px">Pour transformer une phrase de la voix active vers la voix passive, il faut suivre une méthode précise, en particulier pour bien identifier quel élément devient le nouveau sujet.</p>
     <div class="methode">
       <div class="mlbl">🔢 Méthode pour transformer active en passive</div>
       <ul class="steps">
-        <li>Identifier l objet de la phrase active (ce qui subit l action) : il deviendra le sujet de la phrase passive.</li>
-        <li>Conjuguer l auxiliaire BE au même temps que le verbe de la phrase active d origine.</li>
-        <li>Ajouter le participe passe du verbe principal (attention aux verbes irreguliers).</li>
-        <li>Ajouter 'by + agent' seulement si cette information est pertinente, sinon l omettre.</li>
+        <li>Identifier l'objet de la phrase active (ce qui subit l'action) : il deviendra le sujet de la phrase passive.</li>
+        <li>Conjuguer l'auxiliaire BE au même temps que le verbe de la phrase active d'origine.</li>
+        <li>Ajouter le participe passé du verbe principal (attention aux verbes irréguliers).</li>
+        <li>Ajouter 'by + agent' seulement si cette information est pertinente, sinon l'omettre.</li>
       </ul>
     </div>
     <div class="ex"><b>Exemple résolu : transformer avec un verbe irrégulier</b>
-Voix active : 'Leonardo da Vinci painted the Mona Lisa.' (preterit)
-L objet 'the Mona Lisa' devient le sujet. Le verbe 'painted' est au preterit, donc BE se conjugue au preterit : 'was'.
+Voix active : 'Leonardo da Vinci painted the Mona Lisa.' (prétérit)
+L'objet 'the Mona Lisa' devient le sujet. Le verbe 'painted' est au prétérit, donc BE se conjugue au prétérit : 'was'.
 Voix passive : 'The Mona Lisa was painted by Leonardo da Vinci.'</div>
   </div>
 
@@ -422,11 +422,11 @@ Voix passive : 'The Mona Lisa was painted by Leonardo da Vinci.'</div>
     <div class="exo-hd">Q1 <span class="lvl le">Facile</span></div>
     <p>Dans quel contexte utilise-t-on typiquement la voix passive ?</p>
     <div class="opts">
-      <label><input type="radio" name="q21" value="A"> Dans des textes factuels ou scientifiques, pour mettre l accent sur l action</label>
+      <label><input type="radio" name="q21" value="A"> Dans des textes factuels ou scientifiques, pour mettre l'accent sur l'action</label>
       <label><input type="radio" name="q21" value="B"> Uniquement dans des conversations informelles</label>
       <label><input type="radio" name="q21" value="C"> Jamais en anglais moderne</label>
     </div>
-    <button class="btn b2" onclick="check('q21','A','La voix passive est particulierement utilisee dans les textes factuels, scientifiques ou journalistiques, quand on veut mettre l accent sur l action ou le resultat plutot que sur celui qui agit.','t2')">Vérifier</button>
+    <button class="btn b2" onclick="check('q21','A','La voix passive est particulièrement utilisée dans les textes factuels, scientifiques ou journalistiques, quand on veut mettre l’accent sur l’action ou le résultat plutôt que sur celui qui agit.','t2')">Vérifier</button>
     <div class="res" id="q21-r"></div>
   </div>
 <div class="div">⭐⭐ Intermédiaire</div>
@@ -435,7 +435,7 @@ Voix passive : 'The Mona Lisa was painted by Leonardo da Vinci.'</div>
     <p>Transforme cette phrase active en voix passive : 'Millions of tourists visit London every year.'</p>
     <button class="bg btn" onclick="toggle('q22')">📋 Correction</button>
     <div class="corr" id="q22">
-      <div class="s">L objet 'London' devient le sujet de la phrase passive.</div>
+      <div class="s">L'objet 'London' devient le sujet de la phrase passive.</div>
       <div class="s">Le verbe 'visit' est au présent simple, donc BE se conjugue au présent : 'is'.</div>
       <div class="s"><span class="hi">'London is visited by millions of tourists every year.'</span></div>
     </div>
@@ -453,9 +453,9 @@ Voix passive : 'The Mona Lisa was painted by Leonardo da Vinci.'</div>
     <p>Un journal titre : 'The thief stole the painting last night.' Transforme cette phrase à la voix passive, en expliquant pourquoi un journal pourrait préférer cette formulation.</p>
     <button class="bg btn" onclick="toggle('pb1')">📋 Correction</button>
     <div class="corr" id="pb1">
-      <div class="s">L objet 'the painting' devient le sujet de la phrase passive. Le verbe 'stole' est au preterit, donc BE se conjugue au preterit : 'was'.</div>
+      <div class="s">L'objet 'the painting' devient le sujet de la phrase passive. Le verbe 'stole' est au prétérit, donc BE se conjugue au prétérit : 'was'.</div>
       <div class="s">'The painting was stolen last night (by the thief).'</div>
-      <div class="s"><span class="hi">Un journal pourrait preferer cette formulation passive pour mettre l accent sur le fait important (le tableau a ete vole), plutot que sur le voleur, surtout si son identite n est pas encore connue avec certitude.</span></div>
+      <div class="s"><span class="hi">Un journal pourrait préférer cette formulation passive pour mettre l'accent sur le fait important (le tableau a été volé), plutôt que sur le voleur, surtout si son identité n'est pas encore connue avec certitude.</span></div>
     </div>
   </div>
 <div class="div">Étude 2 — Un fait historique bien connu</div>
@@ -464,20 +464,20 @@ Voix passive : 'The Mona Lisa was painted by Leonardo da Vinci.'</div>
     <p>Transforme à la voix passive : 'People built the Great Wall of China over many centuries.' Explique pourquoi la voix passive est adaptée ici.</p>
     <button class="bg btn" onclick="toggle('pb2')">📋 Correction</button>
     <div class="corr" id="pb2">
-      <div class="s">L objet 'the Great Wall of China' devient le sujet. Le verbe 'built' (preterit de 'build') est un participe passe identique au preterit ici.</div>
+      <div class="s">L'objet 'the Great Wall of China' devient le sujet. Le verbe 'built' (prétérit de 'build') est un participe passé identique au prétérit ici.</div>
       <div class="s">'The Great Wall of China was built over many centuries (by people).'</div>
-      <div class="s"><span class="hi">La voix passive est adaptee car l agent ('people', des gens en général) n est pas une information precise ou interessante : ce qui compte, c est le monument lui-même et sa duree de construction, pas qui exactement l a construit.</span></div>
+      <div class="s"><span class="hi">La voix passive est adaptée car l'agent ('people', des gens en général) n'est pas une information précise ou intéressante : ce qui compte, c'est le monument lui-même et sa durée de construction, pas qui exactement l'a construit.</span></div>
     </div>
   </div>
 <div class="div">Étude 3 — Un participe passé irrégulier piégeux</div>
 <div class="exo">
     <div class="exo-hd"> <span class="lvl lh">Avancé</span></div>
-    <p>Transforme à la voix passive, en faisant bien attention au participe passé (attention, verbe irrégulier) : 'Shakespeare wrote Romeo and Juliet.'</p>
+    <p>Transforme à la voix passive, en faisant bien attention au participe passé (attention, verbe irrégulier) : 'Shakespeare wrote Roméo and Juliet.'</p>
     <button class="bg btn" onclick="toggle('pb3')">📋 Correction</button>
     <div class="corr" id="pb3">
-      <div class="s">Attention au piege : le participe passe de 'write' n est PAS 'wrote' (qui est le preterit), mais 'written'.</div>
-      <div class="s">L objet 'Romeo and Juliet' devient le sujet, BE se conjugue au preterit ('was').</div>
-      <div class="s"><span class="hi">'Romeo and Juliet was written by Shakespeare.' (et non 'was wrote', erreur frequente a eviter)</span></div>
+      <div class="s">Attention au piège : le participe passé de 'write' n'est PAS 'wrote' (qui est le prétérit), mais 'written'.</div>
+      <div class="s">L'objet 'Roméo and Juliet' devient le sujet, BE se conjugue au prétérit ('was').</div>
+      <div class="s"><span class="hi">'Roméo and Juliet was written by Shakespeare.' (et non 'was wrote', erreur fréquente à éviter)</span></div>
     </div>
   </div>
 <div class="div">Étude 4 — Comparer deux formulations</div>
@@ -486,8 +486,8 @@ Voix passive : 'The Mona Lisa was painted by Leonardo da Vinci.'</div>
     <p>Compare ces deux phrases et explique ce que chacune met en avant : A) 'The company launched a new product.' B) 'A new product was launched.'</p>
     <button class="bg btn" onclick="toggle('pb4')">📋 Correction</button>
     <div class="corr" id="pb4">
-      <div class="s">Phrase A (voix active) met en avant l entreprise ('the company'), l acteur qui realise l action : on s interesse a QUI a lance le produit.</div>
-      <div class="s"><span class="hi">Phrase B (voix passive, sans agent precise) met en avant le produit lui-même et le fait qu il ait ete lance, sans se soucier de savoir précisément qui l a fait : cette formulation est typique d un communique factuel ou l on veut annoncer une information sans en faire porter le focus sur un acteur particulier.</span></div>
+      <div class="s">Phrase A (voix active) met en avant l'entreprise ('the company'), l'acteur qui réalise l'action : on s'intéresse à QUI a lancé le produit.</div>
+      <div class="s"><span class="hi">Phrase B (voix passive, sans agent précise) met en avant le produit lui-même et le fait qu'il ait été lancé, sans se soucier de savoir précisément qui l'a fait : cette formulation est typique d'un communiqué factuel où l'on veut annoncer une information sans en faire porter le focus sur un acteur particulier.</span></div>
     </div>
   </div>
 </div>
@@ -513,12 +513,12 @@ Voix passive : 'The Mona Lisa was painted by Leonardo da Vinci.'</div>
     <div class="cehd"><div class="cen cen2">Exercice 1 — Formation de base</div><div class="cpts cpts2">5 pts</div></div>
     
     <div class="csub">
-      <b> — 5 pts</b>Transforme a la voix passive au présent simple : 'The teacher explains the lesson.'
+      <b> — 5 pts</b>Transforme à la voix passive au présent simple : 'The teacher explains the lesson.'
       <div class="ans tall">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc1')">📋 Correction </button>
     <div class="cco" id="cc1"><div class="ccoh">✔ Correction — Barème : 2 pts sujet correct, 2 pts BE+PP correct, 1 pt structure</div><div class="ccob">
-      <span class="l">L objet 'the lesson' devient le sujet. Le verbe 'explains' est au présent simple, donc BE se conjugue au présent : 'is'.</span>
+      <span class="l">L'objet 'the lesson' devient le sujet. Le verbe 'explains' est au présent simple, donc BE se conjugue au présent : 'is'.</span>
       <span class="l"><span class="hi">'The lesson is explained by the teacher.'</span></span>
     </div></div>
   </div>
@@ -527,12 +527,12 @@ Voix passive : 'The Mona Lisa was painted by Leonardo da Vinci.'</div>
     <div class="cehd"><div class="cen cen2">Exercice 2 — Verbe irrégulier</div><div class="cpts cpts2">5 pts</div></div>
     
     <div class="csub">
-      <b> — 5 pts</b>Transforme a la voix passive, attention au participe passe : 'The cat chased the mouse.' (chase = verbe régulier, participe passe : chased)
+      <b> — 5 pts</b>Transforme à la voix passive, attention au participe passé : 'The cat chased the mouse.' (chase = verbe régulier, participe passé : chased)
       <div class="ans tall">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc2')">📋 Correction </button>
     <div class="cco" id="cc2"><div class="ccoh">✔ Correction — Barème : 2 pts sujet correct, 2 pts BE+PP correct, 1 pt structure</div><div class="ccob">
-      <span class="l">L objet 'the mouse' devient le sujet. Le verbe est au preterit, donc BE se conjugue au preterit : 'was'.</span>
+      <span class="l">L'objet 'the mouse' devient le sujet. Le verbe est au prétérit, donc BE se conjugue au prétérit : 'was'.</span>
       <span class="l"><span class="hi">'The mouse was chased by the cat.'</span></span>
     </div></div>
   </div>
@@ -541,13 +541,13 @@ Voix passive : 'The Mona Lisa was painted by Leonardo da Vinci.'</div>
     <div class="cehd"><div class="cen cen2">Exercice 3 — Emploi du passif</div><div class="cpts cpts2">6 pts</div></div>
     
     <div class="csub">
-      <b> — 6 pts</b>Explique dans quelles situations on préfère utiliser la voix passive plutot que la voix active, en donnant un exemple.
+      <b> — 6 pts</b>Explique dans quelles situations on préfère utiliser la voix passive plutôt que la voix active, en donnant un exemple.
       <div class="ans xt">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc3')">📋 Correction </button>
     <div class="cco" id="cc3"><div class="ccoh">✔ Correction — Barème : 3 pts explication, 3 pts exemple pertinent</div><div class="ccob">
-      <span class="l">On utilise la voix passive quand l auteur de l action n est pas connu, ou quand il n est pas important par rapport a l action elle-même (le resultat compte plus que l acteur).</span>
-      <span class="l"><span class="hi">Exemple : 'A new vaccine has been developed.' L accent est mis sur le vaccin (le resultat important), pas sur les chercheurs qui l ont développe.</span></span>
+      <span class="l">On utilise la voix passive quand l'auteur de l'action n'est pas connu, ou quand il n'est pas important par rapport à l'action elle-même (le résultat compte plus que l'acteur).</span>
+      <span class="l"><span class="hi">Exemple : 'A new vaccine has been developed.' L'accent est mis sur le vaccin (le résultat important), pas sur les chercheurs qui l'ont développe.</span></span>
     </div></div>
   </div>
 
@@ -555,13 +555,13 @@ Voix passive : 'The Mona Lisa was painted by Leonardo da Vinci.'</div>
     <div class="cehd"><div class="cen cen2">Exercice 4 — Participe passé piégeux</div><div class="cpts cpts2">4 pts</div></div>
     
     <div class="csub">
-      <b> — 4 pts</b>Transforme a la voix passive, attention au participe passe irregulier : 'Someone broke the window.' (break -> broken, PAS broke)
+      <b> — 4 pts</b>Transforme à la voix passive, attention au participe passé irrégulier : 'Someone broke the window.' (break -> broken, PAS broke)
       <div class="ans tall">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc4')">📋 Correction </button>
-    <div class="cco" id="cc4"><div class="ccoh">✔ Correction — Barème : 2 pts sujet, 2 pts participe passe correct (broken, pas broke)</div><div class="ccob">
-      <span class="l">L objet 'the window' devient le sujet. Le participe passe de 'break' est 'broken' (différent du preterit 'broke').</span>
-      <span class="l"><span class="hi">'The window was broken (by someone).' L agent peut être omis puisque 'someone' n apporte pas d information precise.</span></span>
+    <div class="cco" id="cc4"><div class="ccoh">✔ Correction — Barème : 2 pts sujet, 2 pts participe passé correct (broken, pas broke)</div><div class="ccob">
+      <span class="l">L'objet 'the window' devient le sujet. Le participe passé de 'break' est 'broken' (différent du prétérit 'broke').</span>
+      <span class="l"><span class="hi">'The window was broken (by someone).' L'agent peut être omis puisque 'someone' n'apporte pas d'information précise.</span></span>
     </div></div>
   </div>
 </div>

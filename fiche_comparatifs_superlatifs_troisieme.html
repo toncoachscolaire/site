@@ -228,7 +228,7 @@ function check(id,cor,ex,s){
   const ch=document.getElementsByName(id);let sel=null;
   for(let c of ch)if(c.checked)sel=c.value;
   const r=document.getElementById(id+'-r');
-  if(!sel){r.innerHTML="<span class='bad-l'>&#9888; Choisis une reponse !</span>";r.className='res bad';r.style.display='block';return;}
+  if(!sel){r.innerHTML="<span class='bad-l'>&#9888; Choisis une réponse !</span>";r.className='res bad';r.style.display='block';return;}
   if(ans[id])return;ans[id]=true;tot[s]++;ta++;
   if(sel===cor){sc[s]++;tc2++;r.innerHTML="<span class='ok-l'>&#10004; Correct !</span><div class='expl'>"+ex+"</div>";r.className='res ok';}
   else{r.innerHTML="<span class='bad-l'>&#10008; Incorrect. Consulte la correction.</span><div class='expl'>"+ex+"</div>";r.className='res bad';}
@@ -238,7 +238,7 @@ function checkF(id,cor,ex,s){
   const inp=document.getElementById(id+'-i'),r=document.getElementById(id+'-r');
   const val=inp.value.trim().toLowerCase().replace(/\s+/g,'').replace(/,/g,'.');
   const a=cor.split('|').map(v=>v.trim().toLowerCase().replace(/\s+/g,'').replace(/,/g,'.'));
-  if(!val){r.innerHTML="<span class='bad-l'>&#9888; Ecris ta reponse !</span>";r.className='res bad';r.style.display='block';return;}
+  if(!val){r.innerHTML="<span class='bad-l'>&#9888; Écris ta réponse !</span>";r.className='res bad';r.style.display='block';return;}
   if(ans[id])return;ans[id]=true;tot[s]++;ta++;
   if(a.includes(val)){sc[s]++;tc2++;r.innerHTML="<span class='ok-l'>&#10004; Correct !</span><div class='expl'>"+ex+"</div>";r.className='res ok';}
   else{r.innerHTML="<span class='bad-l'>&#10008; Incorrect. Consulte la correction ci-dessous.</span><div class='expl'>"+ex+"</div>";r.className='res bad';}
@@ -308,16 +308,16 @@ window.onload=()=>showTab('t1');
 
   <div class="cours c1">
     <div class="clbl">📖 Adjectifs courts (1 syllabe) : -ER + THAN</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Pour un adjectif court (1 syllabe), on ajoute -ER a la fin, suivi de THAN (que).</p>
+    <p style="font-size:.89rem;margin-bottom:8px">Pour un adjectif court (1 syllabe), on ajoute -ER à la fin, suivi de THAN (que).</p>
     <span class="form f1">Adjectif court + ER + than (ex: tall -&gt; taller than)</span>
     <div class="ex"><b>Exemple résolu : adjectif court</b>
 'She is taller than her brother.' (tall -&gt; taller, un seul syllabe)</div>
-    <div class="tip"><b>Attention à l'orthographe</b>Si l adjectif se termine par une seule voyelle + consonne, on double la consonne finale : big -&gt; bigger. Si l adjectif se termine par -y après une consonne, le y devient i : happy -&gt; happier.</div>
+    <div class="tip"><b>Attention à l'orthographe</b>Si l'adjectif se termine par une seule voyelle + consonne, on double la consonne finale : big -&gt; bigger. Si l'adjectif se termine par -y après une consonne, le y devient i : happy -&gt; happier.</div>
   </div>
 
   <div class="cours c1">
     <div class="clbl">📖 Adjectifs longs (3+ syllabes) : MORE + THAN</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Pour un adjectif long (3 syllabes ou plus), on place MORE devant l adjectif, suivi de THAN.</p>
+    <p style="font-size:.89rem;margin-bottom:8px">Pour un adjectif long (3 syllabes ou plus), on place MORE devant l'adjectif, suivi de THAN.</p>
     <span class="form f1">More + adjectif long + than (ex: interesting -&gt; more interesting than)</span>
     <div class="ex"><b>Exemple résolu : adjectif long</b>
 'English is more interesting than maths.' (interesting a 3 syllabes)</div>
@@ -325,7 +325,7 @@ window.onload=()=>showTab('t1');
 
   <div class="cours c1">
     <div class="clbl">📖 Les adjectifs irréguliers</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Certains adjectifs très courants ont une forme comparative totalement irreguliere, a apprendre par coeur.</p>
+    <p style="font-size:.89rem;margin-bottom:8px">Certains adjectifs très courants ont une forme comparative totalement irrégulière, à apprendre par cœur.</p>
     <table class="ctbl">
       <tr><th>Adjectif</th><th>Comparatif</th></tr>
       <tr><td class="lab">good (bon)</td><td>better than</td></tr>
@@ -364,24 +364,24 @@ window.onload=()=>showTab('t1');
 
   <div class="cours c2">
     <div class="clbl">📖 Adjectifs courts : THE + -EST</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Pour un adjectif court, le superlatif se forme avec THE devant l adjectif, suivi de -EST.</p>
+    <p style="font-size:.89rem;margin-bottom:8px">Pour un adjectif court, le superlatif se forme avec THE devant l'adjectif, suivi de -EST.</p>
     <span class="form f2">The + adjectif court + est (ex: tall -&gt; the tallest)</span>
     <div class="ex"><b>Exemple résolu : superlatif court</b>
 'He is the tallest in the class.' (le plus grand de la classe)</div>
-    <div class="tip"><b>Ne jamais oublier THE</b>Contrairement au comparatif (avec THAN), le superlatif s accompagne TOUJOURS de l article THE devant l adjectif, jamais oublie.</div>
+    <div class="tip"><b>Ne jamais oublier THE</b>Contrairement au comparatif (avec THAN), le superlatif s'accompagne TOUJOURS de l'article THE devant l'adjectif, jamais oublié.</div>
   </div>
 
   <div class="cours c2">
     <div class="clbl">📖 Adjectifs longs : THE MOST</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Pour un adjectif long, le superlatif se forme avec THE MOST devant l adjectif.</p>
+    <p style="font-size:.89rem;margin-bottom:8px">Pour un adjectif long, le superlatif se forme avec THE MOST devant l'adjectif.</p>
     <span class="form f2">The most + adjectif long (ex: interesting -&gt; the most interesting)</span>
     <div class="ex"><b>Exemple résolu : superlatif long</b>
-'This is the most interesting book I've read.' (le plus interessant)</div>
+'This is the most interesting book I've read.' (le plus intéressant)</div>
   </div>
 
   <div class="cours c2">
     <div class="clbl">📖 Les superlatifs irréguliers</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Les mêmes adjectifs irreguliers au comparatif ont aussi une forme superlative irreguliere.</p>
+    <p style="font-size:.89rem;margin-bottom:8px">Les mêmes adjectifs irréguliers au comparatif ont aussi une forme superlative irrégulière.</p>
     <table class="ctbl">
       <tr><th>Adjectif</th><th>Superlatif</th></tr>
       <tr><td class="lab">good (bon)</td><td>the best</td></tr>
@@ -400,7 +400,7 @@ window.onload=()=>showTab('t1');
       <label><input type="radio" name="q21" value="B"> A</label>
       <label><input type="radio" name="q21" value="C"> SOME</label>
     </div>
-    <button class="btn b2" onclick="check('q21','A','Le superlatif s accompagne toujours de l article THE devant l adjectif (the tallest, the most interesting).','t2')">Vérifier</button>
+    <button class="btn b2" onclick="check('q21','A','Le superlatif s’accompagne toujours de l’article THE devant l’adjectif (the tallest, the most interesting).','t2')">Vérifier</button>
     <div class="res" id="q21-r"></div>
   </div>
 <div class="div">⭐⭐ Intermédiaire</div>
@@ -409,8 +409,8 @@ window.onload=()=>showTab('t1');
     <p>Corrige cette phrase incorrecte et explique l'erreur : 'This book is interestinger.'</p>
     <button class="bg btn" onclick="toggle('q22')">📋 Correction</button>
     <div class="corr" id="q22">
-      <div class="s">'Interesting' est un adjectif long (3 syllabes), il ne prend jamais la terminaison -ER (reservee aux adjectifs courts).</div>
-      <div class="s"><span class="hi">La forme correcte est : 'This book is more interesting.' (avec MORE devant l adjectif long)</span></div>
+      <div class="s">'Interesting' est un adjectif long (3 syllabes), il ne prend jamais la terminaison -ER (réservée aux adjectifs courts).</div>
+      <div class="s"><span class="hi">La forme correcte est : 'This book is more interesting.' (avec MORE devant l'adjectif long)</span></div>
     </div>
   </div>
 </div>
@@ -436,7 +436,7 @@ window.onload=()=>showTab('t1');
     <p>Complète avec la forme comparative correcte : 'My English is ___ (good) than last year.'</p>
     <button class="bg btn" onclick="toggle('pb2')">📋 Correction</button>
     <div class="corr" id="pb2">
-      <div class="s">'Good' est un adjectif irregulier : sa forme comparative n est pas 'gooder' mais 'better'.</div>
+      <div class="s">'Good' est un adjectif irrégulier : sa forme comparative n'est pas 'gooder' mais 'better'.</div>
       <div class="s"><span class="hi">'My English is better than last year.'</span></div>
     </div>
   </div>
@@ -446,7 +446,7 @@ window.onload=()=>showTab('t1');
     <p>Forme le comparatif et le superlatif de l'adjectif 'happy' (heureux).</p>
     <button class="bg btn" onclick="toggle('pb3')">📋 Correction</button>
     <div class="corr" id="pb3">
-      <div class="s">'Happy' se termine par -y après une consonne (pp) : le y devient i avant d ajouter -er/-est.</div>
+      <div class="s">'Happy' se termine par -y après une consonne (pp) : le y devient i avant d'ajouter -er/-est.</div>
       <div class="s"><span class="hi">Comparatif : happier than. Superlatif : the happiest.</span></div>
     </div>
   </div>
@@ -456,8 +456,8 @@ window.onload=()=>showTab('t1');
     <p>L'adjectif 'clever' (intelligent) a 2 syllabes, une catégorie plus complexe. Explique pourquoi les deux formes 'cleverer' et 'more clever' peuvent être acceptées.</p>
     <button class="bg btn" onclick="toggle('pb4')">📋 Correction</button>
     <div class="corr" id="pb4">
-      <div class="s">Les adjectifs de 2 syllabes sont un cas particulier : ils peuvent parfois prendre -ER/-EST (comme les courts) ou MORE/MOST (comme les longs), selon l adjectif precis.</div>
-      <div class="s"><span class="hi">'Clever' fait partie de ces adjectifs de 2 syllabes acceptant les deux formes : 'cleverer' et 'more clever' sont tous deux corrects. En cas de doute sur un adjectif de 2 syllabes, la règle générale conseille d utiliser MORE/MOST, la forme la plus sure.</span></div>
+      <div class="s">Les adjectifs de 2 syllabes sont un cas particulier : ils peuvent parfois prendre -ER/-EST (comme les courts) ou MORE/MOST (comme les longs), selon l'adjectif précis.</div>
+      <div class="s"><span class="hi">'Clever' fait partie de ces adjectifs de 2 syllabes acceptant les deux formes : 'cleverer' et 'more clever' sont tous deux corrects. En cas de doute sur un adjectif de 2 syllabes, la règle générale conseille d'utiliser MORE/MOST, la forme la plus sûre.</span></div>
     </div>
   </div>
 </div>
@@ -516,7 +516,7 @@ window.onload=()=>showTab('t1');
     </div>
     <button class="btn bc1" onclick="showCorr('cc3')">📋 Correction </button>
     <div class="cco" id="cc3"><div class="ccoh">✔ Correction — Barème : 3 pts par superlatif correct</div><div class="ccob">
-      <span class="l">'Good' est irregulier : superlatif = the best.</span>
+      <span class="l">'Good' est irrégulier : superlatif = the best.</span>
       <span class="l"><span class="hi">'Big' double sa consonne : superlatif = the biggest. 'This is the best restaurant in town, with the biggest portions.'</span></span>
     </div></div>
   </div>
@@ -529,8 +529,8 @@ window.onload=()=>showTab('t1');
       <div class="ans tall">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc4')">📋 Correction </button>
-    <div class="cco" id="cc4"><div class="ccoh">✔ Correction — Barème : 2 pts identification de l erreur, 3 pts correction</div><div class="ccob">
-      <span class="l">'Intelligent' est un adjectif long (4 syllabes), il ne prend jamais -EST (reserve aux adjectifs courts).</span>
+    <div class="cco" id="cc4"><div class="ccoh">✔ Correction — Barème : 2 pts identification de l'erreur, 3 pts correction</div><div class="ccob">
+      <span class="l">'Intelligent' est un adjectif long (4 syllabes), il ne prend jamais -EST (réservé aux adjectifs courts).</span>
       <span class="l"><span class="hi">La forme correcte est : 'She is the most intelligent student in the school.'</span></span>
     </div></div>
   </div>

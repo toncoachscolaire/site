@@ -228,7 +228,7 @@ function check(id,cor,ex,s){
   const ch=document.getElementsByName(id);let sel=null;
   for(let c of ch)if(c.checked)sel=c.value;
   const r=document.getElementById(id+'-r');
-  if(!sel){r.innerHTML="<span class='bad-l'>&#9888; Choisis une reponse !</span>";r.className='res bad';r.style.display='block';return;}
+  if(!sel){r.innerHTML="<span class='bad-l'>&#9888; Choisis une réponse !</span>";r.className='res bad';r.style.display='block';return;}
   if(ans[id])return;ans[id]=true;tot[s]++;ta++;
   if(sel===cor){sc[s]++;tc2++;r.innerHTML="<span class='ok-l'>&#10004; Correct !</span><div class='expl'>"+ex+"</div>";r.className='res ok';}
   else{r.innerHTML="<span class='bad-l'>&#10008; Incorrect. Consulte la correction.</span><div class='expl'>"+ex+"</div>";r.className='res bad';}
@@ -238,7 +238,7 @@ function checkF(id,cor,ex,s){
   const inp=document.getElementById(id+'-i'),r=document.getElementById(id+'-r');
   const val=inp.value.trim().toLowerCase().replace(/\s+/g,'').replace(/,/g,'.');
   const a=cor.split('|').map(v=>v.trim().toLowerCase().replace(/\s+/g,'').replace(/,/g,'.'));
-  if(!val){r.innerHTML="<span class='bad-l'>&#9888; Ecris ta reponse !</span>";r.className='res bad';r.style.display='block';return;}
+  if(!val){r.innerHTML="<span class='bad-l'>&#9888; Écris ta réponse !</span>";r.className='res bad';r.style.display='block';return;}
   if(ans[id])return;ans[id]=true;tot[s]++;ta++;
   if(a.includes(val)){sc[s]++;tc2++;r.innerHTML="<span class='ok-l'>&#10004; Correct !</span><div class='expl'>"+ex+"</div>";r.className='res ok';}
   else{r.innerHTML="<span class='bad-l'>&#10008; Incorrect. Consulte la correction ci-dessous.</span><div class='expl'>"+ex+"</div>";r.className='res bad';}
@@ -308,31 +308,31 @@ window.onload=()=>showTab('t1');
 
   <div class="cours c1">
     <div class="clbl">📖 Qu'est-ce qu'une équation du second degré ?</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Une equation du second degre est une equation qui peut s ecrire sous la forme ax²+bx+c=0, avec a différent de zero. En seconde, on apprend a la résoudre dans des cas particuliers, en utilisant la factorisation : la méthode générale avec le discriminant sera vue en première.</p>
+    <p style="font-size:.89rem;margin-bottom:8px">Une équation du second degré est une équation qui peut s'écrire sous la forme ax²+bx+c=0, avec a différent de zéro. En seconde, on apprend à la résoudre dans des cas particuliers, en utilisant la factorisation : la méthode générale avec le discriminant sera vue en première.</p>
     <span class="form f1">ax² + bx + c = 0 (a ≠ 0)</span>
-    <div class="tip"><b>Pourquoi a doit être différent de zéro</b>Si a=0, il ne reste que bx+c=0, ce qui est une simple equation du premier degre, pas du second degre. La condition a≠0 est donc essentielle pour parler d equation du second degre.</div>
+    <div class="tip"><b>Pourquoi a doit être différent de zéro</b>Si a=0, il ne reste que bx+c=0, ce qui est une simple équation du premier degré, pas du second degré. La condition a≠0 est donc essentielle pour parler d'équation du second degré.</div>
   </div>
 
   <div class="cours c1">
     <div class="clbl">📖 Cas particulier : b=0</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Quand le coefficient b est nul, l equation devient ax²+c=0, qui se resout facilement en isolant x².</p>
+    <p style="font-size:.89rem;margin-bottom:8px">Quand le coefficient b est nul, l'équation devient ax²+c=0, qui se résout facilement en isolant x².</p>
     <span class="form f1">ax² = -c ⟺ x² = -c/a</span>
     <div class="methode">
       <div class="mlbl">🔢 Méthode selon le signe de -c/a</div>
       <ul class="steps">
         <li>Si -c/a &gt; 0 : deux solutions, x = √(-c/a) et x = -√(-c/a).</li>
         <li>Si -c/a = 0 : une seule solution, x = 0.</li>
-        <li>Si -c/a &lt; 0 : aucune solution reelle (un carre ne peut pas être négatif).</li>
+        <li>Si -c/a &lt; 0 : aucune solution réelle (un carré ne peut pas être négatif).</li>
       </ul>
     </div>
     <div class="ex"><b>Exemple résolu : b=0</b>
 x² - 25 = 0 ⟺ x² = 25 ⟺ x = 5 ou x = -5
-x² + 9 = 0 ⟺ x² = -9 : aucune solution reelle</div>
+x² + 9 = 0 ⟺ x² = -9 : aucune solution réelle</div>
   </div>
 
   <div class="cours c1">
     <div class="clbl">📖 Cas particulier : c=0</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Quand le coefficient c est nul, on peut factoriser directement par x, ce qui transforme l equation en equation-produit.</p>
+    <p style="font-size:.89rem;margin-bottom:8px">Quand le coefficient c'est nul, on peut factoriser directement par x, ce qui transforme l'équation en équation-produit.</p>
     <span class="form f1">ax² + bx = x(ax+b) = 0</span>
     <div class="ex"><b>Exemple résolu : c=0</b>
 2x² - 6x = 0
@@ -348,7 +348,7 @@ x = 0 ou x = 3</div>
     <div class="opts">
       <label><input type="radio" name="q11" value="A"> Par factorisation</label>
       <label><input type="radio" name="q11" value="B"> Avec le discriminant</label>
-      <label><input type="radio" name="q11" value="C"> En traçant systematiquement la courbe</label>
+      <label><input type="radio" name="q11" value="C"> En traçant systématiquement la courbe</label>
     </div>
     <button class="btn b1" onclick="check('q11','A','En seconde, la résolution se fait principalement par factorisation. La formule générale avec le discriminant Δ=b²-4ac sera vue en première.','t1')">Vérifier</button>
     <div class="res" id="q11-r"></div>
@@ -366,9 +366,9 @@ x = 0 ou x = 3</div>
     <p>Résous l'équation 3x² - 12x = 0, en détaillant ta méthode.</p>
     <button class="bg btn" onclick="toggle('q13')">📋 Correction</button>
     <div class="corr" id="q13">
-      <div class="s">Le coefficient c est nul, on peut donc factoriser directement par x.</div>
+      <div class="s">Le coefficient c'est nul, on peut donc factoriser directement par x.</div>
       <div class="s">3x² - 12x = 3x(x-4) = 0.</div>
-      <div class="s"><span class="hi">D après la règle du produit nul : 3x=0 (donc x=0) ou x-4=0 (donc x=4). Les solutions sont x=0 ou x=4.</span></div>
+      <div class="s"><span class="hi">D'après la règle du produit nul : 3x=0 (donc x=0) ou x-4=0 (donc x=4). Les solutions sont x=0 ou x=4.</span></div>
     </div>
   </div>
 </div>
@@ -380,23 +380,23 @@ x = 0 ou x = 3</div>
 
   <div class="cours c2">
     <div class="clbl">📖 Factoriser grâce à une identité remarquable</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Certaines equations du second degre correspondent directement a une identite remarquable, ce qui permet une factorisation immediate.</p>
+    <p style="font-size:.89rem;margin-bottom:8px">Certaines équations du second degré correspondent directement à une identité remarquable, ce qui permet une factorisation immédiate.</p>
     <div class="ex"><b>Exemple résolu : carré parfait</b>
 x² + 6x + 9 = 0
-(x+3)² = 0 (identite remarquable a²+2ab+b²)
+(x+3)² = 0 (identité remarquable a²+2ab+b²)
 x = -3 (solution unique)</div>
   </div>
 
   <div class="cours c2">
     <div class="clbl">📖 Factoriser grâce à une racine évidente</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Si l on connait ou devine une racine x0 de l equation (une valeur qui l annule), on peut alors factoriser l expression par (x-x0), puis effectuer une division pour trouver l autre facteur.</p>
+    <p style="font-size:.89rem;margin-bottom:8px">Si l'on connaît ou devine une racine x0 de l'équation (une valeur qui l'annule), on peut alors factoriser l'expression par (x-x0), puis effectuer une division pour trouver l'autre facteur.</p>
     <div class="methode">
       <div class="mlbl">🔢 Méthode par racine évidente</div>
       <ul class="steps">
-        <li>Tester quelques valeurs simples (0, 1, -1, 2...) pour trouver une racine qui annule l expression.</li>
-        <li>Une fois la racine x0 trouvee, on sait que (x-x0) est un facteur de l expression.</li>
+        <li>Tester quelques valeurs simples (0, 1, -1, 2...) pour trouver une racine qui annule l'expression.</li>
+        <li>Une fois la racine x0 trouvée, on sait que (x-x0) est un facteur de l'expression.</li>
         <li>Effectuer la division pour trouver le second facteur.</li>
-        <li>Ecrire l equation sous forme factorisee, puis appliquer la règle du produit nul.</li>
+        <li>Écrire l'équation sous forme factorisée, puis appliquer la règle du produit nul.</li>
       </ul>
     </div>
     <div class="ex"><b>Exemple résolu : racine évidente et division</b>
@@ -408,13 +408,13 @@ x = 2 ou x = 3</div>
 
   <div class="cours c2">
     <div class="clbl">📖 Les inéquations du second degré</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Pour résoudre une inequation du second degre, on factorise d abord l expression, puis on etudie son signe grace a un tableau de signes.</p>
+    <p style="font-size:.89rem;margin-bottom:8px">Pour résoudre une inéquation du second degré, on factorise d'abord l'expression, puis on étudie son signe grâce à un tableau de signes.</p>
     <div class="ex"><b>Exemple résolu : inéquation du second degré</b>
 résoudre x² - 4x + 3 ≤ 0
 On factorise : x²-4x+3 = (x-1)(x-3)
-Tableau de signes : le produit est négatif entre 1 et 3, positif a l exterieur
+Tableau de signes : le produit est négatif entre 1 et 3, positif à l'extérieur
 Solution : 1 ≤ x ≤ 3</div>
-    <div class="tip"><b>Lien avec la parabole</b>L equation y=ax²+bx+c représente une parabole. Si a&gt;0, elle est tournee vers le haut. Les solutions de ax²+bx+c=0 correspondent aux points ou la parabole coupe l axe des abscisses.</div>
+    <div class="tip"><b>Lien avec la parabole</b>L'équation y=ax²+bx+c représente une parabole. Si a&gt;0, elle est tournée vers le haut. Les solutions de ax²+bx+c=0 correspondent aux points où la parabole coupe l'axe des abscisses.</div>
   </div>
 
   <div class="pr"><div class="pb"><div class="pf pf2" id="pb-t2"></div></div><div class="pt2" id="pt-t2">0 / 0</div></div>
@@ -427,7 +427,7 @@ Solution : 1 ≤ x ≤ 3</div>
       <label><input type="radio" name="q21" value="B"> (x+6)(x+9)</label>
       <label><input type="radio" name="q21" value="C"> (x-3)²</label>
     </div>
-    <button class="btn b2" onclick="check('q21','A','x²+6x+9 correspond a l identite remarquable a²+2ab+b² avec a=x et b=3, donc x²+6x+9 = (x+3)².','t2')">Vérifier</button>
+    <button class="btn b2" onclick="check('q21','A','x²+6x+9 correspond à l’identité remarquable a²+2ab+b² avec a=x et b=3, donc x²+6x+9 = (x+3)².','t2')">Vérifier</button>
     <div class="res" id="q21-r"></div>
   </div>
 <div class="div">⭐⭐ Intermédiaire</div>
@@ -438,7 +438,7 @@ Solution : 1 ≤ x ≤ 3</div>
     <div class="corr" id="q22">
       <div class="s">On teste x=3 : 9-21+12=0. Donc x=3 est une racine, et (x-3) est un facteur.</div>
       <div class="s">En divisant x²-7x+12 par (x-3), on obtient (x-3)(x-4).</div>
-      <div class="s"><span class="hi">D après la règle du produit nul : x=3 ou x=4.</span></div>
+      <div class="s"><span class="hi">D'après la règle du produit nul : x=3 ou x=4.</span></div>
     </div>
   </div>
 <div class="div">⭐⭐⭐ Avancé</div>
@@ -447,9 +447,9 @@ Solution : 1 ≤ x ≤ 3</div>
     <p>Résous l'inéquation x² - x - 6 ≤ 0, en détaillant ta méthode (factorisation puis tableau de signes).</p>
     <button class="bg btn" onclick="toggle('q23')">📋 Correction</button>
     <div class="corr" id="q23">
-      <div class="s">On cherche une racine evidente : on teste x=3, ce qui donne 9-3-6=0. Donc (x-3) est un facteur.</div>
+      <div class="s">On cherche une racine évidente : on teste x=3, ce qui donne 9-3-6=0. Donc (x-3) est un facteur.</div>
       <div class="s">En divisant, on obtient x²-x-6 = (x-3)(x+2).</div>
-      <div class="s"><span class="hi">Tableau de signes : le produit (x-3)(x+2) est négatif entre -2 et 3, positif a l exterieur. L ensemble solution de l inequation ≤0 est donc [-2;3].</span></div>
+      <div class="s"><span class="hi">Tableau de signes : le produit (x-3)(x+2) est négatif entre -2 et 3, positif à l'extérieur. L'ensemble solution de l'inéquation ≤0 est donc [-2;3].</span></div>
     </div>
   </div>
 </div>
@@ -465,9 +465,9 @@ Solution : 1 ≤ x ≤ 3</div>
     <p>Un jardin carré a un côté de longueur x mètres. On sait que son aire vaut 64 m². Détermine la longueur du côté du jardin.</p>
     <button class="bg btn" onclick="toggle('pb1')">📋 Correction</button>
     <div class="corr" id="pb1">
-      <div class="s">On pose l equation : x² = 64.</div>
-      <div class="s">On resout : x = 8 ou x = -8.</div>
-      <div class="s"><span class="hi">Comme x représente une longueur, elle doit être positive : on ne garde que x=8. Le cote du jardin mesure 8 metres.</span></div>
+      <div class="s">On pose l'équation : x² = 64.</div>
+      <div class="s">On résout : x = 8 ou x = -8.</div>
+      <div class="s"><span class="hi">Comme x représente une longueur, elle doit être positive : on ne garde que x=8. Le côté du jardin mesure 8 mètres.</span></div>
     </div>
   </div>
 <div class="div">Problème 2 — Trajectoire d'une balle</div>
@@ -476,9 +476,9 @@ Solution : 1 ≤ x ≤ 3</div>
     <p>La hauteur d'une balle lancée est modélisée par h(x) = -x² + 6x, où x est le temps en secondes et h la hauteur en mètres. Détermine à quels instants la balle touche le sol (h=0).</p>
     <button class="bg btn" onclick="toggle('pb2')">📋 Correction</button>
     <div class="corr" id="pb2">
-      <div class="s">On resout l equation -x²+6x=0.</div>
+      <div class="s">On résout l'équation -x²+6x=0.</div>
       <div class="s">On factorise par x : -x²+6x = x(-x+6) = 0.</div>
-      <div class="s"><span class="hi">x=0 (moment du lancer) ou -x+6=0, soit x=6. La balle touche le sol au bout de 6 secondes (x=0 correspondant simplement au moment du lancer, pas a un vrai retour au sol).</span></div>
+      <div class="s"><span class="hi">x=0 (moment du lancer) ou -x+6=0, soit x=6. La balle touche le sol au bout de 6 secondes (x=0 correspondant simplement au moment du lancer, pas à un vrai retour au sol).</span></div>
     </div>
   </div>
 <div class="div">Problème 3 — Deux nombres et leur produit</div>
@@ -487,8 +487,8 @@ Solution : 1 ≤ x ≤ 3</div>
     <p>Trouve deux nombres entiers consécutifs dont le produit vaut 56, en posant une équation du second degré.</p>
     <button class="bg btn" onclick="toggle('pb3')">📋 Correction</button>
     <div class="corr" id="pb3">
-      <div class="s">On note x le premier nombre, x+1 le second. On pose l equation : x(x+1) = 56, soit x²+x-56=0.</div>
-      <div class="s">On cherche une racine evidente : on teste x=7, ce qui donne 49+7-56=0. Donc (x-7) est un facteur.</div>
+      <div class="s">On note x le premier nombre, x+1 le second. On pose l'équation : x(x+1) = 56, soit x²+x-56=0.</div>
+      <div class="s">On cherche une racine évidente : on teste x=7, ce qui donne 49+7-56=0. Donc (x-7) est un facteur.</div>
       <div class="s"><span class="hi">En factorisant, x²+x-56 = (x-7)(x+8) = 0, donc x=7 ou x=-8. Avec x=7, on obtient les nombres 7 et 8 (7×8=56, ce qui convient).</span></div>
     </div>
   </div>
@@ -498,9 +498,9 @@ Solution : 1 ≤ x ≤ 3</div>
     <p>Un signal est modélisé par f(x) = x² - 2x - 8. Détermine pour quelles valeurs de x ce signal est négatif (f(x) < 0).</p>
     <button class="bg btn" onclick="toggle('pb4')">📋 Correction</button>
     <div class="corr" id="pb4">
-      <div class="s">On cherche une racine evidente : on teste x=4, ce qui donne 16-8-8=0. Donc (x-4) est un facteur.</div>
+      <div class="s">On cherche une racine évidente : on teste x=4, ce qui donne 16-8-8=0. Donc (x-4) est un facteur.</div>
       <div class="s">En factorisant, x²-2x-8 = (x-4)(x+2).</div>
-      <div class="s"><span class="hi">Tableau de signes : le produit (x-4)(x+2) est négatif entre -2 et 4. Le signal est donc négatif pour x dans l intervalle ]-2;4[.</span></div>
+      <div class="s"><span class="hi">Tableau de signes : le produit (x-4)(x+2) est négatif entre -2 et 4. Le signal est donc négatif pour x dans l'intervalle ]-2;4[.</span></div>
     </div>
   </div>
 </div>
@@ -526,7 +526,7 @@ Solution : 1 ≤ x ≤ 3</div>
     <div class="cehd"><div class="cen cen2">Exercice 1 — Cas particulier b=0</div><div class="cpts cpts2">4 pts</div></div>
     
     <div class="csub">
-      <b> — 4 pts</b>Résous l équation x² - 81 = 0.
+      <b> — 4 pts</b>Résous l'équation x² - 81 = 0.
       <div class="ans tall">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc1')">📋 Correction </button>
@@ -540,7 +540,7 @@ Solution : 1 ≤ x ≤ 3</div>
     <div class="cehd"><div class="cen cen2">Exercice 2 — Cas particulier c=0</div><div class="cpts cpts2">5 pts</div></div>
     
     <div class="csub">
-      <b> — 5 pts</b>Résous l équation 5x² + 15x = 0.
+      <b> — 5 pts</b>Résous l'équation 5x² + 15x = 0.
       <div class="ans tall">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc2')">📋 Correction </button>
@@ -554,7 +554,7 @@ Solution : 1 ≤ x ≤ 3</div>
     <div class="cehd"><div class="cen cen2">Exercice 3 — Racine évidente</div><div class="cpts cpts2">6 pts</div></div>
     
     <div class="csub">
-      <b> — 6 pts</b>Résous l équation x² - 9x + 20 = 0, en cherchant une racine evidente.
+      <b> — 6 pts</b>Résous l'équation x² - 9x + 20 = 0, en cherchant une racine évidente.
       <div class="ans xt">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc3')">📋 Correction </button>
@@ -569,14 +569,14 @@ Solution : 1 ≤ x ≤ 3</div>
     <div class="cehd"><div class="cen cen2">Exercice 4 — Inéquation avec tableau de signes</div><div class="cpts cpts2">6 pts</div></div>
     
     <div class="csub">
-      <b> — 6 pts</b>Résous l inequation x² - 3x - 10 > 0, en detaillant la factorisation et le tableau de signes.
+      <b> — 6 pts</b>Résous l'inéquation x² - 3x - 10 > 0, en détaillant la factorisation et le tableau de signes.
       <div class="ans xt">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc4')">📋 Correction </button>
-    <div class="cco" id="cc4"><div class="ccoh">✔ Correction — Barème : 2 pts racine evidente, 2 pts factorisation, 2 pts conclusion</div><div class="ccob">
+    <div class="cco" id="cc4"><div class="ccoh">✔ Correction — Barème : 2 pts racine évidente, 2 pts factorisation, 2 pts conclusion</div><div class="ccob">
       <span class="l">On teste x=5 : 25-15-10=0. Donc (x-5) est un facteur.</span>
       <span class="l">En factorisant, x²-3x-10 = (x-5)(x+2).</span>
-      <span class="l"><span class="hi">Le produit est positif a l exterieur des racines : l ensemble solution de l inequation > 0 est x < -2 ou x > 5.</span></span>
+      <span class="l"><span class="hi">Le produit est positif à l'extérieur des racines : l'ensemble solution de l'inéquation > 0 est x < -2 ou x > 5.</span></span>
     </div></div>
   </div>
 </div>

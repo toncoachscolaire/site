@@ -228,7 +228,7 @@ function check(id,cor,ex,s){
   const ch=document.getElementsByName(id);let sel=null;
   for(let c of ch)if(c.checked)sel=c.value;
   const r=document.getElementById(id+'-r');
-  if(!sel){r.innerHTML="<span class='bad-l'>&#9888; Choisis une reponse !</span>";r.className='res bad';r.style.display='block';return;}
+  if(!sel){r.innerHTML="<span class='bad-l'>&#9888; Choisis une réponse !</span>";r.className='res bad';r.style.display='block';return;}
   if(ans[id])return;ans[id]=true;tot[s]++;ta++;
   if(sel===cor){sc[s]++;tc2++;r.innerHTML="<span class='ok-l'>&#10004; Correct !</span><div class='expl'>"+ex+"</div>";r.className='res ok';}
   else{r.innerHTML="<span class='bad-l'>&#10008; Incorrect. Consulte la correction.</span><div class='expl'>"+ex+"</div>";r.className='res bad';}
@@ -238,7 +238,7 @@ function checkF(id,cor,ex,s){
   const inp=document.getElementById(id+'-i'),r=document.getElementById(id+'-r');
   const val=inp.value.trim().toLowerCase().replace(/\s+/g,'').replace(/,/g,'.');
   const a=cor.split('|').map(v=>v.trim().toLowerCase().replace(/\s+/g,'').replace(/,/g,'.'));
-  if(!val){r.innerHTML="<span class='bad-l'>&#9888; Ecris ta reponse !</span>";r.className='res bad';r.style.display='block';return;}
+  if(!val){r.innerHTML="<span class='bad-l'>&#9888; Écris ta réponse !</span>";r.className='res bad';r.style.display='block';return;}
   if(ans[id])return;ans[id]=true;tot[s]++;ta++;
   if(a.includes(val)){sc[s]++;tc2++;r.innerHTML="<span class='ok-l'>&#10004; Correct !</span><div class='expl'>"+ex+"</div>";r.className='res ok';}
   else{r.innerHTML="<span class='bad-l'>&#10008; Incorrect. Consulte la correction ci-dessous.</span><div class='expl'>"+ex+"</div>";r.className='res bad';}
@@ -270,7 +270,7 @@ window.onload=()=>showTab('t1');
   <div class="hi">
     <div class="ht">
       <img src="TonCoachScolaire.png" alt="Ton Coach Scolaire">
-      <div class="hbdg">Mathématiques · 3eme</div>
+      <div class="hbdg">Mathématiques · 3ème</div>
       <h1>Trigonométrie dans le triangle rectangle</h1>
       <p>Maîtriser le sinus, le cosinus et la tangente en troisième</p>
     </div>
@@ -308,42 +308,42 @@ window.onload=()=>showTab('t1');
 
   <div class="cours c1">
     <div class="clbl">📖 Définition des rapports trigonométriques</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Dans un triangle rectangle, on définit trois rapports qui relient les côtés et les angles aigus. Pour un angle aigu A, le sinus de A est le rapport entre le côté opposé à A et l hypoténuse. Le cosinus de A est le rapport entre le côté adjacent à A et l hypoténuse. La tangente de A est le rapport entre le côté opposé et le côté adjacent.</p>
+    <p style="font-size:.89rem;margin-bottom:8px">Dans un triangle rectangle, on définit trois rapports qui relient les côtés et les angles aigus. Pour un angle aigu A, le sinus de A est le rapport entre le côté opposé à A et l'hypoténuse. Le cosinus de A est le rapport entre le côté adjacent à A et l'hypoténuse. La tangente de A est le rapport entre le côté opposé et le côté adjacent.</p>
     <span class="form f1">sin A = opposé / hypoténuse</span>
     <span class="form f1">cos A = adjacent / hypoténuse</span>
     <span class="form f1">tan A = opposé / adjacent</span>
     <div class="methode">
       <div class="mlbl">🔢 Comment identifier les côtés par rapport à un angle</div>
       <ul class="steps">
-        <li>Identifier l angle aigu étudié.</li>
-        <li>Repérer l hypoténuse qui est le côté opposé à l angle droit.</li>
-        <li>Identifier le côté opposé à l angle étudié.</li>
+        <li>Identifier l'angle aigu étudié.</li>
+        <li>Repérer l'hypoténuse qui est le côté opposé à l'angle droit.</li>
+        <li>Identifier le côté opposé à l'angle étudié.</li>
         <li>Identifier le côté adjacent qui est le troisième côté.</li>
       </ul>
     </div>
     <div class="ex"><b>Exemple dans un triangle 3-4-5</b>
-Pour l angle opposé au côté de 3 : sin A = 3/5 = 0,6.
+Pour l'angle opposé au côté de 3 : sin A = 3/5 = 0,6.
 cos A = 4/5 = 0,8.
 tan A = 3/4 = 0,75.</div>
-    <div class="tip"><b>Astuce et piège à éviter</b>SOH-CAH-TOA permet de mémoriser : Sinus = Opposé/Hypotenuse, Cosinus = Adjacent/Hypotenuse, Tangente = Opposé/Adjacent. Attention à bien identifier l hypoténuse qui est toujours le plus long côté.</div>
+    <div class="tip"><b>Astuce et piège à éviter</b>SOH-CAH-TOA permet de mémoriser : Sinus = Opposé/Hypoténuse, Cosinus = Adjacent/Hypoténuse, Tangente = Opposé/Adjacent. Attention à bien identifier l'hypoténuse qui est toujours le plus long côté.</div>
   </div>
 
   <div class="pr"><div class="pb"><div class="pf pf1" id="pb-t1"></div></div><div class="pt2" id="pt-t1">0 / 0</div></div>
   <div class="div">⭐ Facile</div>
 <div class="exo">
     <div class="exo-hd">Q1 <span class="lvl le">Facile</span></div>
-    <p>Dans un triangle rectangle, le sinus d un angle aigu est égal au rapport entre quel côté et l hypoténuse ?</p>
+    <p>Dans un triangle rectangle, le sinus d'un angle aigu est égal au rapport entre quel côté et l'hypoténuse ?</p>
     <div class="opts">
       <label><input type="radio" name="q11" value="A"> Le côté adjacent</label>
       <label><input type="radio" name="q11" value="B"> Le côté opposé</label>
       <label><input type="radio" name="q11" value="C"> Les deux côtés adjacents</label>
     </div>
-    <button class="btn b1" onclick="check('q11','B','Par définition, le sinus d un angle est le rapport entre le côté opposé à cet angle et l hypoténuse.','t1')">Vérifier</button>
+    <button class="btn b1" onclick="check('q11','B','Par définition, le sinus d’un angle est le rapport entre le côté opposé à cet angle et l’hypoténuse.','t1')">Vérifier</button>
     <div class="res" id="q11-r"></div>
   </div>
 <div class="exo">
     <div class="exo-hd">Q2 <span class="lvl le">Facile</span></div>
-    <p>Dans un triangle rectangle où l hypoténuse mesure 13 cm et le côté opposé à l angle A mesure 5 cm, quelle est la valeur de sin A ?</p>
+    <p>Dans un triangle rectangle où l'hypoténuse mesure 13 cm et le côté opposé à l'angle A mesure 5 cm, quelle est la valeur de sin A ?</p>
     <input class="fi" id="q12-i" placeholder="Ta réponse…">
     <button class="btn b1" onclick="checkF('q12','5/13','Le sinus de A est égal à opposé divisé par hypoténuse, soit 5/13.','t1')">Vérifier</button>
     <div class="res" id="q12-r"></div>
@@ -351,7 +351,7 @@ tan A = 3/4 = 0,75.</div>
 <div class="div">⭐⭐ Intermédiaire</div>
 <div class="exo">
     <div class="exo-hd">Q3 <span class="lvl lm">Intermédiaire</span></div>
-    <p>Dans un triangle rectangle, si tan B = 12/5, quel est le rapport entre le côté opposé et le côté adjacent à l angle B ?</p>
+    <p>Dans un triangle rectangle, si tan B = 12/5, quel est le rapport entre le côté opposé et le côté adjacent à l'angle B ?</p>
     <button class="bg btn" onclick="toggle('q13')">📋 Correction</button>
     <div class="corr" id="q13">
       <div class="s">La tangente de B est définie comme le rapport entre le côté opposé et le côté adjacent.</div>
@@ -377,8 +377,8 @@ tan A = 3/4 = 0,75.</div>
       <ul class="steps">
         <li>Faire un schéma du triangle et identifier les données connues.</li>
         <li>Choisir le rapport trigonométrique qui contient la longueur inconnue et les données connues.</li>
-        <li>Écrire l équation correspondante.</li>
-        <li>Résoudre l équation en isolant la longueur inconnue.</li>
+        <li>Écrire l'équation correspondante.</li>
+        <li>Résoudre l'équation en isolant la longueur inconnue.</li>
         <li>Utiliser la calculatrice en mode degré.</li>
       </ul>
     </div>
@@ -392,20 +392,20 @@ tan A = 3/4 = 0,75.</div>
 Hypoténuse = 10 cm, angle A = 30 degrés.
 On veut le côté opposé : opposé = 10 × sin 30°.
 sin 30° = 0,5, donc opposé = 10 × 0,5 = 5 cm.</div>
-    <div class="tip"><b>Astuce et piège à éviter</b>Pense à vérifier que ton résultat est cohérent : la longueur trouvée doit être plus petite que l hypoténuse. Utilise toujours la calculatrice en mode DEG (degrés) et non RAD.</div>
+    <div class="tip"><b>Astuce et piège à éviter</b>Pense à vérifier que ton résultat est cohérent : la longueur trouvée doit être plus petite que l'hypoténuse. Utilise toujours la calculatrice en mode DEG (degrés) et non RAD.</div>
   </div>
 
   <div class="pr"><div class="pb"><div class="pf pf2" id="pb-t2"></div></div><div class="pt2" id="pt-t2">0 / 0</div></div>
   <div class="div">⭐⭐ Intermédiaire</div>
 <div class="exo">
     <div class="exo-hd">Q4 <span class="lvl lm">Intermédiaire</span></div>
-    <p>Pour trouver un côté adjacent connaissant l hypoténuse et un angle, quel rapport utiliser ?</p>
+    <p>Pour trouver un côté adjacent connaissant l'hypoténuse et un angle, quel rapport utiliser ?</p>
     <div class="opts">
       <label><input type="radio" name="q21" value="A"> sinus</label>
       <label><input type="radio" name="q21" value="B"> cosinus</label>
       <label><input type="radio" name="q21" value="C"> tangente</label>
     </div>
-    <button class="btn b2" onclick="check('q21','B','Le cosinus relie le côté adjacent et l hypoténuse, donc adjacent = hypoténuse × cos A.','t2')">Vérifier</button>
+    <button class="btn b2" onclick="check('q21','B','Le cosinus relie le côté adjacent et l’hypoténuse, donc adjacent = hypoténuse × cos A.','t2')">Vérifier</button>
     <div class="res" id="q21-r"></div>
   </div>
 <div class="exo">
@@ -418,7 +418,7 @@ sin 30° = 0,5, donc opposé = 10 × 0,5 = 5 cm.</div>
 <div class="div">⭐⭐⭐ Avancé</div>
 <div class="exo">
     <div class="exo-hd">Q6 <span class="lvl lh">Avancé</span></div>
-    <p>Dans un triangle rectangle, l hypoténuse mesure 20 cm et l angle A mesure 40 degrés. Calcule la longueur du côté opposé à A, arrondie au dixième de centimètre.</p>
+    <p>Dans un triangle rectangle, l'hypoténuse mesure 20 cm et l'angle A mesure 40 degrés. Calcule la longueur du côté opposé à A, arrondie au dixième de centimètre.</p>
     <button class="bg btn" onclick="toggle('q23')">📋 Correction</button>
     <div class="corr" id="q23">
       <div class="s">On utilise la définition du sinus : sin A = opposé / hypoténuse.</div>
@@ -436,10 +436,10 @@ sin 30° = 0,5, donc opposé = 10 × 0,5 = 5 cm.</div>
   <div class="si"><div class="sico sip">🧩</div>
   <div class="st"><h2>Problèmes — Contextes variés</h2><p>Appliquer la trigonométrie dans des situations concrètes</p></div></div>
 
-  <div class="div">Problème 1 — Hauteur d un arbre</div>
+  <div class="div">Problème 1 — Hauteur d'un arbre</div>
 <div class="exo">
     <div class="exo-hd"> <span class="lvl lm">Intermédiaire</span></div>
-    <p>Pour mesurer la hauteur d un arbre, on mesure une distance horizontale de 30 mètres depuis le pied de l arbre. L angle d élévation du sommet de l arbre est de 35 degrés. Calcule la hauteur de l arbre arrondie au mètre près.</p>
+    <p>Pour mesurer la hauteur d'un arbre, on mesure une distance horizontale de 30 mètres depuis le pied de l'arbre. L'angle d'élévation du sommet de l'arbre est de 35 degrés. Calcule la hauteur de l'arbre arrondie au mètre près.</p>
     <button class="bg btn" onclick="toggle('pb1')">📋 Correction</button>
     <div class="corr" id="pb1">
       <div class="s">Cela forme un triangle rectangle où la distance horizontale est le côté adjacent et la hauteur est le côté opposé.</div>
@@ -447,16 +447,16 @@ sin 30° = 0,5, donc opposé = 10 × 0,5 = 5 cm.</div>
       <div class="s">Donc hauteur = 30 × tan 35°.</div>
       <div class="s">tan 35° ≈ 0,7002.</div>
       <div class="s">hauteur ≈ 30 × 0,7002 = 21,006 mètres.</div>
-      <div class="s">Arrondie au mètre près, la hauteur de l arbre est <span class="hi">21 mètres</span>.</div>
+      <div class="s">Arrondie au mètre près, la hauteur de l'arbre est <span class="hi">21 mètres</span>.</div>
     </div>
   </div>
-<div class="div">Problème 2 — Longueur d une rampe</div>
+<div class="div">Problème 2 — Longueur d'une rampe</div>
 <div class="exo">
     <div class="exo-hd"> <span class="lvl lm">Intermédiaire</span></div>
-    <p>Une rampe d accès mesure 8 mètres de longueur et forme un angle de 12 degrés avec le sol. Quelle est la hauteur verticale atteinte par la rampe, arrondie au dixième de mètre ?</p>
+    <p>Une rampe d'accès mesure 8 mètres de longueur et forme un angle de 12 degrés avec le sol. Quelle est la hauteur verticale atteinte par la rampe, arrondie au dixième de mètre ?</p>
     <button class="bg btn" onclick="toggle('pb2')">📋 Correction</button>
     <div class="corr" id="pb2">
-      <div class="s">La rampe est l hypoténuse et la hauteur est le côté opposé à l angle.</div>
+      <div class="s">La rampe est l'hypoténuse et la hauteur est le côté opposé à l'angle.</div>
       <div class="s">On utilise le sinus : sin 12° = hauteur / 8.</div>
       <div class="s">Donc hauteur = 8 × sin 12°.</div>
       <div class="s">sin 12° ≈ 0,2079.</div>
@@ -467,19 +467,19 @@ sin 30° = 0,5, donc opposé = 10 × 0,5 = 5 cm.</div>
 <div class="div">Problème 3 — Angle dans un triangle</div>
 <div class="exo">
     <div class="exo-hd"> <span class="lvl lh">Avancé</span></div>
-    <p>Dans un triangle rectangle, le côté opposé à l angle B mesure 7 cm et l hypoténuse mesure 25 cm. Calcule la mesure de l angle B en degrés, arrondie à l entier le plus proche.</p>
+    <p>Dans un triangle rectangle, le côté opposé à l'angle B mesure 7 cm et l'hypoténuse mesure 25 cm. Calcule la mesure de l'angle B en degrés, arrondie à l'entier le plus proche.</p>
     <button class="bg btn" onclick="toggle('pb3')">📋 Correction</button>
     <div class="corr" id="pb3">
       <div class="s">On utilise le sinus : sin B = opposé / hypoténuse = 7/25 = 0,28.</div>
       <div class="s">Donc B = arcsin(0,28).</div>
       <div class="s">arcsin(0,28) ≈ 16,26 degrés.</div>
-      <div class="s">Arrondi à l entier le plus proche, l angle B mesure <span class="hi">16 degrés</span>.</div>
+      <div class="s">Arrondi à l'entier le plus proche, l'angle B mesure <span class="hi">16 degrés</span>.</div>
     </div>
   </div>
 <div class="div">Problème 4 — Distance en mer</div>
 <div class="exo">
     <div class="exo-hd"> <span class="lvl lm">Intermédiaire</span></div>
-    <p>Un bateau est à 500 mètres d une falaise. L angle d élévation du sommet de la falaise est de 25 degrés. Quelle est la hauteur de la falaise arrondie à la dizaine de mètres ?</p>
+    <p>Un bateau est à 500 mètres d'une falaise. L'angle d'élévation du sommet de la falaise est de 25 degrés. Quelle est la hauteur de la falaise arrondie à la dizaine de mètres ?</p>
     <button class="bg btn" onclick="toggle('pb4')">📋 Correction</button>
     <div class="corr" id="pb4">
       <div class="s">La distance au sol est le côté adjacent et la hauteur est le côté opposé.</div>
@@ -513,7 +513,7 @@ sin 30° = 0,5, donc opposé = 10 × 0,5 = 5 cm.</div>
     <div class="cehd"><div class="cen cen2">Exercice 1 — Définitions et valeurs</div><div class="cpts cpts2">5 pts</div></div>
     
     <div class="csub">
-      <b> — 5 pts</b>a) Complète : cos A = ... / hypoténuse. b) Calcule sin 30 degrés. c) Dans un triangle 5-12-13, calcule tan de l angle opposé au côté de 5.
+      <b> — 5 pts</b>a) Complète : cos A = ... / hypoténuse. b) Calcule sin 30 degrés. c) Dans un triangle 5-12-13, calcule tan de l'angle opposé au côté de 5.
       <div class="ans tall">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc1')">📋 Correction </button>
@@ -543,10 +543,10 @@ sin 30° = 0,5, donc opposé = 10 × 0,5 = 5 cm.</div>
   </div>
 
   <div class="cexo">
-    <div class="cehd"><div class="cen cen2">Exercice 3 — Calcul d angle</div><div class="cpts cpts2">5 pts</div></div>
+    <div class="cehd"><div class="cen cen2">Exercice 3 — Calcul d'angle</div><div class="cpts cpts2">5 pts</div></div>
     
     <div class="csub">
-      <b> — 5 pts</b>Dans un triangle rectangle, le côté adjacent mesure 8 cm et l hypoténuse mesure 17 cm. Calcule la mesure de l angle A en degrés, arrondie à l entier.
+      <b> — 5 pts</b>Dans un triangle rectangle, le côté adjacent mesure 8 cm et l'hypoténuse mesure 17 cm. Calcule la mesure de l'angle A en degrés, arrondie à l'entier.
       <div class="ans tall">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc3')">📋 Correction </button>
@@ -554,7 +554,7 @@ sin 30° = 0,5, donc opposé = 10 × 0,5 = 5 cm.</div>
       <span class="l">On utilise le cosinus : cos A = adjacent / hypoténuse = 8/17 ≈ 0,4706.</span>
       <span class="l">Donc A = arccos(0,4706).</span>
       <span class="l">arccos(0,4706) ≈ 62 degrés.</span>
-      <span class="l">L angle A mesure environ <span class="hi">62 degrés</span>.</span>
+      <span class="l">L'angle A mesure environ <span class="hi">62 degrés</span>.</span>
     </div></div>
   </div>
 
@@ -567,7 +567,7 @@ sin 30° = 0,5, donc opposé = 10 × 0,5 = 5 cm.</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc4')">📋 Correction </button>
     <div class="cco" id="cc4"><div class="ccoh">✔ Correction — Barème : 4 pts</div><div class="ccob">
-      <span class="l">La hauteur est le côté opposé à l angle.</span>
+      <span class="l">La hauteur est le côté opposé à l'angle.</span>
       <span class="l">sin 65° = hauteur / 6.</span>
       <span class="l">hauteur = 6 × sin 65°.</span>
       <span class="l">sin 65° ≈ 0,9063.</span>

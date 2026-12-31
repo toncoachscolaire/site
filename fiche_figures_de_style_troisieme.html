@@ -228,7 +228,7 @@ function check(id,cor,ex,s){
   const ch=document.getElementsByName(id);let sel=null;
   for(let c of ch)if(c.checked)sel=c.value;
   const r=document.getElementById(id+'-r');
-  if(!sel){r.innerHTML="<span class='bad-l'>&#9888; Choisis une reponse !</span>";r.className='res bad';r.style.display='block';return;}
+  if(!sel){r.innerHTML="<span class='bad-l'>&#9888; Choisis une réponse !</span>";r.className='res bad';r.style.display='block';return;}
   if(ans[id])return;ans[id]=true;tot[s]++;ta++;
   if(sel===cor){sc[s]++;tc2++;r.innerHTML="<span class='ok-l'>&#10004; Correct !</span><div class='expl'>"+ex+"</div>";r.className='res ok';}
   else{r.innerHTML="<span class='bad-l'>&#10008; Incorrect. Consulte la correction.</span><div class='expl'>"+ex+"</div>";r.className='res bad';}
@@ -238,7 +238,7 @@ function checkF(id,cor,ex,s){
   const inp=document.getElementById(id+'-i'),r=document.getElementById(id+'-r');
   const val=inp.value.trim().toLowerCase().replace(/\s+/g,'').replace(/,/g,'.');
   const a=cor.split('|').map(v=>v.trim().toLowerCase().replace(/\s+/g,'').replace(/,/g,'.'));
-  if(!val){r.innerHTML="<span class='bad-l'>&#9888; Ecris ta reponse !</span>";r.className='res bad';r.style.display='block';return;}
+  if(!val){r.innerHTML="<span class='bad-l'>&#9888; Écris ta réponse !</span>";r.className='res bad';r.style.display='block';return;}
   if(ans[id])return;ans[id]=true;tot[s]++;ta++;
   if(a.includes(val)){sc[s]++;tc2++;r.innerHTML="<span class='ok-l'>&#10004; Correct !</span><div class='expl'>"+ex+"</div>";r.className='res ok';}
   else{r.innerHTML="<span class='bad-l'>&#10008; Incorrect. Consulte la correction ci-dessous.</span><div class='expl'>"+ex+"</div>";r.className='res bad';}
@@ -308,26 +308,26 @@ window.onload=()=>showTab('t1');
 
   <div class="cours c1">
     <div class="clbl">📖 La comparaison</div>
-    <p style="font-size:.89rem;margin-bottom:8px">La comparaison rapproche deux elements sur la base d une ressemblance, en utilisant un OUTIL DE COMPARAISON explicite (comme, tel que, pareil a, ressembler a...).</p>
-    <span class="form f1">Element compare + outil de comparaison + element comparant (ex: 'rapide comme l eclair')</span>
+    <p style="font-size:.89rem;margin-bottom:8px">La comparaison rapproche deux éléments sur la base d'une ressemblance, en utilisant un OUTIL DE COMPARAISON explicite (comme, tel que, pareil à, ressembler à...).</p>
+    <span class="form f1">Élément compare + outil de comparaison + élément comparant (ex: 'rapide comme l'éclair')</span>
     <div class="ex"><b>Exemple résolu : repérer une comparaison</b>
-'Ses yeux brillaient comme des etoiles.'
-L outil de comparaison 'comme' relie 'ses yeux' (compare) et 'des etoiles' (comparant), sur la base de leur eclat commun.</div>
+'Ses yeux brillaient comme des étoiles.'
+L'outil de comparaison 'comme' relie 'ses yeux' (compare) et 'des étoiles' (comparant), sur la base de leur éclat commun.</div>
   </div>
 
   <div class="cours c1">
     <div class="clbl">📖 La métaphore</div>
-    <p style="font-size:.89rem;margin-bottom:8px">La metaphore est une comparaison SANS outil de comparaison : les deux elements sont directement identifies l un a l autre, ce qui cree une image plus forte, plus condensee.</p>
+    <p style="font-size:.89rem;margin-bottom:8px">La métaphore est une comparaison SANS outil de comparaison : les deux éléments sont directement identifiés l'un à l'autre, ce qui crée une image plus forte, plus condensée.</p>
     <div class="ex"><b>Exemple résolu : métaphore</b>
-'Cet enfant a un coeur de pierre.' (pas de 'comme' : l enfant EST directement associe a la durete de la pierre)</div>
-    <div class="tip"><b>Comparaison vs métaphore : le test de l'outil</b>Pour distinguer les deux, cherche l outil de comparaison (comme, tel que, pareil a...). S il est présent, c est une comparaison. S il est absent et que les deux elements sont directement fusionnes, c est une metaphore.</div>
+'Cet enfant a un cœur de pierre.' (pas de 'comme' : l'enfant EST directement associé à la dureté de la pierre)</div>
+    <div class="tip"><b>Comparaison vs métaphore : le test de l'outil</b>Pour distinguer les deux, cherche l'outil de comparaison (comme, tel que, pareil à...). S'il est présent, c'est une comparaison. S'il est absent et que les deux éléments sont directement fusionnés, c'est une métaphore.</div>
   </div>
 
   <div class="cours c1">
     <div class="clbl">📖 La personnification</div>
-    <p style="font-size:.89rem;margin-bottom:8px">La personnification consiste a attribuer des caracteristiques ou des comportements HUMAINS a un objet, un animal, une idée ou un element de la nature.</p>
+    <p style="font-size:.89rem;margin-bottom:8px">La personnification consiste à attribuer des caractéristiques ou des comportements HUMAINS à un objet, un animal, une idée ou un élément de la nature.</p>
     <div class="ex"><b>Exemple résolu : personnification</b>
-'Le vent hurlait dans la nuit.' (le vent ne hurle pas reellement comme un être humain, mais cette figure donne vie a la scene, la rend plus inquietante)</div>
+'Le vent hurlait dans la nuit.' (le vent ne hurle pas réellement comme un être humain, mais cette figure donne vie à la scène, la rend plus inquiétante)</div>
   </div>
 
   <div class="pr"><div class="pb"><div class="pf pf1" id="pb-t1"></div></div><div class="pt2" id="pt-t1">0 / 0</div></div>
@@ -336,11 +336,11 @@ L outil de comparaison 'comme' relie 'ses yeux' (compare) et 'des etoiles' (comp
     <div class="exo-hd">Q1 <span class="lvl le">Facile</span></div>
     <p>Quelle est la différence principale entre une comparaison et une métaphore ?</p>
     <div class="opts">
-      <label><input type="radio" name="q11" value="A"> La comparaison utilise un outil de comparaison (comme...), pas la metaphore</label>
-      <label><input type="radio" name="q11" value="B"> La metaphore est plus longue que la comparaison</label>
-      <label><input type="radio" name="q11" value="C"> Il n y a aucune différence</label>
+      <label><input type="radio" name="q11" value="A"> La comparaison utilise un outil de comparaison (comme...), pas la métaphore</label>
+      <label><input type="radio" name="q11" value="B"> La métaphore est plus longue que la comparaison</label>
+      <label><input type="radio" name="q11" value="C"> Il n'y a aucune différence</label>
     </div>
-    <button class="btn b1" onclick="check('q11','A','La comparaison utilise un outil explicite (comme, tel que...), tandis que la metaphore fusionne directement les deux elements sans cet outil.','t1')">Vérifier</button>
+    <button class="btn b1" onclick="check('q11','A','La comparaison utilise un outil explicite (comme, tel que...), tandis que la métaphore fusionne directement les deux éléments sans cet outil.','t1')">Vérifier</button>
     <div class="res" id="q11-r"></div>
   </div>
 <div class="div">⭐⭐ Intermédiaire</div>
@@ -349,8 +349,8 @@ L outil de comparaison 'comme' relie 'ses yeux' (compare) et 'des etoiles' (comp
     <p>Identifie la figure de style dans 'Le jardin dormait encore', en justifiant.</p>
     <button class="bg btn" onclick="toggle('q12')">📋 Correction</button>
     <div class="corr" id="q12">
-      <div class="s">Un jardin ne peut pas litteralement dormir, comme le ferait un être humain ou un animal.</div>
-      <div class="s"><span class="hi">C est une personnification : on attribue au jardin (un element inanime) le comportement humain de dormir, ce qui cree une image poetique et paisible.</span></div>
+      <div class="s">Un jardin ne peut pas littéralement dormir, comme le ferait un être humain ou un animal.</div>
+      <div class="s"><span class="hi">C'est une personnification : on attribue au jardin (un élément inanimé) le comportement humain de dormir, ce qui crée une image poétique et paisible.</span></div>
     </div>
   </div>
 </div>
@@ -362,31 +362,31 @@ L outil de comparaison 'comme' relie 'ses yeux' (compare) et 'des etoiles' (comp
 
   <div class="cours c2">
     <div class="clbl">📖 L'antithèse et l'oxymore</div>
-    <p style="font-size:.89rem;margin-bottom:8px">L antithese oppose deux idées contraires dans une même phrase ou un même passage, pour creer un contraste marquant. L oxymore, lui, rapproche DIRECTEMENT deux termes de sens opposes, cote a cote dans la même expression.</p>
+    <p style="font-size:.89rem;margin-bottom:8px">L'antithèse oppose deux idées contraires dans une même phrase ou un même passage, pour créer un contraste marquant. L'oxymore, lui, rapproche DIRECTEMENT deux termes de sens opposés, côte à côte dans la même expression.</p>
     <table class="ctbl">
       <tr><th>Figure</th><th>Exemple</th></tr>
       <tr><td class="lab">Antithèse</td><td>'Il riait dans le malheur.' (opposition entre rire et malheur, dans la même phrase)</td></tr>
-      <tr><td class="lab">Oxymore</td><td>'Un silencieux tintement.' (deux mots directement opposes accoles : silencieux et tintement)</td></tr>
+      <tr><td class="lab">Oxymore</td><td>'Un silencieux tintement.' (deux mots directement opposés accolés : silencieux et tintement)</td></tr>
     </table>
-    <div class="tip"><b>Bien distinguer les deux</b>L antithese oppose deux idées dans la phrase, pas forcement cote a cote. L oxymore associe deux MOTS contradictoires directement l un a cote de l autre (comme un adjectif et le nom qu il qualifie).</div>
+    <div class="tip"><b>Bien distinguer les deux</b>L'antithèse oppose deux idées dans la phrase, pas forcément côte à côte. L'oxymore associe deux MOTS contradictoires directement l'un à côté de l'autre (comme un adjectif et le nom qu'il qualifie).</div>
   </div>
 
   <div class="cours c2">
     <div class="clbl">📖 L'hyperbole</div>
-    <p style="font-size:.89rem;margin-bottom:8px">L hyperbole est une exageration volontaire, utilisee pour amplifier une idée ou un sentiment et lui donner plus de force.</p>
+    <p style="font-size:.89rem;margin-bottom:8px">L'hyperbole est une exagération volontaire, utilisée pour amplifier une idée ou un sentiment et lui donner plus de force.</p>
     <div class="ex"><b>Exemple résolu : hyperbole</b>
-'Je meurs de soif.' (exageration volontaire : la personne n est evidemment pas litteralement en train de mourir, elle a simplement très soif)</div>
+'Je meurs de soif.' (exagération volontaire : la personne n'est évidemment pas littéralement en train de mourir, elle a simplement très soif)</div>
   </div>
 
   <div class="cours c2">
     <div class="clbl">📖 L'anaphore</div>
-    <p style="font-size:.89rem;margin-bottom:8px">L anaphore consiste a repeter un même mot ou groupe de mots au debut de plusieurs phrases ou vers successifs, pour creer un effet de rythme et d insistance.</p>
+    <p style="font-size:.89rem;margin-bottom:8px">L'anaphore consiste à répéter un même mot ou groupe de mots au début de plusieurs phrases ou vers successifs, pour créer un effet de rythme et d'insistance.</p>
     <div class="methode">
       <div class="mlbl">🔢 Méthode pour repérer une anaphore</div>
       <ul class="steps">
-        <li>Chercher un mot ou groupe de mots qui revient plusieurs fois AU DEBUT de phrases ou de vers successifs.</li>
-        <li>Verifier que cette repetition cree un effet de martelement, d insistance sur une idée.</li>
-        <li>Analyser l effet produit : souvent utilisee dans un texte engage pour marteler un message important.</li>
+        <li>Chercher un mot ou groupe de mots qui revient plusieurs fois AU DÉBUT de phrases ou de vers successifs.</li>
+        <li>Vérifier que cette répétition crée un effet de martèlement, d'insistance sur une idée.</li>
+        <li>Analyser l'effet produit : souvent utilisée dans un texte engage pour marteler un message important.</li>
       </ul>
     </div>
   </div>
@@ -397,11 +397,11 @@ L outil de comparaison 'comme' relie 'ses yeux' (compare) et 'des etoiles' (comp
     <div class="exo-hd">Q1 <span class="lvl le">Facile</span></div>
     <p>Quelle figure de style rapproche directement deux mots de sens opposés (comme 'un silencieux tintement') ?</p>
     <div class="opts">
-      <label><input type="radio" name="q21" value="A"> L oxymore</label>
-      <label><input type="radio" name="q21" value="B"> L antithese</label>
-      <label><input type="radio" name="q21" value="C"> L hyperbole</label>
+      <label><input type="radio" name="q21" value="A"> L'oxymore</label>
+      <label><input type="radio" name="q21" value="B"> L'antithèse</label>
+      <label><input type="radio" name="q21" value="C"> L'hyperbole</label>
     </div>
-    <button class="btn b2" onclick="check('q21','A','L oxymore rapproche directement deux termes contradictoires dans une même expression, cote a cote.','t2')">Vérifier</button>
+    <button class="btn b2" onclick="check('q21','A','L’oxymore rapproche directement deux termes contradictoires dans une même expression, côte à côte.','t2')">Vérifier</button>
     <div class="res" id="q21-r"></div>
   </div>
 <div class="div">⭐⭐ Intermédiaire</div>
@@ -410,8 +410,8 @@ L outil de comparaison 'comme' relie 'ses yeux' (compare) et 'des etoiles' (comp
     <p>Identifie la figure de style dans 'J'ai mille choses à te dire', en expliquant son effet.</p>
     <button class="bg btn" onclick="toggle('q22')">📋 Correction</button>
     <div class="corr" id="q22">
-      <div class="s">Le nombre 'mille' est une exageration volontaire : la personne n a probablement pas litteralement mille choses a dire.</div>
-      <div class="s"><span class="hi">C est une hyperbole, qui amplifie l idée pour insister sur l importance ou la quantite de ce qu il y a a dire, avec un effet d intensite.</span></div>
+      <div class="s">Le nombre 'mille' est une exagération volontaire : la personne n'a probablement pas littéralement mille choses à dire.</div>
+      <div class="s"><span class="hi">C'est une hyperbole, qui amplifie l'idée pour insister sur l'importance ou la quantité de ce qu'il y a à dire, avec un effet d'intensité.</span></div>
     </div>
   </div>
 </div>
@@ -427,8 +427,8 @@ L outil de comparaison 'comme' relie 'ses yeux' (compare) et 'des etoiles' (comp
     <p>Identifie la figure de style dans 'La mer était calme comme un lac' et explique son effet sur le lecteur.</p>
     <button class="bg btn" onclick="toggle('pb1')">📋 Correction</button>
     <div class="corr" id="pb1">
-      <div class="s">La presence de l outil de comparaison 'comme' relie 'la mer' et 'un lac' sur la base de leur calme commun.</div>
-      <div class="s"><span class="hi">C est une comparaison, qui aide le lecteur a mieux visualiser la tranquillite de la mer en la rapprochant d une image plus familiere et paisible (un lac).</span></div>
+      <div class="s">La présence de l'outil de comparaison 'comme' relie 'la mer' et 'un lac' sur la base de leur calme commun.</div>
+      <div class="s"><span class="hi">C'est une comparaison, qui aide le lecteur a mieux visualiser la tranquillité de la mer en la rapprochant d'une image plus familière et paisible (un lac).</span></div>
     </div>
   </div>
 <div class="div">Étude 2 — Un texte engagé avec répétition</div>
@@ -437,8 +437,8 @@ L outil de comparaison 'comme' relie 'ses yeux' (compare) et 'des etoiles' (comp
     <p>Un texte commence plusieurs phrases successives par 'Nous voulons...'. Identifie cette figure de style et explique son intérêt dans un discours engagé.</p>
     <button class="bg btn" onclick="toggle('pb2')">📋 Correction</button>
     <div class="corr" id="pb2">
-      <div class="s">La repetition d un même groupe de mots ('Nous voulons') au debut de plusieurs phrases successives est une anaphore.</div>
-      <div class="s"><span class="hi">Dans un discours engage, cette figure permet de marteler un message, de creer un rythme percutant qui renforce la conviction et mobilise l attention de l auditoire sur les revendications repetees.</span></div>
+      <div class="s">La répétition d'un même groupe de mots ('Nous voulons') au début de plusieurs phrases successives est une anaphore.</div>
+      <div class="s"><span class="hi">Dans un discours engage, cette figure permet de marteler un message, de créer un rythme percutant qui renforce la conviction et mobilise l'attention de l'auditoire sur les revendications répétées.</span></div>
     </div>
   </div>
 <div class="div">Étude 3 — Distinguer comparaison et métaphore dans un même texte</div>
@@ -447,8 +447,8 @@ L outil de comparaison 'comme' relie 'ses yeux' (compare) et 'des etoiles' (comp
     <p>Compare ces deux phrases et identifie la figure de style de chacune : A) 'Son regard était perçant comme une lame.' B) 'Son regard était une lame.'</p>
     <button class="bg btn" onclick="toggle('pb3')">📋 Correction</button>
     <div class="corr" id="pb3">
-      <div class="s">Phrase A contient l outil de comparaison 'comme' : c est une comparaison.</div>
-      <div class="s"><span class="hi">Phrase B fusionne directement 'son regard' et 'une lame' sans outil de comparaison : c est une metaphore, qui cree une image plus directe et plus intense que la comparaison.</span></div>
+      <div class="s">Phrase A contient l'outil de comparaison 'comme' : c'est une comparaison.</div>
+      <div class="s"><span class="hi">Phrase B fusionne directement 'son regard' et 'une lame' sans outil de comparaison : c'est une métaphore, qui crée une image plus directe et plus intense que la comparaison.</span></div>
     </div>
   </div>
 <div class="div">Étude 4 — Un texte poétique complexe</div>
@@ -457,8 +457,8 @@ L outil de comparaison 'comme' relie 'ses yeux' (compare) et 'des etoiles' (comp
     <p>Dans le vers 'Un doux silence assourdissant régnait sur la salle', identifie la figure de style et explique pourquoi elle est particulièrement efficace ici.</p>
     <button class="bg btn" onclick="toggle('pb4')">📋 Correction</button>
     <div class="corr" id="pb4">
-      <div class="s">Les mots 'silence' et 'assourdissant' sont directement opposes et accoles dans la même expression : c est un oxymore.</div>
-      <div class="s"><span class="hi">Cette figure est particulierement efficace ici car elle traduit une sensation paradoxale et intense (un silence si profond qu il en devient presque oppressant), une nuance qu une simple description ne pourrait pas rendre aussi puissamment.</span></div>
+      <div class="s">Les mots 'silence' et 'assourdissant' sont directement opposés et accolés dans la même expression : c'est un oxymore.</div>
+      <div class="s"><span class="hi">Cette figure est particulièrement efficace ici car elle traduit une sensation paradoxale et intense (un silence si profond qu'il en devient presque oppressant), une nuance qu'une simple description ne pourrait pas rendre aussi puissamment.</span></div>
     </div>
   </div>
 </div>
@@ -488,9 +488,9 @@ L outil de comparaison 'comme' relie 'ses yeux' (compare) et 'des etoiles' (comp
       <div class="ans tall">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc1')">📋 Correction </button>
-    <div class="cco" id="cc1"><div class="ccoh">✔ Correction — Barème : 2 pts par identification justifiee</div><div class="ccob">
-      <span class="l">a) Presence de l outil 'comme' : comparaison.</span>
-      <span class="l"><span class="hi">b) Pas d outil de comparaison, fusion directe : metaphore.</span></span>
+    <div class="cco" id="cc1"><div class="ccoh">✔ Correction — Barème : 2 pts par identification justifiée</div><div class="ccob">
+      <span class="l">a) Présence de l'outil 'comme' : comparaison.</span>
+      <span class="l"><span class="hi">b) Pas d'outil de comparaison, fusion directe : métaphore.</span></span>
     </div></div>
   </div>
 
@@ -503,8 +503,8 @@ L outil de comparaison 'comme' relie 'ses yeux' (compare) et 'des etoiles' (comp
     </div>
     <button class="btn bc1" onclick="showCorr('cc2')">📋 Correction </button>
     <div class="cco" id="cc2"><div class="ccoh">✔ Correction — Barème : 2 pts identification, 2 pts explication</div><div class="ccob">
-      <span class="l">Les arbres ne dansent pas litteralement, ce comportement etant humain (ou du moins anime).</span>
-      <span class="l"><span class="hi">C est une personnification, qui donne vie et mouvement a la scene naturelle decrite.</span></span>
+      <span class="l">Les arbres ne dansent pas littéralement, ce comportement étant humain (ou du moins animé).</span>
+      <span class="l"><span class="hi">C'est une personnification, qui donne vie et mouvement à la scène naturelle décrite.</span></span>
     </div></div>
   </div>
 
@@ -512,13 +512,13 @@ L outil de comparaison 'comme' relie 'ses yeux' (compare) et 'des etoiles' (comp
     <div class="cehd"><div class="cen cen2">Exercice 3 — Antithèse et oxymore</div><div class="cpts cpts2">6 pts</div></div>
     
     <div class="csub">
-      <b> — 6 pts</b>Identifie la figure de style dans chaque cas, en expliquant la différence : a) 'Cette obscure clarte.'  b) 'Il vivait dans le luxe, mais restait profondement malheureux.'
+      <b> — 6 pts</b>Identifie la figure de style dans chaque cas, en expliquant la différence : a) 'Cette obscure clarté.'  b) 'Il vivait dans le luxe, mais restait profondément malheureux.'
       <div class="ans xt">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc3')">📋 Correction </button>
     <div class="cco" id="cc3"><div class="ccoh">✔ Correction — Barème : 3 pts par identification et justification</div><div class="ccob">
-      <span class="l">a) 'Obscure' et 'clarte' sont deux termes directement contradictoires, accoles : c est un oxymore.</span>
-      <span class="l"><span class="hi">b) 'Luxe' et 'malheureux' s opposent dans la même phrase, sans être directement accoles : c est une antithese.</span></span>
+      <span class="l">a) 'Obscure' et 'clarté' sont deux termes directement contradictoires, accolés : c'est un oxymore.</span>
+      <span class="l"><span class="hi">b) 'Luxe' et 'malheureux' s'opposent dans la même phrase, sans être directement accolés : c'est une antithèse.</span></span>
     </div></div>
   </div>
 
@@ -531,8 +531,8 @@ L outil de comparaison 'comme' relie 'ses yeux' (compare) et 'des etoiles' (comp
     </div>
     <button class="btn bc1" onclick="showCorr('cc4')">📋 Correction </button>
     <div class="cco" id="cc4"><div class="ccoh">✔ Correction — Barème : 2 pts identification, 2 pts effet</div><div class="ccob">
-      <span class="l">L attente n a evidemment pas dure litteralement un siecle : c est une exageration volontaire.</span>
-      <span class="l"><span class="hi">C est une hyperbole, qui insiste sur la longueur ressentie de l attente et amplifie l emotion (impatience, frustration) exprimee par le locuteur.</span></span>
+      <span class="l">L'attente n'a évidemment pas dure littéralement un siècle : c'est une exagération volontaire.</span>
+      <span class="l"><span class="hi">C'est une hyperbole, qui insiste sur la longueur ressentie de l'attente et amplifie l'émotion (impatience, frustration) exprimée par le locuteur.</span></span>
     </div></div>
   </div>
 </div>

@@ -228,7 +228,7 @@ function check(id,cor,ex,s){
   const ch=document.getElementsByName(id);let sel=null;
   for(let c of ch)if(c.checked)sel=c.value;
   const r=document.getElementById(id+'-r');
-  if(!sel){r.innerHTML="<span class='bad-l'>&#9888; Choisis une reponse !</span>";r.className='res bad';r.style.display='block';return;}
+  if(!sel){r.innerHTML="<span class='bad-l'>&#9888; Choisis une réponse !</span>";r.className='res bad';r.style.display='block';return;}
   if(ans[id])return;ans[id]=true;tot[s]++;ta++;
   if(sel===cor){sc[s]++;tc2++;r.innerHTML="<span class='ok-l'>&#10004; Correct !</span><div class='expl'>"+ex+"</div>";r.className='res ok';}
   else{r.innerHTML="<span class='bad-l'>&#10008; Incorrect. Consulte la correction.</span><div class='expl'>"+ex+"</div>";r.className='res bad';}
@@ -238,7 +238,7 @@ function checkF(id,cor,ex,s){
   const inp=document.getElementById(id+'-i'),r=document.getElementById(id+'-r');
   const val=inp.value.trim().toLowerCase().replace(/\s+/g,'').replace(/,/g,'.');
   const a=cor.split('|').map(v=>v.trim().toLowerCase().replace(/\s+/g,'').replace(/,/g,'.'));
-  if(!val){r.innerHTML="<span class='bad-l'>&#9888; Ecris ta reponse !</span>";r.className='res bad';r.style.display='block';return;}
+  if(!val){r.innerHTML="<span class='bad-l'>&#9888; Écris ta réponse !</span>";r.className='res bad';r.style.display='block';return;}
   if(ans[id])return;ans[id]=true;tot[s]++;ta++;
   if(a.includes(val)){sc[s]++;tc2++;r.innerHTML="<span class='ok-l'>&#10004; Correct !</span><div class='expl'>"+ex+"</div>";r.className='res ok';}
   else{r.innerHTML="<span class='bad-l'>&#10008; Incorrect. Consulte la correction ci-dessous.</span><div class='expl'>"+ex+"</div>";r.className='res bad';}
@@ -270,7 +270,7 @@ window.onload=()=>showTab('t1');
   <div class="hi">
     <div class="ht">
       <img src="TonCoachScolaire.png" alt="Ton Coach Scolaire">
-      <div class="hbdg">Mathématiques · 3eme</div>
+      <div class="hbdg">Mathématiques · 3ème</div>
       <h1>Racines carrées</h1>
       <p>Définition, calcul et propriétés des racines carrées en troisième</p>
     </div>
@@ -305,11 +305,11 @@ window.onload=()=>showTab('t1');
 
 <div class="sec active" id="s-t1">
   <div class="si"><div class="sico si1">🔢</div>
-  <div class="st"><h2>Les racines carrées : définition et calcul</h2><p>Comprendre ce qu est une racine carrée et savoir la calculer</p></div></div>
+  <div class="st"><h2>Les racines carrées : définition et calcul</h2><p>Comprendre ce qu'est une racine carrée et savoir la calculer</p></div></div>
 
   <div class="cours c1">
-    <div class="clbl">📖 Définition d une racine carrée</div>
-    <p style="font-size:.89rem;margin-bottom:8px">La racine carrée d un nombre positif a est le nombre positif b tel que b multiplié par lui même donne a. On note cela √a = b. Par exemple, la racine carrée de 9 est 3 car 3 × 3 = 9. On ne prend que la racine positive en mathématiques scolaires.</p>
+    <div class="clbl">📖 Définition d'une racine carrée</div>
+    <p style="font-size:.89rem;margin-bottom:8px">La racine carrée d'un nombre positif a est le nombre positif b tel que b multiplié par lui même donne a. On note cela √a = b. Par exemple, la racine carrée de 9 est 3 car 3 × 3 = 9. On ne prend que la racine positive en mathématiques scolaires.</p>
     <span class="form f1">√a = b  signifie  b² = a (avec b ≥ 0)</span>
     <span class="form f1">Les carrés parfaits : 1, 4, 9, 16, 25, 36, 49, 64, 81, 100, ...</span>
     <div class="methode">
@@ -325,7 +325,7 @@ window.onload=()=>showTab('t1');
 √36 : 6 × 6 = 36 donc √36 = 6.
 √50 : 7² = 49 et 8² = 64, donc √50 est entre 7 et 8.
 Avec la calculatrice : √50 ≈ 7,07.</div>
-    <div class="tip"><b>Astuce et piège à éviter</b>La racine carrée n existe pas pour les nombres négatifs dans l ensemble des réels. Attention à ne pas confondre racine carrée et division par deux. Toujours vérifier le résultat en le mettant au carré.</div>
+    <div class="tip"><b>Astuce et piège à éviter</b>La racine carrée n'existe pas pour les nombres négatifs dans l'ensemble des réels. Attention à ne pas confondre racine carrée et division par deux. Toujours vérifier le résultat en le mettant au carré.</div>
   </div>
 
   <div class="pr"><div class="pb"><div class="pf pf1" id="pb-t1"></div></div><div class="pt2" id="pt-t1">0 / 0</div></div>
@@ -373,7 +373,7 @@ Avec la calculatrice : √50 ≈ 7,07.</div>
     <span class="form f2">√(a / b) = √a / √b (pour b &gt; 0)</span>
     <span class="form f2">(√a)² = a</span>
     <div class="methode">
-      <div class="mlbl">🔢 Méthode de simplification d une racine carrée</div>
+      <div class="mlbl">🔢 Méthode de simplification d'une racine carrée</div>
       <ul class="steps">
         <li>Décomposer le nombre sous la racine en facteurs premiers.</li>
         <li>Regrouper les facteurs par paires identiques.</li>
@@ -390,7 +390,7 @@ Avec la calculatrice : √50 ≈ 7,07.</div>
     <div class="ex"><b>Exemple : simplifier √72</b>
 72 = 36 × 2 = 6² × 2.
 Donc √72 = √(6² × 2) = 6√2.</div>
-    <div class="tip"><b>Astuce et piège à éviter</b>On ne peut pas simplifier √(a + b) en √a + √b. C est une erreur fréquente. Toujours factoriser avant de sortir les racines.</div>
+    <div class="tip"><b>Astuce et piège à éviter</b>On ne peut pas simplifier √(a + b) en √a + √b. C'est une erreur fréquente. Toujours factoriser avant de sortir les racines.</div>
   </div>
 
   <div class="pr"><div class="pb"><div class="pf pf2" id="pb-t2"></div></div><div class="pt2" id="pt-t2">0 / 0</div></div>
@@ -432,14 +432,14 @@ Donc √72 = √(6² × 2) = 6√2.</div>
   <div class="si"><div class="sico sip">🧩</div>
   <div class="st"><h2>Problèmes — Contextes variés</h2><p>Appliquer les racines carrées dans des situations concrètes</p></div></div>
 
-  <div class="div">Problème 1 — Aire d un carré</div>
+  <div class="div">Problème 1 — Aire d'un carré</div>
 <div class="exo">
     <div class="exo-hd"> <span class="lvl lm">Intermédiaire</span></div>
     <p>Un carré a une aire de 144 cm². Quelle est la longueur exacte de son côté ?</p>
     <button class="bg btn" onclick="toggle('pb1')">📋 Correction</button>
     <div class="corr" id="pb1">
-      <div class="s">L aire d un carré est égale au côté multiplié par lui même.</div>
-      <div class="s">Si c est le côté, alors c² = 144.</div>
+      <div class="s">L'aire d'un carré est égale au côté multiplié par lui même.</div>
+      <div class="s">Si c'est le côté, alors c² = 144.</div>
       <div class="s">Donc c = √144.</div>
       <div class="s">√144 = 12 car 12 × 12 = 144.</div>
       <div class="s">La longueur du côté est donc <span class="hi">12 cm</span>.</div>
@@ -462,14 +462,14 @@ Donc √72 = √(6² × 2) = 6√2.</div>
 <div class="div">Problème 3 — Simplification dans une expression</div>
 <div class="exo">
     <div class="exo-hd"> <span class="lvl lh">Avancé</span></div>
-    <p>Simplifie l expression √98 + √50 - √18 en écrivant le résultat sous la forme a√b.</p>
+    <p>Simplifie l'expression √98 + √50 - √18 en écrivant le résultat sous la forme a√b.</p>
     <button class="bg btn" onclick="toggle('pb3')">📋 Correction</button>
     <div class="corr" id="pb3">
       <div class="s">On simplifie chaque racine séparément.</div>
       <div class="s">√98 = √(49 × 2) = 7√2.</div>
       <div class="s">√50 = √(25 × 2) = 5√2.</div>
       <div class="s">√18 = √(9 × 2) = 3√2.</div>
-      <div class="s">L expression devient 7√2 + 5√2 - 3√2.</div>
+      <div class="s">L'expression devient 7√2 + 5√2 - 3√2.</div>
       <div class="s">On factorise √2 : (7 + 5 - 3)√2 = 9√2.</div>
       <div class="s">La forme simplifiée est donc <span class="hi">9√2</span>.</div>
     </div>
@@ -477,14 +477,14 @@ Donc √72 = √(6² × 2) = 6√2.</div>
 <div class="div">Problème 4 — Vitesse et physique</div>
 <div class="exo">
     <div class="exo-hd"> <span class="lvl lm">Intermédiaire</span></div>
-    <p>Un objet tombe d une hauteur de 45 mètres. En négligeant les frottements, sa vitesse juste avant l impact est donnée par v = √(2 × 10 × 45). Calcule cette vitesse et arrondis à l entier le plus proche.</p>
+    <p>Un objet tombe d'une hauteur de 45 mètres. En négligeant les frottements, sa vitesse juste avant l'impact est donnée par v = √(2 × 10 × 45). Calcule cette vitesse et arrondis à l'entier le plus proche.</p>
     <button class="bg btn" onclick="toggle('pb4')">📋 Correction</button>
     <div class="corr" id="pb4">
-      <div class="s">On calcule d abord à l intérieur de la racine : 2 × 10 × 45 = 900.</div>
+      <div class="s">On calcule d'abord à l'intérieur de la racine : 2 × 10 × 45 = 900.</div>
       <div class="s">Donc v = √900.</div>
       <div class="s">√900 = 30 car 30 × 30 = 900.</div>
       <div class="s">La vitesse est exactement 30 m/s.</div>
-      <div class="s">Arrondi à l entier le plus proche, la vitesse est <span class="hi">30 m/s</span>.</div>
+      <div class="s">Arrondi à l'entier le plus proche, la vitesse est <span class="hi">30 m/s</span>.</div>
     </div>
   </div>
 </div>
@@ -541,7 +541,7 @@ Donc √72 = √(6² × 2) = 6√2.</div>
     <div class="cehd"><div class="cen cen2">Exercice 3 — Application géométrique</div><div class="cpts cpts2">5 pts</div></div>
     
     <div class="csub">
-      <b> — 5 pts</b>Un triangle rectangle a des côtés de 5 cm et 12 cm. Calcule la longueur de l hypoténuse.
+      <b> — 5 pts</b>Un triangle rectangle a des côtés de 5 cm et 12 cm. Calcule la longueur de l'hypoténuse.
       <div class="ans tall">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc3')">📋 Correction </button>
@@ -549,7 +549,7 @@ Donc √72 = √(6² × 2) = 6√2.</div>
       <span class="l">Par le théorème de Pythagore, hypoténuse² = 5² + 12².</span>
       <span class="l">hypoténuse² = 25 + 144 = 169.</span>
       <span class="l">Donc hypoténuse = √169 = 13 car 13 × 13 = 169.</span>
-      <span class="l">La longueur de l hypoténuse est <span class="hi">13 cm</span>.</span>
+      <span class="l">La longueur de l'hypoténuse est <span class="hi">13 cm</span>.</span>
     </div></div>
   </div>
 

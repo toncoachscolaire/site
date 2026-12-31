@@ -237,7 +237,7 @@ function check(id,cor,ex,s){
   const ch=document.getElementsByName(id);let sel=null;
   for(let c of ch)if(c.checked)sel=c.value;
   const r=document.getElementById(id+'-r');
-  if(!sel){r.innerHTML="<span class='bad-l'>&#9888; Choisis une reponse !</span>";r.className='res bad';r.style.display='block';return;}
+  if(!sel){r.innerHTML="<span class='bad-l'>&#9888; Choisis une réponse !</span>";r.className='res bad';r.style.display='block';return;}
   if(ans[id])return;ans[id]=true;tot[s]++;ta++;
   if(sel===cor){sc[s]++;tc2++;r.innerHTML="<span class='ok-l'>&#10004; Correct !</span><div class='expl'>"+ex+"</div>";r.className='res ok';}
   else{r.innerHTML="<span class='bad-l'>&#10008; Incorrect. Consulte la correction.</span><div class='expl'>"+ex+"</div>";r.className='res bad';}
@@ -247,7 +247,7 @@ function checkF(id,cor,ex,s){
   const inp=document.getElementById(id+'-i'),r=document.getElementById(id+'-r');
   const val=inp.value.trim().toLowerCase().replace(/\s+/g,'').replace(/,/g,'.');
   const a=cor.split('|').map(v=>v.trim().toLowerCase().replace(/\s+/g,'').replace(/,/g,'.'));
-  if(!val){r.innerHTML="<span class='bad-l'>&#9888; Ecris ta reponse !</span>";r.className='res bad';r.style.display='block';return;}
+  if(!val){r.innerHTML="<span class='bad-l'>&#9888; Écris ta réponse !</span>";r.className='res bad';r.style.display='block';return;}
   if(ans[id])return;ans[id]=true;tot[s]++;ta++;
   if(a.includes(val)){sc[s]++;tc2++;r.innerHTML="<span class='ok-l'>&#10004; Correct !</span><div class='expl'>"+ex+"</div>";r.className='res ok';}
   else{r.innerHTML="<span class='bad-l'>&#10008; Incorrect. Consulte la correction ci-dessous.</span><div class='expl'>"+ex+"</div>";r.className='res bad';}
@@ -317,22 +317,22 @@ window.onload=()=>showTab('t1');
 
   <div class="cours c1">
     <div class="clbl">📖 Principe d'un test caractéristique</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Un test caracteristique permet d identifier la presence d un ion dans une solution grace a une reaction chimique produisant un signe observable (le plus souvent un precipite colore, c est-a-dire un solide qui se forme dans le liquide).</p>
-    <div class="pt">"On verse quelques gouttes du reactif dans la solution a tester. Si un precipite de la couleur caracteristique se forme, alors l ion recherche est present dans la solution."</div>
+    <p style="font-size:.89rem;margin-bottom:8px">Un test caractéristique permet d'identifier la présence d'un ion dans une solution grâce à une réaction chimique produisant un signe observable (le plus souvent un précipité coloré, c'est-à-dire un solide qui se forme dans le liquide).</p>
+    <div class="pt">"On verse quelques gouttes du réactif dans la solution à tester. Si un précipité de la couleur caractéristique se forme, alors l'ion recherché est présent dans la solution."</div>
   </div>
 
   <div class="cours c1">
     <div class="clbl">📖 Tests des ions métalliques avec la soude</div>
-    <p style="font-size:.89rem;margin-bottom:8px">La soude (hydroxyde de sodium) est le reactif utilise pour identifier plusieurs ions metalliques positifs. La couleur du precipite forme permet de determiner quel ion est present.</p>
+    <p style="font-size:.89rem;margin-bottom:8px">La soude (hydroxyde de sodium) est le réactif utilisé pour identifier plusieurs ions métalliques positifs. La couleur du précipité forme permet de déterminer quel ion est présent.</p>
     <table class="ctbl">
-      <tr><th>Ion recherche</th><th>Formule</th><th>Couleur du precipite</th></tr>
+      <tr><th>Ion recherché</th><th>Formule</th><th>Couleur du précipité</th></tr>
       <tr><td class="lab">Ion cuivre (II)</td><td>Cu2+</td><td>Bleu</td></tr>
       <tr><td class="lab">Ion fer (II)</td><td>Fe2+</td><td>Vert</td></tr>
       <tr><td class="lab">Ion fer (III)</td><td>Fe3+</td><td>Rouille (orange)</td></tr>
       <tr><td class="lab">Ion zinc (II)</td><td>Zn2+</td><td>Blanc</td></tr>
     </table>
-    <div class="tip"><b>Piège à connaître</b>Le precipite blanc d hydroxyde de zinc se dissout si on ajoute un exces de soude : la solution redevient alors incolore. Ne pas confondre ce cas avec l absence d ion.</div>
-    <div class="pt">"On verse quelques gouttes de soude dans le tube a essais contenant la solution a tester. La formation d un precipite bleu indique la presence d ions cuivre (II)."</div>
+    <div class="tip"><b>Piège à connaître</b>Le précipité blanc d'hydroxyde de zinc se dissout si on ajoute un excès de soude : la solution redevient alors incolore. Ne pas confondre ce cas avec l'absence d'ion.</div>
+    <div class="pt">"On verse quelques gouttes de soude dans le tube à essais contenant la solution à tester. La formation d'un précipité bleu indique la présence d'ions cuivre (II)."</div>
   </div>
 
   <div class="pr"><div class="pb"><div class="pf pf1" id="pb-t1"></div></div><div class="pt2" id="pt-t1">0 / 0</div></div>
@@ -345,7 +345,7 @@ window.onload=()=>showTab('t1');
       <label><input type="radio" name="q11" value="B"> Ion fer (II), Fe2+</label>
       <label><input type="radio" name="q11" value="C"> Ion zinc (II), Zn2+</label>
     </div>
-    <button class="btn b1" onclick="check('q11','A','D apres le tableau des tests caracteristiques, la soude forme un precipite bleu uniquement avec les ions cuivre (II). Le fer (II) donne un precipite vert et le zinc un precipite blanc.','t1')">Vérifier</button>
+    <button class="btn b1" onclick="check('q11','A','D’après le tableau des tests caractéristiques, la soude forme un précipité bleu uniquement avec les ions cuivre (II). Le fer (II) donne un précipité vert et le zinc un précipité blanc.','t1')">Vérifier</button>
     <div class="res" id="q11-r"></div>
   </div>
 <div class="exo">
@@ -356,19 +356,19 @@ window.onload=()=>showTab('t1');
       <label><input type="radio" name="q12" value="B"> Fe3+</label>
       <label><input type="radio" name="q12" value="C"> Fer3</label>
     </div>
-    <button class="btn b1" onclick="check('q12','B','L ion fer (III) a pour formule Fe3+ : le fer a perdu 3 electrons, ce qui lui donne une charge +3. Ne pas confondre avec l ion fer (II), Fe2+, qui a perdu seulement 2 electrons.','t1')">Vérifier</button>
+    <button class="btn b1" onclick="check('q12','B','L’ion fer (III) a pour formule Fe3+ : le fer a perdu 3 électrons, ce qui lui donne une charge +3. Ne pas confondre avec l’ion fer (II), Fe2+, qui a perdu seulement 2 électrons.','t1')">Vérifier</button>
     <div class="res" id="q12-r"></div>
   </div>
 <div class="div">⭐⭐ Intermédiaire</div>
 <div class="exo">
     <div class="exo-hd">Q3 <span class="lvl lm">Intermédiaire</span></div>
-    <div class="ctx">On dispose de trois tubes a essais contenant chacun une solution differente et inconnue. On ajoute de la soude dans chaque tube : le tube A donne un precipite vert, le tube B un precipite bleu, le tube C un precipite rouille.</div>
-    <p>Identifie l'ion metallique present dans chacune des trois solutions, en justifiant ta reponse par la couleur observee.</p>
+    <div class="ctx">On dispose de trois tubes à essais contenant chacun une solution différente et inconnue. On ajoute de la soude dans chaque tube : le tube A donne un précipité vert, le tube B un précipité bleu, le tube C un précipité rouille.</div>
+    <p>Identifie l'ion métallique présent dans chacune des trois solutions, en justifiant ta réponse par la couleur observée.</p>
     <button class="bg btn" onclick="toggle('q13')">📋 Correction</button>
     <div class="corr" id="q13">
-      <div class="s">Tube A : precipite vert avec la soude → cela correspond a l ion fer (II), <span class="hi">Fe2+</span>, d apres le tableau des tests caracteristiques.</div>
-      <div class="s">Tube B : precipite bleu avec la soude → cela correspond a l ion cuivre (II), <span class="hi">Cu2+</span>.</div>
-      <div class="s">Tube C : precipite rouille (orange) avec la soude → cela correspond a l ion fer (III), <span class="hi">Fe3+</span>.</div>
+      <div class="s">Tube A : précipité vert avec la soude → cela correspond à l'ion fer (II), <span class="hi">Fe2+</span>, d'après le tableau des tests caractéristiques.</div>
+      <div class="s">Tube B : précipité bleu avec la soude → cela correspond à l'ion cuivre (II), <span class="hi">Cu2+</span>.</div>
+      <div class="s">Tube C : précipité rouille (orange) avec la soude → cela correspond à l'ion fer (III), <span class="hi">Fe3+</span>.</div>
     </div>
   </div>
 </div>
@@ -380,44 +380,44 @@ window.onload=()=>showTab('t1');
 
   <div class="cours c2">
     <div class="clbl">📖 Test de l'ion chlorure</div>
-    <p style="font-size:.89rem;margin-bottom:8px">L ion chlorure Cl- est identifie a l aide du nitrate d argent.</p>
-    <div class="pt">"On verse quelques gouttes de nitrate d argent dans la solution a tester. Si un precipite blanc se forme et noircit a la lumiere, alors la solution contient des ions chlorure."</div>
+    <p style="font-size:.89rem;margin-bottom:8px">L'ion chlorure Cl- est identifié à l'aide du nitrate d'argent.</p>
+    <div class="pt">"On verse quelques gouttes de nitrate d'argent dans la solution à tester. Si un précipité blanc se forme et noircit à la lumière, alors la solution contient des ions chlorure."</div>
   </div>
 
   <div class="cours c2">
     <div class="clbl">📖 Test de l'ion sulfate</div>
-    <p style="font-size:.89rem;margin-bottom:8px">L ion sulfate SO4 2- est identifie a l aide du chlorure de baryum.</p>
+    <p style="font-size:.89rem;margin-bottom:8px">L'ion sulfate SO4 2- est identifié à l'aide du chlorure de baryum.</p>
     <table class="ctbl">
-      <tr><th>Ion recherche</th><th>Formule</th><th>Reactif</th><th>Observation</th></tr>
-      <tr><td class="lab">Ion chlorure</td><td>Cl-</td><td>Nitrate d argent</td><td>Precipite blanc, noircit a la lumiere</td></tr>
-      <tr><td class="lab">Ion sulfate</td><td>SO4 2-</td><td>Chlorure de baryum</td><td>Precipite blanc</td></tr>
+      <tr><th>Ion recherché</th><th>Formule</th><th>Réactif</th><th>Observation</th></tr>
+      <tr><td class="lab">Ion chlorure</td><td>Cl-</td><td>Nitrate d'argent</td><td>Précipité blanc, noircit à la lumière</td></tr>
+      <tr><td class="lab">Ion sulfate</td><td>SO4 2-</td><td>Chlorure de baryum</td><td>Précipité blanc</td></tr>
     </table>
-    <div class="tip"><b>Comment distinguer les deux précipités blancs</b>Les tests du chlorure et du sulfate donnent tous les deux un precipite blanc, mais avec des reactifs differents. Le precipite du test au nitrate d argent a la particularite de noircir a la lumiere : c est ce qui permet de le distinguer.</div>
-    <div class="pt">"On verse quelques gouttes de chlorure de baryum dans la solution a tester. La formation d un precipite blanc indique la presence d ions sulfate."</div>
+    <div class="tip"><b>Comment distinguer les deux précipités blancs</b>Les tests du chlorure et du sulfate donnent tous les deux un précipité blanc, mais avec des réactifs différents. Le précipité du test au nitrate d'argent a la particularité de noircir à la lumière : c'est ce qui permet de le distinguer.</div>
+    <div class="pt">"On verse quelques gouttes de chlorure de baryum dans la solution à tester. La formation d'un précipité blanc indique la présence d'ions sulfate."</div>
   </div>
 
   <div class="pr"><div class="pb"><div class="pf pf2" id="pb-t2"></div></div><div class="pt2" id="pt-t2">0 / 0</div></div>
   <div class="div">⭐ Facile</div>
 <div class="exo">
     <div class="exo-hd">Q1 <span class="lvl le">Facile</span></div>
-    <p>Quel réactif utilise-t-on pour identifier l'ion chlorure Cl- dans une solution ?</p>
+    <p>Quel réactif utilisé-t-on pour identifier l'ion chlorure Cl- dans une solution ?</p>
     <div class="opts">
       <label><input type="radio" name="q21" value="A"> La soude</label>
       <label><input type="radio" name="q21" value="B"> Le nitrate d'argent</label>
       <label><input type="radio" name="q21" value="C"> Le chlorure de baryum</label>
     </div>
-    <button class="btn b2" onclick="check('q21','B','Le nitrate d argent est le reactif specifique de l ion chlorure : il forme avec lui un precipite blanc qui noircit a la lumiere.','t2')">Vérifier</button>
+    <button class="btn b2" onclick="check('q21','B','Le nitrate d’argent est le réactif spécifique de l’ion chlorure : il forme avec lui un précipité blanc qui noircit à la lumière.','t2')">Vérifier</button>
     <div class="res" id="q21-r"></div>
   </div>
 <div class="div">⭐⭐ Intermédiaire</div>
 <div class="exo">
     <div class="exo-hd">Q2 <span class="lvl lm">Intermédiaire</span></div>
-    <div class="ctx">On verse du nitrate d argent dans un tube a essais contenant une solution inconnue. Un precipite blanc se forme. On laisse le tube a la lumiere pendant quelques minutes.</div>
-    <p>Que doit-on observer si la solution contient bien des ions chlorure ? Quelle serait la conclusion si le precipite ne changeait pas de couleur ?</p>
+    <div class="ctx">On verse du nitrate d'argent dans un tube à essais contenant une solution inconnue. Un précipité blanc se forme. On laisse le tube à la lumière pendant quelques minutes.</div>
+    <p>Que doit-on observer si la solution contient bien des ions chlorure ? Quelle serait la conclusion si le précipité ne changeait pas de couleur ?</p>
     <button class="bg btn" onclick="toggle('q22')">📋 Correction</button>
     <div class="corr" id="q22">
-      <div class="s">Si la solution contient des ions chlorure, le precipite blanc doit <span class="hi">noircir a la lumiere</span> apres quelques minutes.</div>
-      <div class="s">Si le precipite ne change pas de couleur, cela signifierait que le precipite blanc observe n est probablement pas du chlorure d argent, et que la solution ne contient donc pas d ions chlorure (il faudrait alors envisager un autre ion, comme les ions sulfate, et refaire un test au chlorure de baryum pour verifier).</div>
+      <div class="s">Si la solution contient des ions chlorure, le précipité blanc doit <span class="hi">noircir à la lumière</span> après quelques minutes.</div>
+      <div class="s">Si le précipité ne change pas de couleur, cela signifierait que le précipité blanc observé n'est probablement pas du chlorure d'argent, et que la solution ne contient donc pas d'ions chlorure (il faudrait alors envisager un autre ion, comme les ions sulfate, et refaire un test au chlorure de baryum pour vérifier).</div>
     </div>
   </div>
 </div>
@@ -430,12 +430,12 @@ window.onload=()=>showTab('t1');
   <div class="div">Étude 1 — Enquête chimique</div>
 <div class="exo">
     <div class="exo-hd"> <span class="lvl lh">Avancé</span></div>
-    <p>On dispose d'une solution inconnue X. On realise deux tests : le test a la soude donne un precipite rouille, le test au nitrate d argent donne un precipite blanc qui noircit a la lumiere. Quels ions sont presents dans la solution X ? Propose une formule chimique complete pour le compose dissous (en supposant qu il n y a qu un seul cation et qu un seul anion).</p>
+    <p>On dispose d'une solution inconnue X. On réalise deux tests : le test à la soude donne un précipité rouille, le test au nitrate d'argent donne un précipité blanc qui noircit à la lumière. Quels ions sont présents dans la solution X ? Propose une formule chimique complète pour le composé dissous (en supposant qu'il n'y a qu'un seul cation et qu'un seul anion).</p>
     <button class="bg btn" onclick="toggle('pb1')">📋 Correction</button>
     <div class="corr" id="pb1">
-      <div class="s">Le test a la soude donne un precipite rouille : cela indique la presence d ions <span class="hi">fer (III), Fe3+</span>.</div>
-      <div class="s">Le test au nitrate d argent donne un precipite blanc qui noircit a la lumiere : cela indique la presence d ions <span class="hi">chlorure, Cl-</span>.</div>
-      <div class="s">La solution X contient donc des ions Fe3+ et des ions Cl-. Le compose dissous est probablement du <span class="hi">chlorure de fer (III)</span>, de formule FeCl3.</div>
+      <div class="s">Le test à la soude donne un précipité rouille : cela indique la présence d'ions <span class="hi">fer (III), Fe3+</span>.</div>
+      <div class="s">Le test au nitrate d'argent donne un précipité blanc qui noircit à la lumière : cela indique la présence d'ions <span class="hi">chlorure, Cl-</span>.</div>
+      <div class="s">La solution X contient donc des ions Fe3+ et des ions Cl-. Le composé dissous est probablement du <span class="hi">chlorure de fer (III)</span>, de formule FeCl3.</div>
     </div>
   </div>
 </div>

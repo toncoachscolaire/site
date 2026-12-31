@@ -237,7 +237,7 @@ function check(id,cor,ex,s){
   const ch=document.getElementsByName(id);let sel=null;
   for(let c of ch)if(c.checked)sel=c.value;
   const r=document.getElementById(id+'-r');
-  if(!sel){r.innerHTML="<span class='bad-l'>&#9888; Choisis une reponse !</span>";r.className='res bad';r.style.display='block';return;}
+  if(!sel){r.innerHTML="<span class='bad-l'>&#9888; Choisis une réponse !</span>";r.className='res bad';r.style.display='block';return;}
   if(ans[id])return;ans[id]=true;tot[s]++;ta++;
   if(sel===cor){sc[s]++;tc2++;r.innerHTML="<span class='ok-l'>&#10004; Correct !</span><div class='expl'>"+ex+"</div>";r.className='res ok';}
   else{r.innerHTML="<span class='bad-l'>&#10008; Incorrect. Consulte la correction.</span><div class='expl'>"+ex+"</div>";r.className='res bad';}
@@ -247,7 +247,7 @@ function checkF(id,cor,ex,s){
   const inp=document.getElementById(id+'-i'),r=document.getElementById(id+'-r');
   const val=inp.value.trim().toLowerCase().replace(/\s+/g,'').replace(/,/g,'.');
   const a=cor.split('|').map(v=>v.trim().toLowerCase().replace(/\s+/g,'').replace(/,/g,'.'));
-  if(!val){r.innerHTML="<span class='bad-l'>&#9888; Ecris ta reponse !</span>";r.className='res bad';r.style.display='block';return;}
+  if(!val){r.innerHTML="<span class='bad-l'>&#9888; Écris ta réponse !</span>";r.className='res bad';r.style.display='block';return;}
   if(ans[id])return;ans[id]=true;tot[s]++;ta++;
   if(a.includes(val)){sc[s]++;tc2++;r.innerHTML="<span class='ok-l'>&#10004; Correct !</span><div class='expl'>"+ex+"</div>";r.className='res ok';}
   else{r.innerHTML="<span class='bad-l'>&#10008; Incorrect. Consulte la correction ci-dessous.</span><div class='expl'>"+ex+"</div>";r.className='res bad';}
@@ -317,25 +317,25 @@ window.onload=()=>showTab('t1');
 
   <div class="cours c1">
     <div class="clbl">📖 Qu'est-ce qu'une transformation chimique ?</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Une transformation chimique est une transformation au cours de laquelle des especes chimiques disparaissent tandis que d autres, nouvelles, apparaissent. Elle se distingue d une transformation physique (comme la fusion ou l evaporation), qui change seulement l etat ou la forme de la matiere sans creer de nouvelles especes chimiques.</p>
-    <span class="form f1">Reactifs : especes chimiques consommees (presentes au depart, disparaissent)</span>
-    <span class="form f1">Produits : especes chimiques formees (n existaient pas au depart, apparaissent)</span>
-    <div class="tip"><b>Distinguer transformation physique et chimique</b>La dissolution du sel dans l eau n est PAS une transformation chimique : les ions qui composent le sel existaient deja avant, ils se separent simplement au contact de l eau. Une vraie transformation chimique cree de VRAIES nouvelles especes chimiques qui n existaient pas avant.</div>
+    <p style="font-size:.89rem;margin-bottom:8px">Une transformation chimique est une transformation au cours de laquelle des espèces chimiques disparaissent tandis que d'autres, nouvelles, apparaissent. Elle se distingue d'une transformation physique (comme la fusion ou l'évaporation), qui change seulement l'état ou la forme de la matière sans créer de nouvelles espèces chimiques.</p>
+    <span class="form f1">Réactifs : espèces chimiques consommées (présentes au départ, disparaissent)</span>
+    <span class="form f1">Produits : espèces chimiques formées (n'existaient pas au départ, apparaissent)</span>
+    <div class="tip"><b>Distinguer transformation physique et chimique</b>La dissolution du sel dans l'eau n'est PAS une transformation chimique : les ions qui composent le sel existaient déjà avant, ils se séparent simplement au contact de l'eau. Une vraie transformation chimique crée de VRAIES nouvelles espèces chimiques qui n'existaient pas avant.</div>
   </div>
 
   <div class="cours c1">
     <div class="clbl">📖 L'équation de réaction chimique</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Une equation de reaction chimique modelise une transformation chimique de facon symbolique : les reactifs sont ecrits a gauche d une fleche, les produits a droite. La fleche se lit donne ou produit.</p>
-    <span class="form f1">Reactif 1 + Reactif 2 -&gt; Produit 1 + Produit 2  (schema general d une equation de reaction)</span>
+    <p style="font-size:.89rem;margin-bottom:8px">Une équation de réaction chimique modélise une transformation chimique de façon symbolique : les réactifs sont écrits à gauche d'une flèche, les produits à droite. La flèche se lit donne ou produit.</p>
+    <span class="form f1">Réactif 1 + Réactif 2 -&gt; Produit 1 + Produit 2  (schéma général d'une équation de réaction)</span>
     <div class="ex"><b>Exemple résolu : combustion du carbone</b>
-Le carbone brule dans le dioxygene pour former du dioxyde de carbone.
-On ecrit l equation : C + O2 -&gt; CO2
-Le carbone et le dioxygene sont les reactifs (ils disparaissent), le dioxyde de carbone est le produit (il apparait).</div>
+Le carbone brûle dans le dioxygène pour former du dioxyde de carbone.
+On écrit l'équation : C + O2 -&gt; CO2
+Le carbone et le dioxygène sont les réactifs (ils disparaissent), le dioxyde de carbone est le produit (il apparaît).</div>
   </div>
 
   <div class="cours c1">
     <div class="clbl">📖 La combustion, un exemple courant de transformation chimique</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Une combustion est une transformation chimique necessitant un combustible (la matiere qui brule) et un comburant (generalement le dioxygene de l air), ainsi qu une source d energie pour demarrer la reaction (comme une flamme ou une etincelle).</p>
+    <p style="font-size:.89rem;margin-bottom:8px">Une combustion est une transformation chimique nécessitant un combustible (la matière qui brûle) et un comburant (généralement le dioxygène de l'air), ainsi qu'une source d'énergie pour démarrer la réaction (comme une flamme ou une étincelle).</p>
     <table class="ctbl">
       <tr><th>Élément de la combustion</th><th>Rôle</th></tr>
       <tr><td class="lab">Combustible</td><td>La matière qui brûle (ex: bois, méthane, propane)</td></tr>
@@ -354,7 +354,7 @@ Le carbone et le dioxygene sont les reactifs (ils disparaissent), le dioxyde de 
       <label><input type="radio" name="q11" value="B"> Les produits</label>
       <label><input type="radio" name="q11" value="C"> Les catalyseurs</label>
     </div>
-    <button class="btn b1" onclick="check('q11','A','Les reactifs sont les especes chimiques presentes au depart, qui sont consommees (disparaissent) au cours de la reaction.','t1')">Vérifier</button>
+    <button class="btn b1" onclick="check('q11','A','Les réactifs sont les espèces chimiques présentes au départ, qui sont consommées (disparaissent) au cours de la réaction.','t1')">Vérifier</button>
     <div class="res" id="q11-r"></div>
   </div>
 <div class="exo">
@@ -365,7 +365,7 @@ Le carbone et le dioxygene sont les reactifs (ils disparaissent), le dioxyde de 
       <label><input type="radio" name="q12" value="B"> C (carbone)</label>
       <label><input type="radio" name="q12" value="C"> O2 (dioxygène)</label>
     </div>
-    <button class="btn b1" onclick="check('q12','A','Le produit se trouve toujours a droite de la fleche : ici, il s agit du CO2 (dioxyde de carbone), qui apparait suite a la reaction entre le carbone et le dioxygene.','t1')">Vérifier</button>
+    <button class="btn b1" onclick="check('q12','A','Le produit se trouve toujours à droite de la flèche : ici, il s’agit du CO2 (dioxyde de carbone), qui apparaît suite à la réaction entre le carbone et le dioxygène.','t1')">Vérifier</button>
     <div class="res" id="q12-r"></div>
   </div>
 <div class="div">⭐⭐ Intermédiaire</div>
@@ -373,11 +373,11 @@ Le carbone et le dioxygene sont les reactifs (ils disparaissent), le dioxyde de 
     <div class="exo-hd">Q3 <span class="lvl lm">Intermédiaire</span></div>
     <p>La dissolution du sucre dans l'eau est-elle une transformation chimique ?</p>
     <div class="opts">
-      <label><input type="radio" name="q13" value="A"> Non, c est une transformation physique, aucune nouvelle espece chimique n apparait</label>
-      <label><input type="radio" name="q13" value="B"> Oui, le sucre se transforme en une nouvelle espece chimique</label>
-      <label><input type="radio" name="q13" value="C"> Oui, car l eau change de couleur</label>
+      <label><input type="radio" name="q13" value="A"> Non, c'est une transformation physique, aucune nouvelle espèce chimique n'apparaît</label>
+      <label><input type="radio" name="q13" value="B"> Oui, le sucre se transforme en une nouvelle espèce chimique</label>
+      <label><input type="radio" name="q13" value="C"> Oui, car l'eau change de couleur</label>
     </div>
-    <button class="btn b1" onclick="check('q13','A','La dissolution du sucre est une transformation physique : les molecules de sucre se dispersent dans l eau sans qu aucune nouvelle espece chimique n apparaisse. Le sucre existe toujours, juste dissous.','t1')">Vérifier</button>
+    <button class="btn b1" onclick="check('q13','A','La dissolution du sucre est une transformation physique : les molécules de sucre se dispersent dans l’eau sans qu’aucune nouvelle espèce chimique n’apparaisse. Le sucre existe toujours, juste dissous.','t1')">Vérifier</button>
     <div class="res" id="q13-r"></div>
   </div>
 <div class="exo">
@@ -385,8 +385,8 @@ Le carbone et le dioxygene sont les reactifs (ils disparaissent), le dioxyde de 
     <p>Le fer chauffé avec du soufre forme du sulfure de fer. Identifie les réactifs et le produit de cette transformation, en justifiant.</p>
     <button class="bg btn" onclick="toggle('q14')">📋 Correction</button>
     <div class="corr" id="q14">
-      <div class="s">Le fer et le soufre sont presents au depart de la reaction et disparaissent en se combinant : ce sont donc les reactifs.</div>
-      <div class="s"><span class="hi">Le sulfure de fer est une nouvelle espece chimique qui n existait pas avant la reaction, formee a partir du fer et du soufre : c est donc le produit de cette transformation chimique.</span></div>
+      <div class="s">Le fer et le soufre sont présents au départ de la réaction et disparaissent en se combinant : ce sont donc les réactifs.</div>
+      <div class="s"><span class="hi">Le sulfure de fer est une nouvelle espèce chimique qui n'existait pas avant la réaction, formée à partir du fer et du soufre : c'est donc le produit de cette transformation chimique.</span></div>
     </div>
   </div>
 <div class="div">⭐⭐⭐ Avancé</div>
@@ -395,9 +395,9 @@ Le carbone et le dioxygene sont les reactifs (ils disparaissent), le dioxyde de 
     <p>Explique pourquoi un simple mélange d'huile et de vinaigre (qui ne se mélangent pas mais restent côte à côte) n'est ni une transformation physique, ni une transformation chimique.</p>
     <button class="bg btn" onclick="toggle('q15')">📋 Correction</button>
     <div class="corr" id="q15">
-      <div class="s">Une transformation chimique creerait de nouvelles especes chimiques, ce qui n est pas le cas ici : l huile reste de l huile, le vinaigre reste du vinaigre.</div>
-      <div class="s">Une transformation physique changerait l etat ou la forme de la matiere (comme une fusion), ce qui n est pas non plus le cas ici : les deux liquides restent liquides, simplement non melanges.</div>
-      <div class="s"><span class="hi">Il s agit simplement d un melange (les deux especes chimiques restent cote a cote sans interagir ni changer d etat), qui n est ni une transformation physique ni une transformation chimique.</span></div>
+      <div class="s">Une transformation chimique créerait de nouvelles espèces chimiques, ce qui n'est pas le cas ici : l'huile reste de l'huile, le vinaigre reste du vinaigre.</div>
+      <div class="s">Une transformation physique changerait l'état ou la forme de la matière (comme une fusion), ce qui n'est pas non plus le cas ici : les deux liquides restent liquides, simplement non mélangés.</div>
+      <div class="s"><span class="hi">Il s'agit simplement d'un mélange (les deux espèces chimiques restent côte à côte sans interagir ni changer d'état), qui n'est ni une transformation physique ni une transformation chimique.</span></div>
     </div>
   </div>
 </div>
@@ -409,38 +409,38 @@ Le carbone et le dioxygene sont les reactifs (ils disparaissent), le dioxyde de 
 
   <div class="cours c2">
     <div class="clbl">📖 La loi de Lavoisier</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Au cours d une transformation chimique, la masse totale des reactifs consommes est toujours EGALE a la masse totale des produits formes. C est la celebre loi de Lavoisier, souvent resumee par la phrase Rien ne se perd, rien ne se cree, tout se transforme.</p>
-    <span class="form f2">Masse totale des reactifs = Masse totale des produits</span>
-    <div class="tip"><b>Pourquoi la masse se conserve</b>Lors d une reaction chimique, les atomes des reactifs ne disparaissent pas : ils se REARRANGENT simplement pour former de nouvelles molecules (les produits). Comme le nombre total d atomes de chaque type reste identique, la masse totale reste elle aussi identique.</div>
+    <p style="font-size:.89rem;margin-bottom:8px">Au cours d'une transformation chimique, la masse totale des réactifs consommés est toujours ÉGALE à la masse totale des produits formés. C'est la célèbre loi de Lavoisier, souvent résumée par la phrase Rien ne se perd, rien ne se crée, tout se transforme.</p>
+    <span class="form f2">Masse totale des réactifs = Masse totale des produits</span>
+    <div class="tip"><b>Pourquoi la masse se conserve</b>Lors d'une réaction chimique, les atomes des réactifs ne disparaissent pas : ils se RÉARRANGENT simplement pour former de nouvelles molécules (les produits). Comme le nombre total d'atomes de chaque type reste identique, la masse totale reste elle aussi identique.</div>
   </div>
 
   <div class="cours c2">
     <div class="clbl">📖 Utiliser la loi de Lavoisier pour calculer une masse manquante</div>
-    <p style="font-size:.89rem;margin-bottom:8px">La loi de Lavoisier permet de calculer la masse d un reactif ou d un produit inconnu, a partir des masses connues des autres especes chimiques impliquees dans la reaction.</p>
+    <p style="font-size:.89rem;margin-bottom:8px">La loi de Lavoisier permet de calculer la masse d'un réactif ou d'un produit inconnu, à partir des masses connues des autres espèces chimiques impliquées dans la réaction.</p>
     <div class="methode">
       <div class="mlbl">🔢 Méthode pour calculer une masse manquante</div>
       <ul class="steps">
-        <li>Identifier toutes les masses connues des reactifs et des produits de la reaction.</li>
-        <li>Calculer la masse totale des reactifs (somme de toutes les masses de reactifs connues).</li>
-        <li>Calculer la masse totale des produits deja connus.</li>
-        <li>Utiliser l egalite masse des reactifs = masse des produits pour isoler la masse manquante.</li>
+        <li>Identifier toutes les masses connues des réactifs et des produits de la réaction.</li>
+        <li>Calculer la masse totale des réactifs (somme de toutes les masses de réactifs connues).</li>
+        <li>Calculer la masse totale des produits déjà connus.</li>
+        <li>Utiliser l'égalité masse des réactifs = masse des produits pour isoler la masse manquante.</li>
       </ul>
     </div>
     <div class="ex"><b>Exemple résolu : combustion du méthane</b>
-On brule 16 g de methane avec 64 g de dioxygene. On obtient 44 g de dioxyde de carbone.
-Masse totale des reactifs : 16 + 64 = 80 g
-D apres la loi de Lavoisier, masse des produits = 80 g
-Comme on a deja 44 g de CO2, la masse d eau formee est : 80 - 44 = 36 g</div>
+On brûle 16 g de méthane avec 64 g de dioxygène. On obtient 44 g de dioxyde de carbone.
+Masse totale des réactifs : 16 + 64 = 80 g
+D'après la loi de Lavoisier, masse des produits = 80 g
+Comme on a déjà 44 g de CO2, la masse d'eau formée est : 80 - 44 = 36 g</div>
   </div>
 
   <div class="cours c2">
     <div class="clbl">📖 Équilibrer une équation de réaction</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Pour qu une equation de reaction respecte la conservation des atomes (et donc de la masse), il faut parfois ajouter des coefficients devant les formules chimiques, afin d avoir le meme nombre de chaque type d atome de part et d autre de la fleche.</p>
+    <p style="font-size:.89rem;margin-bottom:8px">Pour qu'une équation de réaction respecte la conservation des atomes (et donc de la masse), il faut parfois ajouter des coefficients devant les formules chimiques, afin d'avoir le même nombre de chaque type d'atome de part et d'autre de la flèche.</p>
     <div class="ex"><b>Exemple résolu : équation équilibrée du propane</b>
-Equation du propane : C3H8 + 5 O2 -&gt; 3 CO2 + 4 H2O
-Verification carbone : 3 (gauche) = 3×1 = 3 (droite)
-Verification hydrogene : 8 (gauche) = 4×2 = 8 (droite)
-Verification oxygene : 5×2=10 (gauche) = 3×2+4×1=10 (droite)</div>
+Équation du propane : C3H8 + 5 O2 -&gt; 3 CO2 + 4 H2O
+Vérification carbone : 3 (gauche) = 3×1 = 3 (droite)
+Vérification hydrogène : 8 (gauche) = 4×2 = 8 (droite)
+Vérification oxygène : 5×2=10 (gauche) = 3×2+4×1=10 (droite)</div>
   </div>
 
   <div class="pr"><div class="pb"><div class="pf pf2" id="pb-t2"></div></div><div class="pt2" id="pt-t2">0 / 0</div></div>
@@ -449,11 +449,11 @@ Verification oxygene : 5×2=10 (gauche) = 3×2+4×1=10 (droite)</div>
     <div class="exo-hd">Q1 <span class="lvl le">Facile</span></div>
     <p>Que dit la loi de Lavoisier concernant la masse lors d'une transformation chimique ?</p>
     <div class="opts">
-      <label><input type="radio" name="q21" value="A"> La masse des reactifs est egale a la masse des produits</label>
-      <label><input type="radio" name="q21" value="B"> La masse des produits est toujours superieure a celle des reactifs</label>
-      <label><input type="radio" name="q21" value="C"> La masse disparait partiellement pendant la reaction</label>
+      <label><input type="radio" name="q21" value="A"> La masse des réactifs est égale à la masse des produits</label>
+      <label><input type="radio" name="q21" value="B"> La masse des produits est toujours supérieure à celle des réactifs</label>
+      <label><input type="radio" name="q21" value="C"> La masse disparaît partiellement pendant la réaction</label>
     </div>
-    <button class="btn b2" onclick="check('q21','A','La loi de Lavoisier etablit que la masse totale des reactifs consommes est toujours egale a la masse totale des produits formes.','t2')">Vérifier</button>
+    <button class="btn b2" onclick="check('q21','A','La loi de Lavoisier établit que la masse totale des réactifs consommés est toujours égale à la masse totale des produits formés.','t2')">Vérifier</button>
     <div class="res" id="q21-r"></div>
   </div>
 <div class="div">⭐⭐ Intermédiaire</div>
@@ -461,7 +461,7 @@ Verification oxygene : 5×2=10 (gauche) = 3×2+4×1=10 (droite)</div>
     <div class="exo-hd">Q2 <span class="lvl lm">Intermédiaire</span></div>
     <p>On mélange 20 g de réactif A avec 15 g de réactif B, qui réagissent complètement pour former uniquement un produit C. Calcule la masse de produit C formée, en grammes.</p>
     <input class="fi" id="q22-i" placeholder="Ta réponse…">
-    <button class="btn b2" onclick="checkF('q22','35','D apres la loi de Lavoisier, la masse des produits est egale a la masse des reactifs : 20 + 15 = 35 g.','t2')">Vérifier</button>
+    <button class="btn b2" onclick="checkF('q22','35','D’après la loi de Lavoisier, la masse des produits est égale à la masse des réactifs : 20 + 15 = 35 g.','t2')">Vérifier</button>
     <div class="res" id="q22-r"></div>
   </div>
 <div class="div">⭐⭐⭐ Avancé</div>
@@ -470,10 +470,10 @@ Verification oxygene : 5×2=10 (gauche) = 3×2+4×1=10 (droite)</div>
     <p>On brûle 15 g de propane avec 54,55 g de dioxygène. Il ne reste plus de propane ni de dioxygène à la fin. Sachant qu'il se forme 24,55 g d'eau, calcule la masse de dioxyde de carbone formée, en détaillant ta méthode.</p>
     <button class="bg btn" onclick="toggle('q23')">📋 Correction</button>
     <div class="corr" id="q23">
-      <div class="s">On calcule d abord la masse totale des reactifs consommes : 15 + 54,55 = 69,55 g.</div>
-      <div class="s">D apres la loi de Lavoisier, la masse totale des produits formes est egale a cette valeur : 69,55 g.</div>
-      <div class="s">On isole la masse de dioxyde de carbone : masse CO2 = masse totale des produits - masse d eau = 69,55 - 24,55.</div>
-      <div class="s"><span class="hi">La masse de dioxyde de carbone formee est de 45 g.</span></div>
+      <div class="s">On calcule d'abord la masse totale des réactifs consommés : 15 + 54,55 = 69,55 g.</div>
+      <div class="s">D'après la loi de Lavoisier, la masse totale des produits formés est égale à cette valeur : 69,55 g.</div>
+      <div class="s">On isole la masse de dioxyde de carbone : masse CO2 = masse totale des produits - masse d'eau = 69,55 - 24,55.</div>
+      <div class="s"><span class="hi">La masse de dioxyde de carbone formée est de 45 g.</span></div>
     </div>
   </div>
 </div>
@@ -489,8 +489,8 @@ Verification oxygene : 5×2=10 (gauche) = 3×2+4×1=10 (droite)</div>
     <p>Une bougie brûle dans l'air. On observe que sa masse diminue au fil du temps. Explique ce phénomène en utilisant la loi de Lavoisier, en précisant où va la matière disparue.</p>
     <button class="bg btn" onclick="toggle('pb1')">📋 Correction</button>
     <div class="corr" id="pb1">
-      <div class="s">La combustion de la bougie est une transformation chimique : la cire (combustible) reagit avec le dioxygene de l air (comburant).</div>
-      <div class="s"><span class="hi">D apres la loi de Lavoisier, la matiere ne disparait pas vraiment : elle se transforme en produits gazeux (principalement du dioxyde de carbone et de l eau sous forme de vapeur), qui s echappent dans l air et ne sont donc plus visibles ni pesables avec la bougie. C est pourquoi la masse VISIBLE de la bougie diminue, alors que la masse totale (bougie + gaz forme) reste conservee.</span></div>
+      <div class="s">La combustion de la bougie est une transformation chimique : la cire (combustible) réagit avec le dioxygène de l'air (comburant).</div>
+      <div class="s"><span class="hi">D'après la loi de Lavoisier, la matière ne disparaît pas vraiment : elle se transforme en produits gazeux (principalement du dioxyde de carbone et de l'eau sous forme de vapeur), qui s'échappent dans l'air et ne sont donc plus visibles ni pesables avec la bougie. C'est pourquoi la masse VISIBLE de la bougie diminue, alors que la masse totale (bougie + gaz forme) reste conservée.</span></div>
     </div>
   </div>
 <div class="div">Étude 2 — Réaction complète sans reste</div>
@@ -499,8 +499,8 @@ Verification oxygene : 5×2=10 (gauche) = 3×2+4×1=10 (droite)</div>
     <p>On mélange 8 g d'un réactif X avec 12 g d'un réactif Y. La réaction est totale (aucun réactif ne reste à la fin) et forme deux produits, Z et W. Sachant que la masse de Z formée est de 14 g, calcule la masse de W formée.</p>
     <button class="bg btn" onclick="toggle('pb2')">📋 Correction</button>
     <div class="corr" id="pb2">
-      <div class="s">On calcule la masse totale des reactifs : 8 + 12 = 20 g.</div>
-      <div class="s">D apres la loi de Lavoisier, la masse totale des produits est egale a cette valeur : 20 g.</div>
+      <div class="s">On calcule la masse totale des réactifs : 8 + 12 = 20 g.</div>
+      <div class="s">D'après la loi de Lavoisier, la masse totale des produits est égale à cette valeur : 20 g.</div>
       <div class="s"><span class="hi">On isole la masse de W : masse W = masse totale des produits - masse de Z = 20 - 14 = 6 g.</span></div>
     </div>
   </div>
@@ -510,20 +510,20 @@ Verification oxygene : 5×2=10 (gauche) = 3×2+4×1=10 (droite)</div>
     <p>La combustion complète du méthane (CH4) dans le dioxygène (O2) produit du dioxyde de carbone (CO2) et de l'eau (H2O). L'équation non équilibrée est : CH4 + O2 → CO2 + H2O. Vérifie si cette équation, écrite sous la forme CH4 + 2 O2 → CO2 + 2 H2O, est bien équilibrée, en comptant les atomes de chaque type.</p>
     <button class="bg btn" onclick="toggle('pb3')">📋 Correction</button>
     <div class="corr" id="pb3">
-      <div class="s">On compte les atomes de carbone : 1 a gauche (dans CH4), 1 a droite (dans CO2). Egalite verifiee.</div>
-      <div class="s">On compte les atomes d hydrogene : 4 a gauche (dans CH4), 2×2=4 a droite (dans 2 H2O). Egalite verifiee.</div>
-      <div class="s">On compte les atomes d oxygene : 2×2=4 a gauche (dans 2 O2), 2+2×1=4 a droite (2 dans CO2, 2 dans 2 H2O). Egalite verifiee.</div>
-      <div class="s"><span class="hi">L equation CH4 + 2 O2 -> CO2 + 2 H2O est bien equilibree : le meme nombre de chaque type d atome se retrouve de part et d autre de la fleche.</span></div>
+      <div class="s">On compte les atomes de carbone : 1 à gauche (dans CH4), 1 à droite (dans CO2). Égalité vérifiée.</div>
+      <div class="s">On compte les atomes d'hydrogène : 4 à gauche (dans CH4), 2×2=4 à droite (dans 2 H2O). Égalité vérifiée.</div>
+      <div class="s">On compte les atomes d'oxygène : 2×2=4 à gauche (dans 2 O2), 2+2×1=4 à droite (2 dans CO2, 2 dans 2 H2O). Égalité vérifiée.</div>
+      <div class="s"><span class="hi">L'équation CH4 + 2 O2 -> CO2 + 2 H2O est bien équilibrée : le même nombre de chaque type d'atome se retrouve de part et d'autre de la flèche.</span></div>
     </div>
   </div>
 <div class="div">Étude 4 — Analyser une expérience en vase clos</div>
 <div class="exo">
     <div class="exo-hd"> <span class="lvl lh">Avancé</span></div>
-    <p>Un chimiste réalise une réaction chimique dans un récipient fermé hermétiquement (aucun échange de matière avec l extérieur), et pèse le récipient avant et après la réaction. Prédit le résultat de cette pesée, en justifiant avec la loi de Lavoisier.</p>
+    <p>Un chimiste réalise une réaction chimique dans un récipient fermé hermétiquement (aucun échange de matière avec l'extérieur), et pèse le récipient avant et après la réaction. Prédit le résultat de cette pesée, en justifiant avec la loi de Lavoisier.</p>
     <button class="bg btn" onclick="toggle('pb4')">📋 Correction</button>
     <div class="corr" id="pb4">
-      <div class="s">La loi de Lavoisier affirme que la masse totale se conserve au cours d une transformation chimique : les atomes des reactifs se rearrangent simplement pour former les produits, sans disparaitre ni apparaitre.</div>
-      <div class="s"><span class="hi">Comme le recipient est ferme hermetiquement, aucune matiere ne peut entrer ni sortir pendant la reaction. La masse mesuree avant et apres la reaction devrait donc etre EXACTEMENT IDENTIQUE, ce qui confirme experimentalement la loi de Lavoisier (contrairement a une combustion a l air libre, ou les gaz produits s echappent et rendent la conservation de la masse moins visible directement).</span></div>
+      <div class="s">La loi de Lavoisier affirme que la masse totale se conserve au cours d'une transformation chimique : les atomes des réactifs se réarrangent simplement pour former les produits, sans disparaître ni apparaître.</div>
+      <div class="s"><span class="hi">Comme le récipient est fermé hermétiquement, aucune matière ne peut entrer ni sortir pendant la réaction. La masse mesurée avant et après la réaction devrait donc être EXACTEMENT IDENTIQUE, ce qui confirme expérimentalement la loi de Lavoisier (contrairement à une combustion à l'air libre, où les gaz produits s'échappent et rendent la conservation de la masse moins visible directement).</span></div>
     </div>
   </div>
 </div>
@@ -549,13 +549,13 @@ Verification oxygene : 5×2=10 (gauche) = 3×2+4×1=10 (droite)</div>
     <div class="cehd"><div class="cen cen2">Exercice 1 — Vocabulaire</div><div class="cpts cpts2">4 pts</div></div>
     
     <div class="csub">
-      <b> — 4 pts</b>Definis les termes reactifs et produits dans le cadre d une transformation chimique.
+      <b> — 4 pts</b>Définis les termes réactifs et produits dans le cadre d'une transformation chimique.
       <div class="ans tall">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc1')">📋 Correction </button>
-    <div class="cco" id="cc1"><div class="ccoh">✔ Correction — Barème : 2 pts par definition correcte</div><div class="ccob">
-      <span class="l">Les reactifs sont les especes chimiques presentes au depart de la reaction, qui sont consommees (disparaissent).</span>
-      <span class="l"><span class="hi">Les produits sont les nouvelles especes chimiques formees au cours de la reaction (elles n existaient pas avant).</span></span>
+    <div class="cco" id="cc1"><div class="ccoh">✔ Correction — Barème : 2 pts par définition correcte</div><div class="ccob">
+      <span class="l">Les réactifs sont les espèces chimiques présentes au départ de la réaction, qui sont consommées (disparaissent).</span>
+      <span class="l"><span class="hi">Les produits sont les nouvelles espèces chimiques formées au cours de la réaction (elles n'existaient pas avant).</span></span>
     </div></div>
   </div>
 
@@ -563,12 +563,12 @@ Verification oxygene : 5×2=10 (gauche) = 3×2+4×1=10 (droite)</div>
     <div class="cehd"><div class="cen cen2">Exercice 2 — Loi de Lavoisier</div><div class="cpts cpts2">5 pts</div></div>
     
     <div class="csub">
-      <b> — 5 pts</b>Enonce la loi de Lavoisier, puis calcule la masse de produits formes si l on melange 30 g d un reactif avec 45 g d un autre reactif, la reaction etant totale.
+      <b> — 5 pts</b>Énoncé la loi de Lavoisier, puis calcule la masse de produits formés si l'on mélange 30 g d'un réactif avec 45 g d'un autre réactif, la réaction étant totale.
       <div class="ans tall">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc2')">📋 Correction </button>
-    <div class="cco" id="cc2"><div class="ccoh">✔ Correction — Barème : 2 pts enonce de la loi, 3 pts calcul</div><div class="ccob">
-      <span class="l">La loi de Lavoisier enonce que la masse totale des reactifs consommes est egale a la masse totale des produits formes.</span>
+    <div class="cco" id="cc2"><div class="ccoh">✔ Correction — Barème : 2 pts énoncé de la loi, 3 pts calcul</div><div class="ccob">
+      <span class="l">La loi de Lavoisier énonce que la masse totale des réactifs consommés est égale à la masse totale des produits formés.</span>
       <span class="l"><span class="hi">On calcule : masse des produits = 30 + 45 = 75 g.</span></span>
     </div></div>
   </div>
@@ -577,14 +577,14 @@ Verification oxygene : 5×2=10 (gauche) = 3×2+4×1=10 (droite)</div>
     <div class="cehd"><div class="cen cen2">Exercice 3 — Calcul de masse manquante</div><div class="cpts cpts2">6 pts</div></div>
     
     <div class="csub">
-      <b> — 6 pts</b>On brule 12 g d un combustible avec 40 g de dioxygene. Il se forme 33 g de dioxyde de carbone. Calcule la masse d eau formee lors de cette combustion.
+      <b> — 6 pts</b>On brûle 12 g d'un combustible avec 40 g de dioxygène. Il se forme 33 g de dioxyde de carbone. Calcule la masse d'eau formée lors de cette combustion.
       <div class="ans xt">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc3')">📋 Correction </button>
-    <div class="cco" id="cc3"><div class="ccoh">✔ Correction — Barème : 2 pts masse totale reactifs, 2 pts application loi Lavoisier, 2 pts calcul final</div><div class="ccob">
-      <span class="l">On calcule la masse totale des reactifs : 12 + 40 = 52 g.</span>
-      <span class="l">D apres la loi de Lavoisier, la masse totale des produits est egale a 52 g.</span>
-      <span class="l"><span class="hi">On isole la masse d eau : masse eau = 52 - 33 = 19 g.</span></span>
+    <div class="cco" id="cc3"><div class="ccoh">✔ Correction — Barème : 2 pts masse totale réactifs, 2 pts application loi Lavoisier, 2 pts calcul final</div><div class="ccob">
+      <span class="l">On calcule la masse totale des réactifs : 12 + 40 = 52 g.</span>
+      <span class="l">D'après la loi de Lavoisier, la masse totale des produits est égale à 52 g.</span>
+      <span class="l"><span class="hi">On isole la masse d'eau : masse eau = 52 - 33 = 19 g.</span></span>
     </div></div>
   </div>
 
@@ -592,13 +592,13 @@ Verification oxygene : 5×2=10 (gauche) = 3×2+4×1=10 (droite)</div>
     <div class="cehd"><div class="cen cen2">Exercice 4 — Équilibrage d'équation</div><div class="cpts cpts2">5 pts</div></div>
     
     <div class="csub">
-      <b> — 5 pts</b>Verifie si l equation 2 H2 + O2 -> 2 H2O est bien equilibree, en comptant les atomes d hydrogene et d oxygene de chaque cote.
+      <b> — 5 pts</b>Vérifie si l'équation 2 H2 + O2 -> 2 H2O est bien équilibrée, en comptant les atomes d'hydrogène et d'oxygène de chaque côté.
       <div class="ans tall">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc4')">📋 Correction </button>
-    <div class="cco" id="cc4"><div class="ccoh">✔ Correction — Barème : 2 pts comptage hydrogene, 3 pts comptage oxygene et conclusion</div><div class="ccob">
-      <span class="l">Atomes d hydrogene : 2×2=4 a gauche (dans 2 H2), 2×2=4 a droite (dans 2 H2O). Egalite verifiee.</span>
-      <span class="l"><span class="hi">Atomes d oxygene : 2 a gauche (dans O2), 2×1=2 a droite (dans 2 H2O). Egalite verifiee. L equation est donc bien equilibree.</span></span>
+    <div class="cco" id="cc4"><div class="ccoh">✔ Correction — Barème : 2 pts comptage hydrogène, 3 pts comptage oxygène et conclusion</div><div class="ccob">
+      <span class="l">Atomes d'hydrogène : 2×2=4 à gauche (dans 2 H2), 2×2=4 à droite (dans 2 H2O). Égalité vérifiée.</span>
+      <span class="l"><span class="hi">Atomes d'oxygène : 2 à gauche (dans O2), 2×1=2 à droite (dans 2 H2O). Égalité vérifiée. L'équation est donc bien équilibrée.</span></span>
     </div></div>
   </div>
 </div>

@@ -228,7 +228,7 @@ function check(id,cor,ex,s){
   const ch=document.getElementsByName(id);let sel=null;
   for(let c of ch)if(c.checked)sel=c.value;
   const r=document.getElementById(id+'-r');
-  if(!sel){r.innerHTML="<span class='bad-l'>&#9888; Choisis une reponse !</span>";r.className='res bad';r.style.display='block';return;}
+  if(!sel){r.innerHTML="<span class='bad-l'>&#9888; Choisis une réponse !</span>";r.className='res bad';r.style.display='block';return;}
   if(ans[id])return;ans[id]=true;tot[s]++;ta++;
   if(sel===cor){sc[s]++;tc2++;r.innerHTML="<span class='ok-l'>&#10004; Correct !</span><div class='expl'>"+ex+"</div>";r.className='res ok';}
   else{r.innerHTML="<span class='bad-l'>&#10008; Incorrect. Consulte la correction.</span><div class='expl'>"+ex+"</div>";r.className='res bad';}
@@ -238,7 +238,7 @@ function checkF(id,cor,ex,s){
   const inp=document.getElementById(id+'-i'),r=document.getElementById(id+'-r');
   const val=inp.value.trim().toLowerCase().replace(/\s+/g,'').replace(/,/g,'.');
   const a=cor.split('|').map(v=>v.trim().toLowerCase().replace(/\s+/g,'').replace(/,/g,'.'));
-  if(!val){r.innerHTML="<span class='bad-l'>&#9888; Ecris ta reponse !</span>";r.className='res bad';r.style.display='block';return;}
+  if(!val){r.innerHTML="<span class='bad-l'>&#9888; Écris ta réponse !</span>";r.className='res bad';r.style.display='block';return;}
   if(ans[id])return;ans[id]=true;tot[s]++;ta++;
   if(a.includes(val)){sc[s]++;tc2++;r.innerHTML="<span class='ok-l'>&#10004; Correct !</span><div class='expl'>"+ex+"</div>";r.className='res ok';}
   else{r.innerHTML="<span class='bad-l'>&#10008; Incorrect. Consulte la correction ci-dessous.</span><div class='expl'>"+ex+"</div>";r.className='res bad';}
@@ -309,21 +309,21 @@ window.onload=()=>showTab('t1');
 
   <div class="cours c1">
     <div class="clbl">📖 Qu'est-ce que le PGCD ?</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Le PGCD (Plus Grand Commun Diviseur) de deux nombres entiers est le plus grand nombre entier qui divise a la fois ces deux nombres, sans reste. Par exemple, les diviseurs communs de 12 et 18 sont 1, 2, 3 et 6 : le PGCD de 12 et 18 est donc 6.</p>
-    <span class="form f1">PGCD(a, b) = le plus grand entier qui divise a la fois a et b</span>
-    <div class="tip"><b>Cas particulier utile</b>Si un nombre divise l autre (par exemple 4 et 12), alors le PGCD est le plus petit des deux nombres. Ici, PGCD(4, 12) = 4.</div>
+    <p style="font-size:.89rem;margin-bottom:8px">Le PGCD (Plus Grand Commun Diviseur) de deux nombres entiers est le plus grand nombre entier qui divise à la fois ces deux nombres, sans reste. Par exemple, les diviseurs communs de 12 et 18 sont 1, 2, 3 et 6 : le PGCD de 12 et 18 est donc 6.</p>
+    <span class="form f1">PGCD(a, b) = le plus grand entier qui divise à la fois a et b</span>
+    <div class="tip"><b>Cas particulier utile</b>Si un nombre divise l'autre (par exemple 4 et 12), alors le PGCD est le plus petit des deux nombres. Ici, PGCD(4, 12) = 4.</div>
   </div>
 
   <div class="cours c1">
     <div class="clbl">📖 L'algorithme d'Euclide</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Pour calculer le PGCD de deux grands nombres sans chercher tous leurs diviseurs, on utilise une methode efficace appelee l algorithme d Euclide, basee sur des divisions euclidiennes successives.</p>
+    <p style="font-size:.89rem;margin-bottom:8px">Pour calculer le PGCD de deux grands nombres sans chercher tous leurs diviseurs, on utilise une méthode efficace appelée l'algorithme d'Euclide, basée sur des divisions euclidiennes successives.</p>
     <div class="methode">
       <div class="mlbl">🔢 Méthode de l'algorithme d'Euclide</div>
       <ul class="steps">
         <li>Effectuer la division euclidienne du plus grand nombre par le plus petit, et noter le reste obtenu.</li>
-        <li>Si le reste est nul, le PGCD est le diviseur utilise dans cette derniere division.</li>
-        <li>Si le reste n est pas nul, recommencer la division euclidienne en prenant l ancien diviseur comme nouveau dividende, et le reste comme nouveau diviseur.</li>
-        <li>Repeter ce procede jusqu a obtenir un reste nul : le PGCD est alors le dernier diviseur non nul utilise.</li>
+        <li>Si le reste est nul, le PGCD est le diviseur utilisé dans cette dernière division.</li>
+        <li>Si le reste n'est pas nul, recommencer la division euclidienne en prenant l'ancien diviseur comme nouveau dividende, et le reste comme nouveau diviseur.</li>
+        <li>Répéter ce procédé jusqu'à obtenir un reste nul : le PGCD est alors le dernier diviseur non nul utilisé.</li>
       </ul>
     </div>
     <table class="ctbl">
@@ -335,8 +335,8 @@ window.onload=()=>showTab('t1');
     <div class="ex"><b>Exemple résolu : PGCD(126, 90) par l'algorithme d'Euclide</b>
 126 = 90 x 1 + 36 (reste 36, non nul, on continue)
 90 = 36 x 2 + 18 (reste 18, non nul, on continue)
-36 = 18 x 2 + 0 (reste nul : on s arrete)
-Le PGCD(126, 90) est le dernier diviseur utilise, soit 18.</div>
+36 = 18 x 2 + 0 (reste nul : on s'arrête)
+Le PGCD(126, 90) est le dernier diviseur utilisé, soit 18.</div>
   </div>
 
   <div class="pr"><div class="pb"><div class="pf pf1" id="pb-t1"></div></div><div class="pt2" id="pt-t1">0 / 0</div></div>
@@ -349,25 +349,25 @@ Le PGCD(126, 90) est le dernier diviseur utilise, soit 18.</div>
       <label><input type="radio" name="q11" value="B"> 12</label>
       <label><input type="radio" name="q11" value="C"> 48</label>
     </div>
-    <button class="btn b1" onclick="check('q11','A','Quand un nombre divise l autre, le PGCD est le plus petit des deux nombres. Comme 4 divise 12 (12 = 4 x 3), le PGCD(4, 12) est 4.','t1')">Vérifier</button>
+    <button class="btn b1" onclick="check('q11','A','Quand un nombre divise l’autre, le PGCD est le plus petit des deux nombres. Comme 4 divise 12 (12 = 4 x 3), le PGCD(4, 12) est 4.','t1')">Vérifier</button>
     <div class="res" id="q11-r"></div>
   </div>
 <div class="div">⭐⭐ Intermédiaire</div>
 <div class="exo">
     <div class="exo-hd">Q2 <span class="lvl lm">Intermédiaire</span></div>
-    <p>Calcule le PGCD de 84 et 126 en utilisant l algorithme d Euclide. Donne uniquement le resultat.</p>
+    <p>Calcule le PGCD de 84 et 126 en utilisant l'algorithme d'Euclide. Donne uniquement le résultat.</p>
     <input class="fi" id="q12-i" placeholder="Ta réponse…">
-    <button class="btn b1" onclick="checkF('q12','42','En appliquant l algorithme d Euclide : 126 = 84 x 1 + 42, puis 84 = 42 x 2 + 0. Le reste est nul, donc le PGCD(84, 126) est 42.','t1')">Vérifier</button>
+    <button class="btn b1" onclick="checkF('q12','42','En appliquant l’algorithme d’Euclide : 126 = 84 x 1 + 42, puis 84 = 42 x 2 + 0. Le reste est nul, donc le PGCD(84, 126) est 42.','t1')">Vérifier</button>
     <div class="res" id="q12-r"></div>
   </div>
 <div class="exo">
     <div class="exo-hd">Q3 <span class="lvl lm">Intermédiaire</span></div>
-    <p>Calcule le PGCD de 48 et 36 en detaillant chaque etape de l algorithme d Euclide.</p>
+    <p>Calcule le PGCD de 48 et 36 en détaillant chaque étape de l'algorithme d'Euclide.</p>
     <button class="bg btn" onclick="toggle('q13')">📋 Correction</button>
     <div class="corr" id="q13">
-      <div class="s">On effectue la premiere division euclidienne : 48 = 36 x 1 + 12 (reste 12, non nul, on continue).</div>
-      <div class="s">On effectue la division suivante en prenant l ancien diviseur (36) comme nouveau dividende, et le reste (12) comme nouveau diviseur : 36 = 12 x 3 + 0 (reste nul, on s arrete).</div>
-      <div class="s"><span class="hi">Le PGCD(48, 36) est le dernier diviseur non nul utilise, soit 12.</span></div>
+      <div class="s">On effectue la première division euclidienne : 48 = 36 x 1 + 12 (reste 12, non nul, on continue).</div>
+      <div class="s">On effectue la division suivante en prenant l'ancien diviseur (36) comme nouveau dividende, et le reste (12) comme nouveau diviseur : 36 = 12 x 3 + 0 (reste nul, on s'arrête).</div>
+      <div class="s"><span class="hi">Le PGCD(48, 36) est le dernier diviseur non nul utilisé, soit 12.</span></div>
     </div>
   </div>
 </div>
@@ -379,23 +379,23 @@ Le PGCD(126, 90) est le dernier diviseur utilise, soit 18.</div>
 
   <div class="cours c2">
     <div class="clbl">📖 Qu'est-ce qu'une fraction irréductible ?</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Une fraction est dite irreductible lorsqu il est impossible de la simplifier davantage, c est-a-dire lorsque son numerateur et son denominateur n ont plus aucun diviseur commun autre que 1. Pour rendre une fraction irreductible, on divise le numerateur et le denominateur par leur PGCD.</p>
-    <span class="form f2">Fraction irreductible de a/b = (a divise par PGCD(a,b)) / (b divise par PGCD(a,b))</span>
+    <p style="font-size:.89rem;margin-bottom:8px">Une fraction est dite irréductible lorsqu'il est impossible de la simplifier davantage, c'est-à-dire lorsque son numérateur et son dénominateur n'ont plus aucun diviseur commun autre que 1. Pour rendre une fraction irréductible, on divise le numérateur et le dénominateur par leur PGCD.</p>
+    <span class="form f2">Fraction irréductible de a/b = (a divisé par PGCD(a,b)) / (b divisé par PGCD(a,b))</span>
     <div class="methode">
       <div class="mlbl">🔢 Méthode pour rendre une fraction irréductible</div>
       <ul class="steps">
-        <li>Calculer le PGCD du numerateur et du denominateur de la fraction, en utilisant l algorithme d Euclide si les nombres sont grands.</li>
-        <li>Diviser le numerateur par ce PGCD pour obtenir le nouveau numerateur.</li>
-        <li>Diviser le denominateur par ce meme PGCD pour obtenir le nouveau denominateur.</li>
-        <li>Verifier que la fraction obtenue est bien irreductible : le PGCD du nouveau numerateur et du nouveau denominateur doit valoir 1.</li>
+        <li>Calculer le PGCD du numérateur et du dénominateur de la fraction, en utilisant l'algorithme d'Euclide si les nombres sont grands.</li>
+        <li>Diviser le numérateur par ce PGCD pour obtenir le nouveau numérateur.</li>
+        <li>Diviser le dénominateur par ce même PGCD pour obtenir le nouveau dénominateur.</li>
+        <li>Vérifier que la fraction obtenue est bien irréductible : le PGCD du nouveau numérateur et du nouveau dénominateur doit valoir 1.</li>
       </ul>
     </div>
     <div class="ex"><b>Exemple résolu : rendre 126/90 irréductible</b>
-On a calcule precedemment que PGCD(126, 90) = 18.
-On divise le numerateur par 18 : 126 / 18 = 7.
-On divise le denominateur par 18 : 90 / 18 = 5.
-La fraction irreductible est donc 7/5.</div>
-    <div class="tip"><b>Vérifier son résultat</b>Une fois la fraction simplifiee, verifie toujours que le numerateur et le denominateur n ont plus de diviseur commun (autre que 1). Si tu peux encore simplifier, c est que tu n as pas utilise le PGCD mais un diviseur commun plus petit.</div>
+On a calculé précédemment que PGCD(126, 90) = 18.
+On divise le numérateur par 18 : 126 / 18 = 7.
+On divise le dénominateur par 18 : 90 / 18 = 5.
+La fraction irréductible est donc 7/5.</div>
+    <div class="tip"><b>Vérifier son résultat</b>Une fois la fraction simplifiée, vérifie toujours que le numérateur et le dénominateur n'ont plus de diviseur commun (autre que 1). Si tu peux encore simplifier, c'est que tu n'as pas utilisé le PGCD mais un diviseur commun plus petit.</div>
   </div>
 
   <div class="pr"><div class="pb"><div class="pf pf2" id="pb-t2"></div></div><div class="pt2" id="pt-t2">0 / 0</div></div>
@@ -408,19 +408,19 @@ La fraction irreductible est donc 7/5.</div>
       <label><input type="radio" name="q21" value="B"> Multiplier le numérateur et le dénominateur par 2</label>
       <label><input type="radio" name="q21" value="C"> Additionner le numérateur et le dénominateur</label>
     </div>
-    <button class="btn b2" onclick="check('q21','A','Rendre une fraction irreductible consiste a diviser a la fois le numerateur et le denominateur par leur PGCD, ce qui donne la fraction la plus simple possible representant la meme valeur.','t2')">Vérifier</button>
+    <button class="btn b2" onclick="check('q21','A','Rendre une fraction irréductible consiste à diviser à la fois le numérateur et le dénominateur par leur PGCD, ce qui donne la fraction la plus simple possible représentant la même valeur.','t2')">Vérifier</button>
     <div class="res" id="q21-r"></div>
   </div>
 <div class="div">⭐⭐ Intermédiaire</div>
 <div class="exo">
     <div class="exo-hd">Q2 <span class="lvl lm">Intermédiaire</span></div>
-    <p>Rends la fraction 84/126 irréductible, en detaillant le calcul du PGCD et la simplification.</p>
+    <p>Rends la fraction 84/126 irréductible, en détaillant le calcul du PGCD et la simplification.</p>
     <button class="bg btn" onclick="toggle('q22')">📋 Correction</button>
     <div class="corr" id="q22">
-      <div class="s">On calcule le PGCD de 84 et 126 par l algorithme d Euclide : 126 = 84 x 1 + 42, puis 84 = 42 x 2 + 0. Le PGCD(84, 126) est donc 42.</div>
-      <div class="s">On divise le numerateur par 42 : 84 / 42 = 2.</div>
-      <div class="s">On divise le denominateur par 42 : 126 / 42 = 3.</div>
-      <div class="s"><span class="hi">La fraction irreductible est 2/3.</span></div>
+      <div class="s">On calcule le PGCD de 84 et 126 par l'algorithme d'Euclide : 126 = 84 x 1 + 42, puis 84 = 42 x 2 + 0. Le PGCD(84, 126) est donc 42.</div>
+      <div class="s">On divise le numérateur par 42 : 84 / 42 = 2.</div>
+      <div class="s">On divise le dénominateur par 42 : 126 / 42 = 3.</div>
+      <div class="s"><span class="hi">La fraction irréductible est 2/3.</span></div>
     </div>
   </div>
 </div>
@@ -433,13 +433,13 @@ La fraction irreductible est donc 7/5.</div>
   <div class="div">Problème 1 — Partager des bonbons</div>
 <div class="exo">
     <div class="exo-hd"> <span class="lvl lm">Intermédiaire</span></div>
-    <p>Un pâtissier dispose de 48 macarons et de 36 éclairs. Il souhaite composer des plateaux identiques, contenant chacun le même nombre de macarons et le même nombre d éclairs, en utilisant tous les gâteaux disponibles. Quel est le nombre maximal de plateaux qu il peut réaliser, et que contient chaque plateau ?</p>
+    <p>Un pâtissier dispose de 48 macarons et de 36 éclairs. Il souhaite composer des plateaux identiques, contenant chacun le même nombre de macarons et le même nombre d'éclairs, en utilisant tous les gâteaux disponibles. Quel est le nombre maximal de plateaux qu'il peut réaliser, et que contient chaque plateau ?</p>
     <button class="bg btn" onclick="toggle('pb1')">📋 Correction</button>
     <div class="corr" id="pb1">
-      <div class="s">Le nombre maximal de plateaux identiques correspond au PGCD du nombre de macarons et du nombre d eclairs, soit PGCD(48, 36).</div>
-      <div class="s">On calcule ce PGCD par l algorithme d Euclide : 48 = 36 x 1 + 12, puis 36 = 12 x 3 + 0. Le PGCD(48, 36) est donc 12.</div>
-      <div class="s">Le patissier peut donc realiser 12 plateaux identiques.</div>
-      <div class="s"><span class="hi">Chaque plateau contient 48/12 = 4 macarons et 36/12 = 3 eclairs.</span></div>
+      <div class="s">Le nombre maximal de plateaux identiques correspond au PGCD du nombre de macarons et du nombre d'éclairs, soit PGCD(48, 36).</div>
+      <div class="s">On calcule ce PGCD par l'algorithme d'Euclide : 48 = 36 x 1 + 12, puis 36 = 12 x 3 + 0. Le PGCD(48, 36) est donc 12.</div>
+      <div class="s">Le pâtissier peut donc réaliser 12 plateaux identiques.</div>
+      <div class="s"><span class="hi">Chaque plateau contient 48/12 = 4 macarons et 36/12 = 3 éclairs.</span></div>
     </div>
   </div>
 <div class="div">Problème 2 — Carrelage sans découpe</div>
@@ -448,32 +448,32 @@ La fraction irreductible est donc 7/5.</div>
     <p>Une pièce rectangulaire mesure 210 cm de longueur et 150 cm de largeur. On veut la carreler avec des carreaux carrés identiques, de la plus grande taille possible, sans avoir à découper aucun carreau. Quelle doit être la longueur du côté de chaque carreau ?</p>
     <button class="bg btn" onclick="toggle('pb2')">📋 Correction</button>
     <div class="corr" id="pb2">
-      <div class="s">Le cote du plus grand carreau possible sans decoupe correspond au PGCD des deux dimensions de la piece, soit PGCD(210, 150).</div>
-      <div class="s">On calcule ce PGCD par l algorithme d Euclide : 210 = 150 x 1 + 60, puis 150 = 60 x 2 + 30, puis 60 = 30 x 2 + 0. Le PGCD(210, 150) est donc 30.</div>
-      <div class="s"><span class="hi">Chaque carreau doit avoir un cote de 30 cm.</span></div>
+      <div class="s">Le côté du plus grand carreau possible sans découpe correspond au PGCD des deux dimensions de la pièce, soit PGCD(210, 150).</div>
+      <div class="s">On calcule ce PGCD par l'algorithme d'Euclide : 210 = 150 x 1 + 60, puis 150 = 60 x 2 + 30, puis 60 = 30 x 2 + 0. Le PGCD(210, 150) est donc 30.</div>
+      <div class="s"><span class="hi">Chaque carreau doit avoir un côté de 30 cm.</span></div>
     </div>
   </div>
 <div class="div">Problème 3 — Recette de cuisine à l'échelle</div>
 <div class="exo">
     <div class="exo-hd"> <span class="lvl lh">Avancé</span></div>
-    <p>Une recette de cuisine nécessite 250 g de farine pour 400 g de sucre. Un cuisinier souhaite exprimer ce rapport sous la forme d une fraction irréductible farine/sucre. Calcule cette fraction.</p>
+    <p>Une recette de cuisine nécessite 250 g de farine pour 400 g de sucre. Un cuisinier souhaite exprimer ce rapport sous la forme d'une fraction irréductible farine/sucre. Calcule cette fraction.</p>
     <button class="bg btn" onclick="toggle('pb3')">📋 Correction</button>
     <div class="corr" id="pb3">
-      <div class="s">On ecrit d abord le rapport sous forme de fraction : 250/400.</div>
-      <div class="s">On calcule le PGCD de 250 et 400 par l algorithme d Euclide : 400 = 250 x 1 + 150, puis 250 = 150 x 1 + 100, puis 150 = 100 x 1 + 50, puis 100 = 50 x 2 + 0. Le PGCD(250, 400) est donc 50.</div>
-      <div class="s">On divise le numerateur et le denominateur par 50 : 250/50 = 5 et 400/50 = 8.</div>
-      <div class="s"><span class="hi">La fraction irreductible est 5/8 : pour 5 parts de farine, il faut 8 parts de sucre.</span></div>
+      <div class="s">On écrit d'abord le rapport sous forme de fraction : 250/400.</div>
+      <div class="s">On calcule le PGCD de 250 et 400 par l'algorithme d'Euclide : 400 = 250 x 1 + 150, puis 250 = 150 x 1 + 100, puis 150 = 100 x 1 + 50, puis 100 = 50 x 2 + 0. Le PGCD(250, 400) est donc 50.</div>
+      <div class="s">On divise le numérateur et le dénominateur par 50 : 250/50 = 5 et 400/50 = 8.</div>
+      <div class="s"><span class="hi">La fraction irréductible est 5/8 : pour 5 parts de farine, il faut 8 parts de sucre.</span></div>
     </div>
   </div>
 <div class="div">Problème 4 — Répartir des élèves en groupes</div>
 <div class="exo">
     <div class="exo-hd"> <span class="lvl lm">Intermédiaire</span></div>
-    <p>Un professeur souhaite répartir 60 élèves de 3ème A et 45 élèves de 3ème B en groupes de travail identiques (même nombre d élèves de chaque classe dans chaque groupe), en utilisant tous les élèves. Quel est le nombre maximal de groupes qu il peut former ?</p>
+    <p>Un professeur souhaite répartir 60 élèves de 3ème A et 45 élèves de 3ème B en groupes de travail identiques (même nombre d'élèves de chaque classe dans chaque groupe), en utilisant tous les élèves. Quel est le nombre maximal de groupes qu'il peut former ?</p>
     <button class="bg btn" onclick="toggle('pb4')">📋 Correction</button>
     <div class="corr" id="pb4">
       <div class="s">Le nombre maximal de groupes identiques correspond au PGCD des deux effectifs, soit PGCD(60, 45).</div>
-      <div class="s">On calcule ce PGCD par l algorithme d Euclide : 60 = 45 x 1 + 15, puis 45 = 15 x 3 + 0. Le PGCD(60, 45) est donc 15.</div>
-      <div class="s"><span class="hi">Le professeur peut former 15 groupes, chacun contenant 60/15 = 4 eleves de 3eme A et 45/15 = 3 eleves de 3eme B.</span></div>
+      <div class="s">On calcule ce PGCD par l'algorithme d'Euclide : 60 = 45 x 1 + 15, puis 45 = 15 x 3 + 0. Le PGCD(60, 45) est donc 15.</div>
+      <div class="s"><span class="hi">Le professeur peut former 15 groupes, chacun contenant 60/15 = 4 élèves de 3ème A et 45/15 = 3 élèves de 3ème B.</span></div>
     </div>
   </div>
 </div>
@@ -499,14 +499,14 @@ La fraction irreductible est donc 7/5.</div>
     <div class="cehd"><div class="cen cen2">Exercice 1 — Calcul de PGCD</div><div class="cpts cpts2">6 pts</div></div>
     
     <div class="csub">
-      <b> — 6 pts</b>Calcule le PGCD de 315 et 225 en detaillant toutes les etapes de l algorithme d Euclide.
+      <b> — 6 pts</b>Calcule le PGCD de 315 et 225 en détaillant toutes les étapes de l'algorithme d'Euclide.
       <div class="ans xt">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc1')">📋 Correction </button>
-    <div class="cco" id="cc1"><div class="ccoh">✔ Correction — Barème : 2 pts par division euclidienne correcte, jusqu a l obtention du PGCD</div><div class="ccob">
-      <span class="l">On effectue la premiere division euclidienne : 315 = 225 x 1 + 90 (reste 90, non nul).</span>
+    <div class="cco" id="cc1"><div class="ccoh">✔ Correction — Barème : 2 pts par division euclidienne correcte, jusqu'à l'obtention du PGCD</div><div class="ccob">
+      <span class="l">On effectue la première division euclidienne : 315 = 225 x 1 + 90 (reste 90, non nul).</span>
       <span class="l">On continue avec 225 et 90 : 225 = 90 x 2 + 45 (reste 45, non nul).</span>
-      <span class="l">On continue avec 90 et 45 : 90 = 45 x 2 + 0 (reste nul, on s arrete).</span>
+      <span class="l">On continue avec 90 et 45 : 90 = 45 x 2 + 0 (reste nul, on s'arrête).</span>
       <span class="l"><span class="hi">Le PGCD(315, 225) est le dernier diviseur non nul, soit 45.</span></span>
     </div></div>
   </div>
@@ -515,14 +515,14 @@ La fraction irreductible est donc 7/5.</div>
     <div class="cehd"><div class="cen cen2">Exercice 2 — Simplification de fraction</div><div class="cpts cpts2">5 pts</div></div>
     
     <div class="csub">
-      <b> — 5 pts</b>Rends la fraction 315/225 irreductible, en utilisant le PGCD calcule a l exercice precedent.
+      <b> — 5 pts</b>Rends la fraction 315/225 irréductible, en utilisant le PGCD calculé à l'exercice précédent.
       <div class="ans tall">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc2')">📋 Correction </button>
-    <div class="cco" id="cc2"><div class="ccoh">✔ Correction — Barème : 2 pts division du numerateur, 2 pts division du denominateur, 1 pt fraction finale</div><div class="ccob">
-      <span class="l">On divise le numerateur par le PGCD (45) : 315 / 45 = 7.</span>
-      <span class="l">On divise le denominateur par le PGCD (45) : 225 / 45 = 5.</span>
-      <span class="l"><span class="hi">La fraction irreductible est 7/5.</span></span>
+    <div class="cco" id="cc2"><div class="ccoh">✔ Correction — Barème : 2 pts division du numérateur, 2 pts division du dénominateur, 1 pt fraction finale</div><div class="ccob">
+      <span class="l">On divise le numérateur par le PGCD (45) : 315 / 45 = 7.</span>
+      <span class="l">On divise le dénominateur par le PGCD (45) : 225 / 45 = 5.</span>
+      <span class="l"><span class="hi">La fraction irréductible est 7/5.</span></span>
     </div></div>
   </div>
 
@@ -530,13 +530,13 @@ La fraction irreductible est donc 7/5.</div>
     <div class="cehd"><div class="cen cen2">Exercice 3 — Problème de partage</div><div class="cpts cpts2">6 pts</div></div>
     
     <div class="csub">
-      <b> — 6 pts</b>Un fleuriste dispose de 72 roses et de 108 tulipes. Il veut composer des bouquets identiques contenant le meme nombre de roses et le meme nombre de tulipes, en utilisant toutes les fleurs. Quel est le nombre maximal de bouquets possibles, et que contient chaque bouquet ?
+      <b> — 6 pts</b>Un fleuriste dispose de 72 roses et de 108 tulipes. Il veut composer des bouquets identiques contenant le même nombre de roses et le même nombre de tulipes, en utilisant toutes les fleurs. Quel est le nombre maximal de bouquets possibles, et que contient chaque bouquet ?
       <div class="ans xt">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc3')">📋 Correction </button>
     <div class="cco" id="cc3"><div class="ccoh">✔ Correction — Barème : 3 pts calcul du PGCD, 3 pts composition de chaque bouquet</div><div class="ccob">
       <span class="l">Le nombre maximal de bouquets identiques correspond au PGCD(72, 108).</span>
-      <span class="l">On calcule ce PGCD par l algorithme d Euclide : 108 = 72 x 1 + 36, puis 72 = 36 x 2 + 0. Le PGCD(72, 108) est donc 36.</span>
+      <span class="l">On calcule ce PGCD par l'algorithme d'Euclide : 108 = 72 x 1 + 36, puis 72 = 36 x 2 + 0. Le PGCD(72, 108) est donc 36.</span>
       <span class="l"><span class="hi">Le fleuriste peut composer 36 bouquets, chacun contenant 72/36 = 2 roses et 108/36 = 3 tulipes.</span></span>
     </div></div>
   </div>
@@ -545,14 +545,14 @@ La fraction irreductible est donc 7/5.</div>
     <div class="cehd"><div class="cen cen2">Exercice 4 — Fraction irréductible directe</div><div class="cpts cpts2">3 pts</div></div>
     
     <div class="csub">
-      <b> — 3 pts</b>La fraction 17/34 est-elle irreductible ? Justifie ta reponse en calculant le PGCD du numerateur et du denominateur, puis simplifie-la si necessaire.
+      <b> — 3 pts</b>La fraction 17/34 est-elle irréductible ? Justifie ta réponse en calculant le PGCD du numérateur et du dénominateur, puis simplifie-la si nécessaire.
       <div class="ans tall">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc4')">📋 Correction </button>
     <div class="cco" id="cc4"><div class="ccoh">✔ Correction — Barème : 2 pts calcul du PGCD, 1 pt conclusion</div><div class="ccob">
       <span class="l">On remarque que 34 = 17 x 2, donc 17 divise 34. Le PGCD(17, 34) est donc 17.</span>
-      <span class="l">Comme le PGCD n est pas egal a 1, la fraction n est pas irreductible.</span>
-      <span class="l"><span class="hi">En divisant par 17, on obtient 17/34 = 1/2, qui est bien la fraction irreductible.</span></span>
+      <span class="l">Comme le PGCD n'est pas égal à 1, la fraction n'est pas irréductible.</span>
+      <span class="l"><span class="hi">En divisant par 17, on obtient 17/34 = 1/2, qui est bien la fraction irréductible.</span></span>
     </div></div>
   </div>
 </div>

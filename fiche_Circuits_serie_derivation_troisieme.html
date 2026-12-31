@@ -237,7 +237,7 @@ function check(id,cor,ex,s){
   const ch=document.getElementsByName(id);let sel=null;
   for(let c of ch)if(c.checked)sel=c.value;
   const r=document.getElementById(id+'-r');
-  if(!sel){r.innerHTML="<span class='bad-l'>&#9888; Choisis une reponse !</span>";r.className='res bad';r.style.display='block';return;}
+  if(!sel){r.innerHTML="<span class='bad-l'>&#9888; Choisis une réponse !</span>";r.className='res bad';r.style.display='block';return;}
   if(ans[id])return;ans[id]=true;tot[s]++;ta++;
   if(sel===cor){sc[s]++;tc2++;r.innerHTML="<span class='ok-l'>&#10004; Correct !</span><div class='expl'>"+ex+"</div>";r.className='res ok';}
   else{r.innerHTML="<span class='bad-l'>&#10008; Incorrect. Consulte la correction.</span><div class='expl'>"+ex+"</div>";r.className='res bad';}
@@ -247,7 +247,7 @@ function checkF(id,cor,ex,s){
   const inp=document.getElementById(id+'-i'),r=document.getElementById(id+'-r');
   const val=inp.value.trim().toLowerCase().replace(/\s+/g,'').replace(/,/g,'.');
   const a=cor.split('|').map(v=>v.trim().toLowerCase().replace(/\s+/g,'').replace(/,/g,'.'));
-  if(!val){r.innerHTML="<span class='bad-l'>&#9888; Ecris ta reponse !</span>";r.className='res bad';r.style.display='block';return;}
+  if(!val){r.innerHTML="<span class='bad-l'>&#9888; Écris ta réponse !</span>";r.className='res bad';r.style.display='block';return;}
   if(ans[id])return;ans[id]=true;tot[s]++;ta++;
   if(a.includes(val)){sc[s]++;tc2++;r.innerHTML="<span class='ok-l'>&#10004; Correct !</span><div class='expl'>"+ex+"</div>";r.className='res ok';}
   else{r.innerHTML="<span class='bad-l'>&#10008; Incorrect. Consulte la correction ci-dessous.</span><div class='expl'>"+ex+"</div>";r.className='res bad';}
@@ -316,19 +316,19 @@ window.onload=()=>showTab('t1');
 
   <div class="cours c1">
     <div class="clbl">📖 Loi d'unicité de l'intensité en série</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Dans un circuit en serie, les dipoles sont branches les uns a la suite des autres, formant une seule boucle.</p>
-    <span class="form f1">I = I1 = I2 (l intensite est la meme partout dans un circuit en serie)</span>
-    <div class="pt">"Selon la loi d unicite de l intensite, dans un circuit en serie, l intensite du courant est la meme en tout point du circuit."</div>
+    <p style="font-size:.89rem;margin-bottom:8px">Dans un circuit en série, les dipôles sont branchés les uns à la suite des autres, formant une seule boucle.</p>
+    <span class="form f1">I = I1 = I2 (l'intensité est la même partout dans un circuit en série)</span>
+    <div class="pt">"Selon la loi d'unicité de l'intensité, dans un circuit en série, l'intensité du courant est la même en tout point du circuit."</div>
   </div>
 
   <div class="cours c1">
     <div class="clbl">📖 Loi d'additivité des tensions en série</div>
-    <p style="font-size:.89rem;margin-bottom:8px">La tension totale aux bornes du generateur est egale a la somme des tensions aux bornes de chaque dipole branche en serie.</p>
-    <span class="form f1">U = U1 + U2 + ... (loi d additivite des tensions en serie)</span>
+    <p style="font-size:.89rem;margin-bottom:8px">La tension totale aux bornes du générateur est égale à la somme des tensions aux bornes de chaque dipôle branché en série.</p>
+    <span class="form f1">U = U1 + U2 + ... (loi d'additivité des tensions en série)</span>
     <div class="ex"><b>Exemple</b>
-Deux lampes identiques en serie, U totale = 6V
-Chaque lampe recoit U1 = U2 = 3V (tension partagee)</div>
-    <div class="pt">"D apres la loi d additivite des tensions en serie, la tension aux bornes du generateur est egale a la somme des tensions aux bornes de chaque dipole."</div>
+Deux lampes identiques en série, U totale = 6V
+Chaque lampe reçoit U1 = U2 = 3V (tension partagée)</div>
+    <div class="pt">"D'après la loi d'additivité des tensions en série, la tension aux bornes du générateur est égale à la somme des tensions aux bornes de chaque dipôle."</div>
   </div>
 
   <div class="pr"><div class="pb"><div class="pf pf1" id="pb-t1"></div></div><div class="pt2" id="pt-t1">0 / 0</div></div>
@@ -341,16 +341,16 @@ Chaque lampe recoit U1 = U2 = 3V (tension partagee)</div>
       <label><input type="radio" name="q11" value="B"> Elle diminue après chaque dipôle</label>
       <label><input type="radio" name="q11" value="C"> Elle double à chaque dipôle</label>
     </div>
-    <button class="btn b1" onclick="check('q11','A','D apres la loi d unicite de l intensite, dans un circuit en serie, l intensite du courant est la meme en tout point du circuit, quel que soit le nombre de dipoles.','t1')">Vérifier</button>
+    <button class="btn b1" onclick="check('q11','A','D’après la loi d’unicité de l’intensité, dans un circuit en série, l’intensité du courant est la même en tout point du circuit, quel que soit le nombre de dipôles.','t1')">Vérifier</button>
     <div class="res" id="q11-r"></div>
   </div>
 <div class="div">⭐⭐ Intermédiaire</div>
 <div class="exo">
     <div class="exo-hd">Q2 <span class="lvl lm">Intermédiaire</span></div>
-    <div class="ctx">Un circuit en serie comporte deux lampes L1 et L2. On mesure U1 = 3,5 V aux bornes de L1 et U2 = 2,5 V aux bornes de L2.</div>
+    <div class="ctx">Un circuit en série comporte deux lampes L1 et L2. On mesure U1 = 3,5 V aux bornes de L1 et U2 = 2,5 V aux bornes de L2.</div>
     <p>Calcule la tension U aux bornes du générateur (en V, sans unité dans la réponse).</p>
     <input class="fi" id="q12-i" placeholder="Ta réponse…">
-    <button class="btn b1" onclick="checkF('q12','6','D apres la loi d additivite des tensions en serie : U = U1 + U2 = 3,5 + 2,5 = 6 V.','t1')">Vérifier</button>
+    <button class="btn b1" onclick="checkF('q12','6','D’après la loi d’additivité des tensions en série : U = U1 + U2 = 3,5 + 2,5 = 6 V.','t1')">Vérifier</button>
     <div class="res" id="q12-r"></div>
   </div>
 </div>
@@ -362,41 +362,41 @@ Chaque lampe recoit U1 = U2 = 3V (tension partagee)</div>
 
   <div class="cours c2">
     <div class="clbl">📖 Loi d'unicité de la tension en dérivation</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Dans un circuit en derivation, les dipoles sont branches sur des branches differentes, chacune reliee directement aux bornes du generateur.</p>
-    <span class="form f2">U = U1 = U2 (la tension est la meme aux bornes de chaque branche derivee)</span>
-    <div class="pt">"Selon la loi d unicite de la tension, dans un circuit en derivation, la tension est la meme aux bornes de chaque branche derivee."</div>
+    <p style="font-size:.89rem;margin-bottom:8px">Dans un circuit en dérivation, les dipôles sont branchés sur des branches différentes, chacune reliée directement aux bornes du générateur.</p>
+    <span class="form f2">U = U1 = U2 (la tension est la même aux bornes de chaque branche dérivée)</span>
+    <div class="pt">"Selon la loi d'unicité de la tension, dans un circuit en dérivation, la tension est la même aux bornes de chaque branche dérivée."</div>
   </div>
 
   <div class="cours c2">
     <div class="clbl">📖 Loi d'additivité des intensités en dérivation</div>
-    <p style="font-size:.89rem;margin-bottom:8px">L intensite dans la branche principale est egale a la somme des intensites dans chaque branche derivee. C est la loi des noeuds.</p>
-    <span class="form f2">I = I1 + I2 + ... (loi des noeuds / additivite des intensites)</span>
+    <p style="font-size:.89rem;margin-bottom:8px">L'intensité dans la branche principale est égale à la somme des intensités dans chaque branche dérivée. C'est la loi des nœuds.</p>
+    <span class="form f2">I = I1 + I2 + ... (loi des nœuds / additivité des intensités)</span>
     <table class="ctbl">
-      <tr><th>Type de circuit</th><th>Loi de la tension</th><th>Loi de l'intensite</th></tr>
-      <tr><td class="lab">Serie</td><td>Additivite (U = U1+U2)</td><td>Unicite (I = I1 = I2)</td></tr>
-      <tr><td class="lab">Derivation</td><td>Unicite (U = U1 = U2)</td><td>Additivite (I = I1+I2)</td></tr>
+      <tr><th>Type de circuit</th><th>Loi de la tension</th><th>Loi de l'intensité</th></tr>
+      <tr><td class="lab">Série</td><td>Additivité (U = U1+U2)</td><td>Unicité (I = I1 = I2)</td></tr>
+      <tr><td class="lab">Dérivation</td><td>Unicité (U = U1 = U2)</td><td>Additivité (I = I1+I2)</td></tr>
     </table>
-    <div class="pt">"D apres la loi des noeuds, l intensite dans la branche principale est egale a la somme des intensites dans les branches derivees."</div>
+    <div class="pt">"D'après la loi des nœuds, l'intensité dans la branche principale est égale à la somme des intensités dans les branches dérivées."</div>
   </div>
 
   <div class="pr"><div class="pb"><div class="pf pf2" id="pb-t2"></div></div><div class="pt2" id="pt-t2">0 / 0</div></div>
   <div class="div">⭐ Facile</div>
 <div class="exo">
     <div class="exo-hd">Q1 <span class="lvl le">Facile</span></div>
-    <div class="ctx">Un circuit en derivation comporte deux branches. On mesure I1 = 0,5 A dans la premiere branche et I2 = 0,3 A dans la deuxieme.</div>
+    <div class="ctx">Un circuit en dérivation comporte deux branches. On mesure I1 = 0,5 A dans la première branche et I2 = 0,3 A dans la deuxième.</div>
     <p>Calcule l'intensité I dans la branche principale (en A, sans unité dans la réponse).</p>
     <input class="fi" id="q21-i" placeholder="Ta réponse…">
-    <button class="btn b2" onclick="checkF('q21','0.8|0,8','D apres la loi des noeuds : I = I1 + I2 = 0,5 + 0,3 = 0,8 A.','t2')">Vérifier</button>
+    <button class="btn b2" onclick="checkF('q21','0.8|0,8','D’après la loi des nœuds : I = I1 + I2 = 0,5 + 0,3 = 0,8 A.','t2')">Vérifier</button>
     <div class="res" id="q21-r"></div>
   </div>
 <div class="div">⭐⭐ Intermédiaire</div>
 <div class="exo">
     <div class="exo-hd">Q2 <span class="lvl lm">Intermédiaire</span></div>
-    <div class="ctx">Un circuit en derivation comporte 3 branches. L intensite dans la branche principale est I = 450 mA. On mesure I2 = 150 mA et I4 = 125 mA dans deux des branches derivees.</div>
+    <div class="ctx">Un circuit en dérivation comporte 3 branches. L'intensité dans la branche principale est I = 450 mA. On mesure I2 = 150 mA et I4 = 125 mA dans deux des branches dérivées.</div>
     <p>Calcule l'intensité I3 dans la troisième branche dérivée.</p>
     <button class="bg btn" onclick="toggle('q22')">📋 Correction</button>
     <div class="corr" id="q22">
-      <div class="s">D apres la loi des noeuds : I = I2 + I3 + I4</div>
+      <div class="s">D'après la loi des nœuds : I = I2 + I3 + I4</div>
       <div class="s">On isole I3 : I3 = I − I2 − I4</div>
       <div class="s">Calcul : I3 = 450 − 150 − 125 = <span class="hi">175 mA</span></div>
     </div>
@@ -411,12 +411,12 @@ Chaque lampe recoit U1 = U2 = 3V (tension partagee)</div>
   <div class="div">Étude 1 — L'éclat des lampes</div>
 <div class="exo">
     <div class="exo-hd"> <span class="lvl lh">Avancé</span></div>
-    <p>Deux montages sont realises avec des generateurs et des lampes identiques. Montage 1 : deux lampes L1 et L2 en serie. Montage 2 : une lampe L3 seule, branchee directement aux bornes du generateur (meme generateur que le montage 1, tension totale U = 6V). Compare l eclat de L1 et de L3. Justifie.</p>
+    <p>Deux montages sont réalisés avec des générateurs et des lampes identiques. Montage 1 : deux lampes L1 et L2 en série. Montage 2 : une lampe L3 seule, branchée directement aux bornes du générateur (même générateur que le montage 1, tension totale U = 6V). Compare l'éclat de L1 et de L3. Justifie.</p>
     <button class="bg btn" onclick="toggle('pb1')">📋 Correction</button>
     <div class="corr" id="pb1">
-      <div class="s">Dans le montage 1 (serie), la tension totale U=6V se repartit entre L1 et L2 : U1 = U2 = 3V (car les lampes sont identiques, loi d additivite des tensions).</div>
-      <div class="s">Dans le montage 2, la lampe L3 est seule branchee directement aux bornes du generateur, elle recoit donc la tension totale : U3 = 6V.</div>
-      <div class="s"><span class="hi">L3 brille plus que L1</span>, car la tension a ses bornes (6V) est superieure a celle aux bornes de L1 (3V). Plus la tension aux bornes d une lampe est grande, plus elle brille.</div>
+      <div class="s">Dans le montage 1 (série), la tension totale U=6V se répartit entre L1 et L2 : U1 = U2 = 3V (car les lampes sont identiques, loi d'additivité des tensions).</div>
+      <div class="s">Dans le montage 2, la lampe L3 est seule branchée directement aux bornes du générateur, elle reçoit donc la tension totale : U3 = 6V.</div>
+      <div class="s"><span class="hi">L3 brille plus que L1</span>, car la tension à ses bornes (6V) est supérieure à celle aux bornes de L1 (3V). Plus la tension aux bornes d'une lampe est grande, plus elle brille.</div>
     </div>
   </div>
 </div>

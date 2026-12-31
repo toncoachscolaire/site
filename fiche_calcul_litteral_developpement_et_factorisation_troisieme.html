@@ -228,7 +228,7 @@ function check(id,cor,ex,s){
   const ch=document.getElementsByName(id);let sel=null;
   for(let c of ch)if(c.checked)sel=c.value;
   const r=document.getElementById(id+'-r');
-  if(!sel){r.innerHTML="<span class='bad-l'>&#9888; Choisis une reponse !</span>";r.className='res bad';r.style.display='block';return;}
+  if(!sel){r.innerHTML="<span class='bad-l'>&#9888; Choisis une réponse !</span>";r.className='res bad';r.style.display='block';return;}
   if(ans[id])return;ans[id]=true;tot[s]++;ta++;
   if(sel===cor){sc[s]++;tc2++;r.innerHTML="<span class='ok-l'>&#10004; Correct !</span><div class='expl'>"+ex+"</div>";r.className='res ok';}
   else{r.innerHTML="<span class='bad-l'>&#10008; Incorrect. Consulte la correction.</span><div class='expl'>"+ex+"</div>";r.className='res bad';}
@@ -238,7 +238,7 @@ function checkF(id,cor,ex,s){
   const inp=document.getElementById(id+'-i'),r=document.getElementById(id+'-r');
   const val=inp.value.trim().toLowerCase().replace(/\s+/g,'').replace(/,/g,'.');
   const a=cor.split('|').map(v=>v.trim().toLowerCase().replace(/\s+/g,'').replace(/,/g,'.'));
-  if(!val){r.innerHTML="<span class='bad-l'>&#9888; Ecris ta reponse !</span>";r.className='res bad';r.style.display='block';return;}
+  if(!val){r.innerHTML="<span class='bad-l'>&#9888; Écris ta réponse !</span>";r.className='res bad';r.style.display='block';return;}
   if(ans[id])return;ans[id]=true;tot[s]++;ta++;
   if(a.includes(val)){sc[s]++;tc2++;r.innerHTML="<span class='ok-l'>&#10004; Correct !</span><div class='expl'>"+ex+"</div>";r.className='res ok';}
   else{r.innerHTML="<span class='bad-l'>&#10008; Incorrect. Consulte la correction ci-dessous.</span><div class='expl'>"+ex+"</div>";r.className='res bad';}
@@ -316,22 +316,22 @@ window.onload=()=>showTab('t1');
       <div class="mlbl">🔢 Méthode pour développer avec la distributivité simple</div>
       <ul class="steps">
         <li>Identifier le facteur commun situé devant la parenthèse.</li>
-        <li>Multiplier ce facteur par chaque terme à l intérieur de la parenthèse.</li>
+        <li>Multiplier ce facteur par chaque terme à l'intérieur de la parenthèse.</li>
         <li>Écrire le résultat sous forme de somme ou de différence, en respectant les signes.</li>
-        <li>Réduire les termes semblables s il y en a.</li>
+        <li>Réduire les termes semblables s'il y en a.</li>
       </ul>
     </div>
     <div class="ex"><b>Exemple résolu</b>
 Développons 5(3x - 4).
 On multiplie 5 par chaque terme : 5 × 3x = 15x et 5 × (-4) = -20.
 Donc 5(3x - 4) = 15x - 20.</div>
-    <div class="tip"><b>Astuce et piège fréquent</b>Attention au signe moins devant la parenthèse : -2(x + 3) = -2x - 6 et non -2x + 6. Le signe moins s applique à tous les termes.</div>
+    <div class="tip"><b>Astuce et piège fréquent</b>Attention au signe moins devant la parenthèse : -2(x + 3) = -2x - 6 et non -2x + 6. Le signe moins s'applique à tous les termes.</div>
     <div class="pt">"En appliquant la distributivité, on obtient …"</div>
   </div>
 
   <div class="cours c1">
     <div class="clbl">📖 La double distributivité</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Lorsque l on multiplie deux sommes (ou différences), on utilise la double distributivité : chaque terme de la première parenthèse multiplie chaque terme de la seconde.</p>
+    <p style="font-size:.89rem;margin-bottom:8px">Lorsque l'on multiplie deux sommes (ou différences), on utilise la double distributivité : chaque terme de la première parenthèse multiplie chaque terme de la seconde.</p>
     <span class="form f1">(a + b)(c + d) = ac + ad + bc + bd</span>
     <div class="methode">
       <div class="mlbl">🔢 Méthode pour développer un produit de deux binômes</div>
@@ -345,20 +345,20 @@ Donc 5(3x - 4) = 15x - 20.</div>
 Développons (2x + 3)(x - 5).
 2x × x = 2x² ; 2x × (-5) = -10x ; 3 × x = 3x ; 3 × (-5) = -15.
 On obtient 2x² - 10x + 3x - 15 = 2x² - 7x - 15.</div>
-    <div class="tip"><b>Astuce</b>On peut visualiser la double distributivité comme un tableau à double entrée pour éviter d oublier un produit.</div>
+    <div class="tip"><b>Astuce</b>On peut visualiser la double distributivité comme un tableau à double entrée pour éviter d'oublier un produit.</div>
     <div class="pt">"En développant par double distributivité, on trouve …"</div>
   </div>
 
   <div class="cours c1">
     <div class="clbl">📖 Les identités remarquables</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Certaines formes de développement reviennent très souvent. On les appelle identités remarquables. Elles permettent d aller plus vite et de limiter les erreurs de calcul.</p>
+    <p style="font-size:.89rem;margin-bottom:8px">Certaines formes de développement reviennent très souvent. On les appelle identités remarquables. Elles permettent d'aller plus vite et de limiter les erreurs de calcul.</p>
     <span class="form f1">(a + b)² = a² + 2ab + b²</span>
     <span class="form f1">(a - b)² = a² - 2ab + b²</span>
     <span class="form f1">(a + b)(a - b) = a² - b²</span>
     <div class="methode">
       <div class="mlbl">🔢 Comment reconnaître et appliquer une identité remarquable</div>
       <ul class="steps">
-        <li>Identifier la forme de l expression (carré d une somme, carré d une différence ou produit de somme par différence).</li>
+        <li>Identifier la forme de l'expression (carré d'une somme, carré d'une différence ou produit de somme par différence).</li>
         <li>Repérer les valeurs de a et de b.</li>
         <li>Remplacer directement dans la formule correspondante.</li>
         <li>Simplifier si nécessaire.</li>
@@ -375,7 +375,7 @@ Développons (3x + 4)².
 Ici a = 3x et b = 4.
 (3x)² + 2 × 3x × 4 + 4² = 9x² + 24x + 16.</div>
     <div class="tip"><b>Piège classique</b>Ne jamais écrire (a + b)² = a² + b². Il manque toujours le double produit 2ab.</div>
-    <div class="pt">"En reconnaissant l identité remarquable …, on obtient …"</div>
+    <div class="pt">"En reconnaissant l'identité remarquable …, on obtient …"</div>
   </div>
 
   <div class="pr"><div class="pb"><div class="pf pf1" id="pb-t1"></div></div><div class="pt2" id="pt-t1">0 / 0</div></div>
@@ -393,7 +393,7 @@ Ici a = 3x et b = 4.
   </div>
 <div class="exo">
     <div class="exo-hd">Q2 <span class="lvl le">Facile</span></div>
-    <p>Développe l expression -3(x + 7). Écris le résultat sous la forme ax + b.</p>
+    <p>Développe l'expression -3(x + 7). Écris le résultat sous la forme ax + b.</p>
     <input class="fi" id="q12-i" placeholder="Ta réponse…">
     <button class="btn b1" onclick="checkF('q12','-3x - 21|-3x-21','On multiplie -3 par x et par 7 : -3 × x = -3x et -3 × 7 = -21. Donc -3(x + 7) = -3x - 21.','t1')">Vérifier</button>
     <div class="res" id="q12-r"></div>
@@ -401,7 +401,7 @@ Ici a = 3x et b = 4.
 <div class="div">⭐⭐ Intermédiaire</div>
 <div class="exo">
     <div class="exo-hd">Q3 <span class="lvl lm">Intermédiaire</span></div>
-    <p>Développe et réduis l expression (x + 5)(2x - 3).</p>
+    <p>Développe et réduis l'expression (x + 5)(2x - 3).</p>
     <button class="bg btn" onclick="toggle('q13')">📋 Correction</button>
     <div class="corr" id="q13">
       <div class="s">On applique la double distributivité : x multiplie 2x et -3, puis 5 multiplie 2x et -3.</div>
@@ -416,7 +416,7 @@ Ici a = 3x et b = 4.
     <p>Développe (2x - 3)² en utilisant une identité remarquable.</p>
     <button class="bg btn" onclick="toggle('q14')">📋 Correction</button>
     <div class="corr" id="q14">
-      <div class="s">On reconnaît le carré d une différence : (a - b)² avec a = 2x et b = 3.</div>
+      <div class="s">On reconnaît le carré d'une différence : (a - b)² avec a = 2x et b = 3.</div>
       <div class="s">La formule donne a² - 2ab + b².</div>
       <div class="s">(2x)² = 4x² ; 2 × 2x × 3 = 12x ; 3² = 9.</div>
       <div class="s">Donc (2x - 3)² = 4x² - 12x + 9.</div>
@@ -426,7 +426,7 @@ Ici a = 3x et b = 4.
 <div class="div">⭐⭐⭐ Avancé</div>
 <div class="exo">
     <div class="exo-hd">Q5 <span class="lvl lh">Avancé</span></div>
-    <p>Développe et réduis l expression (x + 4)(x - 4) + (x + 2)².</p>
+    <p>Développe et réduis l'expression (x + 4)(x - 4) + (x + 2)².</p>
     <button class="bg btn" onclick="toggle('q15')">📋 Correction</button>
     <div class="corr" id="q15">
       <div class="s">On commence par le produit (x + 4)(x - 4) qui est une identité remarquable : a² - b² avec a = x et b = 4.</div>
@@ -453,8 +453,8 @@ Ici a = 3x et b = 4.
       <ul class="steps">
         <li>Repérer le plus grand facteur commun (nombre et éventuellement lettres) à tous les termes.</li>
         <li>Écrire ce facteur devant une parenthèse.</li>
-        <li>Diviser chaque terme de l expression initiale par ce facteur commun et écrire les quotients à l intérieur de la parenthèse.</li>
-        <li>Vérifier en développant mentalement que l on retrouve l expression de départ.</li>
+        <li>Diviser chaque terme de l'expression initiale par ce facteur commun et écrire les quotients à l'intérieur de la parenthèse.</li>
+        <li>Vérifier en développant mentalement que l'on retrouve l'expression de départ.</li>
       </ul>
     </div>
     <div class="ex"><b>Exemple résolu</b>
@@ -468,14 +468,14 @@ Donc 6x + 15 = 3(2x + 5).</div>
 
   <div class="cours c2">
     <div class="clbl">📖 Factoriser avec les identités remarquables</div>
-    <p style="font-size:.89rem;margin-bottom:8px">Les identités remarquables fonctionnent aussi dans le sens de la factorisation. On reconnaît une somme ou une différence de termes qui correspond au développement d une identité, puis on revient à la forme produit.</p>
+    <p style="font-size:.89rem;margin-bottom:8px">Les identités remarquables fonctionnent aussi dans le sens de la factorisation. On reconnaît une somme ou une différence de termes qui correspond au développement d'une identité, puis on revient à la forme produit.</p>
     <span class="form f2">a² + 2ab + b² = (a + b)²</span>
     <span class="form f2">a² - 2ab + b² = (a - b)²</span>
     <span class="form f2">a² - b² = (a + b)(a - b)</span>
     <div class="methode">
       <div class="mlbl">🔢 Méthode pour factoriser avec une identité remarquable</div>
       <ul class="steps">
-        <li>Observer si l expression ressemble à un carré parfait ou à une différence de carrés.</li>
+        <li>Observer si l'expression ressemble à un carré parfait ou à une différence de carrés.</li>
         <li>Identifier clairement a et b.</li>
         <li>Écrire la forme factorisée correspondante.</li>
         <li>Vérifier en développant si nécessaire.</li>
@@ -485,8 +485,8 @@ Donc 6x + 15 = 3(2x + 5).</div>
 Factorisons x² - 10x + 25.
 On reconnaît a² - 2ab + b² avec a = x et b = 5, car 2 × x × 5 = 10x et 5² = 25.
 Donc x² - 10x + 25 = (x - 5)².</div>
-    <div class="tip"><b>Piège fréquent</b>Pour une différence de carrés, il faut bien deux carrés. x² - 9 = (x + 3)(x - 3), mais x² - 9x n est pas une différence de carrés.</div>
-    <div class="pt">"En reconnaissant l identité …, on factorise sous la forme …"</div>
+    <div class="tip"><b>Piège fréquent</b>Pour une différence de carrés, il faut bien deux carrés. x² - 9 = (x + 3)(x - 3), mais x² - 9x n'est pas une différence de carrés.</div>
+    <div class="pt">"En reconnaissant l'identité …, on factorise sous la forme …"</div>
   </div>
 
   <div class="pr"><div class="pb"><div class="pf pf2" id="pb-t2"></div></div><div class="pt2" id="pt-t2">0 / 0</div></div>
@@ -499,12 +499,12 @@ Donc x² - 10x + 25 = (x - 5)².</div>
       <label><input type="radio" name="q21" value="B"> 2(4x - 6)</label>
       <label><input type="radio" name="q21" value="C"> 8(x - 12)</label>
     </div>
-    <button class="btn b2" onclick="check('q21','A','Le plus grand facteur commun est 4. 8x ÷ 4 = 2x et 12 ÷ 4 = 3. Donc 8x - 12 = 4(2x - 3). L option B est aussi juste mais moins simplifiée.','t2')">Vérifier</button>
+    <button class="btn b2" onclick="check('q21','A','Le plus grand facteur commun est 4. 8x ÷ 4 = 2x et 12 ÷ 4 = 3. Donc 8x - 12 = 4(2x - 3). L’option B est aussi juste mais moins simplifiée.','t2')">Vérifier</button>
     <div class="res" id="q21-r"></div>
   </div>
 <div class="exo">
     <div class="exo-hd">Q2 <span class="lvl le">Facile</span></div>
-    <p>Factorise l expression 5x + 20. Écris le résultat sous la forme k(ax + b).</p>
+    <p>Factorise l'expression 5x + 20. Écris le résultat sous la forme k(ax + b).</p>
     <input class="fi" id="q22-i" placeholder="Ta réponse…">
     <button class="btn b2" onclick="checkF('q22','5(x + 4)|5(x+4)','Le facteur commun est 5. 5x ÷ 5 = x et 20 ÷ 5 = 4. Donc 5x + 20 = 5(x + 4).','t2')">Vérifier</button>
     <div class="res" id="q22-r"></div>
@@ -512,7 +512,7 @@ Donc x² - 10x + 25 = (x - 5)².</div>
 <div class="div">⭐⭐ Intermédiaire</div>
 <div class="exo">
     <div class="exo-hd">Q3 <span class="lvl lm">Intermédiaire</span></div>
-    <p>Factorise l expression 9x² - 16 en utilisant une identité remarquable.</p>
+    <p>Factorise l'expression 9x² - 16 en utilisant une identité remarquable.</p>
     <button class="bg btn" onclick="toggle('q23')">📋 Correction</button>
     <div class="corr" id="q23">
       <div class="s">On reconnaît une différence de carrés : a² - b² avec a = 3x (car (3x)² = 9x²) et b = 4 (car 4² = 16).</div>
@@ -523,7 +523,7 @@ Donc x² - 10x + 25 = (x - 5)².</div>
   </div>
 <div class="exo">
     <div class="exo-hd">Q4 <span class="lvl lm">Intermédiaire</span></div>
-    <p>Factorise complètement l expression 2x² + 10x + 12.</p>
+    <p>Factorise complètement l'expression 2x² + 10x + 12.</p>
     <button class="bg btn" onclick="toggle('q24')">📋 Correction</button>
     <div class="corr" id="q24">
       <div class="s">On commence par mettre en évidence le facteur commun 2 : 2x² + 10x + 12 = 2(x² + 5x + 6).</div>
@@ -536,7 +536,7 @@ Donc x² - 10x + 25 = (x - 5)².</div>
 <div class="div">⭐⭐⭐ Avancé</div>
 <div class="exo">
     <div class="exo-hd">Q5 <span class="lvl lh">Avancé</span></div>
-    <p>Factorise l expression (2x + 1)² - 9.</p>
+    <p>Factorise l'expression (2x + 1)² - 9.</p>
     <button class="bg btn" onclick="toggle('q25')">📋 Correction</button>
     <div class="corr" id="q25">
       <div class="s">On reconnaît une différence de carrés de la forme A² - B² avec A = 2x + 1 et B = 3.</div>
@@ -554,60 +554,60 @@ Donc x² - 10x + 25 = (x - 5)².</div>
   <div class="si"><div class="sico sip">🧩</div>
   <div class="st"><h2>Problèmes — Contextes variés</h2><p>Appliquer le développement et la factorisation dans des situations concrètes</p></div></div>
 
-  <div class="div">Problème 1 — Aire d un jardin rectangulaire</div>
+  <div class="div">Problème 1 — Aire d'un jardin rectangulaire</div>
 <div class="exo">
     <div class="exo-hd"> <span class="lvl lm">Intermédiaire</span></div>
-    <p>Un jardin rectangulaire mesure (x + 5) mètres de longueur et (x + 2) mètres de largeur. Exprimer l aire du jardin en fonction de x, puis développer cette expression. Calculer l aire lorsque x = 8.</p>
+    <p>Un jardin rectangulaire mesure (x + 5) mètres de longueur et (x + 2) mètres de largeur. Exprimer l'aire du jardin en fonction de x, puis développer cette expression. Calculer l'aire lorsque x = 8.</p>
     <button class="bg btn" onclick="toggle('pb1')">📋 Correction</button>
     <div class="corr" id="pb1">
-      <div class="s">L aire d un rectangle est le produit de la longueur par la largeur. Donc l aire A est donnée par A = (x + 5)(x + 2).</div>
+      <div class="s">L'aire d'un rectangle est le produit de la longueur par la largeur. Donc l'aire A est donnée par A = (x + 5)(x + 2).</div>
       <div class="s">On développe par double distributivité : x × x = x² ; x × 2 = 2x ; 5 × x = 5x ; 5 × 2 = 10.</div>
       <div class="s">On obtient A = x² + 2x + 5x + 10 = x² + 7x + 10.</div>
       <div class="s">Lorsque x = 8, A = 8² + 7 × 8 + 10 = 64 + 56 + 10 = 130.</div>
-      <div class="s">L aire du jardin est de 130 m².</div>
+      <div class="s">L'aire du jardin est de 130 m².</div>
     </div>
   </div>
 <div class="div">Problème 2 — Économies sur un achat groupé</div>
 <div class="exo">
     <div class="exo-hd"> <span class="lvl lm">Intermédiaire</span></div>
-    <p>Le prix d un article est (3x + 4) euros. Un client achète 5 articles identiques. Exprimer le prix total payé en fonction de x, puis développer. Quel est le prix total si x = 6 ?</p>
+    <p>Le prix d'un article est (3x + 4) euros. Un client achète 5 articles identiques. Exprimer le prix total payé en fonction de x, puis développer. Quel est le prix total si x = 6 ?</p>
     <button class="bg btn" onclick="toggle('pb2')">📋 Correction</button>
     <div class="corr" id="pb2">
-      <div class="s">Le prix total P est égal à 5 fois le prix d un article : P = 5(3x + 4).</div>
+      <div class="s">Le prix total P est égal à 5 fois le prix d'un article : P = 5(3x + 4).</div>
       <div class="s">On applique la distributivité simple : 5 × 3x = 15x et 5 × 4 = 20.</div>
       <div class="s">Donc P = 15x + 20.</div>
       <div class="s">Si x = 6, P = 15 × 6 + 20 = 90 + 20 = 110.</div>
       <div class="s">Le prix total est de 110 euros.</div>
     </div>
   </div>
-<div class="div">Problème 3 — Différence d aires de deux carrés</div>
+<div class="div">Problème 3 — Différence d'aires de deux carrés</div>
 <div class="exo">
     <div class="exo-hd"> <span class="lvl lh">Avancé</span></div>
     <p>On considère un grand carré de côté (x + 3) cm et un petit carré de côté 3 cm. Exprimer la différence des aires en fonction de x, puis factoriser cette expression. Calculer cette différence lorsque x = 5.</p>
     <button class="bg btn" onclick="toggle('pb3')">📋 Correction</button>
     <div class="corr" id="pb3">
-      <div class="s">L aire du grand carré est (x + 3)² et celle du petit carré est 3² = 9.</div>
+      <div class="s">L'aire du grand carré est (x + 3)² et celle du petit carré est 3² = 9.</div>
       <div class="s">La différence D des aires est D = (x + 3)² - 9.</div>
-      <div class="s">On développe d abord (x + 3)² = x² + 6x + 9, donc D = x² + 6x + 9 - 9 = x² + 6x.</div>
+      <div class="s">On développe d'abord (x + 3)² = x² + 6x + 9, donc D = x² + 6x + 9 - 9 = x² + 6x.</div>
       <div class="s">On peut factoriser x² + 6x = x(x + 6).</div>
       <div class="s">On peut aussi reconnaître directement une différence de carrés : (x + 3)² - 3² = (x + 3 + 3)(x + 3 - 3) = (x + 6)x.</div>
       <div class="s">Lorsque x = 5, D = 5(5 + 6) = 5 × 11 = 55.</div>
       <div class="s">La différence des aires est de 55 cm².</div>
     </div>
   </div>
-<div class="div">Problème 4 — Périmètre et aire d un cadre</div>
+<div class="div">Problème 4 — Périmètre et aire d'un cadre</div>
 <div class="exo">
     <div class="exo-hd"> <span class="lvl lh">Avancé</span></div>
-    <p>Un cadre photo rectangulaire a une longueur de (2x + 1) cm et une largeur de (x + 4) cm. Exprimer le périmètre en fonction de x, puis l aire. Développer l expression de l aire. Calculer le périmètre et l aire pour x = 3.</p>
+    <p>Un cadre photo rectangulaire a une longueur de (2x + 1) cm et une largeur de (x + 4) cm. Exprimer le périmètre en fonction de x, puis l'aire. Développer l'expression de l'aire. Calculer le périmètre et l'aire pour x = 3.</p>
     <button class="bg btn" onclick="toggle('pb4')">📋 Correction</button>
     <div class="corr" id="pb4">
-      <div class="s">Le périmètre P d un rectangle est P = 2(longueur + largeur) = 2[(2x + 1) + (x + 4)] = 2(3x + 5) = 6x + 10.</div>
-      <div class="s">L aire A est A = (2x + 1)(x + 4).</div>
+      <div class="s">Le périmètre P d'un rectangle est P = 2(longueur + largeur) = 2[(2x + 1) + (x + 4)] = 2(3x + 5) = 6x + 10.</div>
+      <div class="s">L'aire A est A = (2x + 1)(x + 4).</div>
       <div class="s">On développe : 2x × x = 2x² ; 2x × 4 = 8x ; 1 × x = x ; 1 × 4 = 4.</div>
       <div class="s">Donc A = 2x² + 8x + x + 4 = 2x² + 9x + 4.</div>
       <div class="s">Pour x = 3, le périmètre vaut 6 × 3 + 10 = 18 + 10 = 28 cm.</div>
-      <div class="s">L aire vaut 2 × 9 + 9 × 3 + 4 = 18 + 27 + 4 = 49 cm².</div>
-      <div class="s">Le périmètre est 28 cm et l aire est 49 cm².</div>
+      <div class="s">L'aire vaut 2 × 9 + 9 × 3 + 4 = 18 + 27 + 4 = 49 cm².</div>
+      <div class="s">Le périmètre est 28 cm et l'aire est 49 cm².</div>
     </div>
   </div>
 </div>
@@ -633,7 +633,7 @@ Donc x² - 10x + 25 = (x - 5)².</div>
     <div class="cehd"><div class="cen cen2">Exercice 1 — Développement simple et double</div><div class="cpts cpts2">5 pts</div></div>
     
     <div class="csub">
-      <b>1. — 2 pts</b>Développe et réduis l expression 3(2x - 5) - 4(x + 1).
+      <b>1. — 2 pts</b>Développe et réduis l'expression 3(2x - 5) - 4(x + 1).
       <div class="ans tall">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc1')">📋 Correction 1.</button>
@@ -646,7 +646,7 @@ Donc x² - 10x + 25 = (x - 5)².</div>
     </div></div>
 
     <div class="csub">
-      <b>2. — 3 pts</b>Développe et réduis l expression (x + 3)(2x - 5).
+      <b>2. — 3 pts</b>Développe et réduis l'expression (x + 3)(2x - 5).
       <div class="ans tall">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc2')">📋 Correction 2.</button>
@@ -667,8 +667,8 @@ Donc x² - 10x + 25 = (x - 5)².</div>
       <div class="ans medium">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc3')">📋 Correction 1.</button>
-    <div class="cco" id="cc3"><div class="ccoh">✔ Correction — Barème : 1 pt pour la reconnaissance de l identité, 1 pt pour le résultat correct.</div><div class="ccob">
-      <span class="l">On reconnaît le carré d une différence (a - b)² avec a = 3x et b = 2.</span>
+    <div class="cco" id="cc3"><div class="ccoh">✔ Correction — Barème : 1 pt pour la reconnaissance de l'identité, 1 pt pour le résultat correct.</div><div class="ccob">
+      <span class="l">On reconnaît le carré d'une différence (a - b)² avec a = 3x et b = 2.</span>
       <span class="l">La formule donne a² - 2ab + b² = (3x)² - 2 × 3x × 2 + 2² = 9x² - 12x + 4.</span>
       <span class="l">Le résultat est 9x² - 12x + 4.</span>
     </div></div>
@@ -690,7 +690,7 @@ Donc x² - 10x + 25 = (x - 5)².</div>
     <div class="cehd"><div class="cen cen2">Exercice 3 — Factorisation</div><div class="cpts cpts2">5 pts</div></div>
     
     <div class="csub">
-      <b>1. — 2 pts</b>Factorise l expression 12x - 18.
+      <b>1. — 2 pts</b>Factorise l'expression 12x - 18.
       <div class="ans medium">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc5')">📋 Correction 1.</button>
@@ -702,7 +702,7 @@ Donc x² - 10x + 25 = (x - 5)².</div>
     </div></div>
 
     <div class="csub">
-      <b>2. — 3 pts</b>Factorise l expression 4x² - 25 en utilisant une identité remarquable.
+      <b>2. — 3 pts</b>Factorise l'expression 4x² - 25 en utilisant une identité remarquable.
       <div class="ans medium">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc6')">📋 Correction 2.</button>
@@ -717,17 +717,17 @@ Donc x² - 10x + 25 = (x - 5)².</div>
     <div class="cehd"><div class="cen cen2">Exercice 4 — Problème concret</div><div class="cpts cpts2">5 pts</div></div>
     
     <div class="csub">
-      <b> — 5 pts</b>Un terrain rectangulaire mesure (x + 6) mètres de longueur et (x + 2) mètres de largeur. 1) Exprimer l aire A du terrain en fonction de x. 2) Développer cette expression. 3) Calculer l aire lorsque x = 10. 4) Factoriser l expression développée si possible.
+      <b> — 5 pts</b>Un terrain rectangulaire mesure (x + 6) mètres de longueur et (x + 2) mètres de largeur. 1) Exprimer l'aire A du terrain en fonction de x. 2) Développer cette expression. 3) Calculer l'aire lorsque x = 10. 4) Factoriser l'expression développée si possible.
       <div class="ans tall">Calculs…</div>
     </div>
     <button class="btn bc1" onclick="showCorr('cc7')">📋 Correction </button>
-    <div class="cco" id="cc7"><div class="ccoh">✔ Correction — Barème : 1 pt pour l expression de l aire, 1,5 pt pour le développement, 1 pt pour le calcul numérique, 1,5 pt pour la factorisation.</div><div class="ccob">
-      <span class="l">1) L aire A est le produit de la longueur par la largeur : A = (x + 6)(x + 2).</span>
+    <div class="cco" id="cc7"><div class="ccoh">✔ Correction — Barème : 1 pt pour l'expression de l'aire, 1,5 pt pour le développement, 1 pt pour le calcul numérique, 1,5 pt pour la factorisation.</div><div class="ccob">
+      <span class="l">1) L'aire A est le produit de la longueur par la largeur : A = (x + 6)(x + 2).</span>
       <span class="l">2) On développe : x × x = x² ; x × 2 = 2x ; 6 × x = 6x ; 6 × 2 = 12. Donc A = x² + 8x + 12.</span>
-      <span class="l">3) Pour x = 10, A = 10² + 8 × 10 + 12 = 100 + 80 + 12 = 192. L aire vaut 192 m².</span>
+      <span class="l">3) Pour x = 10, A = 10² + 8 × 10 + 12 = 100 + 80 + 12 = 192. L'aire vaut 192 m².</span>
       <span class="l">4) On factorise x² + 8x + 12. On cherche deux nombres de produit 12 et de somme 8 : 6 et 2. Donc x² + 8x + 12 = (x + 6)(x + 2).</span>
-      <span class="l">On retrouve bien l expression de départ, ce qui confirme le calcul.</span>
-      <span class="l">L aire est 192 m² et la forme factorisée est (x + 6)(x + 2).</span>
+      <span class="l">On retrouve bien l'expression de départ, ce qui confirme le calcul.</span>
+      <span class="l">L'aire est 192 m² et la forme factorisée est (x + 6)(x + 2).</span>
     </div></div>
   </div>
 </div>
@@ -752,7 +752,7 @@ Donc x² - 10x + 25 = (x - 5)².</div>
   <a href="https://www.youtube.com/@TonCoachScolaire" target="_blank">YouTube</a> ·
   <a href="https://www.instagram.com/toncoachscolaire?igsh=bHo0em05OHk3bDVt&utm_source=qr" target="_blank">Instagram</a>
   <div class="fc">
-    <strong>© 2025 Ton Coach Scolaire</strong> — Tous droits réservés · Reproduction interdite · L.111-1 CPI<br>Sources : <a href="https://eduscol.education.fr" target="_blank">Programme officiel de mathématiques cycle 4 - Ministère de l Éducation nationale</a> · <a href="https://www.editions-hatier.fr" target="_blank">Manuel de mathématiques 3ème - collection Transmath</a>
+    <strong>© 2025 Ton Coach Scolaire</strong> — Tous droits réservés · Reproduction interdite · L.111-1 CPI<br>Sources : <a href="https://eduscol.education.fr" target="_blank">Programme officiel de mathématiques cycle 4 - Ministère de l'Éducation nationale</a> · <a href="https://www.editions-hatier.fr" target="_blank">Manuel de mathématiques 3ème - collection Transmath</a>
   </div>
 </footer>
 <div class="ctp-nav" id="ctp-nav"><a href="qcm_calcul_litteral_developpement_et_factorisation_troisieme.html">📝 Faire le QCM</a><a class="ctrl" href="controle_developpement_factorisation_maths_troisieme.html">🧪 Faire le contrôle</a></div>
