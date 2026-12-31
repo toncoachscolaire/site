@@ -4,8 +4,8 @@
  "description": "Catalogue de toncoachscolaire.fr, généré depuis l'accueil par site_seo.py. Ne pas modifier à la main.",
  "totaux": {
   "fiches": 207,
-  "qcms": 196,
-  "controles": 52,
+  "qcms": 198,
+  "controles": 59,
   "etudes": {
    "choulhan-aroukh": 2529,
    "daf-yomi": 877,
@@ -285,6 +285,11 @@
      ],
      "qcms": [
       {
+       "titre": "Brassage Génétique et Reproduction Sexuée",
+       "url": "qcm_brassage_genetique_reproduction_sexuee_troisieme.html",
+       "nbQuestions": 15
+      },
+      {
        "titre": "Le Programme Génétique et sa Transmission",
        "url": "qcm_programme_genetique_transmission_troisieme.html",
        "nbQuestions": 18
@@ -336,6 +341,55 @@
       }
      ],
      "controles": [
+      {
+       "titre": "Nutrition et organisation des plantes (contrôle complet)",
+       "url": "controle_nutrition_plantes_svt_troisieme.html",
+       "type": "contrôle",
+       "duree": "1 heure",
+       "bareme": "20 points"
+      },
+      {
+       "titre": "Exploitation des ressources naturelles (contrôle complet)",
+       "url": "controle_ressources_naturelles_svt_troisieme.html",
+       "type": "contrôle",
+       "duree": "1 heure",
+       "bareme": "20 points"
+      },
+      {
+       "titre": "Climat et risques climatiques (contrôle complet)",
+       "url": "controle_climat_risques_climatiques_svt_troisieme.html",
+       "type": "contrôle",
+       "duree": "1 heure",
+       "bareme": "20 points"
+      },
+      {
+       "titre": "Risques sismiques et volcaniques (contrôle complet)",
+       "url": "controle_risques_sismiques_volcaniques_svt_troisieme.html",
+       "type": "contrôle",
+       "duree": "1 heure",
+       "bareme": "20 points"
+      },
+      {
+       "titre": "Le risque infectieux (contrôle complet)",
+       "url": "controle_risque_infectieux_svt_troisieme.html",
+       "type": "contrôle",
+       "duree": "1 heure",
+       "bareme": "20 points"
+      },
+      {
+       "titre": "Système nerveux et réflexes (contrôle complet)",
+       "url": "controle_systeme_nerveux_svt_troisieme.html",
+       "type": "contrôle",
+       "duree": "1 heure",
+       "bareme": "20 points"
+      },
+      {
+       "titre": "Brassage génétique et reproduction sexuée (contrôle complet)",
+       "url": "controle_brassage_genetique_svt_troisieme.html",
+       "type": "contrôle",
+       "duree": "1 heure",
+       "bareme": "20 points"
+      },
       {
        "titre": "Biodiversité et évolution (contrôle complet)",
        "url": "controle_biodiversite_evolution_svt_troisieme.html",
@@ -975,6 +1029,11 @@
       }
      ],
      "qcms": [
+      {
+       "titre": "Le Paragraphe Argumenté en Histoire-Géographie",
+       "url": "qcm_paragraphe_argumente_troisieme.html",
+       "nbQuestions": 15
+      },
       {
        "titre": "La Seconde Guerre mondiale, une guerre d'anéantissement",
        "url": "qcm_seconde_guerre_mondiale_troisieme.html",
