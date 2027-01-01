@@ -3,9 +3,9 @@
  "site": "https://toncoachscolaire.fr/",
  "description": "Catalogue de toncoachscolaire.fr, généré depuis l'accueil par site_seo.py. Ne pas modifier à la main.",
  "totaux": {
-  "fiches": 206,
-  "qcms": 200,
-  "controles": 62,
+  "fiches": 205,
+  "qcms": 202,
+  "controles": 64,
   "etudes": {
    "choulhan-aroukh": 2553,
    "daf-yomi": 1331,
@@ -1330,16 +1330,12 @@
      "page": "revisions-5eme-svt.html",
      "fiches": [
       {
-       "titre": "Reproduction Asexuée",
+       "titre": "La reproduction asexuée",
        "url": "fiche_reproduction_asexuee.html"
       },
       {
-       "titre": "Le Devenir des Aliments dans le tube digestif",
+       "titre": "La digestion",
        "url": "fiche_leDevenirDesAlimentsDansLeTubeDigestif.html"
-      },
-      {
-       "titre": "Le Devenir des Aliments (fiche + contrôle)",
-       "url": "fiche_leDevenirDesAlimentsDansLeTubeDigestifControle.html"
       },
       {
        "titre": "Respiration et effort",
@@ -1348,12 +1344,36 @@
      ],
      "qcms": [
       {
+       "titre": "La reproduction asexuée",
+       "url": "qcm_reproduction_asexuee_cinquieme.html",
+       "nbQuestions": 15
+      },
+      {
+       "titre": "La digestion",
+       "url": "qcm_digestion_cinquieme.html",
+       "nbQuestions": 15
+      },
+      {
        "titre": "Respiration et effort",
        "url": "qcm_respiration_effort_cinquieme.html",
        "nbQuestions": 15
       }
      ],
      "controles": [
+      {
+       "titre": "La reproduction asexuée (contrôle complet)",
+       "url": "controle_reproduction_asexuee_svt_cinquieme.html",
+       "type": "contrôle",
+       "duree": "50 minutes",
+       "bareme": "20 points"
+      },
+      {
+       "titre": "La digestion (contrôle complet)",
+       "url": "controle_digestion_svt_cinquieme.html",
+       "type": "contrôle",
+       "duree": "50 minutes",
+       "bareme": "20 points"
+      },
       {
        "titre": "Respiration et effort (contrôle complet)",
        "url": "controle_respiration_effort_svt_cinquieme.html",

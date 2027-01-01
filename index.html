@@ -365,12 +365,13 @@ const data = {
     label: 'Classe de 5ème', color: '#7FB89C',
     matieres: [
       { id: 'svt-5e', label: 'SVT', ico: '🌿', cls: 'ico-svt', fiches: [
-        { name: 'Reproduction Asexuée', href: 'fiche_reproduction_asexuee.html' },
-        { name: 'Le Devenir des Aliments dans le tube digestif', href: 'fiche_leDevenirDesAlimentsDansLeTubeDigestif.html' },
-        { name: 'Le Devenir des Aliments (fiche + contrôle)', href: 'fiche_leDevenirDesAlimentsDansLeTubeDigestifControle.html' },
+        { name: 'La reproduction asexuée', href: 'fiche_reproduction_asexuee.html' },
+        { name: 'La digestion', href: 'fiche_leDevenirDesAlimentsDansLeTubeDigestif.html' },
         { name: 'Respiration et effort', href: 'fiche_respirationEtNutritionChezLHomme_cinquieme.html' },
       ],
       qcms: [
+        { name: 'La reproduction asexuée', href: 'qcm_reproduction_asexuee_cinquieme.html', nbQuestions: 15 },
+        { name: 'La digestion', href: 'qcm_digestion_cinquieme.html', nbQuestions: 15 },
         { name: 'Respiration et effort', href: 'qcm_respiration_effort_cinquieme.html', nbQuestions: 15 },
       ] },
       { id: 'pc-5e', label: 'Physique-Chimie', ico: '⚗️', cls: 'ico-physique', fiches: [
@@ -1016,6 +1017,8 @@ const controles = {
   '5e': { 'Maths': [
     { name: 'Proportionnalité et échelles (contrôle complet)', href: 'controle_proportionnalite_echelles_maths_cinquieme.html' },
   ], 'SVT': [
+    { name: 'La reproduction asexuée (contrôle complet)', href: 'controle_reproduction_asexuee_svt_cinquieme.html' },
+    { name: 'La digestion (contrôle complet)', href: 'controle_digestion_svt_cinquieme.html' },
     { name: 'Respiration et effort (contrôle complet)', href: 'controle_respiration_effort_svt_cinquieme.html' },
   ], },
 };
