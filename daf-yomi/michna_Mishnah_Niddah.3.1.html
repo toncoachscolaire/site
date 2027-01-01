@@ -89,6 +89,37 @@ footer a{color:var(--primaire)}
 
 @media(max-width:600px){.hi h1{font-size:1.3rem}.texte-heb{font-size:1.1rem}}
 
+.hnav{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.hbtn{display:inline-block;background:rgba(255,255,255,.16);color:#fff;text-decoration:none;font-weight:700;font-size:.82rem;padding:8px 14px;border-radius:12px;border:1px solid rgba(255,255,255,.25)}
+.hbtn:hover{background:rgba(255,255,255,.28)}
+.hbtn.qcm{background:#fff;color:var(--texte-primaire);border-color:#fff}
+.modes{display:flex;gap:6px;flex-wrap:wrap}
+.mode-btn{background:#fff;border:1px solid var(--primaire);color:var(--primaire);border-radius:20px;padding:5px 14px;font-size:.75rem;font-weight:700;cursor:pointer;font-family:inherit}
+.mode-btn.on{background:var(--primaire);color:#fff}
+.seg-nav{display:flex;gap:6px;flex-wrap:wrap;padding:12px 18px;border-bottom:1px solid #eef2f7;background:#fff}
+.seg-nav a{min-width:30px;text-align:center;text-decoration:none;font-size:.75rem;font-weight:700;color:var(--ink2);background:var(--surface2);border-radius:8px;padding:4px 6px}
+.seg-nav a:hover{background:var(--primaire-clair);color:var(--texte-primaire)}
+.seg{padding:18px;border-bottom:1px solid #eef2f7;scroll-margin-top:64px}
+.seg:last-child{border-bottom:none}
+.seg-num{display:inline-block;background:var(--primaire);color:#fff;font-weight:800;font-size:.72rem;border-radius:8px;padding:3px 10px;margin-bottom:10px;letter-spacing:.03em}
+.seg .texte-fr{margin-top:12px;padding-top:12px}
+.bil[data-mode="fr"] .seg>.texte-heb{display:none}
+.bil[data-mode="fr"] .seg>.texte-fr{margin-top:0;padding-top:0;border-top:none}
+.bil[data-mode="heb"] .seg>.texte-fr{display:none}
+.bil .heb-s{display:none}
+.bil.sans-nikud .heb-n{display:none}
+.bil.sans-nikud .heb-s{display:block}
+.rcom{margin-top:12px;border:1px solid #e2e8f0;border-radius:12px;background:var(--surface2);overflow:hidden}
+.rcom>summary{cursor:pointer;padding:10px 14px;font-weight:700;font-size:.84rem;color:var(--secondaire);list-style:none;display:flex;justify-content:space-between;gap:8px}
+.rcom>summary::-webkit-details-marker{display:none}
+.rcom>summary::after{content:"▾";color:var(--ink2)}
+.rcom[open]>summary::after{content:"▴"}
+.rcom[open]>summary{border-bottom:1px solid #e2e8f0}
+.rnote{padding:10px 14px;border-bottom:1px dashed #e2e8f0;background:#fff;font-family:'Frank Ruhl Libre','Times New Roman',serif;direction:rtl;text-align:right;font-size:1.02rem;line-height:1.8}
+.rnote:last-child{border-bottom:none}
+.page-a-b{padding:8px 18px;background:var(--secondaire-clair);color:var(--secondaire);font-weight:800;font-size:.8rem;letter-spacing:.04em}
+@media(max-width:600px){.seg{padding:14px}}
+
 .ad-banner{display:block;max-width:900px;margin:18px auto 0;padding:0 16px;text-decoration:none}
 .ad-banner-inner{display:flex;align-items:center;gap:14px;background:var(--card);border-radius:18px;padding:14px 18px;box-shadow:var(--shadow-card);transition:transform .15s}
 .ad-banner:hover .ad-banner-inner{transform:translateY(-2px)}
@@ -119,6 +150,16 @@ function toggleLangue(blocId, langueAffichee){
   else if(langueAffichee==='fr'){ fr.classList.remove('masque'); }
   else if(langueAffichee==='src' && src){ src.classList.remove('masque'); }
 }
+
+function setMode(m,btn){
+  var b=document.getElementById('daf-bil'); if(!b) return;
+  b.setAttribute('data-mode',m);
+  document.querySelectorAll('.mode-btn[data-m]').forEach(function(x){x.classList.toggle('on',x===btn)});
+}
+function toggleNikud(btn){
+  var b=document.getElementById('daf-bil'); if(!b) return;
+  btn.classList.toggle('on',b.classList.toggle('sans-nikud'));
+}
 window.onload=()=>showTab('t1');
 
 </script>
@@ -133,6 +174,7 @@ window.onload=()=>showTab('t1');
     <div class="hbdg">Niddah · Michna</div>
     <h1>Mishna 1 · Daf 21a</h1>
     <p>Chapitre 3, Michna 1</p>
+    <div class="hnav"><a class="hbtn qcm" href="qcm_michna_Mishnah_Niddah.3.1.html">📝 Faire le QCM</a><a class="hbtn" href="index.html">☰ Tous les dapim</a><a class="hbtn" href="guemara_Niddah.21.html">Guemara du daf 21 →</a></div>
   </div>
 </header>
 
@@ -155,55 +197,41 @@ fetch('../pub.html').then(r => r.ok ? r.text() : '').then(html => {
 <main>
 
 <div class="sec active" id="s-t1">
-  <div class="bloc-texte">
-  <div class="bloc-hd">
-    <span>📜 Texte original</span>
-    <span>
-      <button class="toggle-btn" onclick="toggleLangue('txt','heb')">עברית</button>
-      <button class="toggle-btn" onclick="toggleLangue('txt','fr')">Français</button>
-      <button class="toggle-btn" onclick="toggleLangue('txt','src')">Français</button>
-    </span>
-  </div>
-  <div class="bloc-corps">
-    <div class="texte-heb" id="txt-heb">
-      <p>הַמַּפֶּלֶת חֲתִיכָה, אִם יֵשׁ עִמָּהּ דָּם, טְמֵאָה. וְאִם לָאו, טְהוֹרָה. רַבִּי יְהוּדָה אוֹמֵר, בֵּין כָּךְ וּבֵין כָּךְ, טְמֵאָה: 
-</p>
-    </div>
-    <div class="texte-fr masque" id="txt-fr">
-      <p><b>MICHNA (3:1).</b> La femme qui met au monde un <b>morceau de chair informe</b> (<i>'hatikha</i>) : s'il y a du sang avec lui, elle est impure (impureté de niddah) ; sinon, elle est pure, car elle n'est ni niddah ni accouchée. <b>Rabbi Yehouda</b> dit : dans les deux cas, qu'il y ait du sang ou non, elle est impure comme niddah, car du sang non repéré est certainement sorti avec la chair.</p>
-      
-    </div>
-    <div class="texte-fr masque" id="txt-src">
-      <p>La femme qui met au monde un morceau de chair informe sera déclarée impure si cette chair est accompagnée de sang; à défaut de sang, la femme reste pure; selon R. Juda, elle est en tous cas impure.</p>
+  <div class="bloc-texte bil" id="daf-bil" data-mode="bi">
+  <div class="bloc-hd"><span>📜 Texte et traduction</span>
+    <span class="modes">
+      <button class="mode-btn on" data-m="bi" onclick="setMode('bi',this)">Hébreu + français</button>
+      <button class="mode-btn" data-m="fr" onclick="setMode('fr',this)">Français</button>
+      <button class="mode-btn" data-m="heb" onclick="setMode('heb',this)">עברית</button>
+      <button class="mode-btn" onclick="toggleNikud(this)">Sans voyelles</button>
+    </span></div>
+  <div class="seg-nav"><a href="#seg-1">1</a></div>
+  <div class="seg" id="seg-1">
+      <span class="seg-num">1</span>
+      <div class="texte-heb"><div class="heb-n"><p>מַתְנִי' <strong><big>הַמַּפֶּלֶת</big></strong> חֲתִיכָה, אִם יֵשׁ עִמָּהּ דָּם — טְמֵאָה, וְאִם לָאו — טְהוֹרָה. רַבִּי יְהוּדָה אוֹמֵר: בֵּין כָּךְ וּבֵין כָּךְ — טְמֵאָה.</p></div><div class="heb-s"><p>מתני' <strong><big>המפלת</big></strong> חתיכה, אם יש עמה דם — טמאה, ואם לאו — טהורה. רבי יהודה אומר: בין כך ובין כך — טמאה.</p></div></div>
+      <div class="texte-fr"><p><b>MICHNA (3:1, 21a).</b> Une femme a perdu un morceau de chair : s'il y a du sang avec lui, elle est impure ; sinon, elle est pure. Rabbi Yehouda dit : dans un cas comme dans l'autre, elle est impure.</p></div>
       
     </div>
   </div>
-</div>
 </div>
 
 <div class="sec" id="s-t2">
-  <div class="explication-bloc"><p>Cette michna ouvre le chapitre 3 de Niddah et traite de la femme qui expulse un <b>morceau de chair informe</b>.</p>
+  <div class="explication-bloc"><p><b>Un sujet douloureux.</b> Ce chapitre parle des grossesses qui s'arrêtent. Derrière chaque cas de la michna, il y a une femme, et souvent une peine. La michna ne répond qu'à une question de loi : quel est son statut, et pour combien de jours ?</p><p><b>Le cas :</b> ce qui a été perdu n'a aucune forme. Ce n'est donc pas une naissance, au sens de la loi.</p><ul><li><b>Les Sages :</b> tout dépend du sang. S'il y en a, elle est <i>nidda</i> ; sinon, elle est pure.</li><li><b>Rabbi Yehouda :</b> elle est impure même si l'on n'a rien vu. La Guemara cherche pourquoi.</li></ul>
 <table style="width:100%; border-collapse:collapse; margin:12px 0;">
-<tr style="background:var(--surface2, #eef3f9);"><th style="padding:8px; text-align:left; border:1px solid var(--border,#e2e8f0);">Cas</th><th style="padding:8px; text-align:left; border:1px solid var(--border,#e2e8f0);">Avis des Sages</th><th style="padding:8px; text-align:left; border:1px solid var(--border,#e2e8f0);">Avis de Rabbi Yehouda</th></tr>
-<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Chair informe avec du sang</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Impure (niddah)</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Impure (niddah)</td></tr>
-<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Chair informe sans sang</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Pure : ni niddah, ni accouchée</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Impure (niddah) : du sang non repéré est sorti avec la chair</td></tr>
-</table>
-<p>La guemara (21a-21b) cherche la raison de leur désaccord (voir le daf ci-dessous). Voir <a href="../choulhan-aroukh/yd_183.html">Yoré Dé'a 183</a> sur les lois de la niddah.</p></div>
+<tr><th style="background:var(--surface2, #eef3f9); padding:8px; border:1px solid var(--border,#e2e8f0);">Situation</th><th style="background:var(--surface2, #eef3f9); padding:8px; border:1px solid var(--border,#e2e8f0);">Les Sages</th><th style="background:var(--surface2, #eef3f9); padding:8px; border:1px solid var(--border,#e2e8f0);">Rabbi Yehouda</th></tr>
+<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Avec du sang</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Impure</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Impure</td></tr>
+<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Sans sang</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Pure</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Impure</td></tr>
+</table></div>
 </div>
 
 <div class="sec" id="s-t3">
-  <div class="explication-bloc"><p>Les commentaires de la michna elle-même ne sont pas disponibles dans notre base. Rachi sur la michna (cité dans le daf) précise que la femme est impure « comme niddah » si du sang est sorti, et que sans sang ce n'est pas une naissance : si c'en était une, elle serait impure même sans sang (Lévitique 12:2).</p></div>
+  <div class="explication-bloc"><p><b>Rachi :</b> « impure » veut dire ici <i>nidda</i>, et non l'impureté d'une naissance. « Sinon, elle est pure », car ce n'est pas un enfant formé.</p></div>
 </div>
 
 <div class="sec" id="s-t4">
   <div class="halakha-bloc">
     <div class="halakha-titre">⚖️ Loi pratique</div>
-    <p><b>À retenir</b></p>
-<ul>
-<li>Chair informe avec du sang : la femme est impure comme niddah.</li>
-<li>Chair informe sans sang : pure d'après les Sages ; impure selon Rabbi Yehouda.</li>
-</ul>
-<p>Voir <a href="../choulhan-aroukh/yd_183.html">Yoré Dé'a 183</a>. Pour toute situation concrète, il faut consulter un rabbin compétent.</p>
+    <p>En pratique, après toute perte de ce genre, on considère qu'il y a eu du sang, même si l'on n'en a pas vu : <a href="../choulhan-aroukh/yd_188.html">Yoré Dé'a 188</a> et <a href="../choulhan-aroukh/yd_194.html">194</a>. On consulte d'abord un médecin ; puis un rabbin, qui saura aussi écouter.</p>
     
   </div>
 </div>

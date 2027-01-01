@@ -89,6 +89,37 @@ footer a{color:var(--primaire)}
 
 @media(max-width:600px){.hi h1{font-size:1.3rem}.texte-heb{font-size:1.1rem}}
 
+.hnav{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.hbtn{display:inline-block;background:rgba(255,255,255,.16);color:#fff;text-decoration:none;font-weight:700;font-size:.82rem;padding:8px 14px;border-radius:12px;border:1px solid rgba(255,255,255,.25)}
+.hbtn:hover{background:rgba(255,255,255,.28)}
+.hbtn.qcm{background:#fff;color:var(--texte-primaire);border-color:#fff}
+.modes{display:flex;gap:6px;flex-wrap:wrap}
+.mode-btn{background:#fff;border:1px solid var(--primaire);color:var(--primaire);border-radius:20px;padding:5px 14px;font-size:.75rem;font-weight:700;cursor:pointer;font-family:inherit}
+.mode-btn.on{background:var(--primaire);color:#fff}
+.seg-nav{display:flex;gap:6px;flex-wrap:wrap;padding:12px 18px;border-bottom:1px solid #eef2f7;background:#fff}
+.seg-nav a{min-width:30px;text-align:center;text-decoration:none;font-size:.75rem;font-weight:700;color:var(--ink2);background:var(--surface2);border-radius:8px;padding:4px 6px}
+.seg-nav a:hover{background:var(--primaire-clair);color:var(--texte-primaire)}
+.seg{padding:18px;border-bottom:1px solid #eef2f7;scroll-margin-top:64px}
+.seg:last-child{border-bottom:none}
+.seg-num{display:inline-block;background:var(--primaire);color:#fff;font-weight:800;font-size:.72rem;border-radius:8px;padding:3px 10px;margin-bottom:10px;letter-spacing:.03em}
+.seg .texte-fr{margin-top:12px;padding-top:12px}
+.bil[data-mode="fr"] .seg>.texte-heb{display:none}
+.bil[data-mode="fr"] .seg>.texte-fr{margin-top:0;padding-top:0;border-top:none}
+.bil[data-mode="heb"] .seg>.texte-fr{display:none}
+.bil .heb-s{display:none}
+.bil.sans-nikud .heb-n{display:none}
+.bil.sans-nikud .heb-s{display:block}
+.rcom{margin-top:12px;border:1px solid #e2e8f0;border-radius:12px;background:var(--surface2);overflow:hidden}
+.rcom>summary{cursor:pointer;padding:10px 14px;font-weight:700;font-size:.84rem;color:var(--secondaire);list-style:none;display:flex;justify-content:space-between;gap:8px}
+.rcom>summary::-webkit-details-marker{display:none}
+.rcom>summary::after{content:"▾";color:var(--ink2)}
+.rcom[open]>summary::after{content:"▴"}
+.rcom[open]>summary{border-bottom:1px solid #e2e8f0}
+.rnote{padding:10px 14px;border-bottom:1px dashed #e2e8f0;background:#fff;font-family:'Frank Ruhl Libre','Times New Roman',serif;direction:rtl;text-align:right;font-size:1.02rem;line-height:1.8}
+.rnote:last-child{border-bottom:none}
+.page-a-b{padding:8px 18px;background:var(--secondaire-clair);color:var(--secondaire);font-weight:800;font-size:.8rem;letter-spacing:.04em}
+@media(max-width:600px){.seg{padding:14px}}
+
 .ad-banner{display:block;max-width:900px;margin:18px auto 0;padding:0 16px;text-decoration:none}
 .ad-banner-inner{display:flex;align-items:center;gap:14px;background:var(--card);border-radius:18px;padding:14px 18px;box-shadow:var(--shadow-card);transition:transform .15s}
 .ad-banner:hover .ad-banner-inner{transform:translateY(-2px)}
@@ -119,6 +150,16 @@ function toggleLangue(blocId, langueAffichee){
   else if(langueAffichee==='fr'){ fr.classList.remove('masque'); }
   else if(langueAffichee==='src' && src){ src.classList.remove('masque'); }
 }
+
+function setMode(m,btn){
+  var b=document.getElementById('daf-bil'); if(!b) return;
+  b.setAttribute('data-mode',m);
+  document.querySelectorAll('.mode-btn[data-m]').forEach(function(x){x.classList.toggle('on',x===btn)});
+}
+function toggleNikud(btn){
+  var b=document.getElementById('daf-bil'); if(!b) return;
+  btn.classList.toggle('on',b.classList.toggle('sans-nikud'));
+}
 window.onload=()=>showTab('t1');
 
 </script>
@@ -133,6 +174,7 @@ window.onload=()=>showTab('t1');
     <div class="hbdg">Niddah · Michna</div>
     <h1>Mishna 2 · Daf 21a</h1>
     <p>Chapitre 3, Michna 2</p>
+    <div class="hnav"><a class="hbtn qcm" href="qcm_michna_Mishnah_Niddah.3.2.html">📝 Faire le QCM</a><a class="hbtn" href="index.html">☰ Tous les dapim</a><a class="hbtn" href="guemara_Niddah.21.html">Guemara du daf 21 →</a></div>
   </div>
 </header>
 
@@ -155,58 +197,42 @@ fetch('../pub.html').then(r => r.ok ? r.text() : '').then(html => {
 <main>
 
 <div class="sec active" id="s-t1">
-  <div class="bloc-texte">
-  <div class="bloc-hd">
-    <span>📜 Texte original</span>
-    <span>
-      <button class="toggle-btn" onclick="toggleLangue('txt','heb')">עברית</button>
-      <button class="toggle-btn" onclick="toggleLangue('txt','fr')">Français</button>
-      <button class="toggle-btn" onclick="toggleLangue('txt','src')">Français</button>
-    </span>
-  </div>
-  <div class="bloc-corps">
-    <div class="texte-heb" id="txt-heb">
-      <p>הַמַּפֶּלֶת כְּמִין קְלִפָּה, כְּמִין שַׂעֲרָה, כְּמִין עָפָר, כְּמִין יַבְחוּשִׁים אֲדֻמִּים, תַּטִּיל לַמַּיִם. אִם נִמֹּחוּ, טְמֵאָה. וְאִם לָאו, טְהוֹרָה. הַמַּפֶּלֶת כְּמִין דָּגִים, חֲגָבִים, שְׁקָצִים וּרְמָשִׂים, אִם יֵשׁ עִמָּהֶם דָּם, טְמֵאָה. וְאִם לָאו, טְהוֹרָה. הַמַּפֶּלֶת מִין בְּהֵמָה, חַיָּה וָעוֹף, בֵּין טְמֵאִין בֵּין טְהוֹרִים, אִם זָכָר, תֵּשֵׁב לְזָכָר. וְאִם נְקֵבָה, תֵּשֵׁב לִנְקֵבָה. וְאִם אֵין יָדוּעַ, תֵּשֵׁב לְזָכָר וְלִנְקֵבָה, דִּבְרֵי רַבִּי מֵאִיר. וַחֲכָמִים אוֹמְרִים, כֹּל שֶׁאֵין בּוֹ מִצּוּרַת אָדָם, אֵינוֹ וָלָד: 
-</p>
-    </div>
-    <div class="texte-fr masque" id="txt-fr">
-      <p><b>MICHNA (3:2).</b> La femme qui expulse une sorte de <b>coquille</b>, de <b>cheveu</b>, de <b>terre</b> ou de <b>moustiques</b> rouges la jette dans l'eau : si elle se dissout, elle est impure comme niddah (c'est du sang) ; sinon, elle est pure. Si elle expulse une sorte de <b>poisson</b>, de <b>sauterelle</b>, de <b>reptile</b> ou de <b>ver</b>, avec du sang elle est impure comme niddah ; sans sang, pure. Si elle expulse la forme d'un <b>animal domestique</b>, d'un <b>animal sauvage</b> ou d'un <b>oiseau</b>, pur ou impur : si c'est un mâle, elle observe les jours d'un garçon ; si c'est une femelle, ceux d'une fille ; si on ne sait pas, elle observe les jours d'un garçon et d'une fille (Lévitique 12:2-5). <b>Rabbi Meïr</b>. Les Sages disent : ce qui n'a pas forme humaine n'est pas un enfant.</p>
-      
-    </div>
-    <div class="texte-fr masque" id="txt-src">
-      <p>La femme qui met au monde une sorte de pelure, ou de cheveux, ou de terre, ou de reptiles rouges, devra jeter cet objet à l’eau (tiède); si l’objet se dissout (est organique), elle sera impure. S'il ne se dissout pas, elle reste pure. La femme qui met au monde une sorte de poissons, ou de sauterelles, ou de reptiles, ou de vers, sera impure si la mise au monde est accompagnée de sang; sinon la femme reste pure. La femme qui met au monde une sorte de quadrupède, animal sauvage, ou oiseau, soit pur, soit impur, observera les jours de pureté selon le nombre exigible pour un mâle si c’est un mâle, ou autant de temps que pour une fille si c’est une fille; si le sexe n’est pas distinct, elle restera autant de temps qu’il faut pour une fille et pour un garçon (Lv 12, 2 &amp;5). Tel est l’avis de R. Meir. Selon les autres docteurs, ce qui n’a pas forme humaine n’est pas un enfant.</p>
+  <div class="bloc-texte bil" id="daf-bil" data-mode="bi">
+  <div class="bloc-hd"><span>📜 Texte et traduction</span>
+    <span class="modes">
+      <button class="mode-btn on" data-m="bi" onclick="setMode('bi',this)">Hébreu + français</button>
+      <button class="mode-btn" data-m="fr" onclick="setMode('fr',this)">Français</button>
+      <button class="mode-btn" data-m="heb" onclick="setMode('heb',this)">עברית</button>
+      <button class="mode-btn" onclick="toggleNikud(this)">Sans voyelles</button>
+    </span></div>
+  <div class="seg-nav"><a href="#seg-1">1</a></div>
+  <div class="seg" id="seg-1">
+      <span class="seg-num">1</span>
+      <div class="texte-heb"><div class="heb-n"><p>הַמַּפֶּלֶת כְּמִין קְלִיפָּה, כְּמִין שַׂעֲרָה, כְּמִין עָפָר, כְּמִין יַבְחוּשִׁין אֲדוּמִּים — תָּטִיל לַמַּיִם: אִם נִמּוֹחוּ — טְמֵאָה, וְאִם לָאו — טְהוֹרָה. הַמַּפֶּלֶת כְּמִין דָּגִים, חֲגָבִים, שְׁקָצִים וּרְמָשִׂים — אִם יֵשׁ עִמָּהֶם דָּם טְמֵאָה, וְאִם לָאו — טְהוֹרָה. הַמַּפֶּלֶת מִין בְּהֵמָה, חַיָּה וָעוֹף, בֵּין טְמֵאִין בֵּין טְהוֹרִין — אִם זָכָר — תֵּשֵׁב לְזָכָר, וְאִם נְקֵבָה — תֵּשֵׁב לִנְקֵבָה. וְאִם אֵין יָדוּעַ — תֵּשֵׁב לְזָכָר וְלַנְּקֵבָה, דִּבְרֵי רַבִּי מֵאִיר, וַחֲכָמִים אוֹמְרִים: כֹּל שֶׁאֵין בּוֹ מִצּוּרַת אָדָם אֵינוֹ וָלָד.</p></div><div class="heb-s"><p>המפלת כמין קליפה, כמין שערה, כמין עפר, כמין יבחושין אדומים — תטיל למים: אם נמוחו — טמאה, ואם לאו — טהורה. המפלת כמין דגים, חגבים, שקצים ורמשים — אם יש עמהם דם טמאה, ואם לאו — טהורה. המפלת מין בהמה, חיה ועוף, בין טמאין בין טהורין — אם זכר — תשב לזכר, ואם נקבה — תשב לנקבה. ואם אין ידוע — תשב לזכר ולנקבה, דברי רבי מאיר, וחכמים אומרים: כל שאין בו מצורת אדם אינו ולד.</p></div></div>
+      <div class="texte-fr"><p><b>MICHNA (3:2, 21a).</b> Une femme a perdu quelque chose qui ressemble à une pelure, à un cheveu, à de la terre ou à des moucherons rouges : qu'elle le mette dans l'eau. Si cela se dissout, elle est impure ; sinon, elle est pure. Si cela ressemble à des poissons, à des sauterelles, à de petites bêtes : s'il y a du sang avec, elle est impure ; sinon, elle est pure. Si cela a l'aspect d'une bête, d'un animal sauvage ou d'un oiseau, pur ou impur : si c'est un mâle, elle compte comme pour un garçon ; si c'est une femelle, elle compte comme pour une fille ; et si l'on ne sait pas, elle compte pour un garçon et pour une fille : paroles de Rabbi Meïr. Et les Sages disent : tout ce qui n'a pas une forme humaine n'est pas un enfant.</p></div>
       
     </div>
   </div>
-</div>
 </div>
 
 <div class="sec" id="s-t2">
-  <div class="explication-bloc"><p>Cette michna étudie ce que la femme expulse et dans quels cas cela rend impure.</p>
+  <div class="explication-bloc"><p><b>Trois étapes, du plus simple au plus difficile.</b></p><ul><li><b>Est-ce du sang ?</b> On fait un essai : du sang séché se dissout dans l'eau, autre chose non.</li><li><b>Une forme étrange :</b> ce n'est pas un enfant ; on regarde seulement s'il y a du sang.</li><li><b>Une forme qui rappelle un animal :</b> Rabbi Meïr y voit une naissance, et la femme compte les jours d'une naissance. Pour les Sages, il faut une forme humaine.</li></ul><p>Les Anciens décrivaient ce qu'ils voyaient avec les mots qu'ils avaient. Nous savons que ce sont des grossesses qui n'ont pas pu se développer, et jamais des animaux.</p>
 <table style="width:100%; border-collapse:collapse; margin:12px 0;">
-<tr style="background:var(--surface2, #eef3f9);"><th style="padding:8px; text-align:left; border:1px solid var(--border,#e2e8f0);">Ce qu'elle expulse</th><th style="padding:8px; text-align:left; border:1px solid var(--border,#e2e8f0);">Règle de la michna</th></tr>
-<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Coquille, cheveu, terre, moustiques rouges</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">On les jette dans l'eau : s'ils se dissolvent, c'est du sang (impure) ; sinon, pure</td></tr>
-<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Poisson, sauterelle, reptile, ver</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Avec du sang : impure comme niddah ; sans sang : pure</td></tr>
-<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Animal domestique, sauvage, oiseau</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Rabbi Meïr : c'est un enfant, elle observe les jours de garçon, de fille ou les deux si le sexe est inconnu</td></tr>
-<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Ce qui n'a pas forme humaine</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Les Sages : ce n'est pas un enfant</td></tr>
-</table>
-<p>Sources : Lévitique 12:2-5 (paracha Tazria) et Lévitique 15 (paracha <a href="../tanakh/paracha_metzora.html">Metzora</a>). Voir <a href="../choulhan-aroukh/yd_183.html">Yoré Dé'a 183</a>.</p></div>
+<tr><th style="background:var(--surface2, #eef3f9); padding:8px; border:1px solid var(--border,#e2e8f0);">Ce qui est décrit</th><th style="background:var(--surface2, #eef3f9); padding:8px; border:1px solid var(--border,#e2e8f0);">La règle</th></tr>
+<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Comme une pelure, un cheveu, de la terre</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">L'essai de l'eau</td></tr>
+<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Comme un poisson, une sauterelle</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Impure seulement s'il y a du sang</td></tr>
+<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Comme une bête ou un oiseau</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Rabbi Meïr : une naissance ; les Sages : non</td></tr>
+</table></div>
 </div>
 
 <div class="sec" id="s-t3">
-  <div class="explication-bloc"><p>Rachi explique : « comme un cheveu » : un poil ; <i>yevhoushin</i> : moustiques ; si les objets se dissolvent, ils sont impurs « pour cause de niddah, car c'est du sang » ; les poissons et sauterelles « ne sont pas un enfant » et la raison est donnée dans la guemara. Pour « elle observe pour un mâle » : sept jours d'impureté et trente-trois jours de pureté, durant lesquels tous les sangs sont purs ; pour le mâle et la femelle, elle est stricte : l'impureté de la femelle (deux semaines) et la pureté de la mâle (jusqu'au quarantième jour).</p></div>
+  <div class="explication-bloc"><p><b>Rachi :</b> compter « comme pour un garçon » veut dire sept jours d'impureté, puis trente-trois jours de pureté (Lévitique 12).</p><p><b>La Guemara</b> cherche ensuite la raison de Rabbi Meïr, aux <a href="guemara_Niddah.22.html">dapim 22</a> et <a href="guemara_Niddah.23.html">23</a>.</p></div>
 </div>
 
 <div class="sec" id="s-t4">
   <div class="halakha-bloc">
     <div class="halakha-titre">⚖️ Loi pratique</div>
-    <p><b>À retenir</b></p>
-<ul>
-<li>Un objet rouge expulsé (coquille, cheveu, terre, moustiques) : on le jette dans l'eau ; s'il se dissout, c'est du sang.</li>
-<li>Poisson, sauterelle, reptile, ver : impure seulement s'il y a du sang.</li>
-<li>Animal ou oiseau : selon Rabbi Meïr, c'est un enfant ; selon les Sages, ce qui n'a pas forme humaine n'est pas un enfant.</li>
-</ul>
-<p>Voir <a href="../choulhan-aroukh/yd_183.html">Yoré Dé'a 183</a>. Pour toute situation concrète, il faut consulter un rabbin compétent.</p>
+    <p>La loi suit les Sages : sans forme humaine, ce n'est pas une naissance (Rambam, lois des relations interdites, chapitre 10). Mais <b>aujourd'hui, on ne sait plus distinguer les formes</b> : on tient donc compte d'une naissance possible, et l'on compte les jours selon <a href="../choulhan-aroukh/yd_194.html">Yoré Dé'a 194</a>. C'est le médecin qui explique à la femme ce qui s'est passé, et ce n'est <b>pas de sa faute</b>.</p>
     
   </div>
 </div>

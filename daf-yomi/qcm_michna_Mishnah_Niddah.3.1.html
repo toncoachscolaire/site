@@ -21,7 +21,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="author" content="Ton Coach Scolaire">
   <meta name="copyright" content="© 2025 Ton Coach Scolaire — Tous droits réservés">
-  <title>QCM d'évaluation — QCM Michna Niddah 3:1 | Ton Coach Scolaire</title>
+  <title>QCM d'évaluation — QCM Michna Nidda 3:1 | Ton Coach Scolaire</title>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <style>
     :root {
@@ -341,14 +341,14 @@ fetch('../pub.html').then(r => r.ok ? r.text() : '').then(html => {
   <div id="intro-zone">
     <div class="qcm-hero">
       <div class="qcm-badge">📝 QCM d'évaluation · Daf Yomi · Daf Yomi</div>
-      <h1>QCM Michna Niddah 3:1</h1>
+      <h1>QCM Michna Nidda 3:1</h1>
       <p>Teste ta compréhension du texte étudié : prends le temps de réfléchir à chaque question, en t'appuyant sur la Michna, la Guemara et leurs commentaires.</p>
     </div>
 
     <div class="info-panel">
-      <div class="info-item"><div class="num">5</div><div class="lbl">Questions</div></div>
+      <div class="info-item"><div class="num">8</div><div class="lbl">Questions</div></div>
       <div class="info-item"><div class="num">2</div><div class="lbl">Notions couvertes</div></div>
-      <div class="info-item"><div class="num">5 min</div><div class="lbl">Minutes conseillées</div></div>
+      <div class="info-item"><div class="num">8 min</div><div class="lbl">Minutes conseillées</div></div>
       <div class="info-item"><div class="num">80%</div><div class="lbl">Seuil de réussite</div></div>
     </div>
 
@@ -398,18 +398,18 @@ fetch('../pub.html').then(r => r.ok ? r.text() : '').then(html => {
 // DONNÉES PUBLIQUES DU QCM (questions + options, SANS les réponses)
 // ============================================================
 const QCM_REF = "QCM-MICHNA-NIDDAH-3-1";
-const QCM_TITRE = "QCM Michna Niddah 3:1";
+const QCM_TITRE = "QCM Michna Nidda 3:1";
 
-const notions = {"A": "Chair informe", "B": "Raisons"};
+const notions = {"A": "Le cas", "B": "La discussion"};
 
-const questions = [{"numero":1,"notion":"A","enonce":"Que dit la michna d'une femme qui expulse un morceau de chair informe avec du sang ?","options":["Elle est impure comme niddah","Elle est pure","Elle est comme accouchée","Elle est impure comme zava seulement"],"points":2},{"numero":2,"notion":"A","enonce":"Que disent les Sages si la chair est sans sang ?","options":["Elle est impure comme accouchée","Elle est impure comme niddah","Elle n'est ni niddah ni accouchée","Elle est pure"],"points":4},{"numero":3,"notion":"A","enonce":"Que dit Rabbi Yehouda ?","options":["Elle est comme accouchée","Du sang non repéré est sorti avec la chair","Dans les deux cas elle est impure comme niddah","Dans les deux cas elle est pure"],"points":4},{"numero":4,"notion":"B","enonce":"Pourquoi n'est-elle pas « accouchée » sans sang selon Rachi ?","options":["Parce que le sang est abondant","Parce que c'est un mâle","Parce que le fœtus a une forme humaine","Si c'était une naissance, elle serait impure même sans sang"],"points":2},{"numero":5,"notion":"B","enonce":"Dans quel chapitre de Niddah est cette michna ?","options":["Le chapitre 3","Le chapitre 1","Le chapitre 10","Le chapitre 2"],"points":2}];
+const questions = [{"numero":1,"notion":"A","enonce":"De quoi parle la michna ?","options":["D'un voyage","D'une grossesse qui s'arrête","D'un achat","D'un repas"],"points":1},{"numero":2,"notion":"A","enonce":"Ce qui a été perdu a-t-il une forme ?","options":["Non","Oui, d'oiseau","On ne le dit pas","Oui, humaine"],"points":1},{"numero":3,"notion":"A","enonce":"Quelle question la michna traite-t-elle ?","options":["Le nom de l'enfant","Le statut de la femme et le nombre de jours","Le jour du mariage","Le prix d'une offrande"],"points":1},{"numero":4,"notion":"A","enonce":"« Impure » veut dire ici :","options":["Interdite pour toujours","Malade","Comme après une naissance","Nidda"],"points":1},{"numero":5,"notion":"B","enonce":"Que disent les Sages s'il n'y a pas de sang ?","options":["Elle attend un mois","Elle est impure","Elle est pure","Ils ne savent pas"],"points":1},{"numero":6,"notion":"B","enonce":"Et Rabbi Yehouda ?","options":["Comme les Sages","Elle est pure dans tous les cas","Il doute","Elle est impure dans tous les cas"],"points":1},{"numero":7,"notion":"B","enonce":"S'il y a du sang, qui la déclare pure ?","options":["Personne","Chamaï","Rabbi Yehouda","Les Sages"],"points":1},{"numero":8,"notion":"B","enonce":"Qui cherche la raison de Rabbi Yehouda ?","options":["Le mari","Le médecin","Le juge","La Guemara"],"points":1}];
 
 // ============================================================
 // RÉPONSES ENCODÉES (XOR + base64, clé = référence du QCM)
 // Ce n'est PAS une sécurité forte : ça dissuade la lecture directe du code,
 // mais un décodage reste possible pour qui écrit quelques lignes de JS.
 // ============================================================
-const REPONSES_ENCODEES = "Chh9cGEScWR9HAEVeGh2HGR2AHAdCnMQcA==";
+const REPONSES_ENCODEES = "Chh8cGEScxViGhwTZR93HGR2AXAdCnAQARZ5HmQVcnAT";
 
 function xorDecode(encoded, key) {
   const raw = atob(encoded);

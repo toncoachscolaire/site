@@ -21,7 +21,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="author" content="Ton Coach Scolaire">
   <meta name="copyright" content="© 2025 Ton Coach Scolaire — Tous droits réservés">
-  <title>QCM d'évaluation — QCM Michna Niddah 3:2 | Ton Coach Scolaire</title>
+  <title>QCM d'évaluation — QCM Michna Nidda 3:2 | Ton Coach Scolaire</title>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <style>
     :root {
@@ -341,14 +341,14 @@ fetch('../pub.html').then(r => r.ok ? r.text() : '').then(html => {
   <div id="intro-zone">
     <div class="qcm-hero">
       <div class="qcm-badge">📝 QCM d'évaluation · Daf Yomi · Daf Yomi</div>
-      <h1>QCM Michna Niddah 3:2</h1>
+      <h1>QCM Michna Nidda 3:2</h1>
       <p>Teste ta compréhension du texte étudié : prends le temps de réfléchir à chaque question, en t'appuyant sur la Michna, la Guemara et leurs commentaires.</p>
     </div>
 
     <div class="info-panel">
-      <div class="info-item"><div class="num">5</div><div class="lbl">Questions</div></div>
+      <div class="info-item"><div class="num">8</div><div class="lbl">Questions</div></div>
       <div class="info-item"><div class="num">2</div><div class="lbl">Notions couvertes</div></div>
-      <div class="info-item"><div class="num">5 min</div><div class="lbl">Minutes conseillées</div></div>
+      <div class="info-item"><div class="num">8 min</div><div class="lbl">Minutes conseillées</div></div>
       <div class="info-item"><div class="num">80%</div><div class="lbl">Seuil de réussite</div></div>
     </div>
 
@@ -398,18 +398,18 @@ fetch('../pub.html').then(r => r.ok ? r.text() : '').then(html => {
 // DONNÉES PUBLIQUES DU QCM (questions + options, SANS les réponses)
 // ============================================================
 const QCM_REF = "QCM-MICHNA-NIDDAH-3-2";
-const QCM_TITRE = "QCM Michna Niddah 3:2";
+const QCM_TITRE = "QCM Michna Nidda 3:2";
 
-const notions = {"A": "Objets et animaux", "B": "Sages et durées"};
+const notions = {"A": "L'essai de l'eau", "B": "Rabbi Meïr et les Sages"};
 
-const questions = [{"numero":1,"notion":"A","enonce":"Que fait-on d'un objet rouge expulsé (coquille, cheveu, terre, moustiques) ?","options":["On l'enterre","S'il se dissout, c'est du sang","On le mange","On le jette dans l'eau","On le brûle"],"points":4},{"numero":2,"notion":"A","enonce":"Que dit la michna d'un poisson ou d'une sauterelle expulsés ?","options":["Toujours impure","Toujours pure","Pure sans sang","Impure s'il y a du sang"],"points":4},{"numero":3,"notion":"A","enonce":"Que dit Rabbi Meïr d'un animal ou d'un oiseau expulsé ?","options":["La femme observe les jours de garçon ou de fille selon le sexe","Ce n'est pas un enfant","Si le sexe est inconnu, elle observe les deux","Elle est pure sans condition"],"points":4},{"numero":4,"notion":"B","enonce":"Que disent les Sages ?","options":["Tout ce qui sort est un enfant","Ce qui n'a pas forme humaine n'est pas un enfant","Seul un oiseau est un enfant","Un mâle seul est un enfant"],"points":2},{"numero":5,"notion":"B","enonce":"Combien de jours d'impureté et de pureté pour un garçon (Lévitique 12) ?","options":["Sept jours d'impureté et trente-trois jours de pureté","Trois jours et vingt jours","Quatorze jours et soixante-six jours","Sept jours et trente jours"],"points":2}];
+const questions = [{"numero":1,"notion":"A","enonce":"Que fait-on de ce qui ressemble à une pelure ?","options":["On le garde un an","On le met dans l'eau","On le pèse","On le brûle"],"points":1},{"numero":2,"notion":"A","enonce":"Et si cela se dissout ?","options":["C'était un cheveu","C'était de la terre","On recommence","C'était du sang"],"points":1},{"numero":3,"notion":"A","enonce":"Et si cela ne se dissout pas ?","options":["Elle attend","Elle est pure","Elle est impure","Elle jeûne"],"points":1},{"numero":4,"notion":"A","enonce":"Pour une forme de poisson, que regarde-t-on ?","options":["L'heure","La couleur","S'il y a du sang","La taille"],"points":1},{"numero":5,"notion":"B","enonce":"Que dit Rabbi Meïr d'une forme qui rappelle un animal ?","options":["Elle compte comme pour une naissance","Il ne répond pas","C'est du sang","Ce n'est rien"],"points":1},{"numero":6,"notion":"B","enonce":"Que demandent les Sages ?","options":["Une forme d'oiseau","Un cri","Un témoin","Une forme humaine"],"points":1},{"numero":7,"notion":"B","enonce":"Et si l'on ne sait pas si c'est un garçon ou une fille ?","options":["Elle ne compte rien","Elle choisit","Elle compte pour les deux","On tire au sort"],"points":1},{"numero":8,"notion":"B","enonce":"Comme qui est la loi ?","options":["Rabbi Yehouda","Rabbi Meïr","Les Sages","Chmouel"],"points":1}];
 
 // ============================================================
 // RÉPONSES ENCODÉES (XOR + base64, clé = référence du QCM)
 // Ce n'est PAS une sécurité forte : ça dissuade la lecture directe du code,
 // mais un décodage reste possible pour qui écrit quelques lignes de JS.
 // ============================================================
-const REPONSES_ENCODEES = "Chh8AX4UbxN8bR4TZR90bXpwH3YDDG8WHRAU";
+const REPONSES_ENCODEES = "Chh8cGEScBViGhwTZR92HGR2A3AeCnAQARZ7HmQVc3AT";
 
 function xorDecode(encoded, key) {
   const raw = atob(encoded);
