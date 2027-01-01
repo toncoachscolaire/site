@@ -3,9 +3,9 @@
  "site": "https://toncoachscolaire.fr/",
  "description": "Catalogue de toncoachscolaire.fr, généré depuis l'accueil par site_seo.py. Ne pas modifier à la main.",
  "totaux": {
-  "fiches": 207,
-  "qcms": 198,
-  "controles": 60,
+  "fiches": 206,
+  "qcms": 200,
+  "controles": 62,
   "etudes": {
    "choulhan-aroukh": 2553,
    "daf-yomi": 1331,
@@ -1342,16 +1342,26 @@
        "url": "fiche_leDevenirDesAlimentsDansLeTubeDigestifControle.html"
       },
       {
-       "titre": "La Respiration et la Nutrition chez l'Homme",
+       "titre": "Respiration et effort",
        "url": "fiche_respirationEtNutritionChezLHomme_cinquieme.html"
-      },
-      {
-       "titre": "La Respiration et la Nutrition (exercices)",
-       "url": "fiche_Exo_respirationEtNutritionChezLHomme_cinquieme.html"
       }
      ],
-     "qcms": [],
-     "controles": []
+     "qcms": [
+      {
+       "titre": "Respiration et effort",
+       "url": "qcm_respiration_effort_cinquieme.html",
+       "nbQuestions": 15
+      }
+     ],
+     "controles": [
+      {
+       "titre": "Respiration et effort (contrôle complet)",
+       "url": "controle_respiration_effort_svt_cinquieme.html",
+       "type": "contrôle",
+       "duree": "50 minutes",
+       "bareme": "20 points"
+      }
+     ]
     },
     {
      "id": "pc-5e",
@@ -1391,7 +1401,15 @@
       }
      ],
      "qcms": [],
-     "controles": []
+     "controles": [
+      {
+       "titre": "Proportionnalité et échelles (contrôle complet)",
+       "url": "controle_proportionnalite_echelles_maths_cinquieme.html",
+       "type": "contrôle",
+       "duree": "50 minutes",
+       "bareme": "20 points"
+      }
+     ]
     },
     {
      "id": "rev-5e",
@@ -1420,7 +1438,7 @@
        "url": "fiche_Fraction_D_Un_Nombre_cinquieme.html"
       },
       {
-       "titre": "Proportionnalité et Échelles",
+       "titre": "Proportionnalité et échelles",
        "url": "fiche_Proportionnalite_et_Echelles_revisions_cinquieme.html"
       },
       {
@@ -1428,7 +1446,13 @@
        "url": "fiche_Nombres_Relatifs_revisions_cinquieme.html"
       }
      ],
-     "qcms": [],
+     "qcms": [
+      {
+       "titre": "Proportionnalité et échelles",
+       "url": "qcm_proportionnalite_echelles_cinquieme.html",
+       "nbQuestions": 15
+      }
+     ],
      "controles": []
     }
    ]

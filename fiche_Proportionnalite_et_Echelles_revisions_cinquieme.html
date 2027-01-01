@@ -1,15 +1,15 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-  <meta charset="UTF-8">
+<meta charset="UTF-8">
 <!-- seo:debut -->
-<meta name="description" content="Fiche - Proportionnalité et Échelles : fiche de révision interactive avec cours, exercices corrigés et test d&#x27;entraînement. Ton Coach Scolaire.">
+<meta name="description" content="Proportionnalité et échelles — Maths 5ème : fiche de révision interactive avec cours, exercices corrigés et test d&#x27;entraînement. Ton Coach Scolaire.">
 <link rel="canonical" href="https://toncoachscolaire.fr/fiche_Proportionnalite_et_Echelles_revisions_cinquieme.html">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Ton Coach Scolaire">
 <meta property="og:locale" content="fr_FR">
-<meta property="og:title" content="Fiche - Proportionnalité et Échelles">
-<meta property="og:description" content="Fiche - Proportionnalité et Échelles : fiche de révision interactive avec cours, exercices corrigés et test d&#x27;entraînement. Ton Coach Scolaire.">
+<meta property="og:title" content="Proportionnalité et échelles — Maths 5ème">
+<meta property="og:description" content="Proportionnalité et échelles — Maths 5ème : fiche de révision interactive avec cours, exercices corrigés et test d&#x27;entraînement. Ton Coach Scolaire.">
 <meta property="og:url" content="https://toncoachscolaire.fr/fiche_Proportionnalite_et_Echelles_revisions_cinquieme.html">
 <meta property="og:image" content="https://toncoachscolaire.fr/og-image.png">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
@@ -17,149 +17,819 @@
 <link rel="icon" type="image/png" href="favicon.png">
 <meta name="theme-color" content="#58CC02">
 <!-- seo:fin -->
-  <title>Fiche - Proportionnalité et Échelles</title>
-  <style>
-  
-  
-    header {
-      text-align: center;
-      margin-bottom: 30px;
-    } 
-    body {
-      font-family: Arial, sans-serif;
-      line-height: 1.6;
-      margin: 30px;
-      background-color: #fdfdfd;
-      color: #222;
-    }
-    .banniere {
-      width: 250px;
-      max-width: 600px;
-      margin-bottom: 20px;
-    }
-    h1 {
-      color: #005888;
-    }
-    h2 {
-      color: #1177aa;
-      border-bottom: 1px solid #ddd;
-    }
-    .exercice {
-      margin-top: 20px;
-      padding: 15px;
-      background: #f0f8ff;
-      border-left: 5px solid #1177aa;
-    }
-    .correction {
-      display: none;
-      margin-top: 10px;
-      padding: 10px;
-      background-color: #dff0d8;
-      border-left: 5px solid #3c763d;
-    }
-    button {
-      margin-top: 10px;
-      padding: 5px 10px;
-      background-color: #1177aa;
-      color: white;
-      border: none;
-      cursor: pointer;
-    }
-    table {
-      border-collapse: collapse;
-      width: 100%;
-      margin-top: 10px;
-    }
-    table, th, td {
-      border: 1px solid #aaa;
-    }
-    th, td {
-      padding: 8px;
-      text-align: center;
-    }
-  </style>
-  <script>
-    function toggleCorrection(id) {
-      var correction = document.getElementById(id);
-      correction.style.display = correction.style.display === 'none' ? 'block' : 'none';
-    }
-  </script>
-</head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="author" content="Ton Coach Scolaire">
+<meta name="copyright" content="© 2025 Ton Coach Scolaire — Tous droits réservés">
+<title>Proportionnalité et échelles — Maths 5ème</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+
+:root{
+  --bg:#F7F9FC;--card:#FFFFFF;--surface2:#EEF3F9;--border:#E2E8F0;
+  --ink:#1A2B3C;--ink2:#5B6B7D;--ink3:#94A3B3;
+  --brand:#58CC02;--brand-dark:#3D9401;--brand-light:#E8F9DA;
+  --accent:#FFC800;--accent-light:#FFF6D9;
+  --t1:#1CB0F6;--t2:#58CC02;--t3:#CE82FF;--t4:#FF9600;--t5:#FF4B4B;--t6:#1CB0F6;
+  --t1b:#E3F5FE;--t2b:#E8F9DA;--t3b:#F5E9FE;--t4b:#FFF1DE;--t5b:#FFE8E8;--t6b:#E3F5FE;
+  --texte-f1:#0B6BA8;--texte-f2:#3D9401;--texte-f3:#7B3FA0;--texte-f4:#B35F00;--texte-f5:#C82929;--texte-f6:#0B6BA8;
+  --tc1:#FF4B4B;--tc2:#1CB0F6;--ok:#3D9401;--bad:#EA2B2B;
+  --shadow-card:0 2px 8px rgba(26,43,60,.06);
+  --shadow-pop:0 4px 14px rgba(26,43,60,.1);
+  --shadow-pop-sm:0 2px 8px rgba(26,43,60,.08);
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Plus Jakarta Sans',sans-serif;background:var(--bg);color:var(--ink);min-height:100vh;font-size:17px;line-height:1.65}
+header{background:var(--brand);padding:32px 24px 26px;position:relative;overflow:hidden}
+.hi{max-width:980px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;position:relative;z-index:1}
+.ht img{height:46px;border-radius:14px;margin-bottom:10px;display:block;background:rgba(255,255,255,.15);padding:4px}
+.hbdg{display:inline-block;background:rgba(255,255,255,.2);border-radius:20px;padding:4px 12px;font-size:.66rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#fff;margin-bottom:8px}
+header h1{font-family:'Plus Jakarta Sans',sans-serif;font-size:clamp(1.5rem,3.5vw,2.1rem);font-weight:800;color:#fff;line-height:1.2;margin-bottom:5px}
+header h1 em{font-style:normal;color:#fff}
+header p{font-size:.86rem;color:rgba(255,255,255,.85);font-weight:500}
+.rb{background:rgba(255,255,255,.16);border-radius:16px;padding:14px 18px;text-align:center;min-width:148px;flex-shrink:0}
+.rbl{font-size:.6rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.7);margin-bottom:5px}
+.rs{font-size:1.25rem;letter-spacing:2px;margin-bottom:4px;display:block;color:var(--accent)}
+.rsc{font-family:'Plus Jakarta Sans',sans-serif;font-size:1.4rem;font-weight:800;color:#fff;line-height:1}
+.rst{font-size:.78rem;color:rgba(255,255,255,.65)}
+.rp{font-size:.72rem;color:rgba(255,255,255,.75);margin-top:2px;font-weight:600}
+.rbar{width:100%;height:6px;background:rgba(255,255,255,.2);border-radius:10px;margin-top:7px;overflow:hidden}
+.rbar-f{height:100%;border-radius:10px;background:var(--accent);width:0%;transition:width .5s}
+.cs{background:var(--ink);padding:9px 20px;display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap}
+.cs-t{font-size:.77rem;color:rgba(255,255,255,.85);font-weight:600}
+.cs-b{display:inline-flex;align-items:center;gap:5px;background:var(--accent);color:var(--ink);text-decoration:none;padding:5px 14px;border-radius:20px;font-size:.75rem;font-weight:800;transition:transform .15s}
+.cs-b:hover{transform:scale(1.04)}
+.tw{background:var(--card);position:sticky;top:0;z-index:100;box-shadow:var(--shadow-card)}
+.tabs{display:flex;max-width:980px;margin:auto;padding:0 12px;overflow-x:auto;gap:2px}
+.tab{flex-shrink:0;padding:12px 14px;background:transparent;border:none;border-bottom:3px solid transparent;font-family:'Plus Jakarta Sans',sans-serif;font-size:.78rem;font-weight:700;cursor:pointer;color:var(--ink3);transition:all .2s;white-space:nowrap;border-radius:8px 8px 0 0}
+.tab:hover{color:var(--ink2);background:var(--surface2)}
+.tab.t1.active{color:var(--t1);border-bottom-color:var(--t1);background:var(--t1b)}
+.tab.t2.active{color:var(--t2);border-bottom-color:var(--t2);background:var(--t2b)}
+.tab.t3.active{color:var(--t3);border-bottom-color:var(--t3);background:var(--t3b)}
+.tab.t4.active{color:var(--t4);border-bottom-color:var(--t4);background:var(--t4b)}
+.tab.t5.active{color:var(--t5);border-bottom-color:var(--t5);background:var(--t5b)}
+.tab.t6.active{color:var(--t6);border-bottom-color:var(--t6);background:var(--t6b)}
+.tab.tp.active{color:var(--brand-dark);border-bottom-color:var(--brand);background:var(--brand-light)}
+.tab.tc1.active{color:var(--tc1);border-bottom-color:var(--tc1);background:var(--t5b)}
+.tab.tc2.active{color:var(--tc2);border-bottom-color:var(--tc2);background:var(--t1b)}
+main{max-width:980px;margin:auto;padding:28px 16px 80px}
+.sec{display:none}.sec.active{display:block}
+.si{display:flex;align-items:center;gap:14px;margin-bottom:22px;padding-bottom:18px;border-bottom:2px solid var(--border)}
+.sico{width:52px;height:52px;border-radius:16px;display:flex;align-items:center;justify-content:center;font-size:1.5rem;flex-shrink:0}
+.si1{background:var(--t1b)}.si2{background:var(--t2b)}.si3{background:var(--t3b)}
+.si4{background:var(--t4b)}.si5{background:var(--t5b)}.si6{background:var(--t6b)}
+.sip{background:var(--brand-light);color:var(--brand-dark)}.sic1{background:var(--t5b);color:var(--tc1)}.sic2{background:var(--t1b);color:var(--tc2)}
+.st h2{font-family:'Plus Jakarta Sans',sans-serif;font-size:1.25rem;font-weight:800}
+.st p{color:var(--ink2);font-size:.85rem;margin-top:2px;font-weight:500}
+.cours{background:var(--card);border-radius:18px;padding:18px 22px;margin-bottom:14px;box-shadow:var(--shadow-card);border-left:5px solid}
+.c1{border-left-color:var(--t1)}.c2{border-left-color:var(--t2)}.c3{border-left-color:var(--t3)}
+.c4{border-left-color:var(--t4)}.c5{border-left-color:var(--t5)}.c6{border-left-color:var(--t6)}
+.clbl{font-size:.66rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--ink2);margin-bottom:9px}
+.form{font-family:'Plus Jakarta Sans',sans-serif;font-weight:700;border-radius:12px;padding:10px 15px;font-size:.9rem;margin:6px 0;display:block;line-height:1.8}
+.f1{background:var(--t1b);color:var(--texte-f1)}
+.f2{background:var(--t2b);color:var(--texte-f2)}
+.f3{background:var(--t3b);color:var(--texte-f3)}
+.f4{background:var(--t4b);color:var(--texte-f4)}
+.f5{background:var(--t5b);color:var(--texte-f5)}
+.f6{background:var(--t6b);color:var(--texte-f6)}
+.mn{font-family:'Plus Jakarta Sans',monospace;font-size:.86rem;background:var(--surface2);padding:2px 7px;border-radius:6px;color:var(--ink);display:inline-block;font-weight:700}
+.tip{background:var(--accent-light);border-radius:12px;padding:11px 15px;font-size:.86rem;margin-top:9px;line-height:1.7}
+.tip b{display:block;font-size:.64rem;text-transform:uppercase;letter-spacing:.1em;color:#8A6D00;margin-bottom:3px}
+.ex{background:var(--surface2);border-radius:12px;padding:12px 16px;margin-top:9px;font-size:.86rem;line-height:1.85;white-space:pre-line}
+.ex b{display:block;font-family:'Plus Jakarta Sans',sans-serif;font-size:.64rem;text-transform:uppercase;letter-spacing:.1em;color:var(--ink2);margin-bottom:0}
+.pt{background:var(--t2b);border-radius:12px;padding:11px 15px;margin-top:9px;font-size:.85rem;font-style:normal;color:var(--texte-f2);line-height:1.6}
+.pt::before{content:'✏️ Rédaction attendue : ';font-weight:700;font-size:.63rem;letter-spacing:.1em;text-transform:uppercase;color:var(--ok);display:block;margin-bottom:4px}
+.methode{background:var(--t3b);border-radius:14px;padding:14px 18px;margin:12px 0}
+.mlbl{font-size:.64rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--texte-f3);margin-bottom:9px}
+.steps{list-style:none;padding:0}
+.steps li{font-size:.88rem;padding:6px 0;border-bottom:1px dashed rgba(0,0,0,.08);line-height:1.75;font-weight:500}
+.steps li:last-child{border:none}
+.steps li::before{content:'▸ ';color:var(--texte-f3);font-weight:700}
+.lvl{font-size:.64rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;padding:3px 9px;border-radius:14px;margin-left:5px}
+.le{background:var(--t2b);color:var(--texte-f2)}
+.lm{background:var(--accent-light);color:#8A6D00}
+.lh{background:var(--t5b);color:var(--texte-f5)}
+.div{display:flex;align-items:center;gap:9px;margin:22px 0 13px;font-size:.66rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--ink2)}
+.div::before,.div::after{content:'';flex:1;height:2px;background:var(--border);border-radius:2px}
+.pr{display:flex;align-items:center;gap:10px;margin:16px 0 6px}
+.pb{flex:1;height:8px;background:var(--surface2);border-radius:10px;overflow:hidden}
+.pf{height:100%;border-radius:10px;width:0%;transition:width .4s}
+.pf1{background:var(--t1)}.pf2{background:var(--t2)}.pf3{background:var(--t3)}
+.pf4{background:var(--t4)}.pf5{background:var(--t5)}.pf6{background:var(--t6)}
+.pt2{font-size:.76rem;color:var(--ink2);font-weight:700;white-space:nowrap}
+.ctbl{width:100%;border-collapse:separate;border-spacing:0;font-size:.85rem;margin:10px 0;border-radius:12px;overflow:hidden;box-shadow:var(--shadow-card)}
+.ctbl th{padding:9px 12px;text-align:center;font-size:.7rem;letter-spacing:.06em;text-transform:uppercase;font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;background:var(--brand);color:#fff}
+.ctbl td{padding:9px 12px;border-bottom:1px solid var(--border);text-align:center;font-size:.84rem;background:var(--card)}
+.ctbl td.lab{font-family:'Plus Jakarta Sans',sans-serif;font-size:.84rem;font-weight:700;text-align:left;background:var(--surface2)}
+.ctbl tr:last-child td{border-bottom:none}
+.schema-bloc{background:var(--card);border-radius:16px;padding:18px 20px;margin:12px 0;box-shadow:var(--shadow-card)}
+.schema-titre{font-size:.68rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--ink2);margin-bottom:12px}
+.schema-corps{display:flex;gap:18px;flex-wrap:wrap;align-items:flex-start}
+.schema-svg{flex-shrink:0;max-width:100%;background:var(--surface2);border-radius:12px;padding:10px;display:inline-block}
+.schema-svg svg{display:block;width:260px;max-width:100%;height:auto}
+.schema-legendes{flex:1;min-width:180px;display:flex;flex-direction:column;gap:8px}
+.schema-legende{display:flex;align-items:flex-start;gap:8px;font-size:.86rem;line-height:1.5}
+.schema-num{flex-shrink:0;width:22px;height:22px;border-radius:50%;background:var(--tc1);color:#fff;font-size:.72rem;font-weight:800;display:flex;align-items:center;justify-content:center}
+@media(max-width:520px){.schema-corps{flex-direction:column}.schema-svg{align-self:center}}
+.frise-bloc{background:var(--card);border-radius:16px;padding:18px 20px;margin:12px 0;overflow-x:auto;box-shadow:var(--shadow-card)}
+.frise-titre{font-size:.68rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--ink2);margin-bottom:22px}
+.frise-ligne{display:flex;align-items:flex-start;gap:0;min-width:min-content;position:relative;padding-top:8px}
+.frise-etape{flex:1;min-width:110px;display:flex;flex-direction:column;align-items:center;text-align:center;position:relative;padding:0 8px}
+.frise-date{font-size:.7rem;font-weight:800;color:var(--brand-dark);margin-bottom:11px;white-space:nowrap;position:relative;z-index:1;background:var(--card);padding:0 4px}
+.frise-point-track{position:relative;width:100%;height:14px;display:flex;align-items:center;justify-content:center;margin-bottom:9px}
+.frise-point-track::before{content:'';position:absolute;left:0;right:50%;top:50%;height:3px;background:var(--border);transform:translateY(-50%);border-radius:2px}
+.frise-point-track::after{content:'';position:absolute;left:50%;right:0;top:50%;height:3px;background:var(--border);transform:translateY(-50%);border-radius:2px}
+.frise-etape:first-child .frise-point-track::before{display:none}
+.frise-etape:last-child .frise-point-track::after{display:none}
+.frise-point{width:16px;height:16px;border-radius:50%;background:var(--brand);position:relative;z-index:2;flex-shrink:0;box-shadow:0 0 0 4px var(--brand-light)}
+.frise-label{font-size:.78rem;color:var(--ink2);line-height:1.4;font-weight:500}
+.exo{background:var(--card);border-radius:16px;padding:17px 21px;margin-bottom:11px;box-shadow:var(--shadow-card);transition:box-shadow .15s}
+.exo:hover{box-shadow:var(--shadow-pop-sm)}
+.exo-hd{display:flex;align-items:center;gap:7px;margin-bottom:8px;font-size:.68rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--ink2)}
+.exo>p{font-size:.94rem;font-weight:700;line-height:1.6;margin-bottom:9px}
+.ctx{background:var(--surface2);border-radius:12px;padding:9px 13px;font-size:.86rem;color:var(--ink2);margin-bottom:10px;line-height:1.75;font-weight:500}
+.ctx b{font-family:'Plus Jakarta Sans',sans-serif;font-size:.7rem;text-transform:uppercase;letter-spacing:.08em;color:var(--ink2);display:block;margin-bottom:3px}
+.opts{display:flex;flex-direction:column;gap:6px}
+.opts label{display:flex;align-items:flex-start;gap:9px;padding:11px 14px;background:var(--surface2);border:2px solid transparent;border-radius:14px;cursor:pointer;font-size:.9rem;font-weight:600;transition:all .14s;line-height:1.5}
+.opts label:hover{border-color:var(--brand);background:var(--brand-light)}
+.fi{width:100%;padding:11px 14px;border:2px solid var(--border);border-radius:14px;font-family:'Plus Jakarta Sans',sans-serif;font-size:.9rem;font-weight:600;background:var(--surface2);color:var(--ink);outline:none;transition:border .14s;margin-top:6px}
+.fi:focus{border-color:var(--brand);background:var(--card)}
+.btn{padding:11px 22px;border-radius:14px;border:none;font-family:'Plus Jakarta Sans',sans-serif;font-size:.84rem;font-weight:800;cursor:pointer;transition:all .14s;margin-top:9px;margin-right:6px;box-shadow:0 3px 0 rgba(0,0,0,.15)}
+.btn:hover{filter:brightness(1.05)}
+.btn:active{transform:translateY(2px);box-shadow:none}
+.b1{background:var(--t1);color:#fff}.b2{background:var(--t2);color:#fff}.b3{background:var(--t3);color:#fff}
+.b4{background:var(--t4);color:#fff}.b5{background:var(--t5);color:#fff}.b6{background:var(--t6);color:#fff}
+.bc1{background:var(--tc1);color:#fff}.bc2{background:var(--tc2);color:#fff}
+.bg{background:var(--surface2);border:none;color:var(--ink2);box-shadow:none}
+.bg:hover{background:var(--border);color:var(--ink)}
+.res{display:none;margin-top:9px;padding:11px 15px;border-radius:14px;font-size:.86rem;line-height:1.6;font-weight:600}
+.res.ok{background:var(--t2b)}.res.bad{background:var(--t5b)}
+.ok-l{color:var(--ok);font-weight:800}.bad-l{color:var(--bad);font-weight:800}
+.expl{margin-top:5px;color:var(--ink2);font-size:.83rem;line-height:1.9;font-weight:500}
+.corr{display:none;margin-top:9px;background:var(--surface2);border-radius:14px;padding:13px 17px;font-size:.86rem;line-height:2}
+.corr .s{color:var(--ink2);border-bottom:1px dashed var(--border);padding:4px 0;font-weight:500}
+.corr .s:last-child{border:none;color:var(--ink);font-weight:700}
+.corr .s::before{content:'▸ ';color:var(--ok)}
+.chdr{border-radius:18px;padding:19px 23px;margin-bottom:22px;display:flex;align-items:flex-start;gap:14px;box-shadow:var(--shadow-card)}
+.chdr1{background:var(--t5b)}
+.chdr2{background:var(--t1b)}
+.cbdg{color:#fff;font-size:.64rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;padding:4px 11px;border-radius:14px;white-space:nowrap;flex-shrink:0;margin-top:2px}
+.cbdg1{background:var(--tc1)}.cbdg2{background:var(--tc2)}
+.cinfo h3{font-family:'Plus Jakarta Sans',sans-serif;font-size:1.1rem;font-weight:800;margin-bottom:6px}
+.cinfo p,.cinfo ul{font-size:.85rem;line-height:1.7;font-weight:500}
+.cinfo ul{padding-left:16px;margin-top:6px}
+.cexo{background:var(--card);border-radius:18px;padding:21px 23px;margin-bottom:15px;box-shadow:var(--shadow-card)}
+.cehd{display:flex;align-items:center;justify-content:space-between;margin-bottom:13px;padding-bottom:11px;border-bottom:2px solid var(--border);flex-wrap:wrap;gap:8px}
+.cen{font-family:'Plus Jakarta Sans',sans-serif;font-size:1.1rem;font-weight:800}
+.cen1{color:var(--tc1)}.cen2{color:var(--tc2)}
+.cpts{border-radius:14px;padding:3px 11px;font-size:.76rem;font-weight:800}
+.cpts1{background:var(--t5b);color:var(--tc1)}
+.cpts2{background:var(--t1b);color:var(--tc2)}
+.csub{margin-top:11px;padding:11px 15px;background:var(--surface2);border-radius:12px;font-size:.9rem;line-height:1.9;font-weight:500}
+.csub b{font-family:'Plus Jakarta Sans',sans-serif;font-size:.66rem;text-transform:uppercase;letter-spacing:.1em;color:var(--ink2);display:block;margin-bottom:4px}
+.ans{margin-top:9px;min-height:65px;background:var(--surface2);border-radius:12px;padding:6px 11px;font-size:.87rem;color:var(--ink3);font-style:italic}
+.ans.tall{min-height:105px}
+.ans.xt{min-height:145px}
+.cco{display:none;margin-top:12px;background:var(--t2b);border-radius:14px;padding:14px 18px}
+.ccoh{font-size:.68rem;font-weight:800;text-transform:uppercase;letter-spacing:.12em;color:var(--ok);margin-bottom:10px}
+.ccob .l{display:block;border-bottom:1px dashed rgba(61,148,1,.25);padding:4px 0;color:var(--ink2);font-size:.84rem;font-weight:500}
+.ccob .l:last-child{border:none;color:var(--ink);font-weight:700}
+.ccob .l::before{content:'▸ ';color:var(--ok)}
+.ccob .hi{color:var(--ok);font-weight:700}
+.cta{background:var(--brand);border-radius:22px;padding:28px 24px;margin:32px 0 0;text-align:center;position:relative;overflow:hidden}
+.cta-inner{position:relative;z-index:1}
+.cta-icon{font-size:2rem;margin-bottom:10px;display:block}
+.cta-title{font-family:'Plus Jakarta Sans',sans-serif;font-size:1.15rem;font-weight:800;color:#fff;margin-bottom:8px}
+.cta-title em{font-style:normal;color:var(--accent)}
+.cta-sub{font-size:.85rem;color:rgba(255,255,255,.85);margin-bottom:18px;line-height:1.5;max-width:460px;margin-left:auto;margin-right:auto;font-weight:500}
+.cta-steps{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin-bottom:20px}
+.cta-step{background:rgba(255,255,255,.18);border-radius:20px;padding:6px 14px;font-size:.75rem;color:#fff;font-weight:700}
+.cta-btn{display:inline-flex;align-items:center;gap:7px;background:var(--accent);color:var(--ink);text-decoration:none;padding:12px 28px;border-radius:16px;font-family:'Plus Jakarta Sans',sans-serif;font-size:.88rem;font-weight:800;transition:transform .2s;box-shadow:0 3px 0 rgba(0,0,0,.15)}
+.cta-btn:hover{transform:translateY(-2px)}
+footer{text-align:center;padding:26px;font-size:.78rem;color:var(--ink2);margin-top:24px;line-height:1.9}
+.fc{font-size:.7rem;color:var(--ink3);margin-top:6px}
+.fc strong{color:var(--ink2)}
+footer a{color:var(--brand-dark);text-decoration:none;font-weight:700}
+@media(max-width:600px){header h1{font-size:1.35rem}.hi{flex-direction:column;align-items:flex-start}.rb{align-self:stretch}main{padding:16px 10px 60px}}
+
+
+</style>
+<script>
+
+let ta=0,tc2=0;
+const sc={t1:0,t2:0,t3:0,t4:0,t5:0,t6:0},tot={t1:0,t2:0,t3:0,t4:0,t5:0,t6:0},ans={};
+function showTab(id){
+  document.querySelectorAll('.sec').forEach(s=>s.classList.remove('active'));
+  document.querySelectorAll('.tab').forEach(t=>t.classList.remove('active'));
+  document.getElementById('s-'+id).classList.add('active');
+  document.getElementById('tab-'+id).classList.add('active');
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+function check(id,cor,ex,s){
+  const ch=document.getElementsByName(id);let sel=null;
+  for(let c of ch)if(c.checked)sel=c.value;
+  const r=document.getElementById(id+'-r');
+  if(!sel){r.innerHTML="<span class='bad-l'>&#9888; Choisis une réponse !</span>";r.className='res bad';r.style.display='block';return;}
+  if(ans[id])return;ans[id]=true;tot[s]++;ta++;
+  if(sel===cor){sc[s]++;tc2++;r.innerHTML="<span class='ok-l'>&#10004; Correct !</span><div class='expl'>"+ex+"</div>";r.className='res ok';}
+  else{r.innerHTML="<span class='bad-l'>&#10008; Incorrect. Consulte la correction.</span><div class='expl'>"+ex+"</div>";r.className='res bad';}
+  r.style.display='block';upP(s);upR();
+}
+function checkF(id,cor,ex,s){
+  const inp=document.getElementById(id+'-i'),r=document.getElementById(id+'-r');
+  const val=inp.value.trim().toLowerCase().replace(/\s+/g,'').replace(/,/g,'.');
+  const a=cor.split('|').map(v=>v.trim().toLowerCase().replace(/\s+/g,'').replace(/,/g,'.'));
+  if(!val){r.innerHTML="<span class='bad-l'>&#9888; Écris ta réponse !</span>";r.className='res bad';r.style.display='block';return;}
+  if(ans[id])return;ans[id]=true;tot[s]++;ta++;
+  if(a.includes(val)){sc[s]++;tc2++;r.innerHTML="<span class='ok-l'>&#10004; Correct !</span><div class='expl'>"+ex+"</div>";r.className='res ok';}
+  else{r.innerHTML="<span class='bad-l'>&#10008; Incorrect. Consulte la correction ci-dessous.</span><div class='expl'>"+ex+"</div>";r.className='res bad';}
+  r.style.display='block';upP(s);upR();
+}
+function upP(s){
+  const p=tot[s]>0?Math.round(sc[s]/tot[s]*100):0;
+  const b=document.getElementById('pb-'+s),t=document.getElementById('pt-'+s);
+  if(b)b.style.width=p+'%';if(t)t.textContent=sc[s]+' / '+tot[s]+' . '+p+'%';
+}
+function upR(){
+  const p=ta>0?Math.round(tc2/ta*100):0;
+  document.getElementById('r-c').textContent=tc2;document.getElementById('r-t').textContent=ta;
+  document.getElementById('r-p').textContent=ta>0?p+'%':'-';document.getElementById('r-b').style.width=p+'%';
+  const s=p>=90?5:p>=75?4:p>=55?3:p>=35?2:p>=10?1:0;
+  document.getElementById('r-s').textContent='*'.repeat(s)+'.'.repeat(5-s);
+  const b=document.getElementById('r-b');
+  b.style.background=p>=75?'linear-gradient(90deg,#22c55e,#16a34a)':p>=50?'linear-gradient(90deg,#f59e0b,#ca8a04)':'linear-gradient(90deg,#93c5fd,#2563eb)';
+}
+function toggle(id){const e=document.getElementById(id);e.style.display=(e.style.display==='block')?'none':'block';}
+function showCorr(id){const e=document.getElementById(id);e.style.display='block';e.scrollIntoView({behavior:'smooth',block:'nearest'});}
+window.onload=()=>showTab('t1');
+
+</script>
+<style id="ctp-nav-css">.ctp-nav{max-width:960px;margin:12px auto;padding:0 14px;display:flex;gap:8px;flex-wrap:wrap;justify-content:center}.ctp-nav a{display:inline-block;text-decoration:none;font:700 .85rem 'Plus Jakarta Sans',system-ui,sans-serif;padding:9px 16px;border-radius:99px;border:2px solid #58CC02;background:#fff;color:#3D9401}.ctp-nav a.ctrl{border-color:#7A4BC9;color:#7A4BC9}.ctp-nav a:hover{filter:brightness(.95)}[data-theme=dark] .ctp-nav a{background:#1C2733}</style></head>
 <body>
 
-	<header>
-		<img src="TonCoachScolaire.png" alt="Bannière Ton Coach Scolaire" class="banniere" />
-		<h1>🧠 Proportionnalité et Échelles</h1>
-		<p><strong>Réactive tes bases de 5e pour réussir ta 4e</strong></p>
-	</header><!-- video:debut --><section id="video-lecon" aria-label="Vidéo de la leçon" style="max-width:980px;margin:16px auto 0;padding:0 16px"><a href="https://www.youtube.com/watch?v=NWzocCrOnE0" target="_blank" rel="noopener" data-v="NWzocCrOnE0" style="display:flex;flex-wrap:wrap;gap:14px;align-items:center;padding:12px;border:2px solid #58CC02;border-radius:16px;color:inherit;text-decoration:none"><img src="images/videos/vNWzocCrOnE0.jpg" alt="" width="200" height="113" loading="lazy" style="width:200px;height:auto;border-radius:10px"><span style="flex:1 1 190px;min-width:0"><b style="display:block;font-size:.98rem;line-height:1.35">Proportionnalité maths 5e : coefficient et échelles</b><span style="display:inline-block;margin-top:8px;font-weight:700;font-size:.88rem">▶ Regarder la vidéo (2 min)</span></span></a><script>(function(){var a=document.querySelector("#video-lecon a");a.addEventListener("click",function(e){if(e.ctrlKey||e.metaKey)return;e.preventDefault();var d=document.createElement("div");d.style.cssText="position:relative;padding-top:56.25%;border-radius:16px;overflow:hidden;background:#000";var f=document.createElement("iframe");f.src="https://www.youtube-nocookie.com/embed/"+a.dataset.v+"?autoplay=1&rel=0";f.title="Vidéo de la leçon";f.allow="autoplay; encrypted-media; picture-in-picture; fullscreen";f.allowFullscreen=true;f.referrerPolicy="strict-origin-when-cross-origin";f.style.cssText="position:absolute;inset:0;width:100%;height:100%;border:0";d.appendChild(f);a.replaceWith(d)})})();</script></section><!-- video:fin -->
-  
+<header>
+  <div class="hi">
+    <div class="ht">
+      <img src="TonCoachScolaire.png" alt="Ton Coach Scolaire">
+      <div class="hbdg">Maths · 5ème</div>
+      <h1>Proportionnalité et échelles</h1>
+      <p>Reconnaître une situation de proportionnalité, trouver une valeur, lire un plan</p>
+    </div>
+    <div class="rb">
+      <div class="rbl">Mon score</div>
+      <span class="rs" id="r-s">SS</span>
+      <div class="rsc"><span id="r-c">0</span><span class="rst"> / <span id="r-t">0</span></span></div>
+      <div class="rp" id="r-p">-</div>
+      <div class="rbar"><div class="rbar-f" id="r-b"></div></div>
+    </div>
+  </div>
+</header>
+<div class="ctp-nav" id="ctp-nav"><a href="qcm_proportionnalite_echelles_cinquieme.html">📝 Faire le QCM</a><a class="ctrl" href="controle_proportionnalite_echelles_maths_cinquieme.html">🧪 Faire le contrôle</a></div><span id="lien-vrai-ctrl"></span>
 
-  <h2>📚 Rappel de cours</h2>
-  <ul>
-    <li>Deux grandeurs sont proportionnelles si l'on peut passer de l'une à l'autre en multipliant toujours par le même nombre.</li>
-    <li>Dans un tableau de proportionnalité, les colonnes (ou lignes) se correspondent par multiplication/division.</li>
-    <li>Une échelle exprime un rapport entre une distance réelle et sa représentation. Exemple : échelle 1:50 signifie que 1 cm sur le plan représente 50 cm dans la réalité.</li>
-    <li>On peut utiliser un coefficient de proportionnalité ou le produit en croix pour retrouver une valeur manquante.</li>
-  </ul>
 
-  <h2>✏️ Exercices</h2>
+<div class="cs">
+  <span class="cs-t">📲 Nouvelles fiches en story — Abonne-toi &amp; active la 🔔</span>
+  <a href="https://www.instagram.com/toncoachscolaire?igsh=bHo0em05OHk3bDVt&utm_source=qr" target="_blank" class="cs-b">◈ @toncoachscolaire</a>
+</div>
 
-  <div class="exercice">
-    <strong>Exercice 1 : Complète le tableau suivant si les colonnes sont proportionnelles.</strong>
-    <table>
-      <tr><th>Poids (kg)</th><th>Prix (€)</th></tr>
-      <tr><td>2</td><td>5</td></tr>
-      <tr><td>4</td><td>?</td></tr>
-      <tr><td>6</td><td>?</td></tr>
+<div class="tw">
+  <div class="tabs">
+    <button class="tab t1 active" id="tab-t1" onclick="showTab('t1')">⚖️ S1 — Reconnaître</button>
+<button class="tab t2" id="tab-t2" onclick="showTab('t2')">🧮 S2 — Trouver une valeur</button>
+<button class="tab t3" id="tab-t3" onclick="showTab('t3')">🗺️ S3 — Échelles et vitesse</button>
+<button class="tab tp" id="tab-tp" onclick="showTab('tp')">🔎 Problèmes</button>
+<button class="tab tc2" id="tab-tc2" onclick="showTab('tc2')">📋 Test</button>
+  </div>
+</div>
+
+<!-- video:debut --><section id="video-lecon" aria-label="Vidéo de la leçon" style="max-width:980px;margin:16px auto 0;padding:0 16px"><a href="https://www.youtube.com/watch?v=NWzocCrOnE0" target="_blank" rel="noopener" data-v="NWzocCrOnE0" style="display:flex;flex-wrap:wrap;gap:14px;align-items:center;padding:12px;border:2px solid #58CC02;border-radius:16px;color:inherit;text-decoration:none"><img src="images/videos/vNWzocCrOnE0.jpg" alt="" width="200" height="113" loading="lazy" style="width:200px;height:auto;border-radius:10px"><span style="flex:1 1 190px;min-width:0"><b style="display:block;font-size:.98rem;line-height:1.35">Proportionnalité maths 5e : coefficient et échelles</b><span style="display:inline-block;margin-top:8px;font-weight:700;font-size:.88rem">▶ Regarder la vidéo (2 min)</span></span></a><script>(function(){var a=document.querySelector("#video-lecon a");a.addEventListener("click",function(e){if(e.ctrlKey||e.metaKey)return;e.preventDefault();var d=document.createElement("div");d.style.cssText="position:relative;padding-top:56.25%;border-radius:16px;overflow:hidden;background:#000";var f=document.createElement("iframe");f.src="https://www.youtube-nocookie.com/embed/"+a.dataset.v+"?autoplay=1&rel=0";f.title="Vidéo de la leçon";f.allow="autoplay; encrypted-media; picture-in-picture; fullscreen";f.allowFullscreen=true;f.referrerPolicy="strict-origin-when-cross-origin";f.style.cssText="position:absolute;inset:0;width:100%;height:100%;border:0";d.appendChild(f);a.replaceWith(d)})})();</script></section><!-- video:fin -->
+<main>
+
+<div class="sec active" id="s-t1">
+  <div class="si"><div class="sico si1">⚖️</div>
+  <div class="st"><h2>Série 1 — Reconnaître une situation de proportionnalité</h2><p>Coefficient, tableau et graphique</p></div></div>
+
+  <div class="cours c1">
+    <div class="clbl">📖 Deux grandeurs proportionnelles</div>
+    <p style="font-size:.89rem;margin-bottom:8px">Deux grandeurs sont proportionnelles si on passe toujours de l'une à l'autre en multipliant par le même nombre. Ce nombre s'appelle le coefficient de proportionnalité. Exemple : si 1 kg de pommes coûte 2,50 €, le prix est proportionnel à la masse, et le coefficient est 2,50.</p>
+    <table class="ctbl">
+      <tr><th>Masse (kg)</th><th>1</th><th>2</th><th>4</th><th>6</th></tr>
+      <tr><td class="lab">Prix (€)</td><td>2,50</td><td>5</td><td>10</td><td>15</td></tr>
     </table>
-    <button onclick="toggleCorrection('corr1')">Afficher la correction</button>
-    <div class="correction" id="corr1">
-      Prix pour 1 kg = 5 ÷ 2 = 2,5 €<br>
-      Donc pour 4 kg = 2,5 × 4 = 10 €<br>
-      Pour 6 kg = 2,5 × 6 = 15 €
-    </div>
+    <div class="pt">"Le prix est proportionnel à la masse : on multiplie toujours la masse par 2,50."</div>
   </div>
 
-  <div class="exercice">
-    <strong>Exercice 2 : Un plan est dessiné à l’échelle 1:200. Quelle est la longueur réelle d’un mur de 6 cm sur le plan ?</strong>
-    <button onclick="toggleCorrection('corr2')">Afficher la correction</button>
-    <div class="correction" id="corr2">
-      6 cm × 200 = 1200 cm = 12 mètres
+  <div class="cours c1">
+    <div class="clbl">📖 Vérifier avec un tableau</div>
+    <p style="font-size:.89rem;margin-bottom:8px">Exemple avec des places de cinéma : 16 ÷ 2 = 8 ; 40 ÷ 5 = 8 ; 70 ÷ 10 = 7. Les quotients ne sont pas tous égaux : il y a sans doute une réduction pour les groupes.</p>
+    <div class="methode">
+      <div class="mlbl">🔢 La méthode</div>
+      <ul class="steps">
+        <li>Je calcule, pour chaque colonne, le quotient : nombre du bas ÷ nombre du haut.</li>
+        <li>Si tous les quotients sont égaux, c'est une situation de proportionnalité.</li>
+        <li>Si un seul quotient est différent, ce n'en est pas une.</li>
+      </ul>
     </div>
-  </div>
-
-  <div class="exercice">
-    <strong>Exercice 3 : Dans un tableau de proportionnalité, complète la quatrième ligne.</strong>
-    <table>
-      <tr><th>Distance (km)</th><th>Temps (h)</th></tr>
-      <tr><td>60</td><td>1</td></tr>
-      <tr><td>90</td><td>?</td></tr>
-      <tr><td>150</td><td>?</td></tr>
+    <table class="ctbl">
+      <tr><th>Nombre de places</th><th>2</th><th>5</th><th>10</th></tr>
+      <tr><td class="lab">Prix (€)</td><td>16</td><td>40</td><td>70</td></tr>
     </table>
-    <button onclick="toggleCorrection('corr3')">Afficher la correction</button>
-    <div class="correction" id="corr3">
-      Vitesse = 60 km/h.<br>
-      90 km ÷ 60 = 1,5 h<br>
-      150 km ÷ 60 = 2,5 h
+    <div class="pt">"Les quotients ne sont pas tous égaux, donc le prix n'est pas proportionnel au nombre de places."</div>
+  </div>
+
+  <div class="cours c1">
+    <div class="clbl">📖 Reconnaître sur un graphique</div>
+    <p style="font-size:.89rem;margin-bottom:8px">On place les points dans un repère. Dans une situation de proportionnalité, les points sont alignés avec l'origine du repère, c'est-à-dire le point (0 ; 0).</p>
+    <div class="tip"><b>Deux conditions</b>Les points doivent être alignés ET la droite doit passer par l'origine. Un abonnement de 5 € plus 2 € par séance donne des points alignés, mais pas avec l'origine : ce n'est pas proportionnel.</div>
+    <div class="pt">"Les points sont alignés avec l'origine, donc c'est une situation de proportionnalité."</div>
+  <!-- schema:debut:prop5 --><div class="schema-bloc"><div class="schema-titre">🔍 Schéma : Deux graphiques à comparer</div><div class="schema-corps"><div class="schema-svg" style="width:100%;max-width:520px;padding:6px;margin:0 auto;box-sizing:border-box"><svg style="width:100%" viewBox="0 0 480 310" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="À gauche, des points alignés avec l'origine : proportionnel. À droite, des points alignés mais pas avec l'origine : non proportionnel."><rect x="0" y="0" width="480" height="310" rx="10" fill="#f8fafc" stroke="none" stroke-width="2" opacity="1"/><path d="M36 250 L36 57" fill="none" stroke="#1e293b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><polygon points="36,50 32,59 40,59" fill="#1e293b"/><path d="M36 250 L224 250" fill="none" stroke="#1e293b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><polygon points="231,250 222,246 222,254" fill="#1e293b"/><text x="131" y="32" font-size="15" font-weight="700" fill="#16a34a" text-anchor="middle" font-family="Outfit,sans-serif">✔ Proportionnel</text><path d="M76 246 V254" fill="none" stroke="#1e293b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><text x="76" y="272" font-size="13" font-weight="500" fill="#1e293b" text-anchor="middle" font-family="Outfit,sans-serif">1</text><path d="M116 246 V254" fill="none" stroke="#1e293b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><text x="116" y="272" font-size="13" font-weight="500" fill="#1e293b" text-anchor="middle" font-family="Outfit,sans-serif">2</text><path d="M156 246 V254" fill="none" stroke="#1e293b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><text x="156" y="272" font-size="13" font-weight="500" fill="#1e293b" text-anchor="middle" font-family="Outfit,sans-serif">3</text><path d="M196 246 V254" fill="none" stroke="#1e293b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><text x="196" y="272" font-size="13" font-weight="500" fill="#1e293b" text-anchor="middle" font-family="Outfit,sans-serif">4</text><text x="28" y="272" font-size="13" font-weight="500" fill="#1e293b" text-anchor="middle" font-family="Outfit,sans-serif">0</text><path d="M36 250 L212 74" fill="none" stroke="#16a34a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6,5"/><circle cx="76" cy="210" r="6" fill="#16a34a" stroke="none" stroke-width="2"/><circle cx="116" cy="170" r="6" fill="#16a34a" stroke="none" stroke-width="2"/><circle cx="156" cy="130" r="6" fill="#16a34a" stroke="none" stroke-width="2"/><circle cx="196" cy="90" r="6" fill="#16a34a" stroke="none" stroke-width="2"/><text x="131" y="296" font-size="13" font-weight="500" fill="#1e293b" text-anchor="middle" font-family="Outfit,sans-serif">nombre de séances</text><path d="M272 250 L272 57" fill="none" stroke="#1e293b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><polygon points="272,50 268,59 276,59" fill="#1e293b"/><path d="M272 250 L460 250" fill="none" stroke="#1e293b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><polygon points="467,250 458,246 458,254" fill="#1e293b"/><text x="367" y="32" font-size="15" font-weight="700" fill="#dc2626" text-anchor="middle" font-family="Outfit,sans-serif">✘ Pas proportionnel</text><path d="M312 246 V254" fill="none" stroke="#1e293b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><text x="312" y="272" font-size="13" font-weight="500" fill="#1e293b" text-anchor="middle" font-family="Outfit,sans-serif">1</text><path d="M352 246 V254" fill="none" stroke="#1e293b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><text x="352" y="272" font-size="13" font-weight="500" fill="#1e293b" text-anchor="middle" font-family="Outfit,sans-serif">2</text><path d="M392 246 V254" fill="none" stroke="#1e293b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><text x="392" y="272" font-size="13" font-weight="500" fill="#1e293b" text-anchor="middle" font-family="Outfit,sans-serif">3</text><path d="M432 246 V254" fill="none" stroke="#1e293b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><text x="432" y="272" font-size="13" font-weight="500" fill="#1e293b" text-anchor="middle" font-family="Outfit,sans-serif">4</text><text x="264" y="272" font-size="13" font-weight="500" fill="#1e293b" text-anchor="middle" font-family="Outfit,sans-serif">0</text><path d="M272 206 L448 91" fill="none" stroke="#dc2626" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6,5"/><circle cx="312" cy="180" r="6" fill="#dc2626" stroke="none" stroke-width="2"/><circle cx="352" cy="154" r="6" fill="#dc2626" stroke="none" stroke-width="2"/><circle cx="392" cy="128" r="6" fill="#dc2626" stroke="none" stroke-width="2"/><circle cx="432" cy="102" r="6" fill="#dc2626" stroke="none" stroke-width="2"/><text x="367" y="296" font-size="13" font-weight="500" fill="#1e293b" text-anchor="middle" font-family="Outfit,sans-serif">nombre de séances</text><circle cx="36" cy="250" r="13" fill="#1e293b" stroke="#fff" stroke-width="2"/><text x="36" y="250" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" font-family="Outfit,sans-serif">1</text><circle cx="272" cy="206" r="13" fill="#1e293b" stroke="#fff" stroke-width="2"/><text x="272" y="206" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" font-family="Outfit,sans-serif">2</text></svg></div><div class="schema-legendes" style="flex-basis:100%"><div class="schema-legende"><span class="schema-num" style="background:#1e293b">1</span><span><b>La droite passe par l'origine :</b> pour 0 séance, on paie 0 €. Le prix est proportionnel.</span></div>
+<div class="schema-legende"><span class="schema-num" style="background:#1e293b">2</span><span><b>La droite ne passe pas par l'origine :</b> il y a une somme à payer au départ. Le prix n'est pas proportionnel.</span></div></div></div></div><!-- schema:fin:prop5 -->
+  </div>
+
+  <div class="pr"><div class="pb"><div class="pf pf1" id="pb-t1"></div></div><div class="pt2" id="pt-t1">0 / 0</div></div>
+  <div class="div">⭐ Facile</div>
+<div class="exo">
+    <div class="exo-hd"> <span class="lvl le">Facile</span></div>
+    <p>1 stylo coûte 2 €. Le prix de 5 stylos est de…</p>
+    <div class="opts">
+      <label><input type="radio" name="q11" value="A"> 2,50 €</label>
+      <label><input type="radio" name="q11" value="B"> 10 €</label>
+      <label><input type="radio" name="q11" value="C"> 7 €</label>
+    </div>
+    <button class="btn b1" onclick="check('q11','B','5 × 2 = 10.','t1')">Vérifier</button>
+    <div class="res" id="q11-r"></div>
+  </div>
+<div class="exo">
+    <div class="exo-hd"> <span class="lvl le">Facile</span></div>
+    <p>On passe de la première ligne à la deuxième en multipliant par 3. Ce nombre est…</p>
+    <div class="opts">
+      <label><input type="radio" name="q12" value="A"> l'échelle</label>
+      <label><input type="radio" name="q12" value="B"> la somme</label>
+      <label><input type="radio" name="q12" value="C"> le coefficient de proportionnalité</label>
+    </div>
+    <button class="btn b1" onclick="check('q12','C','C est toujours le même nombre qui multiplie.','t1')">Vérifier</button>
+    <div class="res" id="q12-r"></div>
+  </div>
+<div class="div">⭐⭐ Intermédiaire</div>
+<div class="exo">
+    <div class="exo-hd"> <span class="lvl lm">Intermédiaire</span></div>
+    <p>3 cahiers coûtent 6 € et 5 cahiers coûtent 10 €. Est-ce proportionnel ?</p>
+    <div class="opts">
+      <label><input type="radio" name="q13" value="A"> Oui, 6 ÷ 3 = 10 ÷ 5 = 2</label>
+      <label><input type="radio" name="q13" value="B"> Non, car 6 n'est pas 10</label>
+      <label><input type="radio" name="q13" value="C"> Non, car 5 - 3 = 2</label>
+    </div>
+    <button class="btn b1" onclick="check('q13','A','Les deux quotients sont égaux à 2.','t1')">Vérifier</button>
+    <div class="res" id="q13-r"></div>
+  </div>
+<div class="exo">
+    <div class="exo-hd"> <span class="lvl lm">Intermédiaire</span></div>
+    <p>La taille d'un enfant est-elle proportionnelle à son âge ?</p>
+    <div class="opts">
+      <label><input type="radio" name="q14" value="A"> Oui, après 10 ans</label>
+      <label><input type="radio" name="q14" value="B"> Non</label>
+      <label><input type="radio" name="q14" value="C"> Oui, toujours</label>
+    </div>
+    <button class="btn b1" onclick="check('q14','B','À 10 ans, on ne mesure pas deux fois plus qu à 5 ans.','t1')">Vérifier</button>
+    <div class="res" id="q14-r"></div>
+  </div>
+<div class="exo">
+    <div class="exo-hd"> <span class="lvl lm">Intermédiaire</span></div>
+    <p>Des points alignés avec l'origine du repère représentent…</p>
+    <div class="opts">
+      <label><input type="radio" name="q15" value="A"> une situation non proportionnelle</label>
+      <label><input type="radio" name="q15" value="B"> une échelle seulement</label>
+      <label><input type="radio" name="q15" value="C"> une situation de proportionnalité</label>
+    </div>
+    <button class="btn b1" onclick="check('q15','C','C est la caractéristique graphique de la proportionnalité.','t1')">Vérifier</button>
+    <div class="res" id="q15-r"></div>
+  </div>
+<div class="div">⭐⭐⭐ Avancé</div>
+<div class="exo">
+    <div class="exo-hd"> <span class="lvl lh">Avancé</span></div>
+    <p>Un taxi prend 3 € au départ, puis 2 € par km. Le prix est-il proportionnel à la distance ?</p>
+    <div class="opts">
+      <label><input type="radio" name="q16" value="A"> Non, à cause des 3 € de départ</label>
+      <label><input type="radio" name="q16" value="B"> Oui, le coefficient est 2</label>
+      <label><input type="radio" name="q16" value="C"> Oui, le coefficient est 5</label>
+    </div>
+    <button class="btn b1" onclick="check('q16','A','1 km coûte 5 € ; 2 km coûtent 7 €, et non 10 €.','t1')">Vérifier</button>
+    <div class="res" id="q16-r"></div>
+  </div>
+<div class="exo">
+    <div class="exo-hd"> <span class="lvl lh">Avancé</span></div>
+    <p>Ce tableau est-il un tableau de proportionnalité ? Nombres du haut : 2 ; 3 ; 7. Nombres du bas : 9 ; 13,5 ; 31,5.</p>
+    <button class="bg btn" onclick="toggle('q17')">📋 Correction</button>
+    <div class="corr" id="q17">
+      <div class="s">9 ÷ 2 = 4,5 ; 13,5 ÷ 3 = 4,5 ; 31,5 ÷ 7 = 4,5.</div>
+      <div class="s">Tous les quotients sont égaux.</div>
+      <div class="s">Donc c'est un tableau de proportionnalité, de coefficient 4,5.</div>
+    </div>
+  </div>
+</div>
+
+
+<div class="sec" id="s-t2">
+  <div class="si"><div class="sico si2">🧮</div>
+  <div class="st"><h2>Série 2 — Trouver une valeur qui manque</h2><p>Trois méthodes : le coefficient, le passage par l'unité, les colonnes</p></div></div>
+
+  <div class="cours c2">
+    <div class="clbl">📖 Passer par l'unité</div>
+    <p style="font-size:.89rem;margin-bottom:8px">On cherche d'abord la valeur pour 1, puis on multiplie. Exemple : 3 articles identiques coûtent 12,75 €. Un article coûte 12,75 ÷ 3 = 4,25 €. Donc 5 articles coûtent 5 × 4,25 = 21,25 €.</p>
+    <div class="methode">
+      <div class="mlbl">🔢 Les étapes</div>
+      <ul class="steps">
+        <li>Je divise pour trouver la valeur d'une unité.</li>
+        <li>Je multiplie par la quantité demandée.</li>
+        <li>J'écris une phrase avec l'unité.</li>
+      </ul>
+    </div>
+    <div class="pt">"Un article coûte 4,25 €, donc 5 articles coûtent 21,25 €."</div>
+  </div>
+
+  <div class="cours c2">
+    <div class="clbl">📖 Utiliser les colonnes</div>
+    <p style="font-size:.89rem;margin-bottom:8px">Dans un tableau de proportionnalité, on peut multiplier une colonne par un nombre, ou ajouter deux colonnes. Exemple : 4 personnes ont besoin de 200 g de farine. Pour 2 personnes, il en faut la moitié, 100 g. Pour 6 personnes, on ajoute : 200 + 100 = 300 g.</p>
+    <table class="ctbl">
+      <tr><th>Personnes</th><th>4</th><th>2</th><th>6 = 4 + 2</th></tr>
+      <tr><td class="lab">Farine (g)</td><td>200</td><td>100</td><td>300</td></tr>
+    </table>
+    <div class="pt">"Pour 6 personnes, j'ajoute les quantités pour 4 personnes et pour 2 personnes."</div>
+  </div>
+
+  <div class="cours c2">
+    <div class="clbl">📖 Les pourcentages</div>
+    <p style="font-size:.89rem;margin-bottom:8px">Un pourcentage est une proportion sur 100. Dire que 30 % des élèves viennent à vélo, c'est dire : 30 élèves sur 100. Pour prendre 30 % de 250, on calcule 250 × 30 ÷ 100 = 75.</p>
+    <div class="tip"><b>De tête</b>10 %, c'est diviser par 10. 50 %, c'est la moitié. 25 %, c'est le quart. 1 %, c'est diviser par 100. Pour 30 %, prends trois fois 10 %.</div>
+    <div class="pt">"30 % de 250, c'est 250 × 30 ÷ 100 = 75."</div>
+  </div>
+
+  <div class="pr"><div class="pb"><div class="pf pf2" id="pb-t2"></div></div><div class="pt2" id="pt-t2">0 / 0</div></div>
+  <div class="div">⭐ Facile</div>
+<div class="exo">
+    <div class="exo-hd"> <span class="lvl le">Facile</span></div>
+    <p>4 kg de tomates coûtent 12 €. Un kilogramme coûte…</p>
+    <div class="opts">
+      <label><input type="radio" name="q21" value="A"> 48 €</label>
+      <label><input type="radio" name="q21" value="B"> 3 €</label>
+      <label><input type="radio" name="q21" value="C"> 8 €</label>
+    </div>
+    <button class="btn b2" onclick="check('q21','B','12 ÷ 4 = 3.','t2')">Vérifier</button>
+    <div class="res" id="q21-r"></div>
+  </div>
+<div class="exo">
+    <div class="exo-hd"> <span class="lvl le">Facile</span></div>
+    <p>10 % de 80 €, c'est…</p>
+    <div class="opts">
+      <label><input type="radio" name="q22" value="A"> 10 €</label>
+      <label><input type="radio" name="q22" value="B"> 70 €</label>
+      <label><input type="radio" name="q22" value="C"> 8 €</label>
+    </div>
+    <button class="btn b2" onclick="check('q22','C','80 ÷ 10 = 8.','t2')">Vérifier</button>
+    <div class="res" id="q22-r"></div>
+  </div>
+<div class="exo">
+    <div class="exo-hd"> <span class="lvl le">Facile</span></div>
+    <p>Une recette pour 4 personnes demande 6 œufs. Pour 8 personnes, il en faut…</p>
+    <div class="opts">
+      <label><input type="radio" name="q23" value="A"> 12</label>
+      <label><input type="radio" name="q23" value="B"> 10</label>
+      <label><input type="radio" name="q23" value="C"> 8</label>
+    </div>
+    <button class="btn b2" onclick="check('q23','A','8 est le double de 4 : on double les œufs.','t2')">Vérifier</button>
+    <div class="res" id="q23-r"></div>
+  </div>
+<div class="div">⭐⭐ Intermédiaire</div>
+<div class="exo">
+    <div class="exo-hd"> <span class="lvl lm">Intermédiaire</span></div>
+    <p>5 m de tissu coûtent 35 €. Le prix de 8 m est de…</p>
+    <div class="opts">
+      <label><input type="radio" name="q24" value="A"> 43 €</label>
+      <label><input type="radio" name="q24" value="B"> 56 €</label>
+      <label><input type="radio" name="q24" value="C"> 38 €</label>
+    </div>
+    <button class="btn b2" onclick="check('q24','B','1 m coûte 7 € ; 8 × 7 = 56.','t2')">Vérifier</button>
+    <div class="res" id="q24-r"></div>
+  </div>
+<div class="exo">
+    <div class="exo-hd"> <span class="lvl lm">Intermédiaire</span></div>
+    <p>25 % de 60 élèves, c'est…</p>
+    <div class="opts">
+      <label><input type="radio" name="q25" value="A"> 25 élèves</label>
+      <label><input type="radio" name="q25" value="B"> 35 élèves</label>
+      <label><input type="radio" name="q25" value="C"> 15 élèves</label>
+    </div>
+    <button class="btn b2" onclick="check('q25','C','Le quart de 60 : 60 ÷ 4 = 15.','t2')">Vérifier</button>
+    <div class="res" id="q25-r"></div>
+  </div>
+<div class="div">⭐⭐⭐ Avancé</div>
+<div class="exo">
+    <div class="exo-hd"> <span class="lvl lh">Avancé</span></div>
+    <p>Un pull à 40 € est soldé à -20 %. Son nouveau prix est de…</p>
+    <div class="opts">
+      <label><input type="radio" name="q26" value="A"> 32 €</label>
+      <label><input type="radio" name="q26" value="B"> 20 €</label>
+      <label><input type="radio" name="q26" value="C"> 8 €</label>
+    </div>
+    <button class="btn b2" onclick="check('q26','A','20 % de 40 = 8 ; 40 - 8 = 32.','t2')">Vérifier</button>
+    <div class="res" id="q26-r"></div>
+  </div>
+<div class="exo">
+    <div class="exo-hd"> <span class="lvl lh">Avancé</span></div>
+    <p>Une voiture consomme 6 L d'essence pour 100 km. Combien consomme-t-elle pour 250 km, à la même allure ?</p>
+    <button class="bg btn" onclick="toggle('q27')">📋 Correction</button>
+    <div class="corr" id="q27">
+      <div class="s">250 km, c'est 100 km + 100 km + 50 km.</div>
+      <div class="s">6 + 6 + 3 = 15.</div>
+      <div class="s">Elle consomme 15 L pour 250 km.</div>
+    </div>
+  </div>
+</div>
+
+
+<div class="sec" id="s-t3">
+  <div class="si"><div class="sico si3">🗺️</div>
+  <div class="st"><h2>Série 3 — Les échelles et la vitesse moyenne</h2><p>Lire un plan, trouver une échelle, utiliser une vitesse</p></div></div>
+
+  <div class="cours c3">
+    <div class="clbl">📖 Comprendre une échelle</div>
+    <p style="font-size:.89rem;margin-bottom:8px">Sur un plan, les distances sont proportionnelles aux distances réelles. Une échelle de 1/200 (on écrit aussi 1:200) veut dire : 1 cm sur le plan représente 200 cm dans la réalité, c'est-à-dire 2 m.</p>
+    <table class="ctbl">
+      <tr><th>Sur le plan (cm)</th><th>1</th><th>3</th><th>6</th></tr>
+      <tr><td class="lab">En réalité (cm)</td><td>200</td><td>600</td><td>1 200</td></tr>
+      <tr><td class="lab">En réalité (m)</td><td>2</td><td>6</td><td>12</td></tr>
+    </table>
+    <div class="pt">"À l'échelle 1/200, 1 cm sur le plan représente 200 cm en réalité, soit 2 m."</div>
+  </div>
+
+  <div class="cours c3">
+    <div class="clbl">📖 Passer du plan à la réalité</div>
+    <p style="font-size:.89rem;margin-bottom:8px">Exemple pour trouver une échelle : une maquette de 18 cm représente un immeuble de 36 m. On convertit : 36 m = 3 600 cm. Puis 3 600 ÷ 18 = 200. L'échelle est 1/200.</p>
+    <div class="methode">
+      <div class="mlbl">🔢 Les étapes</div>
+      <ul class="steps">
+        <li>Du plan vers la réalité : je multiplie par le nombre de l'échelle.</li>
+        <li>De la réalité vers le plan : je convertis en cm, puis je divise par ce nombre.</li>
+        <li>Je convertis à la fin dans une unité pratique : 100 cm = 1 m et 100 000 cm = 1 km.</li>
+      </ul>
+    </div>
+    <div class="tip"><b>Le piège</b>Les deux longueurs doivent être dans la même unité avant de diviser.</div>
+    <div class="pt">"3 600 ÷ 18 = 200, donc l'échelle est 1/200."</div>
+  </div>
+
+  <div class="cours c3">
+    <div class="clbl">📖 La vitesse moyenne</div>
+    <p style="font-size:.89rem;margin-bottom:8px">Rouler à 60 km/h de moyenne, c'est parcourir 60 km en 1 heure. Si l'on garde cette vitesse, la distance est proportionnelle à la durée, et la vitesse est le coefficient.</p>
+    <table class="ctbl">
+      <tr><th>Durée (h)</th><th>1</th><th>1,5</th><th>2,5</th></tr>
+      <tr><td class="lab">Distance (km)</td><td>60</td><td>90</td><td>150</td></tr>
+    </table>
+    <div class="tip"><b>Attention aux heures</b>1,5 h veut dire 1 heure et demie, donc 1 h 30 min, et non 1 h 50 min.</div>
+    <div class="pt">"À 60 km/h, on parcourt 90 km en 1,5 h, c'est-à-dire en 1 h 30 min."</div>
+  </div>
+
+  <div class="pr"><div class="pb"><div class="pf pf3" id="pb-t3"></div></div><div class="pt2" id="pt-t3">0 / 0</div></div>
+  <div class="div">⭐ Facile</div>
+<div class="exo">
+    <div class="exo-hd"> <span class="lvl le">Facile</span></div>
+    <p>À l'échelle 1/50, 1 cm représente en réalité…</p>
+    <div class="opts">
+      <label><input type="radio" name="q31" value="A"> 5 cm</label>
+      <label><input type="radio" name="q31" value="B"> 50 cm</label>
+      <label><input type="radio" name="q31" value="C"> 50 m</label>
+    </div>
+    <button class="btn b3" onclick="check('q31','B','Les deux longueurs sont dans la même unité.','t3')">Vérifier</button>
+    <div class="res" id="q31-r"></div>
+  </div>
+<div class="exo">
+    <div class="exo-hd"> <span class="lvl le">Facile</span></div>
+    <p>1 km est égal à…</p>
+    <div class="opts">
+      <label><input type="radio" name="q32" value="A"> 1 000 cm</label>
+      <label><input type="radio" name="q32" value="B"> 10 000 cm</label>
+      <label><input type="radio" name="q32" value="C"> 100 000 cm</label>
+    </div>
+    <button class="btn b3" onclick="check('q32','C','1 km = 1 000 m et 1 m = 100 cm.','t3')">Vérifier</button>
+    <div class="res" id="q32-r"></div>
+  </div>
+<div class="exo">
+    <div class="exo-hd"> <span class="lvl le">Facile</span></div>
+    <p>À 20 km/h pendant 2 heures, on parcourt…</p>
+    <div class="opts">
+      <label><input type="radio" name="q33" value="A"> 40 km</label>
+      <label><input type="radio" name="q33" value="B"> 22 km</label>
+      <label><input type="radio" name="q33" value="C"> 10 km</label>
+    </div>
+    <button class="btn b3" onclick="check('q33','A','2 × 20 = 40.','t3')">Vérifier</button>
+    <div class="res" id="q33-r"></div>
+  </div>
+<div class="div">⭐⭐ Intermédiaire</div>
+<div class="exo">
+    <div class="exo-hd"> <span class="lvl lm">Intermédiaire</span></div>
+    <p>Sur un plan au 1/200, un mur mesure 6 cm. Sa longueur réelle est de…</p>
+    <div class="opts">
+      <label><input type="radio" name="q34" value="A"> 120 m</label>
+      <label><input type="radio" name="q34" value="B"> 12 m</label>
+      <label><input type="radio" name="q34" value="C"> 1,2 m</label>
+    </div>
+    <button class="btn b3" onclick="check('q34','B','6 × 200 = 1 200 cm = 12 m.','t3')">Vérifier</button>
+    <div class="res" id="q34-r"></div>
+  </div>
+<div class="exo">
+    <div class="exo-hd"> <span class="lvl lm">Intermédiaire</span></div>
+    <p>Sur une carte au 1/100 000, 4 cm représentent…</p>
+    <div class="opts">
+      <label><input type="radio" name="q35" value="A"> 400 m</label>
+      <label><input type="radio" name="q35" value="B"> 40 km</label>
+      <label><input type="radio" name="q35" value="C"> 4 km</label>
+    </div>
+    <button class="btn b3" onclick="check('q35','C','4 × 100 000 = 400 000 cm = 4 km.','t3')">Vérifier</button>
+    <div class="res" id="q35-r"></div>
+  </div>
+<div class="div">⭐⭐⭐ Avancé</div>
+<div class="exo">
+    <div class="exo-hd"> <span class="lvl lh">Avancé</span></div>
+    <p>0,5 h, c'est…</p>
+    <div class="opts">
+      <label><input type="radio" name="q36" value="A"> 30 minutes</label>
+      <label><input type="radio" name="q36" value="B"> 50 minutes</label>
+      <label><input type="radio" name="q36" value="C"> 5 minutes</label>
+    </div>
+    <button class="btn b3" onclick="check('q36','A','La moitié de 60 minutes.','t3')">Vérifier</button>
+    <div class="res" id="q36-r"></div>
+  </div>
+<div class="exo">
+    <div class="exo-hd"> <span class="lvl lh">Avancé</span></div>
+    <p>Une voiture de 4,2 m est reproduite en modèle réduit de 10 cm. Quelle est l'échelle ?</p>
+    <button class="bg btn" onclick="toggle('q37')">📋 Correction</button>
+    <div class="corr" id="q37">
+      <div class="s">4,2 m = 420 cm.</div>
+      <div class="s">420 ÷ 10 = 42.</div>
+      <div class="s">L'échelle est 1/42 : 1 cm sur le modèle représente 42 cm en réalité.</div>
+    </div>
+  </div>
+</div>
+
+
+<div class="sec" id="s-tp">
+  <div class="si"><div class="sico sip">🔎</div>
+  <div class="st"><h2>Problèmes — Contextes variés</h2><p>Lis l'énoncé, repère les données, rédige la solution</p></div></div>
+
+  <div class="div">Problème 1 — La recette de crêpes</div>
+<div class="exo">
+    <div class="exo-hd"> <span class="lvl le">Facile</span></div>
+    <p>Pour 4 personnes, il faut 250 g de farine, 2 œufs et 50 cL de lait. a) Donne les quantités pour 2 personnes. b) Donne-les pour 6 personnes. c) Combien de personnes peut-on servir avec 1 kg de farine ?</p>
+    <button class="bg btn" onclick="toggle('pb1')">📋 Correction</button>
+    <div class="corr" id="pb1">
+      <div class="s">a) On divise par 2 : 125 g de farine, 1 œuf, 25 cL de lait.</div>
+      <div class="s">b) 6 = 4 + 2 : 375 g de farine, 3 œufs, 75 cL de lait.</div>
+      <div class="s">c) 1 000 ÷ 250 = 4 ; 4 × 4 = 16 personnes.</div>
+    </div>
+  </div>
+<div class="div">Problème 2 — Le club de sport</div>
+<div class="exo">
+    <div class="exo-hd"> <span class="lvl lm">Intermédiaire</span></div>
+    <p>Formule A : 6 € la séance. Formule B : une carte à 20 €, puis 4 € la séance. a) Calcule le prix de 5 séances, puis de 15 séances, avec chaque formule. b) Dans quelle formule le prix est-il proportionnel au nombre de séances ? Justifie. c) Quelle formule choisir pour 15 séances ?</p>
+    <button class="bg btn" onclick="toggle('pb2')">📋 Correction</button>
+    <div class="corr" id="pb2">
+      <div class="s">a) A : 30 € et 90 €. B : 20 + 5 × 4 = 40 € et 20 + 15 × 4 = 80 €.</div>
+      <div class="s">b) Formule A : on multiplie toujours par 6. Formule B : 40 ÷ 5 = 8 mais 80 ÷ 15 n'est pas égal à 8.</div>
+      <div class="s">c) La formule B : 80 € au lieu de 90 €.</div>
+    </div>
+  </div>
+<div class="div">Problème 3 — La chambre de Noé</div>
+<div class="exo">
+    <div class="exo-hd"> <span class="lvl lm">Intermédiaire</span></div>
+    <p>Sur un plan au 1/50, la chambre de Noé est un rectangle de 8 cm sur 6 cm. a) Calcule ses dimensions réelles en mètres. b) Calcule son aire réelle. c) Noé veut dessiner sur ce plan son lit, de 2 m sur 0,90 m. Quelles dimensions doit-il tracer ?</p>
+    <button class="bg btn" onclick="toggle('pb3')">📋 Correction</button>
+    <div class="corr" id="pb3">
+      <div class="s">a) 8 × 50 = 400 cm = 4 m et 6 × 50 = 300 cm = 3 m.</div>
+      <div class="s">b) 4 × 3 = 12 m².</div>
+      <div class="s">c) 200 ÷ 50 = 4 cm et 90 ÷ 50 = 1,8 cm.</div>
+    </div>
+  </div>
+<div class="div">Problème 4 — La randonnée à vélo</div>
+<div class="exo">
+    <div class="exo-hd"> <span class="lvl lh">Avancé</span></div>
+    <p>Sur une carte au 1/25 000, un parcours mesure 60 cm. a) Calcule la longueur réelle du parcours en kilomètres. b) Inès roule à 12 km/h de moyenne. Combien de temps met-elle ? Donne la réponse en heures et minutes. c) Elle a déjà fait 40 % du parcours. Combien de kilomètres cela fait-il ?</p>
+    <button class="bg btn" onclick="toggle('pb4')">📋 Correction</button>
+    <div class="corr" id="pb4">
+      <div class="s">a) 60 × 25 000 = 1 500 000 cm = 15 km.</div>
+      <div class="s">b) 12 km en 1 h ; il reste 3 km, le quart de 12 km, donc un quart d'heure : 1 h 15 min.</div>
+      <div class="s">c) 15 × 40 ÷ 100 = 6 km.</div>
+    </div>
+  </div>
+</div>
+
+
+<div class="sec" id="s-tc2">
+  <div class="si"><div class="sico sic2">📋</div>
+  <div class="st"><h2>Test — Proportionnalité et échelles</h2><p>Reconnaître, trouver une valeur, échelles</p></div></div>
+
+  <div class="chdr chdr2">
+    <div class="cbdg cbdg2">📋 Test d'entraînement · 20 points</div>
+    <div class="cinfo">
+      <h3>Test d'entraînement corrigé — Proportionnalité et échelles</h3>
+      <p>Ce test corrigé sert à t'entraîner. Ensuite, fais le vrai contrôle : le <a href="controle_proportionnalite_echelles_maths_cinquieme.html">contrôle complet en ligne</a>, que tu envoies au coach pour être noté.</p>
+      <ul>
+        <li>Durée : 30 min · Calculatrice autorisée</li>
+        <li>Montre tous tes calculs · Rédige des phrases pour les interprétations</li>
+      </ul>
     </div>
   </div>
 
-  <div class="exercice">
-    <strong>Exercice 4 : Une maquette de 18 cm représente un immeuble de 36 mètres. Quelle est l’échelle utilisée ?</strong>
-    <button onclick="toggleCorrection('corr4')">Afficher la correction</button>
-    <div class="correction" id="corr4">
-      36 m = 3600 cm<br>
-      Échelle = 18 cm / 3600 cm = 1/200 → Échelle 1:200
+  <div class="cexo">
+    <div class="cehd"><div class="cen cen2">Exercice 1 — Proportionnel ou non ?</div><div class="cpts cpts2">6 pts</div></div>
+    
+    <div class="csub">
+      <b>a) — 3 pts</b>3 tickets coûtent 4,50 € et 10 tickets coûtent 15 €. Le prix est-il proportionnel au nombre de tickets ?
+      <div class="ans tall">Calculs…</div>
     </div>
+    <button class="btn bc1" onclick="showCorr('cc1a')">📋 Correction a)</button>
+    <div class="cco" id="cc1a"><div class="ccoh">✔ Correction — Barème : 2 pts quotients, 1 pt conclusion</div><div class="ccob">
+      <span class="l">4,50 ÷ 3 = 1,50 et 15 ÷ 10 = 1,50.</span>
+      <span class="l">Les quotients sont égaux : <span class="hi">oui</span>, le coefficient est 1,50.</span>
+    </div></div>
+
+    <div class="csub">
+      <b>b) — 3 pts</b>Sur un graphique, des points sont alignés, mais la droite ne passe pas par l'origine. Que peux-tu dire ?
+      <div class="ans tall">Calculs…</div>
+    </div>
+    <button class="btn bc1" onclick="showCorr('cc1b')">📋 Correction b)</button>
+    <div class="cco" id="cc1b"><div class="ccoh">✔ Correction — Barème : 1 pt réponse, 2 pts justification</div><div class="ccob">
+      <span class="l">Ce n'est <span class="hi">pas une situation de proportionnalité</span> : il faudrait que les points soient alignés avec l'origine.</span>
+    </div></div>
   </div>
 
-  <div class="exercice">
-    <strong>Exercice 5 : Le prix de 3 articles identiques est 12,75 €. Quel est le prix d’un article ?</strong>
-    <button onclick="toggleCorrection('corr5')">Afficher la correction</button>
-    <div class="correction" id="corr5">
-      12,75 ÷ 3 = 4,25 € par article
+  <div class="cexo">
+    <div class="cehd"><div class="cen cen2">Exercice 2 — Trouver une valeur</div><div class="cpts cpts2">7 pts</div></div>
+    
+    <div class="csub">
+      <b>a) — 4 pts</b>5 kg d'oranges coûtent 11 €. Quel est le prix de 3 kg ?
+      <div class="ans tall">Calculs…</div>
     </div>
+    <button class="btn bc1" onclick="showCorr('cc2a')">📋 Correction a)</button>
+    <div class="cco" id="cc2a"><div class="ccoh">✔ Correction — Barème : 2 pts prix d'un kilo, 2 pts résultat</div><div class="ccob">
+      <span class="l">1 kg coûte 11 ÷ 5 = 2,20 €.</span>
+      <span class="l">3 kg coûtent 3 × 2,20 = <span class="hi">6,60 €</span>.</span>
+    </div></div>
+
+    <div class="csub">
+      <b>b) — 3 pts</b>Dans un collège de 400 élèves, 35 % mangent à la cantine. Combien d'élèves cela fait-il ?
+      <div class="ans tall">Calculs…</div>
+    </div>
+    <button class="btn bc1" onclick="showCorr('cc2b')">📋 Correction b)</button>
+    <div class="cco" id="cc2b"><div class="ccoh">✔ Correction — Barème : 2 pts calcul, 1 pt phrase</div><div class="ccob">
+      <span class="l">400 × 35 ÷ 100 = <span class="hi">140 élèves</span>.</span>
+    </div></div>
   </div>
 
+  <div class="cexo">
+    <div class="cehd"><div class="cen cen2">Exercice 3 — L'échelle</div><div class="cpts cpts2">7 pts</div></div>
+    
+    <div class="csub">
+      <b>a) — 3 pts</b>Sur un plan au 1/500, un terrain mesure 9 cm de long. Quelle est sa longueur réelle en mètres ?
+      <div class="ans tall">Calculs…</div>
+    </div>
+    <button class="btn bc1" onclick="showCorr('cc3a')">📋 Correction a)</button>
+    <div class="cco" id="cc3a"><div class="ccoh">✔ Correction — Barème : 2 pts calcul, 1 pt conversion</div><div class="ccob">
+      <span class="l">9 × 500 = 4 500 cm = <span class="hi">45 m</span>.</span>
+    </div></div>
+
+    <div class="csub">
+      <b>b) — 4 pts</b>Une maquette de bateau mesure 30 cm. Le vrai bateau mesure 24 m. Quelle est l'échelle ?
+      <div class="ans tall">Calculs…</div>
+    </div>
+    <button class="btn bc1" onclick="showCorr('cc3b')">📋 Correction b)</button>
+    <div class="cco" id="cc3b"><div class="ccoh">✔ Correction — Barème : 2 pts conversion, 2 pts échelle</div><div class="ccob">
+      <span class="l">24 m = 2 400 cm ; 2 400 ÷ 30 = 80.</span>
+      <span class="l">L'échelle est <span class="hi">1/80</span>.</span>
+    </div></div>
+  </div>
+</div>
+
+</main>
+
+
+<div style="max-width:980px;margin:auto;padding:0 16px">
+  <div class="cta">
+    <div class="cta-inner">
+      <span class="cta-icon">📲</span>
+      <div class="cta-title">Tu veux être le premier à recevoir les <em>prochaines fiches</em> ?</div>
+      <p class="cta-sub">Abonne-toi et active les notifications 🔔 — nouvelles fiches en story</p>
+      <div class="cta-steps"><span class="cta-step">1️⃣ Clique</span><span class="cta-step">2️⃣ Abonne-toi</span><span class="cta-step">3️⃣ Active la 🔔</span></div>
+      <a href="https://www.instagram.com/toncoachscolaire?igsh=bHo0em05OHk3bDVt&utm_source=qr" target="_blank" class="cta-btn">◈ Suivre @toncoachscolaire</a>
+    </div>
+  </div>
+</div>
+
+<footer>
+  Fait avec soin pour bien réviser ✏️ ·
+  <a href="https://www.youtube.com/@TonCoachScolaire" target="_blank">YouTube</a> ·
+  <a href="https://www.instagram.com/toncoachscolaire?igsh=bHo0em05OHk3bDVt&utm_source=qr" target="_blank">Instagram</a>
+  <div class="fc">
+    <strong>© 2025 Ton Coach Scolaire</strong> — Tous droits réservés · Reproduction interdite · L.111-1 CPI<br>Sources : <a href="https://www.education.gouv.fr/bo/2026/Hebdo10/MENE2602912A" target="_blank">Programme de mathématiques du cycle 4, Bulletin officiel n° 10 du 5 mars 2026</a> · <a href="https://www.lumni.fr" target="_blank">Lumni, la proportionnalité</a>
+  </div>
+</footer>
+<div class="ctp-nav" id="ctp-nav"><a href="qcm_proportionnalite_echelles_cinquieme.html">📝 Faire le QCM</a><a class="ctrl" href="controle_proportionnalite_echelles_maths_cinquieme.html">🧪 Faire le contrôle</a></div>
 </body>
 </html>
