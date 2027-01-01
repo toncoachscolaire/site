@@ -4,8 +4,8 @@
  "description": "Catalogue de toncoachscolaire.fr, généré depuis l'accueil par site_seo.py. Ne pas modifier à la main.",
  "totaux": {
   "fiches": 205,
-  "qcms": 205,
-  "controles": 67,
+  "qcms": 213,
+  "controles": 75,
   "etudes": {
    "choulhan-aroukh": 2553,
    "daf-yomi": 1331,
@@ -1450,16 +1450,83 @@
      "page": "revisions-5eme-maths.html",
      "fiches": [
       {
-       "titre": "Les Quadrilatères",
+       "titre": "Parallélogrammes et quadrilatères",
        "url": "fiche_quadrilatères_cinquieme.html"
       },
       {
-       "titre": "Le Calcul Littéral",
+       "titre": "Calcul littéral",
        "url": "fiche_calcul_litteral_cinquieme.html"
       }
      ],
-     "qcms": [],
+     "qcms": [
+      {
+       "titre": "Parallélogrammes et quadrilatères",
+       "url": "qcm_parallelogrammes_cinquieme.html",
+       "nbQuestions": 15
+      },
+      {
+       "titre": "Calcul littéral",
+       "url": "qcm_calcul_litteral_cinquieme.html",
+       "nbQuestions": 15
+      }
+     ],
      "controles": [
+      {
+       "titre": "Carrés, cubes et puissances de 10 (préparer la 4ème) (contrôle complet)",
+       "url": "controle_puissances_10_maths_cinquieme.html",
+       "type": "contrôle",
+       "duree": "50 minutes",
+       "bareme": "20 points"
+      },
+      {
+       "titre": "Multiplier des fractions (préparer la 4ème) (contrôle complet)",
+       "url": "controle_fractions_produit_maths_cinquieme.html",
+       "type": "contrôle",
+       "duree": "50 minutes",
+       "bareme": "20 points"
+      },
+      {
+       "titre": "Prendre une fraction d'un nombre (contrôle complet)",
+       "url": "controle_fraction_nombre_maths_cinquieme.html",
+       "type": "contrôle",
+       "duree": "50 minutes",
+       "bareme": "20 points"
+      },
+      {
+       "titre": "Additionner et soustraire des fractions (contrôle complet)",
+       "url": "controle_fractions_addition_maths_cinquieme.html",
+       "type": "contrôle",
+       "duree": "50 minutes",
+       "bareme": "20 points"
+      },
+      {
+       "titre": "Parallélogrammes et quadrilatères (contrôle complet)",
+       "url": "controle_parallelogrammes_maths_cinquieme.html",
+       "type": "contrôle",
+       "duree": "50 minutes",
+       "bareme": "20 points"
+      },
+      {
+       "titre": "Calcul littéral (contrôle complet)",
+       "url": "controle_calcul_litteral_maths_cinquieme.html",
+       "type": "contrôle",
+       "duree": "50 minutes",
+       "bareme": "20 points"
+      },
+      {
+       "titre": "Nombres relatifs (contrôle complet)",
+       "url": "controle_nombres_relatifs_maths_cinquieme.html",
+       "type": "contrôle",
+       "duree": "50 minutes",
+       "bareme": "20 points"
+      },
+      {
+       "titre": "Priorités opératoires (contrôle complet)",
+       "url": "controle_priorites_operatoires_maths_cinquieme.html",
+       "type": "contrôle",
+       "duree": "50 minutes",
+       "bareme": "20 points"
+      },
       {
        "titre": "Proportionnalité et échelles (contrôle complet)",
        "url": "controle_proportionnalite_echelles_maths_cinquieme.html",
@@ -1476,23 +1543,23 @@
      "page": "revisions-5eme-revisions-d-ete-objectifs-4eme.html",
      "fiches": [
       {
-       "titre": "Les Priorités Opératoires",
+       "titre": "Priorités opératoires",
        "url": "fiche_Priorités_opératoires_revisions_cinquieme.html"
       },
       {
-       "titre": "Addition et Soustraction de Fractions",
+       "titre": "Additionner et soustraire des fractions",
        "url": "fiche_Addition_Soustraction_Fractions_revisions_cinquieme.html"
       },
       {
-       "titre": "Multiplication de Fractions",
+       "titre": "Multiplier des fractions (préparer la 4ème)",
        "url": "fiche_Produits_Fractions_revisions_cinquieme.html"
       },
       {
-       "titre": "Les Puissances de 10",
+       "titre": "Carrés, cubes et puissances de 10 (préparer la 4ème)",
        "url": "fiche_Puissances_de_10_revisions_cinquieme.html"
       },
       {
-       "titre": "Calculer une Fraction d'un Nombre",
+       "titre": "Prendre une fraction d'un nombre",
        "url": "fiche_Fraction_D_Un_Nombre_cinquieme.html"
       },
       {
@@ -1500,11 +1567,41 @@
        "url": "fiche_Proportionnalite_et_Echelles_revisions_cinquieme.html"
       },
       {
-       "titre": "Nombres Relatifs",
+       "titre": "Nombres relatifs",
        "url": "fiche_Nombres_Relatifs_revisions_cinquieme.html"
       }
      ],
      "qcms": [
+      {
+       "titre": "Carrés, cubes et puissances de 10 (préparer la 4ème)",
+       "url": "qcm_puissances_10_cinquieme.html",
+       "nbQuestions": 15
+      },
+      {
+       "titre": "Multiplier des fractions (préparer la 4ème)",
+       "url": "qcm_fractions_produit_cinquieme.html",
+       "nbQuestions": 15
+      },
+      {
+       "titre": "Prendre une fraction d'un nombre",
+       "url": "qcm_fraction_nombre_cinquieme.html",
+       "nbQuestions": 15
+      },
+      {
+       "titre": "Additionner et soustraire des fractions",
+       "url": "qcm_fractions_addition_cinquieme.html",
+       "nbQuestions": 15
+      },
+      {
+       "titre": "Nombres relatifs",
+       "url": "qcm_nombres_relatifs_cinquieme.html",
+       "nbQuestions": 15
+      },
+      {
+       "titre": "Priorités opératoires",
+       "url": "qcm_priorites_operatoires_cinquieme.html",
+       "nbQuestions": 15
+      },
       {
        "titre": "Proportionnalité et échelles",
        "url": "qcm_proportionnalite_echelles_cinquieme.html",
