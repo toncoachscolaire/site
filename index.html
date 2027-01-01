@@ -375,10 +375,15 @@ const data = {
         { name: 'Respiration et effort', href: 'qcm_respiration_effort_cinquieme.html', nbQuestions: 15 },
       ] },
       { id: 'pc-5e', label: 'Physique-Chimie', ico: '⚗️', cls: 'ico-physique', fiches: [
-        { name: 'Mélanges de Liquides et Solides', href: 'fiche_melangessolidesetliquides.html' },
-        { name: 'Dissolution des Gaz dans l\'Eau', href: 'fiche_dissolutiondesgazdansleau_cinquieme.html' },
-        { name: 'Description de la Transformation Chimique', href: 'fiche_DescriptionDeLaTransformationChimique_cinquieme.html' },
-      ]},
+        { name: 'Mélanges, dissolution et séparation', href: 'fiche_melangessolidesetliquides.html' },
+        { name: 'Les gaz dissous dans l\'eau', href: 'fiche_dissolutiondesgazdansleau_cinquieme.html' },
+        { name: 'Reconnaître une transformation chimique', href: 'fiche_DescriptionDeLaTransformationChimique_cinquieme.html' },
+      ],
+      qcms: [
+        { name: 'Reconnaître une transformation chimique', href: 'qcm_transformation_chimique_cinquieme.html', nbQuestions: 15 },
+        { name: 'Les gaz dissous dans l\'eau', href: 'qcm_dissolution_gaz_cinquieme.html', nbQuestions: 15 },
+        { name: 'Mélanges, dissolution et séparation', href: 'qcm_melanges_cinquieme.html', nbQuestions: 15 },
+      ] },
       { id: 'maths-5e', label: 'Maths', ico: '📐', cls: 'ico-maths', fiches: [
         { name: 'Les Quadrilatères', href: 'fiche_quadrilatères_cinquieme.html' },
         { name: 'Le Calcul Littéral', href: 'fiche_calcul_litteral_cinquieme.html' },
@@ -1014,7 +1019,11 @@ const controles = {
     { name: 'Le travail (sujet type bac)', href: 'controle_le_travail_philosophie_terminale.html' },
     { name: 'La liberté (sujet type bac)', href: 'controle_la_liberte_philosophie_terminale.html' },
   ], },
-  '5e': { 'Maths': [
+  '5e': { 'Physique-Chimie': [
+    { name: 'Reconnaître une transformation chimique (contrôle complet)', href: 'controle_transformation_chimique_physique_chimie_cinquieme.html' },
+    { name: 'Les gaz dissous dans l\'eau (contrôle complet)', href: 'controle_dissolution_gaz_physique_chimie_cinquieme.html' },
+    { name: 'Mélanges, dissolution et séparation (contrôle complet)', href: 'controle_melanges_physique_chimie_cinquieme.html' },
+  ], 'Maths': [
     { name: 'Proportionnalité et échelles (contrôle complet)', href: 'controle_proportionnalite_echelles_maths_cinquieme.html' },
   ], 'SVT': [
     { name: 'La reproduction asexuée (contrôle complet)', href: 'controle_reproduction_asexuee_svt_cinquieme.html' },

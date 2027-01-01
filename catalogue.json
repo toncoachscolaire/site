@@ -4,8 +4,8 @@
  "description": "Catalogue de toncoachscolaire.fr, généré depuis l'accueil par site_seo.py. Ne pas modifier à la main.",
  "totaux": {
   "fiches": 205,
-  "qcms": 202,
-  "controles": 64,
+  "qcms": 205,
+  "controles": 67,
   "etudes": {
    "choulhan-aroukh": 2553,
    "daf-yomi": 1331,
@@ -1390,20 +1390,58 @@
      "page": "revisions-5eme-physique-chimie.html",
      "fiches": [
       {
-       "titre": "Mélanges de Liquides et Solides",
+       "titre": "Mélanges, dissolution et séparation",
        "url": "fiche_melangessolidesetliquides.html"
       },
       {
-       "titre": "Dissolution des Gaz dans l'Eau",
+       "titre": "Les gaz dissous dans l'eau",
        "url": "fiche_dissolutiondesgazdansleau_cinquieme.html"
       },
       {
-       "titre": "Description de la Transformation Chimique",
+       "titre": "Reconnaître une transformation chimique",
        "url": "fiche_DescriptionDeLaTransformationChimique_cinquieme.html"
       }
      ],
-     "qcms": [],
-     "controles": []
+     "qcms": [
+      {
+       "titre": "Reconnaître une transformation chimique",
+       "url": "qcm_transformation_chimique_cinquieme.html",
+       "nbQuestions": 15
+      },
+      {
+       "titre": "Les gaz dissous dans l'eau",
+       "url": "qcm_dissolution_gaz_cinquieme.html",
+       "nbQuestions": 15
+      },
+      {
+       "titre": "Mélanges, dissolution et séparation",
+       "url": "qcm_melanges_cinquieme.html",
+       "nbQuestions": 15
+      }
+     ],
+     "controles": [
+      {
+       "titre": "Reconnaître une transformation chimique (contrôle complet)",
+       "url": "controle_transformation_chimique_physique_chimie_cinquieme.html",
+       "type": "contrôle",
+       "duree": "50 minutes",
+       "bareme": "20 points"
+      },
+      {
+       "titre": "Les gaz dissous dans l'eau (contrôle complet)",
+       "url": "controle_dissolution_gaz_physique_chimie_cinquieme.html",
+       "type": "contrôle",
+       "duree": "50 minutes",
+       "bareme": "20 points"
+      },
+      {
+       "titre": "Mélanges, dissolution et séparation (contrôle complet)",
+       "url": "controle_melanges_physique_chimie_cinquieme.html",
+       "type": "contrôle",
+       "duree": "50 minutes",
+       "bareme": "20 points"
+      }
+     ]
     },
     {
      "id": "maths-5e",
