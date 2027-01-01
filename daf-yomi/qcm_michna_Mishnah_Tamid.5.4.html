@@ -402,14 +402,14 @@ const QCM_TITRE = "QCM Michna Tamid 5:4";
 
 const notions = {"A": "La cuillère", "B": "L'encens"};
 
-const questions = [{"numero":1,"notion":"A","enonce":"Combien la cuillère contient-elle ?","options":["Cinq séa","Dix kav","Trois kav","Un kav"],"points":1},{"numero":2,"notion":"A","enonce":"Que trouve-t-on à l'intérieur ?","options":["Des braises","Une coupelle","Une clé","Du vin"],"points":1},{"numero":3,"notion":"A","enonce":"À quoi sert la grande cuillère ?","options":["À verser l'eau","À mesurer la farine","À recueillir ce qui déborde","À ramasser les cendres"],"points":1},{"numero":4,"notion":"A","enonce":"En quel métal est-elle ?","options":["En cuivre","En or","En fer","En étain"],"points":1},{"numero":5,"notion":"B","enonce":"Comment la coupelle est-elle remplie ?","options":["Presque vide","À moitié","Au quart","Pleine et débordante"],"points":1},{"numero":6,"notion":"B","enonce":"Combien d'encens brûle-t-on chaque jour, selon le Rambam ?","options":["Le poids de dix dinars","Trois kav","Le poids de cent dinars","Une poignée"],"points":1},{"numero":7,"notion":"B","enonce":"Comment se répartit cette quantité ?","options":["En sept fois","Tout le soir","Tout le matin","Moitié le matin, moitié l'après-midi"],"points":1},{"numero":8,"notion":"B","enonce":"Qu'y a-t-il au-dessus de la coupelle ?","options":["Un couvercle et une petite étoffe","Rien","Une lampe","Une pierre"],"points":1}];
+const questions = [{"numero":1,"notion":"A","enonce":"Combien la cuillère contient-elle ?","options":["Dix kav","Trois kav","Cinq séa","Un kav"],"points":1},{"numero":2,"notion":"A","enonce":"Que trouve-t-on à l'intérieur ?","options":["Du vin","Des braises","Une clé","Une coupelle"],"points":1},{"numero":3,"notion":"A","enonce":"À quoi sert la grande cuillère ?","options":["À verser l'eau","À recueillir ce qui déborde","À mesurer la farine","À ramasser les cendres"],"points":1},{"numero":4,"notion":"A","enonce":"En quel métal est-elle ?","options":["En cuivre","En or","En fer","En étain"],"points":1},{"numero":5,"notion":"B","enonce":"Comment la coupelle est-elle remplie ?","options":["Au quart","Presque vide","Pleine et débordante","À moitié"],"points":1},{"numero":6,"notion":"B","enonce":"Combien d'encens brûle-t-on chaque jour, selon le Rambam ?","options":["Le poids de dix dinars","Trois kav","Le poids de cent dinars","Une poignée"],"points":1},{"numero":7,"notion":"B","enonce":"Comment se répartit cette quantité ?","options":["Moitié le matin, moitié l'après-midi","En sept fois","Tout le soir","Tout le matin"],"points":1},{"numero":8,"notion":"B","enonce":"Qu'y a-t-il au-dessus de la coupelle ?","options":["Un couvercle et une petite étoffe","Une lampe","Une pierre","Rien"],"points":1}];
 
 // ============================================================
 // RÉPONSES ENCODÉES (XOR + base64, clé = référence du QCM)
 // Ce n'est PAS une sécurité forte : ça dissuade la lecture directe du code,
 // mais un décodage reste possible pour qui écrit quelques lignes de JS.
 // ============================================================
-const REPONSES_ENCODEES = "Chh/cGESchViGh8JbRZ4GQFuHml9GH9wYRJwFWIaHQkc";
+const REPONSES_ENCODEES = "Chh8cGEScBViGhwJbRZ4GQFuH2l9GH9wYRJzFWIaHQkc";
 
 function xorDecode(encoded, key) {
   const raw = atob(encoded);
