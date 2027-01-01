@@ -3,13 +3,13 @@
 <head>
 <meta charset="UTF-8">
 <!-- seo:debut -->
-<meta name="description" content="Talmud, Nidda 43 – Zav, émission séminale et enfant d&#x27;un jour : texte en hébreu et en français passage par passage, Rachi et Tossafot, explication, halakha…">
+<meta name="description" content="Talmud, Nidda 43 – Quand la question reste posée : texte en hébreu et en français passage par passage, Rachi et Tossafot, explication, halakha et QCM.">
 <link rel="canonical" href="https://toncoachscolaire.fr/daf-yomi/guemara_Niddah.43.html">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Ton Coach Scolaire">
 <meta property="og:locale" content="fr_FR">
-<meta property="og:title" content="Talmud, Nidda 43 – Zav, émission séminale et enfant d&#x27;un jour">
-<meta property="og:description" content="Talmud, Nidda 43 – Zav, émission séminale et enfant d&#x27;un jour : texte en hébreu et en français passage par passage, Rachi et Tossafot, explication, halakha…">
+<meta property="og:title" content="Talmud, Nidda 43 – Quand la question reste posée">
+<meta property="og:description" content="Talmud, Nidda 43 – Quand la question reste posée : texte en hébreu et en français passage par passage, Rachi et Tossafot, explication, halakha et QCM.">
 <meta property="og:url" content="https://toncoachscolaire.fr/daf-yomi/guemara_Niddah.43.html">
 <meta property="og:image" content="https://toncoachscolaire.fr/og-etudes.png">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
@@ -18,7 +18,7 @@
 <meta name="theme-color" content="#58CC02">
 <!-- seo:fin -->
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Zav, émission séminale et enfant d&#x27;un jour — Ton Coach Scolaire</title>
+<title>Quand la question reste posée — Ton Coach Scolaire</title>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Frank+Ruhl+Libre:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
 
@@ -89,6 +89,37 @@ footer a{color:var(--primaire)}
 
 @media(max-width:600px){.hi h1{font-size:1.3rem}.texte-heb{font-size:1.1rem}}
 
+.hnav{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.hbtn{display:inline-block;background:rgba(255,255,255,.16);color:#fff;text-decoration:none;font-weight:700;font-size:.82rem;padding:8px 14px;border-radius:12px;border:1px solid rgba(255,255,255,.25)}
+.hbtn:hover{background:rgba(255,255,255,.28)}
+.hbtn.qcm{background:#fff;color:var(--texte-primaire);border-color:#fff}
+.modes{display:flex;gap:6px;flex-wrap:wrap}
+.mode-btn{background:#fff;border:1px solid var(--primaire);color:var(--primaire);border-radius:20px;padding:5px 14px;font-size:.75rem;font-weight:700;cursor:pointer;font-family:inherit}
+.mode-btn.on{background:var(--primaire);color:#fff}
+.seg-nav{display:flex;gap:6px;flex-wrap:wrap;padding:12px 18px;border-bottom:1px solid #eef2f7;background:#fff}
+.seg-nav a{min-width:30px;text-align:center;text-decoration:none;font-size:.75rem;font-weight:700;color:var(--ink2);background:var(--surface2);border-radius:8px;padding:4px 6px}
+.seg-nav a:hover{background:var(--primaire-clair);color:var(--texte-primaire)}
+.seg{padding:18px;border-bottom:1px solid #eef2f7;scroll-margin-top:64px}
+.seg:last-child{border-bottom:none}
+.seg-num{display:inline-block;background:var(--primaire);color:#fff;font-weight:800;font-size:.72rem;border-radius:8px;padding:3px 10px;margin-bottom:10px;letter-spacing:.03em}
+.seg .texte-fr{margin-top:12px;padding-top:12px}
+.bil[data-mode="fr"] .seg>.texte-heb{display:none}
+.bil[data-mode="fr"] .seg>.texte-fr{margin-top:0;padding-top:0;border-top:none}
+.bil[data-mode="heb"] .seg>.texte-fr{display:none}
+.bil .heb-s{display:none}
+.bil.sans-nikud .heb-n{display:none}
+.bil.sans-nikud .heb-s{display:block}
+.rcom{margin-top:12px;border:1px solid #e2e8f0;border-radius:12px;background:var(--surface2);overflow:hidden}
+.rcom>summary{cursor:pointer;padding:10px 14px;font-weight:700;font-size:.84rem;color:var(--secondaire);list-style:none;display:flex;justify-content:space-between;gap:8px}
+.rcom>summary::-webkit-details-marker{display:none}
+.rcom>summary::after{content:"▾";color:var(--ink2)}
+.rcom[open]>summary::after{content:"▴"}
+.rcom[open]>summary{border-bottom:1px solid #e2e8f0}
+.rnote{padding:10px 14px;border-bottom:1px dashed #e2e8f0;background:#fff;font-family:'Frank Ruhl Libre','Times New Roman',serif;direction:rtl;text-align:right;font-size:1.02rem;line-height:1.8}
+.rnote:last-child{border-bottom:none}
+.page-a-b{padding:8px 18px;background:var(--secondaire-clair);color:var(--secondaire);font-weight:800;font-size:.8rem;letter-spacing:.04em}
+@media(max-width:600px){.seg{padding:14px}}
+
 .ad-banner{display:block;max-width:900px;margin:18px auto 0;padding:0 16px;text-decoration:none}
 .ad-banner-inner{display:flex;align-items:center;gap:14px;background:var(--card);border-radius:18px;padding:14px 18px;box-shadow:var(--shadow-card);transition:transform .15s}
 .ad-banner:hover .ad-banner-inner{transform:translateY(-2px)}
@@ -119,10 +150,20 @@ function toggleLangue(blocId, langueAffichee){
   else if(langueAffichee==='fr'){ fr.classList.remove('masque'); }
   else if(langueAffichee==='src' && src){ src.classList.remove('masque'); }
 }
+
+function setMode(m,btn){
+  var b=document.getElementById('daf-bil'); if(!b) return;
+  b.setAttribute('data-mode',m);
+  document.querySelectorAll('.mode-btn[data-m]').forEach(function(x){x.classList.toggle('on',x===btn)});
+}
+function toggleNikud(btn){
+  var b=document.getElementById('daf-bil'); if(!b) return;
+  btn.classList.toggle('on',b.classList.toggle('sans-nikud'));
+}
 window.onload=()=>showTab('t1');
 
 </script>
-<style id="hnav-css">.hnav{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}.hbtn{display:inline-block;background:rgba(255,255,255,.16);color:#fff;text-decoration:none;font-weight:700;font-size:.82rem;padding:8px 14px;border-radius:12px;border:1px solid rgba(255,255,255,.25)}.hbtn.qcm{background:#fff;color:#134e4a}</style></head>
+</head>
 <body>
 
 <header>
@@ -131,7 +172,7 @@ window.onload=()=>showTab('t1');
       <img src="../TonCoachScolaire.png" alt="Ton Coach Scolaire" onerror="this.style.display='none'">
     </a>
     <div class="hbdg">Niddah · Guemara</div>
-    <h1>Zav, émission séminale et enfant d&#x27;un jour</h1>
+    <h1>Quand la question reste posée</h1>
     <p>Daf 43</p>
     <div class="hnav"><a class="hbtn" href="guemara_Niddah.42.html">← Daf 42</a><a class="hbtn qcm" href="qcm_guemara_Niddah.43.html">📝 Faire le QCM</a><a class="hbtn" href="index.html">☰ Tous les dapim</a></div>
   </div>
@@ -156,154 +197,277 @@ fetch('../pub.html').then(r => r.ok ? r.text() : '').then(html => {
 <main>
 
 <div class="sec active" id="s-t1">
-  <div class="bloc-texte">
-  <div class="bloc-hd">
-    <span>📜 Texte original</span>
-    <span>
-      <button class="toggle-btn" onclick="toggleLangue('txt','heb')">עברית</button>
-      <button class="toggle-btn" onclick="toggleLangue('txt','fr')">Français</button>
-      <button class="toggle-btn" onclick="toggleLangue('txt','src')">English</button>
-    </span>
-  </div>
-  <div class="bloc-corps">
-    <div class="texte-heb" id="txt-heb">
-      <p>וְלֹא תּוֹךְ תּוֹכוֹ — קָא מַשְׁמַע לַן.</p>
-      <p>אָמַר רֵישׁ לָקִישׁ: קָנֶה בְּקוּמְטוֹ שֶׁל זָב, וְהֵסִיט בּוֹ אֶת הַטָּהוֹר — טָהוֹר. קָנֶה בְּקוּמְטוֹ שֶׁל טָהוֹר, וְהֵסִיט בּוֹ אֶת הַזָּב — טָמֵא.</p>
-      <p>מַאי טַעְמָא? דְּאָמַר קְרָא ״וְכֹל אֲשֶׁר יִגַּע בּוֹ הַזָּב וְיָדָיו לֹא שָׁטַף בַּמָּיִם״ — זֶהוּ הֱסֵיטוֹ שֶׁל זָב, שֶׁלֹּא מָצִינוּ לוֹ טוּמְאָה בְּכׇל הַתּוֹרָה כּוּלָּהּ.</p>
-      <p>וְאַפְּקֵיהּ רַחֲמָנָא בִּלְשׁוֹן נְגִיעָה, לְמֵימְרָא דֶּהֱיסֵט וּנְגִיעָה כְּיָדָיו, מָה הָתָם מֵאַבָּרַאי, אַף הָכָא מֵאַבָּרַאי.</p>
-      <p>אֲבָל הַזָּב וּבַעַל קֶרִי אֵינָן מְטַמְּאִין וְכוּ׳. זָב — דִּכְתִיב ״כִּי יִהְיֶה זָב מִבְּשָׂרוֹ״ — עַד שֶׁיֵּצֵא זוֹבוֹ מִבְּשָׂרוֹ, בַּעַל קֶרִי — דִּכְתִיב ״וְאִישׁ כִּי תֵצֵא מִמֶּנּוּ שִׁכְבַת זָרַע״.</p>
-      <p>הָיָה אוֹכֵל בִּתְרוּמָה וְהִרְגִּישׁ וְכוּ׳. אוֹחֵז? וְהָתַנְיָא: רַבִּי אֱלִיעֶזֶר אוֹמֵר: כׇּל הָאוֹחֵז בָּאַמָּה וּמַשְׁתִּין, כְּאִילּוּ מֵבִיא מַבּוּל לָעוֹלָם!</p>
-      <p>אָמַר אַבָּיֵי: בְּמַטְלִית עָבָה. רָבָא אָמַר: אֲפִילּוּ תֵּימָא בְּמַטְלִית רַכָּה, כֵּיוָן דַּעֲקַר — עֲקַר. וְאַבָּיֵי חָיֵישׁ דִּילְמָא אָתֵי לְאוֹסוֹפֵי, וְרָבָא — לְאוֹסוֹפֵי לָא חָיֵישׁ.</p>
-      <p>וְהָתַנְיָא: לְמָה זֶה דּוֹמֶה? לְנוֹתֵן אֶצְבַּע בָּעַיִן, שֶׁכׇּל זְמַן שֶׁאֶצְבַּע בְּעַיִן — מַדְמַעַת וְחוֹזֶרֶת וּמַדְמַעַת.</p>
-      <p>וְרָבָא, כֹּל אִחֲמוֹמֵי וַהֲדַר אִחֲמוֹמֵי בְּשַׁעְתָּא — לָא שְׁכִיחַ.</p>
-      <p>אָמַר שְׁמוּאֵל: כׇּל שִׁכְבַת זֶרַע שֶׁאֵין כׇּל גּוּפוֹ מַרְגִּישׁ בָּהּ אֵינָהּ מְטַמְּאָה. מַאי טַעְמָא? ״שִׁכְבַת זֶרַע״ אָמַר רַחֲמָנָא — בִּרְאוּיָה לְהַזְרִיעַ.</p>
-      <p>מֵיתִיבִי: הָיָה מְהַרְהֵר בַּלַּיְלָה, וְעָמַד וּמָצָא בְּשָׂרוֹ חַם — טָמֵא! תַּרְגְּמַאּ רַב הוּנָא: בִּמְשַׁמֵּשׁ מִטָּתוֹ בַּחֲלוֹמוֹ, דְּאִי אֶפְשָׁר לְשַׁמֵּשׁ בְּלֹא הַרְגָּשָׁה.</p>
-      <p>לִישָּׁנָא אַחְרִינָא, אָמַר שְׁמוּאֵל: כׇּל שִׁכְבַת זֶרַע שֶׁאֵינוֹ יוֹרֶה כְּחֵץ אֵינָהּ מְטַמְּאָה. מַאי אִיכָּא בֵּין הַאי לִישָּׁנָא לְהַאי לִישָּׁנָא? אִיכָּא בֵינַיְיהוּ: נֶעֶקְרָה בְּהַרְגָּשָׁה וְיָצְאָה שֶׁלֹּא בְּהַרְגָּשָׁה.</p>
-      <p>מִילְּתָא דִּפְשִׁיטָא לֵיהּ לִשְׁמוּאֵל, מִיבַּעְיָא לֵיהּ לְרָבָא. דְּבָעֵי רָבָא: נֶעֶקְרָה בְּהַרְגָּשָׁה וְיָצְתָה שֶׁלֹּא בְּהַרְגָּשָׁה, מַהוּ?</p>
-      <p>תָּא שְׁמַע: בַּעַל קֶרִי שֶׁטָּבַל וְלֹא הֵטִיל מַיִם, לִכְשֶׁיָּטִיל מַיִם טָמֵא. שָׁאנֵי הָתָם, דְּרוּבַּהּ בְּהַרְגָּשָׁה נְפַק.</p>
-      <p>לִישָּׁנָא אַחְרִינָא אָמְרִי לַהּ, אָמַר שְׁמוּאֵל: כׇּל שִׁכְבַת זֶרַע שֶׁאֵינוֹ יוֹרֶה כְּחֵץ אֵינָהּ מַזְרַעַת. אַזְרוֹעֵי הוּא דְּלָא מַזְרְעָא, הָא טַמּוֹיֵי מְטַמְּיָא, שֶׁנֶּאֱמַר: ״כִּי יִהְיֶה בְךָ אִישׁ אֲשֶׁר לֹא יִהְיֶה טָהוֹר מִקְּרֵה״ — אֲפִילּוּ קֶרִי בָּעוֹלָם.</p>
-      <p>בָּעֵי רָבָא: גּוֹי שֶׁהִרְהֵר, וְיָרַד וְטָבַל — מַהוּ?</p>
-      <p>אִם תִּמְצֵי לוֹמַר בָּתַר עֲקִירָה אָזְלִינַן, הָנֵי מִילֵּי לְחוּמְרָא, אֲבָל הָכָא דִּלְקוּלָּא — לָא אָמְרִינַן, אוֹ דִילְמָא לָא שְׁנָא? תֵּיקוּ.</p>
-      <p>בָּעֵי רָבָא: זָבָה שֶׁנֶּעֶקְרוּ מֵימֵי רַגְלֶיהָ, וְיָרְדָה וְטָבְלָה — מַהוּ?</p>
-      <p>אִם תִּמְצָא לוֹמַר בָּתַר עֲקִירָה אָזְלִינַן, הָנֵי מִילֵּי שִׁכְבַת זֶרַע, דְּלָא מָצֵי נָקֵיט לַהּ, אֲבָל מֵימֵי רַגְלֶיהָ, דְּמָצֵי נָקֵיט לַהּ — לָא, אוֹ דִילְמָא לָא שְׁנָא? תֵּיקוּ.</p>
-      <p>בָּעֵי רָבָא: גּוֹיָה זָבָה שֶׁנֶּעֶקְרוּ מֵימֵי רַגְלֶיהָ,</p>
-      <p>וְיָרְדָה וְטָבְלָה — מַהוּ?</p>
-      <p>אִם תִּמְצֵי לוֹמַר בָּתַר עֲקִירָה אָזְלִינַן, אַף עַל גַּב דְּמָצֵי נָקֵיט לְהוּ — הָנֵי מִילֵּי יִשְׂרְאֵלִית דִּטְמֵאָה דְּאוֹרָיְיתָא, אֲבָל גּוֹיָה זָבָה דִּטְמֵאָה דְּרַבָּנַן — לָא, אוֹ דִילְמָא לָא שְׁנָא? תֵּיקוּ.</p>
-      <p>וּמְטַמְּאִין בְּכֹל שֶׁהֵן. אָמַר שְׁמוּאֵל: זָב צָרִיךְ כַּחֲתִימַת פִּי הָאַמָּה, שֶׁנֶּאֱמַר: ״אוֹ הֶחְתִּים בְּשָׂרוֹ מִזּוֹבוֹ״.</p>
-      <p>וְהָאֲנַן תְּנַן: מְטַמְּאִין בְּכׇל שֶׁהֵן! הוּא דְּאָמַר כְּרַבִּי נָתָן, דְּתַנְיָא: רַבִּי נָתָן אוֹמֵר מִשּׁוּם רַבִּי יִשְׁמָעֵאל: זָב צָרִיךְ כַּחֲתִימַת פִּי הָאַמָּה, וְלֹא הוֹדוּ לוֹ.</p>
-      <p>מַאי טַעְמָא דְּרַבִּי יִשְׁמָעֵאל? דְּאָמַר קְרָא: ״אוֹ הֶחְתִּים בְּשָׂרוֹ מִזּוֹבוֹ״.</p>
-      <p>וְרַבָּנַן? הַהוּא מִבָּעֵי לֵיהּ: לַח מְטַמֵּא, וְאֵינוֹ מְטַמֵּא יָבֵשׁ.</p>
-      <p>וְרַבִּי יִשְׁמָעֵאל? הָהוּא מֵ״רָר״ נָפְקָא.</p>
-      <p>וְרַבָּנַן? הָהוּא לְמִנְיָנָא הוּא דַּאֲתָא: ״זוֹבוֹ״ — חֲדָא, ״רָר בְּשָׂרוֹ״ — תְּרֵי, ״אֶת זוֹבוֹ״ — תְּלָת, לִימֵּד עַל זָב בַּעַל שָׁלֹשׁ רְאִיּוֹת שֶׁחַיָּיב בְּקׇרְבָּן.</p>
-      <p>״אוֹ הֶחְתִּים בְּשָׂרוֹ מִזּוֹבוֹ טָמֵא״, מִקְצָת זוֹבוֹ טָמֵא, לִימֵּד עַל זָב בַּעַל שְׁתֵּי רְאִיּוֹת שֶׁמְּטַמֵּא מִשְׁכָּב וּמוֹשָׁב. וְרַבִּי יִשְׁמָעֵאל, מִנְיָנָא מְנָא לֵיהּ? נָפְקָא לֵיהּ מִדְּרַבִּי סִימַאי.</p>
-      <p>דְּתַנְיָא, רַבִּי סִימַאי אוֹמֵר: מָנָה הַכָּתוּב שְׁתַּיִם וּקְרָאוֹ ״טָמֵא״, שָׁלֹשׁ וּקְרָאוֹ ״טָמֵא״. הָא כֵיצַד? שְׁתַּיִם לַטּוּמְאָה, וְשָׁלֹשׁ לַקׇּרְבָּן.</p>
-      <p>וּלְמַאן דְּנָפְקָא לֵיהּ תַּרְוַיְיהוּ מִ״זֹּאת תִּהְיֶה טוּמְאָתוֹ בְּזוֹבוֹ״, ״אִישׁ אִישׁ כִּי יִהְיֶה זָב מִבְּשָׂרוֹ״ מַאי עָבֵיד לֵיהּ? מִבָּעֵי לֵיהּ עַד שֶׁיֵּצֵא מִבְּשָׂרוֹ.</p>
-      <p>״זוֹבוֹ טָמֵא״ לְמָה לִי? לִימֵּד עַל הַזּוֹב שֶׁהוּא טָמֵא.</p>
-      <p>אָמַר רַב חֲנִילַאי מִשּׁוּם רַבִּי אֶלְעָזָר בְּרַבִּי שִׁמְעוֹן: שִׁכְבַת זֶרַע — לְרוֹאֶה בְּמַשֶּׁהוּ, לְנוֹגֵעַ בְּכַעֲדָשָׁה. וְהָאֲנַן ״מְטַמְּאִין בְּכֹל שֶׁהֵן״ תְּנַן! מַאי לַָאו לְנוֹגֵעַ? לֹא, לְרוֹאֶה.</p>
-      <p>תָּא שְׁמַע: חוֹמֶר בְּשִׁכְבַת זֶרַע מִבְּשֶׁרֶץ, וָחוֹמֶר בְּשֶׁרֶץ מִבְּשִׁכְבַת זֶרַע. חוֹמֶר בְּשֶׁרֶץ — שֶׁהַשֶּׁרֶץ אֵין חֲלוּקָה טוּמְאָתוֹ, מָה שֶׁאֵין כֵּן בְּשִׁכְבַת זֶרַע. חוֹמֶר בְּשִׁכְבַת זֶרַע — שֶׁהַשִׁכְבַת זֶרַע מְטַמֵּא בְּכֹל שֶׁהוּא, מָה שֶׁאֵין כֵּן בְּשֶׁרֶץ.</p>
-      <p>מַאי לַָאו לְנוֹגֵעַ? לָא, לְרוֹאֶה.</p>
-      <p>וְהָא דּוּמְיָא דְּשֶׁרֶץ קָתָנֵי, מָה שֶׁרֶץ בִּנְגִיעָה — אַף שִׁכְבַת זֶרַע בִּנְגִיעָה! אָמַר רַב אַדָּא בַּר אַהֲבָה: שׁוּם שֶׁרֶץ קָתָנֵי, וְשׁוּם שִׁכְבַת זֶרַע קָתָנֵי.</p>
-      <p>וְשֶׁרֶץ לָא מְטַמֵּא בְּמַשֶּׁהוּ? וְהָא אֲנַן תְּנַן: הָאֵבָרִים אֵין לָהֶם שִׁיעוּר, פָּחוֹת מִכְּזַיִת בְּשַׂר הַמֵּת, וּפָחוֹת מִכְּזַיִת בְּשַׂר נְבֵלָה, וּפָחוֹת מִכַּעֲדָשָׁה מִן הַשֶּׁרֶץ.</p>
-      <p>שָׁאנֵי אֵבֶר — דְּכוּלֵּיהּ בִּמְקוֹם עֲדָשָׁה קָאֵי, דְּהָא אִילּוּ חָסַר פּוּרְתָּא אֵבֶר — מִי קָמְטַמֵּיא?</p>
-      <p>שִׁכְבַת זֶרַע דַּחֲלוּקָה טוּמְאָתוֹ — מַאי הִיא? אִילֵימָא בֵּין יִשְׂרָאֵל לִדְגוֹיִם — הָכִי נָמֵי אִיכָּא עַכְבָּר דְּיָם וְעַכְבָּר דְּיַבָּשָׁה!</p>
-      <p>אֶלָּא, בֵּין קָטָן לְגָדוֹל.</p>
-      <p>אָמַר רַב פָּפָּא: כְּתַנָּאֵי, מִנַּיִן לְרַבּוֹת נוֹגֵעַ בְּשִׁכְבַת זֶרַע? תַּלְמוּד לוֹמַר ״אוֹ אִישׁ״.</p>
-      <p>וּפְלִיגִי תַּנָּאֵי בְּעָלְמָא, דְּאִיכָּא דְּאָמְרִי: דּוּן מִינַּהּ וּמִינַּהּ, וְאִיכָּא דְאָמְרִי: דּוּן מִינַּהּ וְאוֹקֵי בְּאַתְרַהּ.</p>
-      <p>לְמַאן דְּאָמַר דּוּן מִינַּהּ וּמִינַּהּ — מָה שֶׁרֶץ בִּנְגִיעָה, אַף שִׁכְבַת זֶרַע בִּנְגִיעָה; וּמִינַּהּ — מָה שֶׁרֶץ בְּכַעֲדָשָׁה, אַף שִׁכְבַת זֶרַע בְּכַעֲדָשָׁה.</p>
-      <p>וּלְמַאן דְּאָמַר דּוּן מִינַּהּ וְאוֹקֵי בְּאַתְרַהּ, מָה שֶׁרֶץ בִּנְגִיעָה — אַף שִׁכְבַת זֶרַע בִּנְגִיעָה, וְאוֹקֵי בְּאַתְרַהּ — מָה שִׁכְבַת זֶרַע לָרוֹאֶה בְּמַשֶּׁהוּ, אַף לַנּוֹגֵעַ בְּמַשֶּׁהוּ.</p>
-      <p>אֲמַר לֵיהּ רַב הוּנָא בְּרֵיהּ דְּרַב נָתָן לְרַב פָּפָּא: מִמַּאי דְּמֵ״אוֹ אִישׁ״ דְּשֶׁרֶץ קָמְרַבֵּי לֵיהּ? דִּילְמָא מֵ״אוֹ אִישׁ אֲשֶׁר תֵּצֵא מִמֶּנּוּ שִׁכְבַת זָרַע״ קָמְרַבֵּי לֵיהּ, וּדְכוּלֵּי עָלְמָא דּוּן מִינַּהּ וּמִינַּהּ?</p>
-      <p>שַׁיְילִינְהוּ לְתַנָּאֵי, אִיכָּא דְּתָנֵי כְּרַב פָּפָּא, וְאִיכָּא דְּתָנֵי כְּרַב הוּנָא בְּרֵיהּ דְּרַב נָתָן.</p>
-      <p><strong><big>מַתְנִי'</big></strong> תִּנוֹקֶת בַּת יוֹם אֶחָד — מִטַּמְּאָה בְּנִדָּה. בַּת עֲשָׂרָה יָמִים — מִטַּמְּאָה בְּזִיבָה.</p>
-      <p>תִּנוֹק בֶּן יוֹם אֶחָד — מִטַּמֵּא בְּזִיבָה, וּמִטַּמֵּא בִּנְגָעִים, וּמִטַּמֵּא בִּטְמֵא מֵת, וְזוֹקֵק לְיִבּוּם, וּפוֹטֵר מִן הַיִּבּוּם, וּמַאֲכִיל בִּתְרוּמָה, וּפוֹסֵל (אֶת) [מִן] הַתְּרוּמָה,</p>
-    </div>
-    <div class="texte-fr masque" id="txt-fr">
-      <p><b>Les plis du corps (suite).</b> Rava enseigne qu'un pli du corps n'est pas comme l'intérieur de l'intérieur d'un récipient. Resh Lakich : une perche placée dans les plis d'un <i>zav</i> qui déplace un homme pur ne le rend pas impur ; placée dans les plis d'un homme pur qui déplace le <i>zav</i>, elle le rend impur, car c'est le déplacement extérieur qui compte (« touche », Lévitique 15:11).</p>
-      <p><b>Écoulement et sortie.</b> La michna enseigne que la femme devient impure dès que le sang atteint le vagin, alors que le <i>zav</i> et celui qui a une émission séminale ne sont impurs que lorsque l'écoulement sort : « de sa chair » (Lévitique 15:2). Le <i>cohen</i> qui mange de la <i>terouma</i> et sent venir l'émission peut la retenir ; la Guemara concilie cela avec l'interdit de Rabbi Éliézer sur de tels gestes : Abayé, par un tissu rêche ; Rava, même par un tissu doux, car la semence est déjà détachée, et cela ne l'augmente pas quand le corps tremble.</p>
-      <p><b>Shmouel : sentir l'émission.</b> Toute émission qui n'est pas ressentie dans tout le corps ne rend pas impur (« flux de semence », Lévitique 15:16, apte à féconder). Objection de la michna des <i>mikvaot</i> (8:3) : celui qui pense la nuit et trouve sa chair chaude est impur. Réponse : Rav Houna l'explique par un rêve de relations, qui ne se fait pas sans sensation. Autre version : « toute semence qui n'est pas projetée comme une flèche ne rend pas impur » ; la différence porte sur l'émission sentie à l'arrachement mais non à la sortie.</p>
-      <p><b>Les doutes de Rava.</b> (1) Un non-Juif dont la semence s'est détachée avant son immersion de conversion, puis a émis après : suit-on le moment de l'arrachement, même si c'est une indulgence ? (2) La <i>zava</i> dont l'urine s'est détachée avant l'immersion et qui urine après. (3) La <i>zava</i> non juive qui s'est détachée avant sa conversion, avec la même question. La Guemara expose les deux côtés de chaque doute.</p>
-      <p><b>Le <i>zav</i> et l'obstruction.</b> La michna enseigne que l'écoulement du <i>zav</i> et l'émission séminale rendent impur en toute quantité. Shmouel dit qu'il faut un écoulement qui bouche l'extrémité (« sa chair coule… ou sa chair est bouchée », Lévitique 15:3), selon Rabbi Natan au nom de Rabbi Yishmaël ; les Sages n'ont pas admis son avis.</p>
-      <p><b>Les versets du <i>zav</i>.</b> Pour les Sages, le verset enseigne qu'il s'agit d'un écoulement humide et le nombre d'émissions : trois (offrande), deux (impureté du lit et du siège). Rabbi Simaï : deux versets, l'un à deux émissions, l'autre à trois. « De sa chair » : l'écoulement doit sortir ; l'écoulement lui-même est impur et rend impur par contact.</p>
-      <p><b>Quantité de la semence.</b> Rav Hanilaï au nom de Rabbi Èlazar fils de Rabbi Shimon : la semence rend impur celui qui l'émet en toute quantité, mais celui qui la touche seulement en quantité d'une lentille. Question sur la michna et sur la baraïta qui compare la semence au cadavre de reptile ; Rav Adda bar Ahava : la baraïta parle de l'un et de l'autre ; le membre entier compte comme une lentille ; la distinction concerne la semence du mineur, qui ne rend pas impur, et celle de l'adulte.</p>
-      <p><b>Rav Papa et la dérivation.</b> La quantité qui rend impur celui qui touche la semence est un désaccord de tannaïm : on la déduit de « ou quiconque touche » (Lévitique 22:5) ; selon un avis, on déduit et on apprend aussi les détails (donc une lentille) ; selon l'autre, on déduit mais on interprète selon sa place (donc toute quantité). Rav Houna fils de Rav Natan : on aurait pu déduire du verset sur la semence (« ou l'homme de qui sort la semence », Lévitique 22:4). On demande aux récitants des michnayot : certains l'enseignent comme Rav Papa, d'autres comme Rav Houna.</p>
-      <p><b>MICHNA (5:3).</b> La petite fille d'un jour et de dix jours, le petit garçon d'un jour : impureté, lévirat, <i>terouma</i>, héritage, meurtre et deuil (voir la michna ci-dessus).</p>
+  <div class="bloc-texte bil" id="daf-bil" data-mode="bi">
+  <div class="bloc-hd"><span>📜 Texte et traduction</span>
+    <span class="modes">
+      <button class="mode-btn on" data-m="bi" onclick="setMode('bi',this)">Hébreu + français</button>
+      <button class="mode-btn" data-m="fr" onclick="setMode('fr',this)">Français</button>
+      <button class="mode-btn" data-m="heb" onclick="setMode('heb',this)">עברית</button>
+      <button class="mode-btn" onclick="toggleNikud(this)">Sans voyelles</button>
+    </span></div>
+  <div class="seg-nav"><a href="#seg-1">1</a><a href="#seg-2">2</a><a href="#seg-3">3</a><a href="#seg-4">4</a><a href="#seg-5">5</a><a href="#seg-6">6</a><a href="#seg-7">7</a><a href="#seg-8">8</a><a href="#seg-9">9</a><a href="#seg-10">10</a><a href="#seg-11">11</a><a href="#seg-12">12</a><a href="#seg-13">13</a><a href="#seg-14">14</a><a href="#seg-15">15</a><a href="#seg-16">16</a><a href="#seg-17">17</a><a href="#seg-18">18</a><a href="#seg-19">19</a><a href="#seg-20">20</a><a href="#seg-21">21</a><a href="#seg-22">22</a><a href="#seg-23">23</a><a href="#seg-24">24</a><a href="#seg-25">25</a><a href="#seg-26">26</a><a href="#seg-27">27</a><a href="#seg-28">28</a><a href="#seg-29">29</a><a href="#seg-30">30</a><a href="#seg-31">31</a><a href="#seg-32">32</a><a href="#seg-33">33</a><a href="#seg-34">34</a><a href="#seg-35">35</a><a href="#seg-36">36</a><a href="#seg-37">37</a><a href="#seg-38">38</a><a href="#seg-39">39</a><a href="#seg-40">40</a><a href="#seg-41">41</a><a href="#seg-42">42</a><a href="#seg-43">43</a><a href="#seg-44">44</a><a href="#seg-45">45</a><a href="#seg-46">46</a><a href="#seg-47">47</a><a href="#seg-48">48</a></div>
+  <div class="page-a-b">Amoud a</div><div class="seg" id="seg-1">
+      <span class="seg-num">1</span>
+      <div class="texte-heb"><div class="heb-n"><p>וְלֹא תּוֹךְ תּוֹכוֹ — קָא מַשְׁמַע לַן.</p></div><div class="heb-s"><p>ולא תוך תוכו — קא משמע לן.</p></div></div>
+      <div class="texte-fr"><p>et non à l'intérieur de l'intérieur ; il nous apprend que non.</p></div>
+      <details class="rcom"><summary>📚 Rachi sur ce passage (1)</summary><div class="rnote">קמ"ל - דהאי לא תוך תוכו הוא אלא כגון כלי בתוך התנור ופיו למעלה מפי התנור:</div></details>
+    </div><div class="seg" id="seg-2">
+      <span class="seg-num">2</span>
+      <div class="texte-heb"><div class="heb-n"><p>אָמַר רֵישׁ לָקִישׁ: קָנֶה בְּקוּמְטוֹ שֶׁל זָב, וְהֵסִיט בּוֹ אֶת הַטָּהוֹר — טָהוֹר. קָנֶה בְּקוּמְטוֹ שֶׁל טָהוֹר, וְהֵסִיט בּוֹ אֶת הַזָּב — טָמֵא.</p></div><div class="heb-s"><p>אמר ריש לקיש: קנה בקומטו של זב, והסיט בו את הטהור — טהור. קנה בקומטו של טהור, והסיט בו את הזב — טמא.</p></div></div>
+      <div class="texte-fr"><p>Rech Lakich a dit : un <i>zav</i> tient un roseau dans un pli de son corps, et fait bouger avec lui un homme pur : celui-ci reste pur. Un homme pur tient un roseau dans un pli de son corps, et fait bouger avec lui un <i>zav</i> : il est impur.</p></div>
+      <details class="rcom"><summary>📚 Rachi sur ce passage (2)</summary><div class="rnote">והסיט בו את הטהור טהור - כדמפרש טעמא לקמן:</div><div class="rnote">בקומטו של טהור והסיט בו את הזב טמא - הטהור שהרי נשא את הזב וזב מטמא במשא דכתיב במשכב (ויקרא ט״ו:י׳) והנושא אותם וק"ו לזב עצמו:</div></details>
+    </div><div class="seg" id="seg-3">
+      <span class="seg-num">3</span>
+      <div class="texte-heb"><div class="heb-n"><p>מַאי טַעְמָא? דְּאָמַר קְרָא ״וְכֹל אֲשֶׁר יִגַּע בּוֹ הַזָּב וְיָדָיו לֹא שָׁטַף בַּמָּיִם״ — זֶהוּ הֱסֵיטוֹ שֶׁל זָב, שֶׁלֹּא מָצִינוּ לוֹ טוּמְאָה בְּכׇל הַתּוֹרָה כּוּלָּהּ.</p></div><div class="heb-s"><p>מאי טעמא? דאמר קרא ״וכל אשר יגע בו הזב וידיו לא שטף במים״ — זהו הסיטו של זב, שלא מצינו לו טומאה בכל התורה כולה.</p></div></div>
+      <div class="texte-fr"><p>Pour quelle raison ? Le verset dit : « quiconque le <i>zav</i> touchera, sans avoir lavé ses mains dans l'eau » (Lévitique 15:11) : c'est le fait de faire bouger, propre au <i>zav</i>, et que l'on ne trouve pour aucune autre impureté de la Torah.</p></div>
+      <details class="rcom"><summary>📚 Rachi sur ce passage (2)</summary><div class="rnote">מאי טעמא - טהור הניסט בקנה של קומטו של זב טהור:</div><div class="rnote">לא שטף במים - מילתא אחריתי היא למילף לנטילת ידים לאכילה מהכא. אלמא הסיט זב את הטהור אינו טמא אלא א"כ הסיטו בגלוי בידיו ומדאפקיה בלשון נגיעה ילפינן נמי לכל נגיעות דאין מגע בית הסתרים מטמא אבל טהור שהסיט את הזב דנפקא לן מקרא אחרינא דלא כתיב ביה ידיו טמא אפילו הסיטו בקנה שבקומטו מידי דהוה אנבלה בקומטו שהיא מטמאה במשא דהא מ"מ הרי הוא נושא את הטומאה. ל"א קנה בקומטו של טהור והסיט את הזב להכי טמא שנגע הקנה בגילוי של זב ונטמא הקנה מחמת הזב וחוזר ומטמא את הטהור ואע"ג דטהור קמוט דגילויא גבי זב הוא דבעינן אבל קנה בקומטו של זב והסיט את הטהור טהור הואיל וזב קמוט וגבי זב כתיב וידיו. ושיבוש הוא מפני כמה דברים חדא דקנה פשוטי כלי עץ הוא ואינו מקבל טומאה וא"ת בקנה חלול נהי נמי דמקבל טומאה אפ"ה אין חוזר ומטמא הטהור שהרי אין מגע של זב חוזר ומטמא אדם שאין לך נוגע בטומאה מטמא אדם חוץ מן הנוגע במת ועוד אי טומאת הטהור משום נגיעת קנה היא והרי בקומטו הוא דנגע ובית הסתרים לאו בר מגע הוא דהא אמרינן לעיל שרץ בקומטו טהור ועוד לשון הסיט אמאי נקט ועוד הסיט טהור את הזב מי נפק מהאי קרא וכל אשר יגע בו הזב כתיב והיינו אשר יסיטנו הזב ולא כתיב כל אשר יגע בזב: </div></details>
+    </div><div class="seg" id="seg-4">
+      <span class="seg-num">4</span>
+      <div class="texte-heb"><div class="heb-n"><p>וְאַפְּקֵיהּ רַחֲמָנָא בִּלְשׁוֹן נְגִיעָה, לְמֵימְרָא דֶּהֱיסֵט וּנְגִיעָה כְּיָדָיו, מָה הָתָם מֵאַבָּרַאי, אַף הָכָא מֵאַבָּרַאי.</p></div><div class="heb-s"><p>ואפקיה רחמנא בלשון נגיעה, למימרא דהיסט ונגיעה כידיו, מה התם מאבראי, אף הכא מאבראי.</p></div></div>
+      <div class="texte-fr"><p>Et le Miséricordieux l'a dit avec le mot « toucher », pour enseigner : faire bouger et toucher sont comme ses mains. Comme elles sont au-dehors du corps, ici aussi, au-dehors du corps.</p></div>
+      <details class="rcom"><summary>🔍 Tossafot sur ce passage (1)</summary><div class="rnote">למימרא דהיסט ונגיעה כידיו. פרש"י דמהכא ילפינן לכל נגיעות כגון שרץ ונבלה שנגעו בסתרו של טהור וקשה דאי מזב ילפינן כי היכי דבעינן גלוי הזב ה"נ בעינן שיגע בגלוי של טהור לענין היסט נמי נילף דנבעי שיסיט הטהור בגילוי כדבעינן בגילוי הזב והכא אמרינן דקנה בקומטו של טהור והסיט בו את הזב טמא ואמר נמי דבית הסתרים מטמא במשא אלא נראה לפרש דזב ושרץ ונבלה שנגעו בסתרו של טהור דטהור לאו מזב ילפינן אלא ילפינן מלשון נגיעה דכתיב בכולהו וטהור הנוגע בזב נמי כתיב הנוגע בבשר הזב ולשון נגיעה משמע מאבראי שיגע הטהור בגלוי בטומאה וכן משמע פ"ק דקדושין (דף כה.) דאמר עולא הכל מודים דלשון גלוי הוא אצל שרץ וכי יגע אמר רחמנא והאי בר נגיעה הוא משמע דמלשון נגיעה דכתיב בשרץ הוא דריש דלא מייתי קרא דידיו דכתיב בזב ומיהו רש"י גריס התם אשר יגע בו והיינו קרא דכתיב גבי זב והא דאצטריך הכא למדרש מידיו ולא נפקא ליה מנגיעה דכתיב בזב משום דההיא נגיעה בהיסט מיירי ולא משמע גילוי כמו נגיעה ממש לכך דריש לה מידיו דבעינן גילוי הזב בין בהיסט בין במגע מדאפקיה בלשון נגיעה א"נ מנגיעה דהכא דכתיב גבי ידיו מינה ילפינן לכל נגיעות דהוו מאבראי:</div></details>
+    </div><div class="seg" id="seg-5">
+      <span class="seg-num">5</span>
+      <div class="texte-heb"><div class="heb-n"><p>אֲבָל הַזָּב וּבַעַל קֶרִי אֵינָן מְטַמְּאִין וְכוּ׳. זָב — דִּכְתִיב ״כִּי יִהְיֶה זָב מִבְּשָׂרוֹ״ — עַד שֶׁיֵּצֵא זוֹבוֹ מִבְּשָׂרוֹ, בַּעַל קֶרִי — דִּכְתִיב ״וְאִישׁ כִּי תֵצֵא מִמֶּנּוּ שִׁכְבַת זָרַע״.</p></div><div class="heb-s"><p>אבל הזב ובעל קרי אינן מטמאין וכו׳. זב — דכתיב ״כי יהיה זב מבשרו״ — עד שיצא זובו מבשרו, בעל קרי — דכתיב ״ואיש כי תצא ממנו שכבת זרע״.</p></div></div>
+      <div class="texte-fr"><p>« Mais le <i>zav</i> et celui qui a eu une autre perte ne deviennent impurs », etc. Pour l'un et pour l'autre, un verset parle de ce qui « sort » (Lévitique 15:2 et 15:16) : jusqu'à ce que cela soit sorti.</p></div>
+      <details class="rcom"><summary>📚 Rachi sur ce passage (1)</summary><div class="rnote">דכתיב וכל אשר יגע בו הזב וגו' - והאי קרא לאו למגע איצטריך דהא כתיב והנוגע בבשר הזב אלא זה הסיטו של זב מכאן למדנו זב שהסיט את הטהור טמא שלא מצינו בכל התורה טומאה המסטת טהרה שתטמא אלא אם כן נשא טהור את הטמא והכא בזב הוא דגלי רחמנא וכתב וידיו דדרשינן הכי היכא דהסיט בו הזב בידיו כלומר בגלוי:</div></details>
+    </div><div class="seg" id="seg-6">
+      <span class="seg-num">6</span>
+      <div class="texte-heb"><div class="heb-n"><p>הָיָה אוֹכֵל בִּתְרוּמָה וְהִרְגִּישׁ וְכוּ׳. אוֹחֵז? וְהָתַנְיָא: רַבִּי אֱלִיעֶזֶר אוֹמֵר: כׇּל הָאוֹחֵז בָּאַמָּה וּמַשְׁתִּין, כְּאִילּוּ מֵבִיא מַבּוּל לָעוֹלָם!</p></div><div class="heb-s"><p>היה אוכל בתרומה והרגיש וכו׳. אוחז? והתניא: רבי אליעזר אומר: כל האוחז באמה ומשתין, כאילו מביא מבול לעולם!</p></div></div>
+      <div class="texte-fr"><p>« [Un cohen] mangeait de la <i>terouma</i> et sentit », etc. Peut-il se retenir ainsi ? On a pourtant enseigné : Rabbi Eliezer a parlé très durement d'un tel geste !</p></div>
+      <details class="rcom"><summary>📚 Rachi sur ce passage (1)</summary><div class="rnote">כאילו מביא מבול - שמחמם את אבריו ומביא לידי קרי וזהו קלקול דור המבול שנאמר (בראשית ו׳:י״ב) כי השחית כל בשר:</div></details>
+    </div><div class="seg" id="seg-7">
+      <span class="seg-num">7</span>
+      <div class="texte-heb"><div class="heb-n"><p>אָמַר אַבָּיֵי: בְּמַטְלִית עָבָה. רָבָא אָמַר: אֲפִילּוּ תֵּימָא בְּמַטְלִית רַכָּה, כֵּיוָן דַּעֲקַר — עֲקַר. וְאַבָּיֵי חָיֵישׁ דִּילְמָא אָתֵי לְאוֹסוֹפֵי, וְרָבָא — לְאוֹסוֹפֵי לָא חָיֵישׁ.</p></div><div class="heb-s"><p>אמר אביי: במטלית עבה. רבא אמר: אפילו תימא במטלית רכה, כיון דעקר — עקר. ואביי חייש דילמא אתי לאוסופי, ורבא — לאוסופי לא חייש.</p></div></div>
+      <div class="texte-fr"><p>[Passage résumé : il parle de la vie intime.] Abbayé demande qu'une étoffe épaisse évite tout contact ; Rava est moins exigeant, car l'impureté est déjà en route.</p></div>
+      <details class="rcom"><summary>📚 Rachi sur ce passage (1)</summary><div class="rnote">במטלית עבה - שאינה מחממת:</div></details>
+    </div><div class="seg" id="seg-8">
+      <span class="seg-num">8</span>
+      <div class="texte-heb"><div class="heb-n"><p>וְהָתַנְיָא: לְמָה זֶה דּוֹמֶה? לְנוֹתֵן אֶצְבַּע בָּעַיִן, שֶׁכׇּל זְמַן שֶׁאֶצְבַּע בְּעַיִן — מַדְמַעַת וְחוֹזֶרֶת וּמַדְמַעַת.</p></div><div class="heb-s"><p>והתניא: למה זה דומה? לנותן אצבע בעין, שכל זמן שאצבע בעין — מדמעת וחוזרת ומדמעת.</p></div></div>
+      <div class="texte-fr"><p>[Passage résumé : il parle de la vie intime.] On objecte à Rava par une comparaison : un doigt posé sur l'œil le fait pleurer encore et encore.</p></div>
       
-    </div>
-    <div class="texte-fr masque" id="txt-src">
-      <p><b>and not</b> if it was in <b>the interior of its interior,</b> i.e., contained within something else, such as a fold, which is inside the vessel, therefore Rava <b>teaches us</b> that a fold in one’s body is not considered like the interior of the interior of a vessel. Rather, this definition applies only when the carcass of the creeping animal was actually inside another vessel whose opening was outside the oven.</p>
-      <p>§ The Gemara continues to discuss the folds in the body with regard to ritual impurity. <b>Reish Lakish says:</b> If there was <b>a pole</b> or a stick placed <b>in the folds of</b> an individual impure with the impurity of <b>a <i>zav</i>, and he moved a ritually pure</b> person <b>with it,</b> that individual is <b>pure,</b> despite the fact that a <i>zav</i> imparts impurity by moving an item. If the <b>pole</b> was placed <b>in the folds of one who is pure, and he moved the <i>zav</i> with it,</b> the pure individual is thereby rendered <b>impure,</b> as is the <i>halakha</i> of one who carries a <i>zav</i>.</p>
-      <p>The Gemara explains: <b>What is the reason</b> that if a <i>zav</i> moved another with a pole in his own folds he does not render the other person impure? <b>As the verse states: “And whoever a <i>zav</i> touches, without having rinsed his hands in water,</b> he shall wash his clothes, and bathe himself in water” (Leviticus 15:11). <b>This is</b> referring to the impurity imparted by <b>the movement of a <i>zav</i>, as we have not found an impurity</b> similar <b>to it in the entire Torah.</b> Only a <i>zav</i> imparts impurity to items by moving them.</p>
-      <p><b>And the Merciful One expresses</b> this impurity imparted <b>by</b> movement using <b>the language of touch,</b> in order <b>to say that</b> the <b>moving and touch</b> of a <i>zav</i> <b>are like his hands: Just as there,</b> with regard to the impurity imparted by contact with the hands, it occurs <b>external</b> to the body, <b>so too here,</b> impurity by means of movement applies only to moving an item with the <b>external</b> portions of the body of the <i>zav</i>.</p>
-      <p>§ The mishna teaches that a woman becomes ritually impure with the flow of blood from the uterus into the vagina, even if it did not leave the woman’s body. <b>But the <i>zav</i> and one who experiences a seminal emission do not become ritually impure</b> until their emission of impurity emerges outside the body. The Gemara explains: This is the <i>halakha</i> with regard to <b>a <i>zav</i>, as it is written: “When</b> any man <b>has an issue out of his flesh”</b> (Leviticus 15:2). The verse teaches that a <i>zav</i> is not impure <b>until his issue emerges out of his flesh.</b> With regard to <b>one who experiences a seminal emission,</b> the reason is <b>that it is written: “And if the flow of seed goes out from a man”</b> (Leviticus 15:16), which indicates that the flow must exit his body.</p>
-      <p>§ The mishna further states that if a priest <b>was partaking of <i>teruma</i> and sensed</b> a quaking in his limbs, indicating that a seminal emission was imminent, he should firmly hold his penis to prevent the emission from leaving his body, and swallow the <i>teruma</i> while ritually pure. The Gemara asks: May one <b>hold</b> his penis? <b>But isn’t it taught</b> in a <i>baraita</i> that <b>Rabbi Eliezer says: Anyone who holds</b> his <b>penis and urinates</b> is considered <b>as though he is bringing a deluge to the world,</b> as masturbation was one of the sins that led to the flood?</p>
-      <p><b>Abaye said,</b> in resolution of this difficulty, that the mishna is referring to one who holds his penis <b>with a coarse cloth. Rava said: You</b> may <b>even say</b> that the mishna is referring to a priest who holds his penis <b>with a soft cloth,</b> and the reason it is permitted is that <b>once</b> the semen <b>has</b> already <b>been uprooted</b> from his body, it is <b>uprooted,</b> and his subsequent holding of the penis, even with a soft cloth, does not increase the flow of semen. <b>And Abaye</b> prohibits the use of a soft cloth, as he is <b>concerned</b> that <b>perhaps</b> one might <b>come to increase</b> the emission of semen, due to the contact of this cloth. <b>But Rava is not concerned</b> that one might <b>come to increase</b> the emission.</p>
-      <p>The Gemara raises a difficulty with regard to the opinion of Rava. <b>Isn’t it taught</b> in a <i>baraita</i>: <b>To what is this</b> holding of a penis <b>comparable?</b> It is comparable <b>to</b> one who <b>places a finger in</b> his <b>eye,</b> in <b>that as long as</b> the <b>finger</b> is <b>in the eye,</b> the eye <b>will tear and continue to tear.</b> Here too, the priest’s action will lead to an increased emission of semen.</p>
-      <p>The Gemara answers that <b>Rava</b> would maintain that if the priest’s limbs were not quaking and the semen was coming out in drops, there is indeed a concern that holding the penis might increase the emission. But when he feels his limbs quaking, this concern does not apply. The reason is that <b>any</b> such event, i.e., <b>a heating</b> of the body that leads to a seminal emission <b>and</b> which is <b>then</b> followed by another <b>heating</b> of that kind <b>at the time</b> when the semen has been uprooted, is <b>uncommon.</b> Consequently, in this case the priest may hold his penis even with a soft cloth.</p>
-      <p><b>Shmuel says: Any</b> emission of <b>semen that is not felt by one’s entire body does not render</b> him <b>impure. What is the reason? The Merciful One states: “The flow of seed”</b> (Leviticus 15:16), which indicates that it is referring to an emission <b>that is fit to fertilize,</b> i.e., it is referring only to the kind of emission which is felt as it exits the body.</p>
-      <p>The Gemara <b>raises an objection</b> from a mishna (<i>Mikvaot</i> 8:3): If one <b>was having</b> sexual <b>thoughts at night and he arose and found</b> that <b>his flesh</b> was <b>warm, he is ritually impure,</b> despite the fact that he did not sense the emission of semen. This shows that the impurity of a seminal emission applies even if one did not feel it in his entire body. The Gemara answers: <b>Rav Huna interpreted</b> this mishna as referring <b>to</b> one who <b>engaged in intercourse in his dream. Since it is impossible to engage in intercourse without</b> the accompanying <b>sensation,</b> he certainly must have felt it, despite the fact that he was unaware of this when he awoke.</p>
-      <p>The Gemara cites <b>another version</b> of the above statement. <b>Shmuel says: Any semen that is not shot like an arrow does not render</b> one <b>impure.</b> The Gemara asks: <b>What</b> practical difference <b>is there between this version</b> of Shmuel’s ruling <b>and that version</b> of Shmuel’s ruling? The Gemara answers that the difference <b>between them</b> is a case where the semen <b>was uprooted</b> accompanied <b>by a sensation, but it emerged without a sensation.</b> According to the first version the man is rendered impure, as he sensed the uprooting of the semen, whereas according to the second version he is not impure, as this is not considered semen shot like an arrow.</p>
-      <p>The Gemara notes that this <b>matter, which</b> is <b>obvious to Shmuel, is raised as a dilemma by Rava. As Rava raises a dilemma:</b> If semen <b>was uprooted</b> accompanied <b>by a sensation but it emerged without a sensation, what is</b> the <i>halakha</i>? Is the man ritually impure or not?</p>
-      <p>The Gemara suggests: <b>Come</b> and <b>hear</b> a proof from a mishna (<i>Mikvaot</i> 8:3): With regard to <b>one who experienced a seminal emission,</b> and <b>who</b> subsequently <b>immersed but did not urinate</b> before doing so, <b>when he</b> later <b>urinates</b> he is rendered <b>impure,</b> as some semen will also be emitted. The reason that he is rendered impure by this emission, which he does not sense, must be because the uprooting of the semen was accompanied by a sensation. The Gemara refutes this proof: <b>There it is different, as the majority</b> of the semen <b>emerged</b> accompanied <b>by a sensation,</b> and therefore he is rendered impure by this small amount even without a sensation.</p>
-      <p><b>Some say another version</b> of the previous discussion. <b>Shmuel says: Any semen that is not shot like an arrow cannot fertilize,</b> i.e., impregnate a woman. The Gemara infers: <b>It cannot fertilize, but it does render</b> the man who emits it <b>ritually impure, as it is stated: “If there be among you any man who is not ritually pure by reason of that which happened to him</b> by night” (Deuteronomy 23:11). This teaches that <b>even mere semen</b> which cannot fertilize renders one impure.</p>
-      <p><b>Rava raises</b> a similar <b>dilemma:</b> With regard to <b>a gentile who had</b> sexual <b>thoughts,</b> on account of which semen was uprooted but not emitted from his body, <b>and he</b> subsequently <b>descended and immersed</b> for the purpose of conversion, which means that he is now Jewish, and he then emitted semen, <b>what is</b> the <i>halakha</i> with regard to his status of ritual purity?</p>
-      <p>The Gemara explains the dilemma: Even <b>if you say</b> that <b>we follow</b> the moment of <b>uprooting,</b> at which point he was still a gentile, one can maintain that <b>this statement</b> applies only when it entails <b>a stringency,</b> as is the case with regard to a born Jew. <b>But here, where</b> this would lead <b>to a leniency,</b> as the gentile would be ritually pure, perhaps <b>we do not say</b> that one follows the moment of uprooting. <b>Or perhaps</b> there <b>is no difference</b> in the application of this principle between a born Jew and a convert, but rather, one always follows the moment of uprooting. The Gemara concludes that the dilemma <b>shall stand</b> unresolved.</p>
-      <p><b>Rava raises</b> a further <b>dilemma:</b> With regard to <b>a woman who experienced a discharge of uterine blood after her menstrual period [<i>zava</i>], whose urine,</b> which imparts impurity like all liquids that she discharges vaginally, <b>was uprooted</b> but not emitted from her body, <b>and she descended</b> to the ritual bath <b>and immersed</b> to purify herself from her <i>ziva</i>, and urinated afterward, <b>what is</b> the <i>halakha</i>?</p>
-      <p>The Gemara explains the sides of the dilemma: Even <b>if you say</b> that generally <b>we follow</b> the moment of <b>uprooting,</b> and therefore she should be impure, since the urine was uprooted when she was a <i>zava</i>, nevertheless one can claim that <b>this statement</b> applies only with regard to <b>semen, as</b> the man <b>cannot hold it</b> back from emission. <b>But</b> with regard to the <b>urine of</b> a <i>zava</i>, <b>which she can hold in,</b> one does <b>not</b> follow the moment of uprooting. <b>Or perhaps</b> there <b>is no difference</b> in the application of this principle between urine and semen, but rather, in both cases one follows the moment of uprooting. Here too, the Gemara concludes that the dilemma <b>shall stand</b> unresolved.</p>
-      <p><b>Rava raises</b> yet another <b>dilemma:</b> With regard to <b>a gentile <i>zava</i>,</b> who is not impure by Torah law, although by rabbinic law she is considered a <i>zava</i> in all regards, <b>whose urine was uprooted</b> when she was a gentile,</p>
-      <p><b>and she descended</b> to the ritual bath <b>and immersed</b> for the sake of conversion, <b>what is</b> the <i>halakha</i>?</p>
-      <p>Once again, the Gemara explains the dilemma: <b>If you say</b> that <b>we follow</b> the moment of <b>uprooting even though she can hold in</b> the urine, nevertheless one can claim that <b>this statement</b> applies specifically to <b>a Jewish woman, who is impure by Torah law. But</b> with regard to <b>a gentile <i>zava</i>, who is impure by rabbinic law,</b> it is possible that one does <b>not</b> follow the moment of uprooting. <b>Or perhaps</b> there <b>is no difference</b> in the application of this principle between the case of a Jewish woman and a gentile woman, as in both cases one follows the moment of uprooting. The Gemara again concludes that the dilemma <b>shall stand</b> unresolved.</p>
-      <p>§ The mishna teaches that the emission of a <i>zav</i> and a seminal emission <b>impart impurity in any amount. Shmuel says:</b> In order for <b>a <i>zav</i></b> to become ritually impure, he <b>must</b> experience a discharge substantial enough <b>to</b> cause <b>a blockage of the tip of the penis, as it is stated:</b> “And this shall be his impurity in his issue: Whether his flesh run with his issue, <b>or his flesh be stopped from his issue,</b> it is his impurity” (Leviticus 15:3).</p>
-      <p>The Gemara asks: <b>But didn’t we learn</b> in the mishna that the emission of a <i>zav</i> and a seminal emission <b>impart impurity in any amount?</b> The Gemara answers that Shmuel <b>said</b> his ruling <b>in accordance with</b> the statement of <b>Rabbi Natan, as it is taught</b> in a <i>baraita</i> that <b>Rabbi Natan says in the name of Rabbi Yishmael:</b> In order for <b>a <i>zav</i></b> to become ritually impure, he <b>must</b> experience a discharge substantial enough <b>to</b> cause <b>a blockage of the tip of the penis, but</b> the Rabbis <b>did not concede to his</b> opinion, as they maintain that any amount is sufficient. The <i>tanna</i> of the mishna agrees with the opinion of the Rabbis, whereas Shmuel agrees with the statement of Rabbi Natan in the name of Rabbi Yishmael.</p>
-      <p>The Gemara asks: <b>What is the reason</b> for the opinion <b>of Rabbi Yishmael,</b> i.e., what is the source in the Torah for his ruling? The Gemara answers: His source is, as mentioned above, <b>that the verse states:</b> “And this shall be his impurity in his issue: Whether his flesh run with his issue, <b>or his flesh be stopped from his issue,</b> it is his impurity” (Leviticus 15:3). This verse indicates that the emission must be enough to cause a blockage of his penis.</p>
-      <p>The Gemara asks: <b>And the Rabbis,</b> who disagree with Rabbi Yishmael, what do they derive from this verse? The Gemara explains that according to the Rabbis, <b>that</b> verse <b>is necessary</b> to teach a different <i>halakha</i> with regard to a <i>zav</i>, that it is only a discharge which is <b>moist,</b> and which therefore could cause a blockage of the organ, that <b>imparts impurity, but a dry</b> discharge does <b>not impart impurity.</b></p>
-      <p>The Gemara asks: <b>And</b> from where does <b>Rabbi Yishmael</b> derive that only a moist discharge imparts impurity? The Gemara answers: <b>That</b> <i>halakha</i> <b>is derived from</b> the word <b>“run”</b> in the verse “And this shall be his impurity in his issue: Whether his flesh run with his issue.”</p>
-      <p>The Gemara asks: <b>And</b> what do <b>the Rabbis</b> derive from this word? The Gemara explains that according to the Rabbis, <b>that</b> verse <b>comes to</b> teach the <b>number</b> of emissions by which a <i>zav</i> is rendered impure, as follows: The term <b>“his issue”</b> is <b>one</b> emission, the term <b>“his flesh run”</b> is another emission so that there are <b>two</b> emissions, and the term <b>“with his issue”</b> makes a total of <b>three</b> emissions. The verse thereby <b>teaches with regard to a <i>zav</i> who experienced three emissions that</b> he <b>is obligated to</b> bring <b>an offering</b> as part of his purification process.</p>
-      <p>The Gemara continues: From the last section of the verse: <b>“Or his flesh be stopped from his issue,</b> it is his <b>impurity,”</b> it is derived that one is <b>impure</b> even by means of <b>part of his issue,</b> i.e., even if he did not experience three emissions. Here the verse <b>teaches with regard to a <i>zav</i> who experienced two emissions that</b> although he is not obligated to bring an offering, he <b>renders</b> a surface designated for <b>lying and</b> a surface designated for <b>sitting ritually impure</b> by lying or sitting on them, even without touching them directly. The Gemara asks: <b>And Rabbi Yishmael, from where does he</b> derive this <i>halakha</i> of the requisite <b>number</b> of emissions? The Gemara answers that <b>he derives it from that</b> which <b>Rabbi Simai</b> said.</p>
-      <p><b>As it is taught</b> in a <i>baraita</i> that <b>Rabbi Simai says: The verse enumerated two</b> emissions <b>and called</b> the <i>zav</i> <b>impure:</b> “When any man has an emission out of his flesh, due to his issue he is impure” (Leviticus 15:2). And yet, another verse enumerates <b>three</b> emissions <b>and it</b> too <b>called him impure:</b> “And this shall be his impurity in his emission: Whether his flesh runs with his emission, or his flesh be stopped from his emission, it is his impurity” (Leviticus 15:3). <b>How</b> can <b>these</b> verses be reconciled? If one is impure after two emissions, for what purpose does the Torah mention three? It is to teach that <b>two</b> emissions are necessary <b>to</b> establish <b>impurity, and three</b> are necessary <b>to</b> render a <i>zav</i> liable to bring <b>an offering.</b></p>
-      <p>The Gemara asks: <b>And according to the one who derives both</b> the <i>halakha</i> of impurity and the obligation to bring an offering <b>from</b> the single verse: “And <b>this shall be his impurity in his issue,” what do they,</b> i.e., the Rabbis, <b>do with</b> the other verse: <b>“When any man has an emission out of his flesh”?</b> The Gemara answers that this verse is <b>necessary</b> to teach the <i>halakha</i> that a <i>zav</i> is not impure <b>unless</b> the discharge <b>emerges from his flesh.</b></p>
-      <p>The Gemara further asks: <b>Why do I</b> need the last part of the previous verse, which can be read as: <b>His issue is impure</b> (Leviticus 15:2)? The Gemara explains that this <b>teaches with regard to the issue</b> itself <b>that it is impure,</b> i.e., not only does it render the man who emitted it impure, but the substance itself is impure and imparts impurity to others by contact.</p>
-      <p>§ With regard to the statement of the mishna that the issue of the <i>zav</i> and a seminal emission render them impure in any amount, <b>Rav Ḥanilai says in the name of Rabbi Elazar, son of Rabbi Shimon: Semen</b> imparts impurity <b>to</b> the man who <b>emits</b> it <b>in any amount,</b> whereas <b>with regard to one who touches</b> semen, it imparts impurity only <b>in</b> the amount of <b>a lentil-bulk.</b> The Gemara asks: <b>But didn’t we learn</b> in the mishna that the emission of a <i>zav</i> and a seminal emission <b>impart impurity in any amount? What, is it not</b> referring to <b>one who touches</b> semen? The Gemara answers: <b>No,</b> the mishna is referring <b>to</b> the man who <b>emits</b> it.</p>
-      <p>The Gemara suggests: <b>Come</b> and <b>hear</b> a proof from a <i>baraita</i>: There is an element of <b>stringency</b> which applies <b>to</b> the impurity of <b>semen that</b> does not apply <b>to</b> the impurity of the carcass of <b>a creeping animal, and</b> likewise there is an element of <b>stringency</b> which applies <b>to</b> the impurity of the carcass of <b>a creeping animal that</b> does not apply <b>to</b> the impurity of <b>semen.</b> The <i>baraita</i> elaborates: The <b>stringency</b> which applies <b>to</b> the carcass of <b>a creeping animal</b> but not to semen is <b>that</b> with regard to the carcass of <b>a creeping animal there is no differentiation in its impurity, which is not the case with regard to semen,</b> as certain types of semen impart impurity while others do not. The <b>stringency</b> which applies <b>to semen</b> but not to the carcass of a creeping animal is <b>that semen imparts impurity in any amount, which is not the case with regard to</b> the carcass of <b>a creeping animal,</b> which must be at least a lentil-bulk.</p>
-      <p>The Gemara analyzes this <i>baraita</i>: <b>What, is it not</b> referring <b>to one who touches</b> semen, and the <i>baraita</i> rules that he is rendered impure by any amount? The Gemara again answers: <b>No,</b> the <i>baraita</i> is speaking <b>of</b> the man who <b>emits</b> semen, whereas one who touches it becomes impure only if it is at least as large as a lentil-bulk.</p>
-      <p>The Gemara raises a difficulty with regard to this answer: <b>But</b> the <i>baraita</i> <b>teaches</b> the case of semen as <b>similar to</b> that of the carcass of <b>a creeping animal,</b> which indicates that <b>just as</b> the impurity of the carcass of <b>a creeping animal</b> is imparted <b>by contact, so too,</b> the impurity discussed in the <i>baraita</i> with regard to <b>semen</b> is imparted <b>by contact. Rav Adda bar Ahava said</b> in response: The <i>baraita</i> <b>teaches the category of</b> the carcass of <b>a creeping animal, and</b> it likewise <b>teaches the category of semen,</b> i.e., it is referring to these types of impurity in general, but this does not mean that these types of impurity are contracted in the same manner.</p>
-      <p>The Gemara asks: <b>And does</b> the carcass of <b>a creeping animal not impart impurity in any amount? But didn’t we learn</b> in a mishna (<i>Oholot</i> 1:7): <b>The limbs</b> of impure bodies that are whole <b>have no</b> minimum <b>measure</b> with regard to imparting ritual impurity. Even if a limb is <b>less than an olive-bulk of</b> a human <b>corpse, or less than an olive-bulk of an animal carcass, or less than a lentil-bulk of</b> the carcass of <b>a creeping animal,</b> it imparts ritual impurity. If so, how can the <i>baraita</i> state that there is a minimum measure of a lentil-bulk with regard to the impurity of a creeping animal?</p>
-      <p>The Gemara answers that the <i>halakha</i> of <b>a limb is different, as</b> when <b>all of it</b> is intact <b>it stands in place of a lentil</b>-bulk, i.e., a whole limb is considered like a lentil-bulk of the carcass of a creeping animal, regardless of its actual size. The proof is <b>that if</b> it were <b>lacking</b> any slight <b>bit,</b> thereby causing this <b>limb</b> of a creeping animal to be less than a lentil-bulk, <b>would it impart impurity?</b> Certainly not. Clearly, then, the impurity of a limb is due to its wholeness, not its size.</p>
-      <p>The <i>baraita</i> teaches: The stringency that applies to the carcass of a creeping animal but not to semen is that with regard to a creeping animal there is no differentiation concerning its impurity, which is not the case with regard to semen. The Gemara asks: <b>What is the differentiation</b> with regard to <b>the impurity of semen? If we say</b> that this is referring to the difference <b>between</b> the semen of <b>Jews,</b> to which this impurity applies, <b>and</b> the semen <b>of gentiles,</b> to which it does not apply, <b>there is also</b> a differentiation with regard to the impurity of the carcass of a creeping animal between <b>a sea mouse,</b> which is not impure, and <b>a land mouse,</b> which is impure.</p>
-      <p><b>Rather,</b> the <i>baraita</i> is referring to the differentiation <b>between</b> the emission of <b>a minor,</b> which is not classified as semen and which does not render him impure, <b>and</b> that of <b>an adult,</b> which does render him impure. By contrast, there is no such differentiation with regard to the impurity of the carcass of a creeping animal, as it imparts impurity regardless of its age and size.</p>
-      <p>§ <b>Rav Pappa said:</b> The amount of semen which imparts impurity to one who touches it is <b>subject to</b> a dispute between <b><i>tanna’im</i>,</b> as it is stated in a <i>baraita</i>: <b>From where</b> is it derived <b>that</b> the Torah <b>includes one who touches semen,</b> in addition to one who emits semen, as impure? <b>The verse states</b> with regard to the impurity of the carcass of a creeping animal: <b>“Or whoever</b> touches any creeping animal, whereby he may become impure” (Leviticus 22:5). It is inferred from the inclusive phrase “or whoever” that one who touches semen is also impure.</p>
-      <p><b>And in general, <i>tanna’im</i> disagree</b> with regard to the possibility of deriving a <i>halakha</i> in this manner. <b>As some say</b> with regard to a <i>halakha</i> that is inferred from another <i>halakha</i>: <b>Infer from it, and</b> derive the details of the <i>halakha</i> <b>from it</b> as well. <b>And some say</b> with regard to such a <i>halakha</i>: <b>Infer from it, but interpret</b> the <i>halakha</i> according <b>to its</b> own <b>place,</b> i.e., not all aspects of the source case are applied to this <i>halakha</i>.</p>
-      <p>The Gemara explains how this general dispute applies to the case at hand. <b>According to the one who says</b> that one <b>infers from it and</b> again <b>from it,</b> the derivation is as follows: <b>Just as</b> the carcass of <b>a creeping animal</b> imparts impurity <b>by contact, so too, semen</b> imparts impurity <b>by contact. And</b> one again infers <b>from</b> the impurity of the carcass of a creeping animal that <b>just as</b> the carcass of <b>a creeping animal</b> imparts impurity <b>in</b> the amount of <b>a lentil-bulk, so too, semen</b> imparts impurity <b>in</b> the amount of <b>a lentil-bulk.</b></p>
-      <p><b>And according to the one who says: Infer from it, but interpret</b> the <i>halakha</i> according <b>to</b> its own <b>place,</b> one derives as follows: <b>Just as</b> the carcass of <b>a creeping animal</b> imparts impurity <b>by contact, so too, semen</b> imparts impurity <b>by contact. But</b> one must <b>interpret</b> the <i>halakha</i> according <b>to</b> its own <b>place: Just as semen</b> imparts impurity <b>to the one who emits</b> it <b>in any amount, so too,</b> it imparts impurity <b>to the one who touches</b> it <b>in any amount.</b></p>
-      <p><b>Rav Huna, son of Rav Natan, said to Rav Pappa: From where</b> do you infer <b>that</b> the <i>tanna</i> of the <i>baraita</i> <b>derives</b> the impurity of one who touches semen <b>from</b> the phrase <b>“or whoever”</b> that is stated with regard to the impurity <b>of</b> the carcass of <b>a creeping animal? Perhaps he derives it from</b> the previous verse: <b>“Or from whoever the flow of seed goes out”</b> (Leviticus 22:4), <b>and everyone</b> agrees that when a <i>halakha</i> is derived from a verse dealing with the same matter, one should <b>infer from it and</b> derive the details of the <i>halakha</i> <b>from it</b> as well. If so, the amount of semen that imparts impurity by contact should be derived from the amount that renders the one who emitted it impure, which is any amount.</p>
-      <p>The Gemara relates that the Sages <b>asked the <i>tanna’im</i>,</b> i.e., those who recite <i>mishnayot</i> and <i>baraitot</i>, whether the derivation of the <i>baraita</i> is from the verse dealing with the carcass of a creeping animal or from the one dealing with semen. They discovered that <b>there are those who teach</b> this <i>halakha</i> <b>in accordance with</b> the assumption of <b>Rav Pappa,</b> that it is derived from a creeping animal, <b>and there are those who teach</b> this <i>halakha</i> <b>in accordance with</b> the opinion of <b>Rav Huna, son of Rav Natan,</b> that the source is the verse referring to semen.</p>
-      <p><strong>MISHNA:</strong> <b>A baby girl,</b> even one who is <b>one day old,</b> who experiences an emission of blood, <b>becomes impure with</b> the impurity of <b>a menstruating woman.</b> A baby girl who is <b>ten days old</b> who experiences an emission of blood for three consecutive days after the conclusion of the seven days fit for menstruation <b>becomes impure with</b> the impurity of <b><i>ziva</i>,</b> and is therefore obligated to observe seven clean days before immersion.</p>
-      <p><b>A baby boy,</b> even one who is <b>one day old, becomes impure with</b> the impurity of <b><i>ziva</i>; and becomes impure with</b> the impurity of <b>leprous marks; and becomes impure with impurity</b> imparted by <b>a corpse; and he creates</b> a levirate bond requiring the widow of his childless brother <b>to</b> enter into <b>levirate marriage</b> with him; <b>and he exempts</b> his widowed mother <b>from the</b> obligation of <b>levirate marriage,</b> freeing her to marry anyone she chooses; <b>and he enables</b> his mother, an Israelite woman who is no longer married to his father, a priest, to continue <b>to partake of <i>teruma</i>; and he disqualifies</b> his mother, the daughter of a priest who is no longer married to his father, an Israelite man, <b>from</b> continuing to partake of <b><i>teruma</i>,</b> because the child is unfit to partake of <i>teruma</i>;</p>
+    </div><div class="seg" id="seg-9">
+      <span class="seg-num">9</span>
+      <div class="texte-heb"><div class="heb-n"><p>וְרָבָא, כֹּל אִחֲמוֹמֵי וַהֲדַר אִחֲמוֹמֵי בְּשַׁעְתָּא — לָא שְׁכִיחַ.</p></div><div class="heb-s"><p>ורבא, כל אחמומי והדר אחמומי בשעתא — לא שכיח.</p></div></div>
+      <div class="texte-fr"><p>Et Rava ? Dans un moment pareil, cette crainte est rare.</p></div>
+      <details class="rcom"><summary>📚 Rachi sur ce passage (1)</summary><div class="rnote">לא שכיח - והא דתניא כל זמן שאצבע בעין מדמעת ה"מ היכא דמתחלה ממשמש וחימם את עצמו ויוצא כל שעה מעט אבל זה שנזדעזעו אבריו נעקר כל הזרע ביחד ושוב אינו חוזר ומתחמם לעקור עוד מיד בשעה אחת:</div></details>
+    </div><div class="seg" id="seg-10">
+      <span class="seg-num">10</span>
+      <div class="texte-heb"><div class="heb-n"><p>אָמַר שְׁמוּאֵל: כׇּל שִׁכְבַת זֶרַע שֶׁאֵין כׇּל גּוּפוֹ מַרְגִּישׁ בָּהּ אֵינָהּ מְטַמְּאָה. מַאי טַעְמָא? ״שִׁכְבַת זֶרַע״ אָמַר רַחֲמָנָא — בִּרְאוּיָה לְהַזְרִיעַ.</p></div><div class="heb-s"><p>אמר שמואל: כל שכבת זרע שאין כל גופו מרגיש בה אינה מטמאה. מאי טעמא? ״שכבת זרע״ אמר רחמנא — בראויה להזריע.</p></div></div>
+      <div class="texte-fr"><p>[Passage résumé : il parle de la vie intime.] Chmouel donne une première condition pour que cette impureté existe : il faut que la personne l'ait sentie. Il l'apprend des mots du verset.</p></div>
+      <details class="rcom"><summary>🔍 Tossafot sur ce passage (1)</summary><div class="rnote">בראויה להזריע. ואפי' יצאה בלא הרגשה איירי כדמוכח בסמוך ותימה דא"כ משמע דראוי להזריע אע"פ שאינו יורה כחץ ובשילהי נדרים (דף צא.) וכן ביבמות (דף סה.) אמר איהי קים לה ביורה כחץ משמע דאי אין יורה כחץ אינו ראוי להזריע וי"ל דלהא לישנא דהכא לא מצריך רק שבתחלת עקירת שכבת זרע תהא ראויה להזריע אע"ג דלסוף יציאתה היא בענין שאינו ראוי להזריע א"נ ראוי להזריע הוא אלא שאינה ראוייה להתעבר לפי שאינו יורה כחץ ואינו נכנס לתוך גופה אלא שותת ויוצא לחוץ:</div></details>
+    </div><div class="seg" id="seg-11">
+      <span class="seg-num">11</span>
+      <div class="texte-heb"><div class="heb-n"><p>מֵיתִיבִי: הָיָה מְהַרְהֵר בַּלַּיְלָה, וְעָמַד וּמָצָא בְּשָׂרוֹ חַם — טָמֵא! תַּרְגְּמַאּ רַב הוּנָא: בִּמְשַׁמֵּשׁ מִטָּתוֹ בַּחֲלוֹמוֹ, דְּאִי אֶפְשָׁר לְשַׁמֵּשׁ בְּלֹא הַרְגָּשָׁה.</p></div><div class="heb-s"><p>מיתיבי: היה מהרהר בלילה, ועמד ומצא בשרו חם — טמא! תרגמא רב הונא: במשמש מטתו בחלומו, דאי אפשר לשמש בלא הרגשה.</p></div></div>
+      <div class="texte-fr"><p>[Passage résumé : il parle de la vie intime.] On objecte d'un enseignement sur celui qui se réveille dans le doute ; Rav Houna répond qu'il l'a sentie dans son sommeil.</p></div>
+      <details class="rcom"><summary>📚 Rachi sur ce passage (3)</summary><div class="rnote">בשרו חם - אברו:</div><div class="rnote">טמא - שמא יצא ממנו קרי ואמאי והא לא ארגיש:</div><div class="rnote">במשמש מטתו בחלומו - דאי נפק ודאי ארגיש:</div></details>
+    </div><div class="seg" id="seg-12">
+      <span class="seg-num">12</span>
+      <div class="texte-heb"><div class="heb-n"><p>לִישָּׁנָא אַחְרִינָא, אָמַר שְׁמוּאֵל: כׇּל שִׁכְבַת זֶרַע שֶׁאֵינוֹ יוֹרֶה כְּחֵץ אֵינָהּ מְטַמְּאָה. מַאי אִיכָּא בֵּין הַאי לִישָּׁנָא לְהַאי לִישָּׁנָא? אִיכָּא בֵינַיְיהוּ: נֶעֶקְרָה בְּהַרְגָּשָׁה וְיָצְאָה שֶׁלֹּא בְּהַרְגָּשָׁה.</p></div><div class="heb-s"><p>לישנא אחרינא, אמר שמואל: כל שכבת זרע שאינו יורה כחץ אינה מטמאה. מאי איכא בין האי לישנא להאי לישנא? איכא בינייהו: נעקרה בהרגשה ויצאה שלא בהרגשה.</p></div></div>
+      <div class="texte-fr"><p>[Passage résumé : il parle de la vie intime.] Une autre version de Chmouel donne une condition un peu différente ; la Guemara cherche un cas où les deux versions s'opposent.</p></div>
       
+    </div><div class="seg" id="seg-13">
+      <span class="seg-num">13</span>
+      <div class="texte-heb"><div class="heb-n"><p>מִילְּתָא דִּפְשִׁיטָא לֵיהּ לִשְׁמוּאֵל, מִיבַּעְיָא לֵיהּ לְרָבָא. דְּבָעֵי רָבָא: נֶעֶקְרָה בְּהַרְגָּשָׁה וְיָצְתָה שֶׁלֹּא בְּהַרְגָּשָׁה, מַהוּ?</p></div><div class="heb-s"><p>מילתא דפשיטא ליה לשמואל, מיבעיא ליה לרבא. דבעי רבא: נעקרה בהרגשה ויצתה שלא בהרגשה, מהו?</p></div></div>
+      <div class="texte-fr"><p>Ce qui est évident pour Chmouel est une question pour Rava. Car Rava demanda : si l'on a senti le début, et non la fin, qu'en est-il ?</p></div>
+      <details class="rcom"><summary>📚 Rachi sur ce passage (1)</summary><div class="rnote">ויצתה בלא הרגשה - דאינו יורה כחץ:</div></details>
+    </div><div class="seg" id="seg-14">
+      <span class="seg-num">14</span>
+      <div class="texte-heb"><div class="heb-n"><p>תָּא שְׁמַע: בַּעַל קֶרִי שֶׁטָּבַל וְלֹא הֵטִיל מַיִם, לִכְשֶׁיָּטִיל מַיִם טָמֵא. שָׁאנֵי הָתָם, דְּרוּבַּהּ בְּהַרְגָּשָׁה נְפַק.</p></div><div class="heb-s"><p>תא שמע: בעל קרי שטבל ולא הטיל מים, לכשיטיל מים טמא. שאני התם, דרובה בהרגשה נפק.</p></div></div>
+      <div class="texte-fr"><p>Viens et écoute un enseignement sur celui qui s'est immergé trop tôt ! Là-bas, c'est différent : la plus grande partie avait été sentie.</p></div>
+      <details class="rcom"><summary>📚 Rachi sur ce passage (1)</summary><div class="rnote">לכשיטיל מים טמא - דנשתייר מן הקרי ויוצא עכשיו ואע"ג דלא נפיק בהרגשה הואיל ומעיקרא איעקר בהרגשה:</div></details>
+    </div><div class="seg" id="seg-15">
+      <span class="seg-num">15</span>
+      <div class="texte-heb"><div class="heb-n"><p>לִישָּׁנָא אַחְרִינָא אָמְרִי לַהּ, אָמַר שְׁמוּאֵל: כׇּל שִׁכְבַת זֶרַע שֶׁאֵינוֹ יוֹרֶה כְּחֵץ אֵינָהּ מַזְרַעַת. אַזְרוֹעֵי הוּא דְּלָא מַזְרְעָא, הָא טַמּוֹיֵי מְטַמְּיָא, שֶׁנֶּאֱמַר: ״כִּי יִהְיֶה בְךָ אִישׁ אֲשֶׁר לֹא יִהְיֶה טָהוֹר מִקְּרֵה״ — אֲפִילּוּ קֶרִי בָּעוֹלָם.</p></div><div class="heb-s"><p>לישנא אחרינא אמרי לה, אמר שמואל: כל שכבת זרע שאינו יורה כחץ אינה מזרעת. אזרועי הוא דלא מזרעא, הא טמויי מטמיא, שנאמר: ״כי יהיה בך איש אשר לא יהיה טהור מקרה״ — אפילו קרי בעולם.</p></div></div>
+      <div class="texte-fr"><p>Une autre version : Chmouel n'a parlé que de la possibilité d'avoir un enfant ; mais pour l'impureté, le verset dit : « qui ne sera pas pur » (Deutéronome 23:11) : dans tous les cas.</p></div>
+      <details class="rcom"><summary>🔍 Tossafot sur ce passage (1)</summary><div class="rnote">הא טמויי מטמיא. פירוש ואפילו נעקרה בלא הרגשה דאם לא כן היינו לישנא קמא:</div></details>
+    </div><div class="seg" id="seg-16">
+      <span class="seg-num">16</span>
+      <div class="texte-heb"><div class="heb-n"><p>בָּעֵי רָבָא: גּוֹי שֶׁהִרְהֵר, וְיָרַד וְטָבַל — מַהוּ?</p></div><div class="heb-s"><p>בעי רבא: גוי שהרהר, וירד וטבל — מהו?</p></div></div>
+      <div class="texte-fr"><p>Rava demanda : et si cela a commencé quand l'homme n'était pas juif, puis qu'il s'est immergé [pour se convertir], qu'en est-il ?</p></div>
+      <details class="rcom"><summary>📚 Rachi sur ce passage (3)</summary><div class="rnote">עובד כוכבים שהרהר - ונעקר ולא יצא:</div><div class="rnote">וירד וטבל - לשם גירות ואח"כ יצא קריו:</div><div class="rnote">מהו - אפי' אם תמצי לומר לגבי ישראל דכי נעקר בהרגשה ויצא שלא בהרגשה טמא דאזלינן בתר עקירה הכא לא ניזיל בתר עקירה דהיינו קולא הואיל וכשהוא עובד כובים נעקר וטהור דאמר בבנות כותים קריו טהור אפילו לב"ה:</div></details>
+    </div><div class="seg" id="seg-17">
+      <span class="seg-num">17</span>
+      <div class="texte-heb"><div class="heb-n"><p>אִם תִּמְצֵי לוֹמַר בָּתַר עֲקִירָה אָזְלִינַן, הָנֵי מִילֵּי לְחוּמְרָא, אֲבָל הָכָא דִּלְקוּלָּא — לָא אָמְרִינַן, אוֹ דִילְמָא לָא שְׁנָא? תֵּיקוּ.</p></div><div class="heb-s"><p>אם תמצי לומר בתר עקירה אזלינן, הני מילי לחומרא, אבל הכא דלקולא — לא אמרינן, או דילמא לא שנא? תיקו.</p></div></div>
+      <div class="texte-fr"><p>Si tu dis que l'on suit le début, est-ce seulement pour être strict, et non pour être indulgent ? Ou n'y a-t-il pas de différence ? La question reste posée.</p></div>
+      <details class="rcom"><summary>📚 Rachi sur ce passage (1)</summary><div class="rnote">או דילמא לא שנא - לחומרא כגון לגבי עקירה דהרגשה דישראל ולא שנא לקולא כי הכא אזלינן בתר עקירה:</div></details>
+    </div><div class="seg" id="seg-18">
+      <span class="seg-num">18</span>
+      <div class="texte-heb"><div class="heb-n"><p>בָּעֵי רָבָא: זָבָה שֶׁנֶּעֶקְרוּ מֵימֵי רַגְלֶיהָ, וְיָרְדָה וְטָבְלָה — מַהוּ?</p></div><div class="heb-s"><p>בעי רבא: זבה שנעקרו מימי רגליה, וירדה וטבלה — מהו?</p></div></div>
+      <div class="texte-fr"><p>Rava demanda : et pour l'urine d'une <i>zava</i>, si elle s'est immergée entre le début et la fin, qu'en est-il ?</p></div>
+      <details class="rcom"><summary>📚 Rachi sur ce passage (2)</summary><div class="rnote">שנעקרו מימי רגליה - דהוי מעין אב הטומאה:</div><div class="rnote">וירדה וטבלה - וטהרה מזובה ואח"כ הטילתו מהו מי אזלינן בתר עקירה ומטמאו או לא:</div></details>
+    </div><div class="seg" id="seg-19">
+      <span class="seg-num">19</span>
+      <div class="texte-heb"><div class="heb-n"><p>אִם תִּמְצָא לוֹמַר בָּתַר עֲקִירָה אָזְלִינַן, הָנֵי מִילֵּי שִׁכְבַת זֶרַע, דְּלָא מָצֵי נָקֵיט לַהּ, אֲבָל מֵימֵי רַגְלֶיהָ, דְּמָצֵי נָקֵיט לַהּ — לָא, אוֹ דִילְמָא לָא שְׁנָא? תֵּיקוּ.</p></div><div class="heb-s"><p>אם תמצא לומר בתר עקירה אזלינן, הני מילי שכבת זרע, דלא מצי נקיט לה, אבל מימי רגליה, דמצי נקיט לה — לא, או דילמא לא שנא? תיקו.</p></div></div>
+      <div class="texte-fr"><p>Si tu dis que l'on suit le début, est-ce seulement pour ce que l'on ne peut pas retenir, et non pour ce que l'on peut retenir ? Ou n'y a-t-il pas de différence ? La question reste posée.</p></div>
+      <details class="rcom"><summary>📚 Rachi sur ce passage (1)</summary><div class="rnote">דלא מצי נקיט לה - מלצאת הילכך מכי עקר חשיב ליה צורך יציאה:</div></details>
+    </div><div class="seg" id="seg-20">
+      <span class="seg-num">20</span>
+      <div class="texte-heb"><div class="heb-n"><p>בָּעֵי רָבָא: גּוֹיָה זָבָה שֶׁנֶּעֶקְרוּ מֵימֵי רַגְלֶיהָ,</p></div><div class="heb-s"><p>בעי רבא: גויה זבה שנעקרו מימי רגליה,</p></div></div>
+      <div class="texte-fr"><p>Rava demanda : et pour une <i>zava</i> non juive,</p></div>
+      <details class="rcom"><summary>📚 Rachi sur ce passage (1)</summary><div class="rnote">[עובדת כוכבים] - סתם עובדת כוכבים מי רגליה מטמאין דחכמים גזרו עליהן שיהו כזבין לכל דבריהם:</div></details><details class="rcom"><summary>🔍 Tossafot sur ce passage (1)</summary><div class="rnote">זבה שנעקרו מימי רגליה. וכן בעי מעובדת כוכבים שאל ריב"א מרש"י אמאי לא בעי מזכר זב ועובד כוכבים והשיב דנראה לו לפי שבאשה מתעגלין כל [מימי] רגליה בבת אחת לפתחה מה שאין כן באיש:</div></details>
+    </div><div class="page-a-b">Amoud b</div><div class="seg" id="seg-21">
+      <span class="seg-num">21</span>
+      <div class="texte-heb"><div class="heb-n"><p>וְיָרְדָה וְטָבְלָה — מַהוּ?</p></div><div class="heb-s"><p>וירדה וטבלה — מהו?</p></div></div>
+      <div class="texte-fr"><p>qui s'est immergée [pour se convertir], qu'en est-il ?</p></div>
+      <details class="rcom"><summary>📚 Rachi sur ce passage (1)</summary><div class="rnote">וירדה וטבלה - לשם יהודית אם תמצי לומר בזבה נעקרו מימי רגליה וירדה וטבלה אזלינן בתר עקירה ה"מ בישראל דטומאתו מדאורייתא:</div></details>
+    </div><div class="seg" id="seg-22">
+      <span class="seg-num">22</span>
+      <div class="texte-heb"><div class="heb-n"><p>אִם תִּמְצֵי לוֹמַר בָּתַר עֲקִירָה אָזְלִינַן, אַף עַל גַּב דְּמָצֵי נָקֵיט לְהוּ — הָנֵי מִילֵּי יִשְׂרְאֵלִית דִּטְמֵאָה דְּאוֹרָיְיתָא, אֲבָל גּוֹיָה זָבָה דִּטְמֵאָה דְּרַבָּנַן — לָא, אוֹ דִילְמָא לָא שְׁנָא? תֵּיקוּ.</p></div><div class="heb-s"><p>אם תמצי לומר בתר עקירה אזלינן, אף על גב דמצי נקיט להו — הני מילי ישראלית דטמאה דאורייתא, אבל גויה זבה דטמאה דרבנן — לא, או דילמא לא שנא? תיקו.</p></div></div>
+      <div class="texte-fr"><p>Si tu dis que l'on suit le début, est-ce seulement pour une Juive, dont l'impureté vient de la Torah, et non pour une non-Juive, dont l'impureté vient des Sages ? Ou n'y a-t-il pas de différence ? La question reste posée.</p></div>
+      
+    </div><div class="seg" id="seg-23">
+      <span class="seg-num">23</span>
+      <div class="texte-heb"><div class="heb-n"><p>וּמְטַמְּאִין בְּכֹל שֶׁהֵן. אָמַר שְׁמוּאֵל: זָב צָרִיךְ כַּחֲתִימַת פִּי הָאַמָּה, שֶׁנֶּאֱמַר: ״אוֹ הֶחְתִּים בְּשָׂרוֹ מִזּוֹבוֹ״.</p></div><div class="heb-s"><p>ומטמאין בכל שהן. אמר שמואל: זב צריך כחתימת פי האמה, שנאמר: ״או החתים בשרו מזובו״.</p></div></div>
+      <div class="texte-fr"><p>« Et ces impuretés comptent dès la plus petite quantité ». Chmouel a dit : pour le <i>zav</i>, il faut une quantité [qu'il apprend d'un verset] (Lévitique 15:3).</p></div>
+      
+    </div><div class="seg" id="seg-24">
+      <span class="seg-num">24</span>
+      <div class="texte-heb"><div class="heb-n"><p>וְהָאֲנַן תְּנַן: מְטַמְּאִין בְּכׇל שֶׁהֵן! הוּא דְּאָמַר כְּרַבִּי נָתָן, דְּתַנְיָא: רַבִּי נָתָן אוֹמֵר מִשּׁוּם רַבִּי יִשְׁמָעֵאל: זָב צָרִיךְ כַּחֲתִימַת פִּי הָאַמָּה, וְלֹא הוֹדוּ לוֹ.</p></div><div class="heb-s"><p>והאנן תנן: מטמאין בכל שהן! הוא דאמר כרבי נתן, דתניא: רבי נתן אומר משום רבי ישמעאל: זב צריך כחתימת פי האמה, ולא הודו לו.</p></div></div>
+      <div class="texte-fr"><p>Mais nous avons appris : « dès la plus petite quantité » ! Il pense comme Rabbi Nathan ; car on a enseigné : Rabbi Nathan dit au nom de Rabbi Yichmaël : il faut une quantité ; et ils ne furent pas d'accord avec lui.</p></div>
+      
+    </div><div class="seg" id="seg-25">
+      <span class="seg-num">25</span>
+      <div class="texte-heb"><div class="heb-n"><p>מַאי טַעְמָא דְּרַבִּי יִשְׁמָעֵאל? דְּאָמַר קְרָא: ״אוֹ הֶחְתִּים בְּשָׂרוֹ מִזּוֹבוֹ״.</p></div><div class="heb-s"><p>מאי טעמא דרבי ישמעאל? דאמר קרא: ״או החתים בשרו מזובו״.</p></div></div>
+      <div class="texte-fr"><p>Quelle est la raison de Rabbi Yichmaël ? Un mot du verset (Lévitique 15:3).</p></div>
+      
+    </div><div class="seg" id="seg-26">
+      <span class="seg-num">26</span>
+      <div class="texte-heb"><div class="heb-n"><p>וְרַבָּנַן? הַהוּא מִבָּעֵי לֵיהּ: לַח מְטַמֵּא, וְאֵינוֹ מְטַמֵּא יָבֵשׁ.</p></div><div class="heb-s"><p>ורבנן? ההוא מבעי ליה: לח מטמא, ואינו מטמא יבש.</p></div></div>
+      <div class="texte-fr"><p>Et les Sages ? Ce mot est nécessaire pour : ce qui est humide rend impur, et non ce qui est sec.</p></div>
+      <details class="rcom"><summary>📚 Rachi sur ce passage (1)</summary><div class="rnote">לח מטמא - דהחתים משמע לח שהיבש אינו חותם פי האמה דנפיל:</div></details>
+    </div><div class="seg" id="seg-27">
+      <span class="seg-num">27</span>
+      <div class="texte-heb"><div class="heb-n"><p>וְרַבִּי יִשְׁמָעֵאל? הָהוּא מֵ״רָר״ נָפְקָא.</p></div><div class="heb-s"><p>ורבי ישמעאל? ההוא מ״רר״ נפקא.</p></div></div>
+      <div class="texte-fr"><p>Et Rabbi Yichmaël ? Il l'apprend d'un autre mot du même verset.</p></div>
+      
+    </div><div class="seg" id="seg-28">
+      <span class="seg-num">28</span>
+      <div class="texte-heb"><div class="heb-n"><p>וְרַבָּנַן? הָהוּא לְמִנְיָנָא הוּא דַּאֲתָא: ״זוֹבוֹ״ — חֲדָא, ״רָר בְּשָׂרוֹ״ — תְּרֵי, ״אֶת זוֹבוֹ״ — תְּלָת, לִימֵּד עַל זָב בַּעַל שָׁלֹשׁ רְאִיּוֹת שֶׁחַיָּיב בְּקׇרְבָּן.</p></div><div class="heb-s"><p>ורבנן? ההוא למנינא הוא דאתא: ״זובו״ — חדא, ״רר בשרו״ — תרי, ״את זובו״ — תלת, לימד על זב בעל שלש ראיות שחייב בקרבן.</p></div></div>
+      <div class="texte-fr"><p>Et les Sages ? Cet autre mot vient pour le nombre : une, deux, trois fois : il enseigne qu'un <i>zav</i> qui a vu trois fois doit une offrande.</p></div>
+      <details class="rcom"><summary>📚 Rachi sur ce passage (1)</summary><div class="rnote">רר - משמע לח כמו (שמוא"ל א כא) ויורד רירו:</div></details><details class="rcom"><summary>🔍 Tossafot sur ce passage (1)</summary><div class="rnote">את זובו תלת. לא דריש אתין אי נמי אתי לדרשא אחריתי:</div></details>
+    </div><div class="seg" id="seg-29">
+      <span class="seg-num">29</span>
+      <div class="texte-heb"><div class="heb-n"><p>״אוֹ הֶחְתִּים בְּשָׂרוֹ מִזּוֹבוֹ טָמֵא״, מִקְצָת זוֹבוֹ טָמֵא, לִימֵּד עַל זָב בַּעַל שְׁתֵּי רְאִיּוֹת שֶׁמְּטַמֵּא מִשְׁכָּב וּמוֹשָׁב. וְרַבִּי יִשְׁמָעֵאל, מִנְיָנָא מְנָא לֵיהּ? נָפְקָא לֵיהּ מִדְּרַבִּי סִימַאי.</p></div><div class="heb-s"><p>״או החתים בשרו מזובו טמא״, מקצת זובו טמא, לימד על זב בעל שתי ראיות שמטמא משכב ומושב. ורבי ישמעאל, מנינא מנא ליה? נפקא ליה מדרבי סימאי.</p></div></div>
+      <div class="texte-fr"><p>Et la fin du verset enseigne qu'un <i>zav</i> qui a vu deux fois rend impurs la couche et le siège. Et Rabbi Yichmaël, d'où apprend-il le nombre ? De Rabbi Simaï.</p></div>
+      <details class="rcom"><summary>📚 Rachi sur ce passage (2)</summary><div class="rnote">או החתים - לח:</div><div class="rnote"> מזובו טומאתו היא - מקצת זובו אית ביה טומאת זיבה:</div></details>
+    </div><div class="seg" id="seg-30">
+      <span class="seg-num">30</span>
+      <div class="texte-heb"><div class="heb-n"><p>דְּתַנְיָא, רַבִּי סִימַאי אוֹמֵר: מָנָה הַכָּתוּב שְׁתַּיִם וּקְרָאוֹ ״טָמֵא״, שָׁלֹשׁ וּקְרָאוֹ ״טָמֵא״. הָא כֵיצַד? שְׁתַּיִם לַטּוּמְאָה, וְשָׁלֹשׁ לַקׇּרְבָּן.</p></div><div class="heb-s"><p>דתניא, רבי סימאי אומר: מנה הכתוב שתים וקראו ״טמא״, שלש וקראו ״טמא״. הא כיצד? שתים לטומאה, ושלש לקרבן.</p></div></div>
+      <div class="texte-fr"><p>Car on a enseigné : Rabbi Simaï dit : le verset en a compté deux et l'a appelé « impur » ; il en a compté trois et l'a appelé « impur ». Comment cela ? Deux pour l'impureté, et trois pour l'offrande.</p></div>
+      <details class="rcom"><summary>📚 Rachi sur ce passage (2)</summary><div class="rnote">שתים וקראו טמא - כי יהיה זב מבשרו חדא זובו טמא תרי טמא:</div><div class="rnote">שלש וקראו טמא - זאת תהיה טומאתו בזובו חדא רר בשרו את זובו תרי או החתים בשרו מזובו תלת טומאתו היא:</div></details>
+    </div><div class="seg" id="seg-31">
+      <span class="seg-num">31</span>
+      <div class="texte-heb"><div class="heb-n"><p>וּלְמַאן דְּנָפְקָא לֵיהּ תַּרְוַיְיהוּ מִ״זֹּאת תִּהְיֶה טוּמְאָתוֹ בְּזוֹבוֹ״, ״אִישׁ אִישׁ כִּי יִהְיֶה זָב מִבְּשָׂרוֹ״ מַאי עָבֵיד לֵיהּ? מִבָּעֵי לֵיהּ עַד שֶׁיֵּצֵא מִבְּשָׂרוֹ.</p></div><div class="heb-s"><p>ולמאן דנפקא ליה תרוייהו מ״זאת תהיה טומאתו בזובו״, ״איש איש כי יהיה זב מבשרו״ מאי עביד ליה? מבעי ליה עד שיצא מבשרו.</p></div></div>
+      <div class="texte-fr"><p>Et celui qui apprend les deux du second verset, que fait-il du premier ? Il est nécessaire pour : jusqu'à ce que cela soit sorti.</p></div>
+      <details class="rcom"><summary>📚 Rachi sur ce passage (1)</summary><div class="rnote">בזובו חדא - זאת תהיה טומאתו בזובו חדא רר תרי את זובו תלת לקרבן:</div></details><details class="rcom"><summary>🔍 Tossafot sur ce passage (1)</summary><div class="rnote">עד שיצא מבשרו. ובפרק בנות כותים (לעיל נדה דף לה.) דדריש מבשרו ולא מחמת אונסו תרתי שמעת מינה וא"ת ול"ל קרא עד שיצא מבשרו מהיכא תיתי שיטמא בפנים כבחוץ דאי מנדה וזבה הא בריש בנות כותים (נדה דף לב:) מצריך קרא לרבות קטן לזב ולנדה ולזבה ולא ילפינן מהדדי וי"ל דהוה ילפינן מנדה וזבה ופולטת במה הצד לר"ש נמי י"ל כיון דגלי לן קרא ששוין הן זב וזבה לענין קטנים גם לענין פנים כבחוץ היינו משוין אותם אי לאו מבשרו:</div></details>
+    </div><div class="seg" id="seg-32">
+      <span class="seg-num">32</span>
+      <div class="texte-heb"><div class="heb-n"><p>״זוֹבוֹ טָמֵא״ לְמָה לִי? לִימֵּד עַל הַזּוֹב שֶׁהוּא טָמֵא.</p></div><div class="heb-s"><p>״זובו טמא״ למה לי? לימד על הזוב שהוא טמא.</p></div></div>
+      <div class="texte-fr"><p>Et les mots « son écoulement est impur », à quoi servent-ils ? Ils enseignent que l'écoulement lui-même est impur.</p></div>
+      <details class="rcom"><summary>📚 Rachi sur ce passage (1)</summary><div class="rnote">על הזוב - שהטיפה עצמה טמאה:</div></details>
+    </div><div class="seg" id="seg-33">
+      <span class="seg-num">33</span>
+      <div class="texte-heb"><div class="heb-n"><p>אָמַר רַב חֲנִילַאי מִשּׁוּם רַבִּי אֶלְעָזָר בְּרַבִּי שִׁמְעוֹן: שִׁכְבַת זֶרַע — לְרוֹאֶה בְּמַשֶּׁהוּ, לְנוֹגֵעַ בְּכַעֲדָשָׁה. וְהָאֲנַן ״מְטַמְּאִין בְּכֹל שֶׁהֵן״ תְּנַן! מַאי לַָאו לְנוֹגֵעַ? לֹא, לְרוֹאֶה.</p></div><div class="heb-s"><p>אמר רב חנילאי משום רבי אלעזר ברבי שמעון: שכבת זרע — לרואה במשהו, לנוגע בכעדשה. והאנן ״מטמאין בכל שהן״ תנן! מאי לאו לנוגע? לא, לרואה.</p></div></div>
+      <div class="texte-fr"><p>Rav ‘Hanilaï a dit au nom de Rabbi Elazar, fils de Rabbi Chimon : pour celui à qui cela arrive, la plus petite quantité ; pour celui qui touche, la taille d'une lentille. Mais nous avons appris : « dès la plus petite quantité » ! N'est-ce pas pour celui qui touche ? Non, pour celui à qui cela arrive.</p></div>
+      <details class="rcom"><summary>📚 Rachi sur ce passage (1)</summary><div class="rnote">לנוגע בכעדשה - דמנגיעה דשרץ נפקא לן נגיעה דש"ז לקמן מאו איש אשר יגע וגו':</div></details>
+    </div><div class="seg" id="seg-34">
+      <span class="seg-num">34</span>
+      <div class="texte-heb"><div class="heb-n"><p>תָּא שְׁמַע: חוֹמֶר בְּשִׁכְבַת זֶרַע מִבְּשֶׁרֶץ, וָחוֹמֶר בְּשֶׁרֶץ מִבְּשִׁכְבַת זֶרַע. חוֹמֶר בְּשֶׁרֶץ — שֶׁהַשֶּׁרֶץ אֵין חֲלוּקָה טוּמְאָתוֹ, מָה שֶׁאֵין כֵּן בְּשִׁכְבַת זֶרַע. חוֹמֶר בְּשִׁכְבַת זֶרַע — שֶׁהַשִׁכְבַת זֶרַע מְטַמֵּא בְּכֹל שֶׁהוּא, מָה שֶׁאֵין כֵּן בְּשֶׁרֶץ.</p></div><div class="heb-s"><p>תא שמע: חומר בשכבת זרע מבשרץ, וחומר בשרץ מבשכבת זרע. חומר בשרץ — שהשרץ אין חלוקה טומאתו, מה שאין כן בשכבת זרע. חומר בשכבת זרע — שהשכבת זרע מטמא בכל שהוא, מה שאין כן בשרץ.</p></div></div>
+      <div class="texte-fr"><p>Viens et écoute : cette impureté est plus stricte que celle d'une bestiole morte, et celle d'une bestiole est plus stricte que celle-ci. La bestiole est plus stricte : son impureté ne fait pas de distinction. Et celle-ci est plus stricte : elle rend impur dès la plus petite quantité.</p></div>
+      <details class="rcom"><summary>📚 Rachi sur ce passage (1)</summary><div class="rnote">אין לו חלוקת טומאה - דשרץ קטן מטמא כגדול אבל קטן פחות מבן ט' אין לו קרי:</div></details>
+    </div><div class="seg" id="seg-35">
+      <span class="seg-num">35</span>
+      <div class="texte-heb"><div class="heb-n"><p>מַאי לַָאו לְנוֹגֵעַ? לָא, לְרוֹאֶה.</p></div><div class="heb-s"><p>מאי לאו לנוגע? לא, לרואה.</p></div></div>
+      <div class="texte-fr"><p>N'est-ce pas pour celui qui touche ? Non, pour celui à qui cela arrive.</p></div>
+      
+    </div><div class="seg" id="seg-36">
+      <span class="seg-num">36</span>
+      <div class="texte-heb"><div class="heb-n"><p>וְהָא דּוּמְיָא דְּשֶׁרֶץ קָתָנֵי, מָה שֶׁרֶץ בִּנְגִיעָה — אַף שִׁכְבַת זֶרַע בִּנְגִיעָה! אָמַר רַב אַדָּא בַּר אַהֲבָה: שׁוּם שֶׁרֶץ קָתָנֵי, וְשׁוּם שִׁכְבַת זֶרַע קָתָנֵי.</p></div><div class="heb-s"><p>והא דומיא דשרץ קתני, מה שרץ בנגיעה — אף שכבת זרע בנגיעה! אמר רב אדא בר אהבה: שום שרץ קתני, ושום שכבת זרע קתני.</p></div></div>
+      <div class="texte-fr"><p>Mais on l'enseigne à côté de la bestiole ; et comme la bestiole, c'est par le toucher ! Rav Adda bar Ahava a dit : on compare les deux impuretés en général.</p></div>
+      <details class="rcom"><summary>📚 Rachi sur ce passage (1)</summary><div class="rnote">שום שרץ קתני - אין לך שרץ מטמא במשהו אבל ש"ז יש מטמא במשהו כגון לרואה:</div></details>
+    </div><div class="seg" id="seg-37">
+      <span class="seg-num">37</span>
+      <div class="texte-heb"><div class="heb-n"><p>וְשֶׁרֶץ לָא מְטַמֵּא בְּמַשֶּׁהוּ? וְהָא אֲנַן תְּנַן: הָאֵבָרִים אֵין לָהֶם שִׁיעוּר, פָּחוֹת מִכְּזַיִת בְּשַׂר הַמֵּת, וּפָחוֹת מִכְּזַיִת בְּשַׂר נְבֵלָה, וּפָחוֹת מִכַּעֲדָשָׁה מִן הַשֶּׁרֶץ.</p></div><div class="heb-s"><p>ושרץ לא מטמא במשהו? והא אנן תנן: האברים אין להם שיעור, פחות מכזית בשר המת, ופחות מכזית בשר נבלה, ופחות מכעדשה מן השרץ.</p></div></div>
+      <div class="texte-fr"><p>Et la bestiole ne rend-elle pas impur dès la plus petite quantité ? Nous avons pourtant appris : « les membres n'ont pas de mesure : même moins qu'une olive d'un mort, moins qu'une olive d'une charogne, et moins qu'une lentille d'une bestiole » !</p></div>
+      <details class="rcom"><summary>🔍 Tossafot sur ce passage (1)</summary><div class="rnote">והתנן האברים אין להם שעור. וא"ת וכי' לא ידע דאבר שלם דוקא קאמר וי"ל דפריך אמאי דמשני דשום שכבת זרע קתני דשום שרץ נמי אשכחן כגון אברים ומשני דלאו היינו כל שהוא דאי חסר ליה טהור:</div></details>
+    </div><div class="seg" id="seg-38">
+      <span class="seg-num">38</span>
+      <div class="texte-heb"><div class="heb-n"><p>שָׁאנֵי אֵבֶר — דְּכוּלֵּיהּ בִּמְקוֹם עֲדָשָׁה קָאֵי, דְּהָא אִילּוּ חָסַר פּוּרְתָּא אֵבֶר — מִי קָמְטַמֵּיא?</p></div><div class="heb-s"><p>שאני אבר — דכוליה במקום עדשה קאי, דהא אילו חסר פורתא אבר — מי קמטמיא?</p></div></div>
+      <div class="texte-fr"><p>Un membre, c'est différent : entier, il vaut une lentille. En effet, s'il en manquait un peu, rendrait-il impur ?</p></div>
+      <details class="rcom"><summary>📚 Rachi sur ce passage (2)</summary><div class="rnote">דכוליה במקום כעדשה קאי - כלומר מתוך חשיבותיה שהוא אבר הוי חשוב במקום כעדשה:</div><div class="rnote">תדע דמשום חשיבותא דאבר הוא <b>דהא אילו חסר פורתא</b> - מן האבר דהוי בציר מכעדשה מי מטמא:</div></details>
+    </div><div class="seg" id="seg-39">
+      <span class="seg-num">39</span>
+      <div class="texte-heb"><div class="heb-n"><p>שִׁכְבַת זֶרַע דַּחֲלוּקָה טוּמְאָתוֹ — מַאי הִיא? אִילֵימָא בֵּין יִשְׂרָאֵל לִדְגוֹיִם — הָכִי נָמֵי אִיכָּא עַכְבָּר דְּיָם וְעַכְבָּר דְּיַבָּשָׁה!</p></div><div class="heb-s"><p>שכבת זרע דחלוקה טומאתו — מאי היא? אילימא בין ישראל לדגוים — הכי נמי איכא עכבר דים ועכבר דיבשה!</p></div></div>
+      <div class="texte-fr"><p>« Son impureté fait une distinction » : laquelle ? Si c'est entre Juifs et non-Juifs, pour la bestiole aussi, il y a la souris de mer et la souris de terre !</p></div>
+      <details class="rcom"><summary>📚 Rachi sur ce passage (1)</summary><div class="rnote">עכבר דים - אינו מטמא כדתניא בהעור והרוטב (חולין דף קכו:) דעל הארץ כתיב:</div></details>
+    </div><div class="seg" id="seg-40">
+      <span class="seg-num">40</span>
+      <div class="texte-heb"><div class="heb-n"><p>אֶלָּא, בֵּין קָטָן לְגָדוֹל.</p></div><div class="heb-s"><p>אלא, בין קטן לגדול.</p></div></div>
+      <div class="texte-fr"><p>C'est entre petit et grand.</p></div>
+      
+    </div><div class="seg" id="seg-41">
+      <span class="seg-num">41</span>
+      <div class="texte-heb"><div class="heb-n"><p>אָמַר רַב פָּפָּא: כְּתַנָּאֵי, מִנַּיִן לְרַבּוֹת נוֹגֵעַ בְּשִׁכְבַת זֶרַע? תַּלְמוּד לוֹמַר ״אוֹ אִישׁ״.</p></div><div class="heb-s"><p>אמר רב פפא: כתנאי, מנין לרבות נוגע בשכבת זרע? תלמוד לומר ״או איש״.</p></div></div>
+      <div class="texte-fr"><p>Rav Papa a dit : les maîtres en ont discuté. D'où sait-on inclure celui qui touche ? Le verset enseigne : « ou un homme » (Lévitique 22:5).</p></div>
+      <details class="rcom"><summary>📚 Rachi sur ce passage (2)</summary><div class="rnote">כתנאי - נוגע אי במשהו אי בכעדשה:</div><div class="rnote">ת"ל או איש - קס"ד מאו איש אשר יגע בכל שרץ אשר יטמא ילפי':</div></details><details class="rcom"><summary>🔍 Tossafot sur ce passage (1)</summary><div class="rnote">מנין לרבות נוגע בשכבת זרע ת"ל או איש. מוהבגד אשר יהיה עליו שכבת זרע לא מצי למילף דבגד חמור מאדם דנושא הנבלה מטמא בגדים בחבורו ולא אדם כדאמר בפ"ק דבבא בתרא (דף ט:) וא"ת מ"ט דריש מאו איש דשרץ ושביק או איש דכתיב בש"ז גופיה וי"ל דמסתבר ליה טפי לרבות נוגע מקרא דנוגע ולא מההיא דש"ז דמיירי ברואה וא"ת ול"ל יתורא דאו איש תיפוק ליה מדאיתקש ש"ז לשרץ דמהאי טעמא ילפינן בשרץ בגד ועור משכבת זרע בפ' במה אשה (שבת דף סד.) ובפרק כיצד הרגל (ב"ק דף כה:) וי"ל דאי לאו או איש הוה אמינא דלא הוקשה אלא מ"ש בפירוש כגון נוגע דשרץ לרואה דש"ז ומצי למימר דרב פפא דמרבה נוגע מאו איש דשרץ הא דאמר התם דאיתקש אהדדי היינו משום דקרא דשרץ איירי בש"ז ומאו איש דשרץ נמי לא הוה מוקמינן לנוגע בש"ז אי לאו דאסמכינהו בהדיא:</div></details>
+    </div><div class="seg" id="seg-42">
+      <span class="seg-num">42</span>
+      <div class="texte-heb"><div class="heb-n"><p>וּפְלִיגִי תַּנָּאֵי בְּעָלְמָא, דְּאִיכָּא דְּאָמְרִי: דּוּן מִינַּהּ וּמִינַּהּ, וְאִיכָּא דְאָמְרִי: דּוּן מִינַּהּ וְאוֹקֵי בְּאַתְרַהּ.</p></div><div class="heb-s"><p>ופליגי תנאי בעלמא, דאיכא דאמרי: דון מינה ומינה, ואיכא דאמרי: דון מינה ואוקי באתרה.</p></div></div>
+      <div class="texte-fr"><p>Et les maîtres discutent en général : certains disent : apprends d'elle, et encore d'elle ; et certains disent : apprends d'elle, et laisse la chose à sa place.</p></div>
+      <details class="rcom"><summary>📚 Rachi sur ce passage (2)</summary><div class="rnote">ושמעי' בעלמא תנאי דפליגי בכמה דוכתי בדון מינה ומינה ובדון מינה ואוקי באתרא הילכך הנהו תנאי על כרחך פליגי בנוגע בקרי למ"ד דון מינה ומינה דון ש"ז משרץ דהא מקרא דשרץ ילפינן לה דמה שרץ מטמא בנגיעה אף ש"ז בנגיעה ומינה מה שרץ בכעדשה כו':</div><div class="rnote">ואוקי באתרא - הנח ש"ז במקומה כדאשכחן בראיה דבמשהו:</div></details>
+    </div><div class="seg" id="seg-43">
+      <span class="seg-num">43</span>
+      <div class="texte-heb"><div class="heb-n"><p>לְמַאן דְּאָמַר דּוּן מִינַּהּ וּמִינַּהּ — מָה שֶׁרֶץ בִּנְגִיעָה, אַף שִׁכְבַת זֶרַע בִּנְגִיעָה; וּמִינַּהּ — מָה שֶׁרֶץ בְּכַעֲדָשָׁה, אַף שִׁכְבַת זֶרַע בְּכַעֲדָשָׁה.</p></div><div class="heb-s"><p>למאן דאמר דון מינה ומינה — מה שרץ בנגיעה, אף שכבת זרע בנגיעה; ומינה — מה שרץ בכעדשה, אף שכבת זרע בכעדשה.</p></div></div>
+      <div class="texte-fr"><p>Selon celui qui dit : « apprends d'elle, et encore d'elle » : comme la bestiole rend impur par le toucher, ceci aussi ; et encore : comme la bestiole a la mesure d'une lentille, ceci aussi.</p></div>
+      
+    </div><div class="seg" id="seg-44">
+      <span class="seg-num">44</span>
+      <div class="texte-heb"><div class="heb-n"><p>וּלְמַאן דְּאָמַר דּוּן מִינַּהּ וְאוֹקֵי בְּאַתְרַהּ, מָה שֶׁרֶץ בִּנְגִיעָה — אַף שִׁכְבַת זֶרַע בִּנְגִיעָה, וְאוֹקֵי בְּאַתְרַהּ — מָה שִׁכְבַת זֶרַע לָרוֹאֶה בְּמַשֶּׁהוּ, אַף לַנּוֹגֵעַ בְּמַשֶּׁהוּ.</p></div><div class="heb-s"><p>ולמאן דאמר דון מינה ואוקי באתרה, מה שרץ בנגיעה — אף שכבת זרע בנגיעה, ואוקי באתרה — מה שכבת זרע לרואה במשהו, אף לנוגע במשהו.</p></div></div>
+      <div class="texte-fr"><p>Et selon celui qui dit : « apprends d'elle, et laisse la chose à sa place » : comme la bestiole rend impur par le toucher, ceci aussi ; et laisse la chose à sa place : comme ici la plus petite quantité suffit d'ordinaire, elle suffit aussi pour celui qui touche.</p></div>
+      
+    </div><div class="seg" id="seg-45">
+      <span class="seg-num">45</span>
+      <div class="texte-heb"><div class="heb-n"><p>אֲמַר לֵיהּ רַב הוּנָא בְּרֵיהּ דְּרַב נָתָן לְרַב פָּפָּא: מִמַּאי דְּמֵ״אוֹ אִישׁ״ דְּשֶׁרֶץ קָמְרַבֵּי לֵיהּ? דִּילְמָא מֵ״אוֹ אִישׁ אֲשֶׁר תֵּצֵא מִמֶּנּוּ שִׁכְבַת זָרַע״ קָמְרַבֵּי לֵיהּ, וּדְכוּלֵּי עָלְמָא דּוּן מִינַּהּ וּמִינַּהּ?</p></div><div class="heb-s"><p>אמר ליה רב הונא בריה דרב נתן לרב פפא: ממאי דמ״או איש״ דשרץ קמרבי ליה? דילמא מ״או איש אשר תצא ממנו שכבת זרע״ קמרבי ליה, ודכולי עלמא דון מינה ומינה?</p></div></div>
+      <div class="texte-fr"><p>Rav Houna, fils de Rav Nathan, dit à Rav Papa : d'où sais-tu qu'on l'apprend du « ou un homme » de la bestiole ? Peut-être l'apprend-on du « ou un homme » de l'autre verset (Lévitique 22:4), et tous disent : apprends d'elle, et encore d'elle !</p></div>
+      <details class="rcom"><summary>📚 Rachi sur ce passage (1)</summary><div class="rnote">דילמא מאו איש אשר תצא ממנו כו' ילפינן לה - ואפי' למ"ד דון מינה ומינה הוה במשהו דהא נגיעה מראיה יליף ודכ"ע דון מינה ומינה הוה דהכא ליכא פלוגתא דאוקי באתרא דהא מיניה וביה יליף:</div></details>
+    </div><div class="seg" id="seg-46">
+      <span class="seg-num">46</span>
+      <div class="texte-heb"><div class="heb-n"><p>שַׁיְילִינְהוּ לְתַנָּאֵי, אִיכָּא דְּתָנֵי כְּרַב פָּפָּא, וְאִיכָּא דְּתָנֵי כְּרַב הוּנָא בְּרֵיהּ דְּרַב נָתָן.</p></div><div class="heb-s"><p>שיילינהו לתנאי, איכא דתני כרב פפא, ואיכא דתני כרב הונא בריה דרב נתן.</p></div></div>
+      <div class="texte-fr"><p>On interrogea ceux qui récitent les enseignements : certains enseignaient comme Rav Papa, et certains enseignaient comme Rav Houna, fils de Rav Nathan.</p></div>
+      <details class="rcom"><summary>📚 Rachi sur ce passage (1)</summary><div class="rnote">איכא דתני כרב פפא - מאו איש אשר יגע בכל שרץ:</div></details>
+    </div><div class="seg" id="seg-47">
+      <span class="seg-num">47</span>
+      <div class="texte-heb"><div class="heb-n"><p><strong><big>מַתְנִי'</big></strong> תִּנוֹקֶת בַּת יוֹם אֶחָד — מִטַּמְּאָה בְּנִדָּה. בַּת עֲשָׂרָה יָמִים — מִטַּמְּאָה בְּזִיבָה.</p></div><div class="heb-s"><p><strong><big>מתני'</big></strong> תנוקת בת יום אחד — מטמאה בנדה. בת עשרה ימים — מטמאה בזיבה.</p></div></div>
+      <div class="texte-fr"><p><b>MICHNA.</b> Une petite fille d'un jour peut être impure comme <i>nidda</i> ; de dix jours, elle peut être impure comme <i>zava</i>.</p></div>
+      
+    </div><div class="seg" id="seg-48">
+      <span class="seg-num">48</span>
+      <div class="texte-heb"><div class="heb-n"><p>תִּנוֹק בֶּן יוֹם אֶחָד — מִטַּמֵּא בְּזִיבָה, וּמִטַּמֵּא בִּנְגָעִים, וּמִטַּמֵּא בִּטְמֵא מֵת, וְזוֹקֵק לְיִבּוּם, וּפוֹטֵר מִן הַיִּבּוּם, וּמַאֲכִיל בִּתְרוּמָה, וּפוֹסֵל (אֶת) [מִן] הַתְּרוּמָה,</p></div><div class="heb-s"><p>תנוק בן יום אחד — מטמא בזיבה, ומטמא בנגעים, ומטמא בטמא מת, וזוקק ליבום, ופוטר מן היבום, ומאכיל בתרומה, ופוסל (את) [מן] התרומה,</p></div></div>
+      <div class="texte-fr"><p>Un petit garçon d'un jour peut être impur comme <i>zav</i>, impur par les plaies, et impur par un mort. Il crée le lien du <i>yiboum</i>, et il dispense du <i>yiboum</i> ; il fait manger de la <i>terouma</i>, et il empêche de manger de la <i>terouma</i>,</p></div>
+      <details class="rcom"><summary>📚 Rachi sur ce passage (4)</summary><div class="rnote">מתני' וזוקק ליבום - אם נולד יום אחד קודם מיתת אחיו אבל נולד לאחר מיתת אחיו אינו זוקק דכתיב (דברים כ״ה:ה׳) כי ישבו אחים יחדו:</div><div class="rnote">ופוטר מן היבום - אם נולד לאחר מיתת אביו וחיה שעה אחת ומת אבל כל זמן שמעוברת אינו מתירה לינשא:</div><div class="rnote">ומאכיל בתרומה - בת ישראל שניסת לכהן ומת ונולד לה בן לאחר מיתתו אוכלת בשבילו בתרומה בו ביום שנולד כדכתיב (ויקרא כ״ב:י״א) ויליד ביתו הם יאכלו בלחמו ודרשינן יאכילו את אמם אבל הניחה מעוברת אינה אוכלת בשבילו עד שיולד:</div><div class="rnote">ופוסל (את) [מן] התרומה - קס"ד כגון בת כהן שניסת לישראל ומת והניח בן יום אחד פסלה מתרומת בית אביה כל ימי חייו דכתיב (ויקרא כ״ב:י״ג) וזרע אין לה ושבה אל בית אביה והא יש לה זרע ובגמרא פריך אפילו עובר נמי פוסל: </div></details><details class="rcom"><summary>🔍 Tossafot sur ce passage (1)</summary><div class="rnote">ומטמא בנגעים. משום דבנגעים כתיב (ויקרא י״ג:כ״ט) איש או אשה ובטומאת מת נמי כתיב (במדבר י״ט:כ׳) ואיש אשר יטמא ולא יתחטא איצטריך קרא בהו לרבויי אבל לענין זוקק ליבום ופוטר מן היבום ומאכיל תרומה לא כתיב איש ולא איצטריך קרא אלא למעוטי עובר:</div></details>
     </div>
   </div>
-</div>
 </div>
 
 <div class="sec" id="s-t2">
-  <div class="explication-bloc"><p>Le daf 43 traite des <b>lois d'impureté du <i>zav</i> et de l'émission séminale</b> (michna 5:2) puis ouvre la michna 5:3 sur l'enfant d'un jour. Quatre points.</p>
-<h4>1. Le déplacement et les plis</h4><p>Le <i>zav</i> rend impur par le déplacement extérieur ; une perche dans les plis du corps ne change rien.</p>
-<h4>2. Sentir l'émission et le moment de l'arrachement</h4>
-<table style="width:100%; border-collapse:collapse; margin:12px 0;">
-<tr><th style="background:var(--surface2, #eef3f9); padding:8px; border:1px solid var(--border,#e2e8f0);">Question</th><th style="background:var(--surface2, #eef3f9); padding:8px; border:1px solid var(--border,#e2e8f0);">Réponse</th></tr>
-<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Faut-il sentir l'émission dans tout le corps ?</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Shmouel : oui ; sinon pas d'impureté</td></tr>
-<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Moment à suivre ?</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Rava hésite pour le converti et la <i>zava</i> : arrachement ou sortie ?</td></tr>
-</table>
-<h4>3. Le <i>zav</i> : combien d'émissions ?</h4><p>Une émission : impureté seulement ; deux : impureté du lit et du siège ; trois : offrande. Selon Rabbi Yishmaël, il faut aussi un écoulement qui bouche l'extrémité.</p>
-<h4>4. La quantité de semence qui rend impur par contact</h4><p>Toute quantité pour celui qui l'émet ; pour celui qui la touche, une lentille (selon un avis) ou toute quantité (selon l'autre).</p></div>
+  <div class="explication-bloc"><p><b>Le plan de la page.</b> La fin des lois d'impureté de la michna 5:1-2, puis le début d'une michna très forte sur l'enfant d'un jour (5:3), qui continue au <a href="guemara_Niddah.44.html">daf 44</a>. La page parle de la vie intime : j'ai résumé les passages 5 à 20 et 23 à 29. On les étudie avec un maître.</p>
+<h4>1. « La question reste posée »</h4><p>Rava pose ici trois questions de suite, et les trois finissent par le même mot : <b><i>tékou</i></b>. Aucun argument n'a suffi.</p><p>Regarde comment il les construit. Chaque question reprend la précédente en <b>changeant un seul détail</b> : et si l'on pouvait se retenir ? et si la règle venait des Sages, et non de la Torah ? C'est exactement ainsi que l'on fait une expérience en sciences : on modifie un seul paramètre à la fois, pour savoir lequel compte.</p><p>Dire « je ne sais pas » après un tel travail n'est pas un échec. C'est un résultat.</p>
+<h4>2. Jusqu'où va une comparaison ?</h4><p>Quand on apprend une loi d'une autre, que faut-il en prendre ? Deux méthodes s'opposent :</p><ul><li><b>« Apprends d'elle, et encore d'elle » :</b> on prend tout, jusqu'aux détails.</li><li><b>« Apprends d'elle, et laisse la chose à sa place » :</b> on prend l'idée principale, et l'on garde les détails propres à chaque cas.</li></ul><p>Un exemple : ton grand frère t'apprend à faire du vélo. Dois-tu aussi régler la selle à <b>sa</b> hauteur ?</p>
+<h4>3. Un membre entier</h4><p>Une petite quantité ne compte pas. Mais un membre <b>entier</b>, même minuscule, compte. Ce n'est plus la taille qui décide, c'est le fait d'être complet. L'idée prépare la michna : un enfant d'un jour est tout petit, et il est <b>une personne entière</b>.</p>
+<h4>4. Demander à ceux qui savent par cœur</h4><p>Rav Papa et Rav Houna ne sont pas d'accord sur le verset d'origine. On interroge donc ceux qui récitent les textes. Leur réponse : il existe deux versions ! Avant de discuter d'un texte, il faut vérifier ce qu'il dit, et la Guemara note honnêtement que les témoins ne s'accordent pas.</p></div>
 </div>
 
 <div class="sec" id="s-t3">
-  <div class="explication-bloc"><p>Ce daf ne comporte pas de commentaire de Rachi ni des Tossafot dans notre édition ; la discussion repose sur les versets du Lévitique (15:2-3, 15:11, 15:16, 22:4-5) et sur les michnayot des <i>mikvaot</i> et des <i>ohalot</i>.</p><div class="commentaires-sources">D'après Rashi, Tosafot</div></div>
+  <div class="explication-bloc"><p><b>Rachi sur « apprends d'elle » :</b> cette discussion entre les deux méthodes se trouve à plusieurs endroits du Talmud.</p>
+<p><b>Rachi sur le membre entier :</b> il compte comme une lentille, à cause de son importance ; la preuve, c'est que, s'il en manquait un peu, il ne rendrait plus impur.</p>
+<p><b>Rachi sur la michna :</b> l'enfant crée le lien du <i>yiboum</i> s'il est né avant la mort de son frère ; et il en dispense sa mère s'il est né après la mort de son père, même s'il n'a vécu qu'une heure.</p><div class="commentaires-sources">D'après Rashi, Tosafot</div></div>
 </div>
 
 <div class="sec" id="s-t4">
   <div class="halakha-bloc">
     <div class="halakha-titre">⚖️ Loi pratique</div>
-    <p>Ces lois de pureté et d'impureté concernent surtout le Temple et le culte et ne s'appliquent pas telles quelles aujourd'hui ; les enseignements sur la valeur de l'enfant d'un jour (héritage, deuil, meurtre) gardent un grand intérêt moral et juridique. Pour toute situation concrète, il faut consulter un rabbin compétent.</p>
+    <p>Les lois de pureté de cette page se rapportent à la <i>terouma</i> et au Temple : elles ne se pratiquent pas aujourd'hui.</p><p><b>L'étude et la prière</b> restent permises à tous : « les paroles de Torah ne reçoivent pas d'impureté » (<a href="../choulhan-aroukh/oh_88.html">Orah 'Haïm 88</a>).</p><p>Si tu te poses des questions sur ton corps, parles-en à un parent, à un médecin ou à un infirmier scolaire : ce sont des questions normales.</p>
     
   </div>
 </div>

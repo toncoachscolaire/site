@@ -89,6 +89,37 @@ footer a{color:var(--primaire)}
 
 @media(max-width:600px){.hi h1{font-size:1.3rem}.texte-heb{font-size:1.1rem}}
 
+.hnav{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.hbtn{display:inline-block;background:rgba(255,255,255,.16);color:#fff;text-decoration:none;font-weight:700;font-size:.82rem;padding:8px 14px;border-radius:12px;border:1px solid rgba(255,255,255,.25)}
+.hbtn:hover{background:rgba(255,255,255,.28)}
+.hbtn.qcm{background:#fff;color:var(--texte-primaire);border-color:#fff}
+.modes{display:flex;gap:6px;flex-wrap:wrap}
+.mode-btn{background:#fff;border:1px solid var(--primaire);color:var(--primaire);border-radius:20px;padding:5px 14px;font-size:.75rem;font-weight:700;cursor:pointer;font-family:inherit}
+.mode-btn.on{background:var(--primaire);color:#fff}
+.seg-nav{display:flex;gap:6px;flex-wrap:wrap;padding:12px 18px;border-bottom:1px solid #eef2f7;background:#fff}
+.seg-nav a{min-width:30px;text-align:center;text-decoration:none;font-size:.75rem;font-weight:700;color:var(--ink2);background:var(--surface2);border-radius:8px;padding:4px 6px}
+.seg-nav a:hover{background:var(--primaire-clair);color:var(--texte-primaire)}
+.seg{padding:18px;border-bottom:1px solid #eef2f7;scroll-margin-top:64px}
+.seg:last-child{border-bottom:none}
+.seg-num{display:inline-block;background:var(--primaire);color:#fff;font-weight:800;font-size:.72rem;border-radius:8px;padding:3px 10px;margin-bottom:10px;letter-spacing:.03em}
+.seg .texte-fr{margin-top:12px;padding-top:12px}
+.bil[data-mode="fr"] .seg>.texte-heb{display:none}
+.bil[data-mode="fr"] .seg>.texte-fr{margin-top:0;padding-top:0;border-top:none}
+.bil[data-mode="heb"] .seg>.texte-fr{display:none}
+.bil .heb-s{display:none}
+.bil.sans-nikud .heb-n{display:none}
+.bil.sans-nikud .heb-s{display:block}
+.rcom{margin-top:12px;border:1px solid #e2e8f0;border-radius:12px;background:var(--surface2);overflow:hidden}
+.rcom>summary{cursor:pointer;padding:10px 14px;font-weight:700;font-size:.84rem;color:var(--secondaire);list-style:none;display:flex;justify-content:space-between;gap:8px}
+.rcom>summary::-webkit-details-marker{display:none}
+.rcom>summary::after{content:"▾";color:var(--ink2)}
+.rcom[open]>summary::after{content:"▴"}
+.rcom[open]>summary{border-bottom:1px solid #e2e8f0}
+.rnote{padding:10px 14px;border-bottom:1px dashed #e2e8f0;background:#fff;font-family:'Frank Ruhl Libre','Times New Roman',serif;direction:rtl;text-align:right;font-size:1.02rem;line-height:1.8}
+.rnote:last-child{border-bottom:none}
+.page-a-b{padding:8px 18px;background:var(--secondaire-clair);color:var(--secondaire);font-weight:800;font-size:.8rem;letter-spacing:.04em}
+@media(max-width:600px){.seg{padding:14px}}
+
 .ad-banner{display:block;max-width:900px;margin:18px auto 0;padding:0 16px;text-decoration:none}
 .ad-banner-inner{display:flex;align-items:center;gap:14px;background:var(--card);border-radius:18px;padding:14px 18px;box-shadow:var(--shadow-card);transition:transform .15s}
 .ad-banner:hover .ad-banner-inner{transform:translateY(-2px)}
@@ -119,6 +150,16 @@ function toggleLangue(blocId, langueAffichee){
   else if(langueAffichee==='fr'){ fr.classList.remove('masque'); }
   else if(langueAffichee==='src' && src){ src.classList.remove('masque'); }
 }
+
+function setMode(m,btn){
+  var b=document.getElementById('daf-bil'); if(!b) return;
+  b.setAttribute('data-mode',m);
+  document.querySelectorAll('.mode-btn[data-m]').forEach(function(x){x.classList.toggle('on',x===btn)});
+}
+function toggleNikud(btn){
+  var b=document.getElementById('daf-bil'); if(!b) return;
+  btn.classList.toggle('on',b.classList.toggle('sans-nikud'));
+}
 window.onload=()=>showTab('t1');
 
 </script>
@@ -133,6 +174,7 @@ window.onload=()=>showTab('t1');
     <div class="hbdg">Niddah · Michna</div>
     <h1>Mishna 3 · Daf 43b</h1>
     <p>Chapitre 5, Michna 3</p>
+    <div class="hnav"><a class="hbtn qcm" href="qcm_michna_Mishnah_Niddah.5.3.html">📝 Faire le QCM</a><a class="hbtn" href="index.html">☰ Tous les dapim</a><a class="hbtn" href="guemara_Niddah.43.html">Guemara du daf 43 →</a></div>
   </div>
 </header>
 
@@ -155,54 +197,44 @@ fetch('../pub.html').then(r => r.ok ? r.text() : '').then(html => {
 <main>
 
 <div class="sec active" id="s-t1">
-  <div class="bloc-texte">
-  <div class="bloc-hd">
-    <span>📜 Texte original</span>
-    <span>
-      <button class="toggle-btn" onclick="toggleLangue('txt','heb')">עברית</button>
-      <button class="toggle-btn" onclick="toggleLangue('txt','fr')">Français</button>
-      <button class="toggle-btn" onclick="toggleLangue('txt','src')">English</button>
-    </span>
-  </div>
-  <div class="bloc-corps">
-    <div class="texte-heb" id="txt-heb">
-      <p>תִּינוֹקֶת בַּת יוֹם אֶחָד, מִטַּמְּאָה בְנִדָּה. בַּת עֲשָׂרָה יָמִים, מִטַּמְּאָה בְזִיבָה. תִּינוֹק בֶּן יוֹם אֶחָד, מִטַּמֵּא בְזִיבָה, וּמִטַּמֵּא בִנְגָעִים, וּמִטַּמֵּא בִטְמֵא מֵת, וְזוֹקֵק לְיִבּוּם, וּפוֹטֵר מִן הַיִּבּוּם, וּמַאֲכִיל בַּתְּרוּמָה, וּפוֹסֵל מִן הַתְּרוּמָה, וְנוֹחֵל וּמַנְחִיל. וְהַהוֹרְגוֹ, חַיָּב. וַהֲרֵי הוּא לְאָבִיו וּלְאִמּוֹ וּלְכָל קְרוֹבָיו כְּחָתָן שָׁלֵם:  </p>
-    </div>
-    <div class="texte-fr masque" id="txt-fr">
-      <p><b>MICHNA (5:3).</b> Une petite fille, même âgée d'un jour, qui a un écoulement de sang devient impure de l'impureté de la <i>nidda</i>. Une petite fille de dix jours qui a un écoulement de sang trois jours consécutifs après les sept jours de la <i>nidda</i> devient impure de l'impureté de la <i>zava</i> : elle doit compter sept jours purs avant de s'immerger. Un petit garçon, même âgé d'un jour, devient impur de l'impureté du <i>zav</i>, de la lèpre et du contact d'un mort ; il crée le lien de lévirat pour la veuve de son frère sans enfant ; il exempte sa mère veuve du lévirat ; il permet à sa mère israélite, divorcée d'un <i>cohen</i>, de continuer à manger la <i>terouma</i> ; il écarte de la <i>terouma</i> sa mère fille de <i>cohen</i> divorcée d'un Israélite, car il est inapte à manger la <i>terouma</i> ; il hérite de sa mère si elle est morte le jour de sa naissance et, s'il meurt, ses frères paternels héritent ; celui qui le tue est passible de mort (« celui qui frappe mortellement un homme », Lévitique 24:17) ; s'il meurt, son statut vis-à-vis de son père, de sa mère et de tous ses proches est celui d'un jeune marié complet, pour les lois du deuil.</p>
-      
-    </div>
-    <div class="texte-fr masque" id="txt-src">
-      <p><b>A baby girl,</b> even one who is <b>one day old,</b> who experiences an emission of blood, <b>becomes impure with</b> the impurity of <b>a menstruating woman.</b> A baby girl who is <b>ten days old</b> who experiences an emission of blood for three consecutive days after the conclusion of the seven days fit for menstruation <b>becomes impure with</b> the impurity of <b><i>ziva</i>,</b> and is therefore obligated to observe seven clean days before immersion. <b>A baby boy,</b> even one who is <b>one day old, becomes impure with</b> the impurity of <b><i>ziva</i>; and becomes impure with</b> the impurity of <b>leprous marks; and becomes impure with impurity</b> imparted by <b>a corpse; and he creates</b> a levirate bond requiring the widow of his childless brother <b>to</b> enter into <b>levirate marriage</b> with him; <b>and he exempts</b> his widowed mother <b>from the</b> obligation of <b>levirate marriage,</b> freeing her to marry anyone she chooses; <b>and he enables</b> his mother, an Israelite woman who is no longer married to his father, a priest, to continue <b>to partake of <i>teruma</i>; and he disqualifies</b> his mother, the daughter of a priest who is no longer married to his father, an Israelite man, <b>from</b> continuing to partake of <b><i>teruma</i>,</b> because the child is unfit to partake of <i>teruma</i>; <b>and he inherits</b> the estate of his mother if she died on the day of his birth; <b>and</b> if he dies, <b>he bequeaths</b> that inheritance to his paternal brothers; <b>and one who kills him is liable</b> for his murder, as it is written: “And he that smites any man mortally shall be put to death” (Leviticus 24:17), i.e., any man, including a child who is one day old; <b>and</b> if he dies, <b>his</b> status in relation <b>to his father and to his mother and to all his relatives,</b> in terms of the <i>halakhot</i> of mourning, is <b>like</b> that of <b>a full-fledged groom [<i>keḥatan shalem</i>],</b> whose death is deeply mourned.</p>
+  <div class="bloc-texte bil" id="daf-bil" data-mode="bi">
+  <div class="bloc-hd"><span>📜 Texte et traduction</span>
+    <span class="modes">
+      <button class="mode-btn on" data-m="bi" onclick="setMode('bi',this)">Hébreu + français</button>
+      <button class="mode-btn" data-m="fr" onclick="setMode('fr',this)">Français</button>
+      <button class="mode-btn" data-m="heb" onclick="setMode('heb',this)">עברית</button>
+      <button class="mode-btn" onclick="toggleNikud(this)">Sans voyelles</button>
+    </span></div>
+  <div class="seg-nav"><a href="#seg-1">1</a></div>
+  <div class="seg" id="seg-1">
+      <span class="seg-num">1</span>
+      <div class="texte-heb"><div class="heb-n"><p><strong><big>מַתְנִי'</big></strong> תִּנוֹקֶת בַּת יוֹם אֶחָד — מִטַּמְּאָה בְּנִדָּה. בַּת עֲשָׂרָה יָמִים — מִטַּמְּאָה בְּזִיבָה. תִּנוֹק בֶּן יוֹם אֶחָד — מִטַּמֵּא בְּזִיבָה, וּמִטַּמֵּא בִּנְגָעִים, וּמִטַּמֵּא בִּטְמֵא מֵת, וְזוֹקֵק לְיִבּוּם, וּפוֹטֵר מִן הַיִּבּוּם, וּמַאֲכִיל בִּתְרוּמָה, וּפוֹסֵל (אֶת) [מִן] הַתְּרוּמָה, וְנוֹחֵל וּמַנְחִיל, וְהַהוֹרְגוֹ חַיָּיב, וַהֲרֵי הוּא לְאָבִיו וּלְאִמּוֹ וּלְכׇל קְרוֹבָיו כְּחָתָן שָׁלֵם.</p></div><div class="heb-s"><p><strong><big>מתני'</big></strong> תנוקת בת יום אחד — מטמאה בנדה. בת עשרה ימים — מטמאה בזיבה. תנוק בן יום אחד — מטמא בזיבה, ומטמא בנגעים, ומטמא בטמא מת, וזוקק ליבום, ופוטר מן היבום, ומאכיל בתרומה, ופוסל (את) [מן] התרומה, ונוחל ומנחיל, וההורגו חייב, והרי הוא לאביו ולאמו ולכל קרוביו כחתן שלם.</p></div></div>
+      <div class="texte-fr"><p><b>MICHNA (5:3, 43b-44a).</b> Une petite fille d'un jour peut être impure comme <i>nidda</i> ; de dix jours, elle peut être impure comme <i>zava</i>. Un petit garçon d'un jour peut être impur comme <i>zav</i>, impur par les plaies, et impur par un mort. Il crée le lien du <i>yiboum</i>, et il dispense du <i>yiboum</i> ; il fait manger de la <i>terouma</i>, et il empêche de manger de la <i>terouma</i>. (44a) Il hérite, et il fait hériter. Celui qui le tue est coupable. Et il est, pour son père, pour sa mère et pour tous ses proches, comme un jeune marié accompli.</p></div>
       
     </div>
   </div>
-</div>
 </div>
 
 <div class="sec" id="s-t2">
-  <div class="explication-bloc"><p>Cette michna enseigne que <b>l'âge n'est pas un obstacle</b> : un enfant d'un jour est déjà une personne à part entière pour de nombreuses lois — l'impureté, le lévirat, la <i>terouma</i>, l'héritage, le meurtre et le deuil. Pour la petite fille, elle distingue la <i>nidda</i> (dès le premier jour) et la <i>zava</i> (à partir de dix jours, après trois jours consécutifs).</p>
+  <div class="explication-bloc"><p><b>Que vaut un enfant d'un jour ?</b> Il ne parle pas, il ne sait rien faire, il vient d'arriver. La michna répond par une longue liste : <b>il compte déjà en tout</b>.</p><ul><li><b>Les lois de pureté</b> le concernent, comme un adulte.</li><li><b>La famille :</b> sa naissance change la situation de sa mère. S'il est le fils d'un homme mort, la veuve n'a plus à épouser le frère de son mari (c'est le <i>yiboum</i>).</li><li><b>Les biens :</b> il hérite, et l'on hérite de lui.</li><li><b>La vie :</b> le tuer est un meurtre, comme pour toute personne.</li><li><b>L'amour :</b> si l'on perd cet enfant, le chagrin des siens est aussi grand que si un jeune marié mourait, avec toute sa vie devant lui.</li></ul><p>La liste commence par l'impureté et finit par le cœur des parents.</p>
 <table style="width:100%; border-collapse:collapse; margin:12px 0;">
-<tr><th style="background:var(--surface2, #eef3f9); padding:8px; border:1px solid var(--border,#e2e8f0);">Cas</th><th style="background:var(--surface2, #eef3f9); padding:8px; border:1px solid var(--border,#e2e8f0);">Règle</th></tr>
-<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Petite fille d'un jour avec écoulement de sang</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Impure de l'impureté de la <i>nidda</i></td></tr>
-<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Petite fille de dix jours, trois jours consécutifs après les sept jours</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Impure de l'impureté de la <i>zava</i> : sept jours purs avant l'immersion</td></tr>
-<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Petit garçon d'un jour</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Impur du <i>zav</i>, de la lèpre et du mort</td></tr>
-<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Lévirat</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Il crée le lien pour la veuve de son frère et exempte sa mère</td></tr>
-<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);"><i>Terouma</i> de la mère</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Il permet à la mère israélite de continuer à en manger, et l'écarte pour la fille de <i>cohen</i></td></tr>
-<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Héritage</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Il hérite de sa mère morte le jour de sa naissance</td></tr>
-<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Meurtre</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Celui qui le tue est passible de mort</td></tr>
-<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Deuil</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Comme pour un jeune marié complet</td></tr>
+<tr><th style="background:var(--surface2, #eef3f9); padding:8px; border:1px solid var(--border,#e2e8f0);">Domaine</th><th style="background:var(--surface2, #eef3f9); padding:8px; border:1px solid var(--border,#e2e8f0);">L'enfant d'un jour</th></tr>
+<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Pureté</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Concerné comme un adulte</td></tr>
+<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Famille</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Il change la situation de sa mère</td></tr>
+<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Héritage</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Il hérite et fait hériter</td></tr>
+<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Protection de la vie</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Entière</td></tr>
+<tr><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">Deuil</td><td style="padding:8px; border:1px solid var(--border,#e2e8f0);">« Comme un jeune marié »</td></tr>
 </table></div>
 </div>
 
 <div class="sec" id="s-t3">
-  <div class="explication-bloc"><p><b>Commentaire de la Guemara (43b).</b> La Guemara est ici au début de l'explication de la michna ; elle rappelle le verset du meurtre (Lévitique 24:17) qui inclut « tout homme », même âgé d'un jour. La michna fait partie d'une série de cas qui comparent le statut d'un enfant à celui d'un adulte.</p></div>
+  <div class="explication-bloc"><p><b>La Guemara (44a)</b> cherche un verset pour chaque mot de la liste. Pour la vie : « un homme qui frappe <b>toute</b> personne » (Lévitique 24:17). Pour le deuil, Rav Papa précise qu'il s'agit des règles des endeuillés.</p></div>
 </div>
 
 <div class="sec" id="s-t4">
   <div class="halakha-bloc">
     <div class="halakha-titre">⚖️ Loi pratique</div>
-    <p>Ces lois de pureté et d'impureté concernent surtout le Temple et le culte et ne s'appliquent pas telles quelles aujourd'hui ; les enseignements sur la valeur de l'enfant d'un jour (héritage, deuil, meurtre) gardent un grand intérêt moral et juridique. Pour toute situation concrète, il faut consulter un rabbin compétent.</p>
+    <p><b>Le deuil :</b> si l'on sait avec certitude que l'enfant est né à terme, on porte le deuil, même s'il n'a vécu qu'un jour. Dans le doute, la règle demande trente jours (<a href="../choulhan-aroukh/yd_374.html">Yoré Dé'a 374</a>). Mais l'absence de deuil officiel <b>n'enlève rien à la peine</b>. Les parents ont le droit de pleurer, de donner un nom et d'être entourés : un rabbin, un médecin ou une association peuvent les aider.</p><p><b>Un nouveau-né qui saigne</b> se montre à un médecin ou à une sage-femme, même si c'est souvent sans gravité.</p>
     
   </div>
 </div>

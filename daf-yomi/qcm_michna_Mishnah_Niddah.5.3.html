@@ -21,7 +21,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="author" content="Ton Coach Scolaire">
   <meta name="copyright" content="© 2025 Ton Coach Scolaire — Tous droits réservés">
-  <title>QCM d'évaluation — QCM Michna Niddah 5:3 | Ton Coach Scolaire</title>
+  <title>QCM d'évaluation — QCM Michna Nidda 5:3 | Ton Coach Scolaire</title>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <style>
     :root {
@@ -341,7 +341,7 @@ fetch('../pub.html').then(r => r.ok ? r.text() : '').then(html => {
   <div id="intro-zone">
     <div class="qcm-hero">
       <div class="qcm-badge">📝 QCM d'évaluation · Daf Yomi · Daf Yomi</div>
-      <h1>QCM Michna Niddah 5:3</h1>
+      <h1>QCM Michna Nidda 5:3</h1>
       <p>Teste ta compréhension du texte étudié : prends le temps de réfléchir à chaque question, en t'appuyant sur la Michna, la Guemara et leurs commentaires.</p>
     </div>
 
@@ -398,18 +398,18 @@ fetch('../pub.html').then(r => r.ok ? r.text() : '').then(html => {
 // DONNÉES PUBLIQUES DU QCM (questions + options, SANS les réponses)
 // ============================================================
 const QCM_REF = "QCM-MICHNA-NIDDAH-5-3";
-const QCM_TITRE = "QCM Michna Niddah 5:3";
+const QCM_TITRE = "QCM Michna Nidda 5:3";
 
-const notions = {"A": "Petite fille : nidda et zava", "B": "Petit garçon : lois d'impureté, de famille et de deuil"};
+const notions = {"A": "La liste", "B": "La valeur d'une vie"};
 
-const questions = [{"numero":1,"notion":"A","enonce":"À partir de quel âge la petite fille peut-elle être impure de la <i>nidda</i> (michna 5:3) ?","options":["Dès trois ans","Dès l'âge d'un jour","Dès douze ans","Dès dix ans"],"points":2},{"numero":2,"notion":"A","enonce":"Quand la petite fille devient-elle impure de la <i>zava</i> (michna 5:3) ?","options":["À trois ans","À un jour","À dix jours, après trois jours consécutifs d'écoulement","À un an"],"points":2},{"numero":3,"notion":"A","enonce":"Combien de jours purs doit-elle compter avant de s'immerger (michna 5:3) ?","options":["Un","Quarante","Trois","Sept"],"points":2},{"numero":4,"notion":"B","enonce":"Un petit garçon d'un jour peut-il être impur du contact d'un mort (michna 5:3) ?","options":["Seulement après un an","Oui","Seulement après un mois","Non"],"points":2},{"numero":5,"notion":"B","enonce":"Que crée le petit garçon d'un jour pour la veuve de son frère (michna 5:3) ?","options":["Le lien de lévirat","Rien","Un divorce","Une dette"],"points":2},{"numero":6,"notion":"B","enonce":"Quel verset fonde que celui qui tue un enfant d'un jour est passible de mort (michna 5:3) ?","options":["« Celui qui frappe mortellement un homme » (Lévitique 24:17)","« Un homme »","« Tu ne voleras pas »","« Tu aimeras ton prochain »"],"points":2},{"numero":7,"notion":"B","enonce":"Pour le deuil, à quoi est comparé l'enfant d'un jour mort (michna 5:3) ?","options":["À un vieillard","À un étranger","À un animal","À un jeune marié complet"],"points":2},{"numero":8,"notion":"B","enonce":"De qui hérite un enfant d'un jour (michna 5:3) ?","options":["De personne","De sa mère, si elle est morte le jour de sa naissance","Seulement de son père","De tous"],"points":2}];
+const questions = [{"numero":1,"notion":"A","enonce":"De quel âge est l'enfant dont parle la michna ?","options":["Un an","Treize ans","Un jour","Trois mois"],"points":1},{"numero":2,"notion":"A","enonce":"Peut-il hériter ?","options":["Oui","Seulement d'un livre","À vingt ans","Non"],"points":1},{"numero":3,"notion":"A","enonce":"Que change sa naissance pour une veuve ?","options":["Elle perd son nom","Elle n'a plus à épouser le frère de son mari","Rien","Elle doit partir"],"points":1},{"numero":4,"notion":"A","enonce":"Les lois de pureté le concernent-elles ?","options":["Seulement la nuit","Non","Oui, comme un adulte","Seulement les fêtes"],"points":1},{"numero":5,"notion":"B","enonce":"Que dit la michna de celui qui le tue ?","options":["Il est coupable, comme pour toute personne","Rien","Il paie une amende","Il doit partir un an"],"points":1},{"numero":6,"notion":"B","enonce":"À qui l'enfant est-il comparé pour ses proches ?","options":["À un maître","À un étranger","À un roi","À un jeune marié"],"points":1},{"numero":7,"notion":"B","enonce":"Que veut dire cette comparaison ?","options":["Le perdre est un immense chagrin","Il est déjà grand","Il doit se marier","On danse"],"points":1},{"numero":8,"notion":"B","enonce":"Quelle idée résume la michna ?","options":["Seuls les adultes comptent","Tout dépend de la richesse","Un enfant d'un jour compte en tout","Il faut attendre pour compter"],"points":1}];
 
 // ============================================================
 // RÉPONSES ENCODÉES (XOR + base64, clé = référence du QCM)
 // Ce n'est PAS une sécurité forte : ça dissuade la lecture directe du code,
 // mais un décodage reste possible pour qui écrit quelques lignes de JS.
 // ============================================================
-const REPONSES_ENCODEES = "Chh8cGEScRViGh4TZR91HGR2BXAfCnMQARZ6HmQVcHAT";
+const REPONSES_ENCODEES = "Chh/cGEScxViGhwTZR92HGR2BXAfCnAQARZ5HmQVc3AT";
 
 function xorDecode(encoded, key) {
   const raw = atob(encoded);
