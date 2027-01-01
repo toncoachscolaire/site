@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<!-- seo:debut -->
+<meta name="description" content="Talmud, Nidda 18 – Quand une majorité vaut une certitude : texte en hébreu et en français passage par passage, Rachi et Tossafot, explication, halakha et QCM.">
+<link rel="canonical" href="https://toncoachscolaire.fr/daf-yomi/guemara_Niddah.18.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Ton Coach Scolaire">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Talmud, Nidda 18 – Quand une majorité vaut une certitude">
+<meta property="og:description" content="Talmud, Nidda 18 – Quand une majorité vaut une certitude : texte en hébreu et en français passage par passage, Rachi et Tossafot, explication, halakha et QCM.">
+<meta property="og:url" content="https://toncoachscolaire.fr/daf-yomi/guemara_Niddah.18.html">
+<meta property="og:image" content="https://toncoachscolaire.fr/og-etudes.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="../favicon.png">
+<meta name="theme-color" content="#58CC02">
+<!-- seo:fin -->
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quand une majorité vaut une certitude — Ton Coach Scolaire</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Frank+Ruhl+Libre:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+
+:root{
+  --primaire:#0f766e; --primaire-clair:#f0fdfa; --texte-primaire:#134e4a;
+  --secondaire:#b45309; --secondaire-clair:#fff7ed;
+  --ink:#0f172a; --ink2:#475569; --card:#fff; --surface2:#f8fafc;
+  --shadow-card:0 1px 3px rgba(0,0,0,.08);
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:'Plus Jakarta Sans',sans-serif;background:#f8fafc;color:var(--ink)}
+header{background:linear-gradient(135deg,#020617 0%,#0c1445 50%,#0f766e 100%);padding:28px 16px;color:#fff}
+.hi{max-width:980px;margin:auto}
+.hi img{height:40px;margin-bottom:10px}
+.hbdg{display:inline-block;background:rgba(255,255,255,.15);padding:4px 12px;border-radius:20px;font-size:.72rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;margin-bottom:10px}
+.hi h1{margin:6px 0;font-size:1.6rem;font-weight:800}
+.hi p{margin:0;opacity:.85;font-size:.95rem}
+.ref-heb{font-family:'Frank Ruhl Libre','Times New Roman',serif;direction:rtl;font-size:1.1rem;opacity:.9;margin-top:6px}
+
+.tw{background:#fff;border-bottom:1px solid #e2e8f0;position:sticky;top:0;z-index:10}
+.tabs{max-width:980px;margin:auto;display:flex;gap:4px;padding:8px 16px;overflow-x:auto}
+.tab{border:none;background:transparent;padding:10px 16px;border-radius:10px;font-weight:700;font-size:.88rem;cursor:pointer;color:var(--ink2);white-space:nowrap}
+.tab.active{background:var(--primaire-clair);color:var(--texte-primaire)}
+
+main{max-width:980px;margin:auto;padding:20px 16px 40px}
+.sec{display:none}
+.sec.active{display:block}
+
+.bloc-texte{background:var(--card);border-radius:16px;box-shadow:var(--shadow-card);overflow:hidden;margin-bottom:16px}
+.bloc-hd{padding:14px 18px;background:var(--primaire-clair);color:var(--texte-primaire);font-weight:800;font-size:.9rem;display:flex;justify-content:space-between;align-items:center}
+.toggle-btn{background:#fff;border:1px solid var(--primaire);color:var(--primaire);border-radius:20px;padding:5px 14px;font-size:.75rem;font-weight:700;cursor:pointer}
+.bloc-corps{padding:18px}
+.texte-heb{font-family:'Frank Ruhl Libre','Times New Roman',serif;direction:rtl;text-align:right;font-size:1.25rem;line-height:1.9;color:var(--ink)}
+.texte-heb p, .texte-fr p{margin:0 0 14px}
+.texte-heb p:last-child, .texte-fr p:last-child{margin-bottom:0}
+.texte-fr{font-size:1rem;line-height:1.75;color:var(--ink);margin-top:14px;padding-top:14px;border-top:1px dashed #e2e8f0}
+.texte-fr.masque, .texte-heb.masque{display:none}
+.langue-note{font-size:.72rem;color:var(--ink2);font-style:italic;margin-top:8px}
+.note-appel{color:var(--primaire);font-weight:700;cursor:default;font-size:.7em}
+.notes-bloc{margin-top:18px;padding-top:14px;border-top:1px solid #e2e8f0}
+.notes-titre{font-size:.72rem;font-weight:800;text-transform:uppercase;letter-spacing:.05em;color:var(--ink2);margin-bottom:8px}
+.notes-liste{margin:0;padding-left:20px;font-size:.85rem;color:var(--ink2);line-height:1.6}
+.notes-liste li{margin-bottom:6px}
+.note-num{font-weight:700;color:var(--primaire)}
+
+.commentaire{background:var(--card);border-radius:14px;box-shadow:var(--shadow-card);padding:16px 18px;margin-bottom:14px;border-left:4px solid var(--secondaire)}
+.commentaire-auteur{font-weight:800;color:var(--secondaire);font-size:.85rem;margin-bottom:8px}
+
+.halakha-bloc{background:var(--secondaire-clair);border-radius:16px;padding:20px;box-shadow:var(--shadow-card)}
+.halakha-titre{font-weight:800;color:var(--secondaire);font-size:.85rem;text-transform:uppercase;letter-spacing:.05em;margin-bottom:10px}
+.halakha-source{font-size:.82rem;color:var(--ink2);margin-top:12px;font-style:italic}
+
+.explication-bloc{background:var(--card);border-radius:16px;box-shadow:var(--shadow-card);padding:20px}
+.explication-bloc p{margin:0 0 14px;line-height:1.75;font-size:.98rem}
+.explication-bloc p:last-child{margin-bottom:0}
+.explication-bloc ul{margin:0 0 14px;padding-left:22px;line-height:1.7}
+.explication-bloc b{color:var(--texte-primaire)}
+.explication-bloc h4{font-size:.92rem;font-weight:800;color:var(--secondaire);margin:20px 0 10px;padding-top:14px;border-top:1px solid #e2e8f0}
+.explication-bloc h4:first-child{margin-top:0;padding-top:0;border-top:none}
+.explication-bloc table{font-family:'Plus Jakarta Sans',sans-serif}
+.commentaires-sources{margin-top:16px;padding-top:12px;border-top:1px dashed #e2e8f0;font-size:.75rem;color:var(--ink2);font-style:italic}
+
+.vide{color:var(--ink2);font-style:italic;font-size:.9rem;padding:20px;text-align:center}
+
+footer{text-align:center;padding:24px 16px;font-size:.82rem;color:var(--ink2)}
+footer a{color:var(--primaire)}
+.fc{margin-top:10px;font-size:.75rem}
+
+@media(max-width:600px){.hi h1{font-size:1.3rem}.texte-heb{font-size:1.1rem}}
+
+.hnav{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.hbtn{display:inline-block;background:rgba(255,255,255,.16);color:#fff;text-decoration:none;font-weight:700;font-size:.82rem;padding:8px 14px;border-radius:12px;border:1px solid rgba(255,255,255,.25)}
+.hbtn:hover{background:rgba(255,255,255,.28)}
+.hbtn.qcm{background:#fff;color:var(--texte-primaire);border-color:#fff}
+.modes{display:flex;gap:6px;flex-wrap:wrap}
+.mode-btn{background:#fff;border:1px solid var(--primaire);color:var(--primaire);border-radius:20px;padding:5px 14px;font-size:.75rem;font-weight:700;cursor:pointer;font-family:inherit}
+.mode-btn.on{background:var(--primaire);color:#fff}
+.seg-nav{display:flex;gap:6px;flex-wrap:wrap;padding:12px 18px;border-bottom:1px solid #eef2f7;background:#fff}
+.seg-nav a{min-width:30px;text-align:center;text-decoration:none;font-size:.75rem;font-weight:700;color:var(--ink2);background:var(--surface2);border-radius:8px;padding:4px 6px}
+.seg-nav a:hover{background:var(--primaire-clair);color:var(--texte-primaire)}
+.seg{padding:18px;border-bottom:1px solid #eef2f7;scroll-margin-top:64px}
+.seg:last-child{border-bottom:none}
+.seg-num{display:inline-block;background:var(--primaire);color:#fff;font-weight:800;font-size:.72rem;border-radius:8px;padding:3px 10px;margin-bottom:10px;letter-spacing:.03em}
+.seg .texte-fr{margin-top:12px;padding-top:12px}
+.bil[data-mode="fr"] .seg>.texte-heb{display:none}
+.bil[data-mode="fr"] .seg>.texte-fr{margin-top:0;padding-top:0;border-top:none}
+.bil[data-mode="heb"] .seg>.texte-fr{display:none}
+.bil .heb-s{display:none}
+.bil.sans-nikud .heb-n{display:none}
+.bil.sans-nikud .heb-s{display:block}
+.rcom{margin-top:12px;border:1px solid #e2e8f0;border-radius:12px;background:var(--surface2);overflow:hidden}
+.rcom>summary{cursor:pointer;padding:10px 14px;font-weight:700;font-size:.84rem;color:var(--secondaire);list-style:none;display:flex;justify-content:space-between;gap:8px}
+.rcom>summary::-webkit-details-marker{display:none}
+.rcom>summary::after{content:"▾";color:var(--ink2)}
+.rcom[open]>summary::after{content:"▴"}
+.rcom[open]>summary{border-bottom:1px solid #e2e8f0}
+.rnote{padding:10px 14px;border-bottom:1px dashed #e2e8f0;background:#fff;font-family:'Frank Ruhl Libre','Times New Roman',serif;direction:rtl;text-align:right;font-size:1.02rem;line-height:1.8}
+.rnote:last-child{border-bottom:none}
+.page-a-b{padding:8px 18px;background:var(--secondaire-clair);color:var(--secondaire);font-weight:800;font-size:.8rem;letter-spacing:.04em}
+@media(max-width:600px){.seg{padding:14px}}
+
+.ad-banner{display:block;max-width:900px;margin:18px auto 0;padding:0 16px;text-decoration:none}
+.ad-banner-inner{display:flex;align-items:center;gap:14px;background:var(--card);border-radius:18px;padding:14px 18px;box-shadow:var(--shadow-card);transition:transform .15s}
+.ad-banner:hover .ad-banner-inner{transform:translateY(-2px)}
+.ad-banner-tag{flex-shrink:0;font-size:.62rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--ink2);background:var(--surface2);border-radius:20px;padding:3px 10px}
+.ad-banner-icon{flex-shrink:0;width:46px;height:46px;object-fit:contain;background:var(--surface2);border-radius:12px;padding:4px}
+.ad-banner-text{flex:1;min-width:0}
+.ad-banner-title{font-size:.96rem;font-weight:800;color:var(--ink);margin-bottom:2px}
+.ad-banner-sub{font-size:.83rem;color:var(--ink2);font-weight:500}
+.ad-banner-cta{flex-shrink:0;font-size:.8rem;font-weight:800;color:var(--ink);background:#ffd166;padding:8px 16px;border-radius:12px;white-space:nowrap}
+@media(max-width:560px){.ad-banner-sub{display:none}.ad-banner-tag{display:none}}
+
+</style>
+<script>
+
+function showTab(id){
+  document.querySelectorAll('.sec').forEach(s=>s.classList.remove('active'));
+  document.querySelectorAll('.tab').forEach(t=>t.classList.remove('active'));
+  document.getElementById('s-'+id).classList.add('active');
+  document.getElementById('tab-'+id).classList.add('active');
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+function toggleLangue(blocId, langueAffichee){
+  const heb = document.getElementById(blocId+'-heb');
+  const fr = document.getElementById(blocId+'-fr');
+  const src = document.getElementById(blocId+'-src');
+  [heb, fr, src].forEach(el => { if(el) el.classList.add('masque'); });
+  if(langueAffichee==='heb'){ heb.classList.remove('masque'); }
+  else if(langueAffichee==='fr'){ fr.classList.remove('masque'); }
+  else if(langueAffichee==='src' && src){ src.classList.remove('masque'); }
+}
+
+function setMode(m,btn){
+  var b=document.getElementById('daf-bil'); if(!b) return;
+  b.setAttribute('data-mode',m);
+  document.querySelectorAll('.mode-btn[data-m]').forEach(function(x){x.classList.toggle('on',x===btn)});
+}
+function toggleNikud(btn){
+  var b=document.getElementById('daf-bil'); if(!b) return;
+  btn.classList.toggle('on',b.classList.toggle('sans-nikud'));
+}
+window.onload=()=>showTab('t1');
+
+</script>
+</head>
+<body>
+
+<header>
+  <div class="hi">
+    <a href="index.html" style="display:inline-flex;" title="Retour à l'accueil Daf Yomi">
+      <img src="../TonCoachScolaire.png" alt="Ton Coach Scolaire" onerror="this.style.display='none'">
+    </a>
+    <div class="hbdg">Niddah · Guemara</div>
+    <h1>Quand une majorité vaut une certitude</h1>
+    <p>Daf 18</p>
+    <div class="hnav"><a class="hbtn" href="guemara_Niddah.17.html">← Daf 17</a><a class="hbtn qcm" href="qcm_guemara_Niddah.18.html">📝 Faire le QCM</a><a class="hbtn" href="index.html">☰ Tous les dapim</a><a class="hbtn" href="guemara_Niddah.21.html">Daf 21 →</a></div>
+  </div>
+</header>
+
+<div id="pub-zone" style="min-height:0;"></div>
+<script>
+fetch('../pub.html').then(r => r.ok ? r.text() : '').then(html => {
+  document.getElementById('pub-zone').innerHTML = html;
+}).catch(() => {});
+</script>
+
+<div class="tw">
+  <div class="tabs">
+    <button class="tab active" id="tab-t1" onclick="showTab('t1')">📜 Texte</button>
+    <button class="tab" id="tab-t2" onclick="showTab('t2')">💡 Explication</button>
+    <button class="tab" id="tab-t3" onclick="showTab('t3')">💬 Commentaires</button>
+    <button class="tab" id="tab-t4" onclick="showTab('t4')">⚖️ Halakha</button>
+  </div>
+</div>
+
+<main>
+
+<div class="sec active" id="s-t1">
+  <div class="bloc-texte bil" id="daf-bil" data-mode="bi">
+  <div class="bloc-hd"><span>📜 Texte et traduction</span>
+    <span class="modes">
+      <button class="mode-btn on" data-m="bi" onclick="setMode('bi',this)">Hébreu + français</button>
+      <button class="mode-btn" data-m="fr" onclick="setMode('fr',this)">Français</button>
+      <button class="mode-btn" data-m="heb" onclick="setMode('heb',this)">עברית</button>
+      <button class="mode-btn" onclick="toggleNikud(this)">Sans voyelles</button>
+    </span></div>
+  <div class="seg-nav"><a href="#seg-1">1</a><a href="#seg-2">2</a><a href="#seg-3">3</a><a href="#seg-4">4</a><a href="#seg-5">5</a><a href="#seg-6">6</a><a href="#seg-7">7</a><a href="#seg-8">8</a><a href="#seg-9">9</a><a href="#seg-10">10</a><a href="#seg-11">11</a><a href="#seg-12">12</a><a href="#seg-13">13</a><a href="#seg-14">14</a><a href="#seg-15">15</a><a href="#seg-16">16</a><a href="#seg-17">17</a><a href="#seg-18">18</a><a href="#seg-19">19</a><a href="#seg-20">20</a><a href="#seg-21">21</a><a href="#seg-22">22</a><a href="#seg-23">23</a><a href="#seg-24">24</a><a href="#seg-25">25</a><a href="#seg-26">26</a><a href="#seg-27">27</a><a href="#seg-28">28</a><a href="#seg-29">29</a><a href="#seg-30">30</a></div>
+  <div class="page-a-b">Amoud a</div><div class="seg" id="seg-1">
+      <span class="seg-num">1</span>
+      <div class="texte-heb"><div class="heb-n"><p>וּפְלִיגָא דְּרַב קַטִּינָא.</p></div><div class="heb-s"><p>ופליגא דרב קטינא.</p></div></div>
+      <div class="texte-fr"><p>et s'oppose à Rav Ketina.</p></div>
+      <details class="rcom"><summary>📚 Rachi sur ce passage (1)</summary><div class="rnote">ופליגא דרב קטינא - אהך לישנא דאביי דהא להאי לישנא ליכא טומאת ספק דכיון דתלי טעמא בחזקה לא שנא גג לא שנא קרקע מן הלול ולפנים טמא ודאי מן הלול ולחוץ טהור ודאי:</div></details>
+    </div><div class="seg" id="seg-2">
+      <span class="seg-num">2</span>
+      <div class="texte-heb"><div class="heb-n"><p>לְרַב הוּנָא, לָא פְּלִיגִי — כָּאן מִן הַלּוּל וְלִפְנִים, כָּאן מִן הַלּוּל וְלַחוּץ.</p></div><div class="heb-s"><p>לרב הונא, לא פליגי — כאן מן הלול ולפנים, כאן מן הלול ולחוץ.</p></div></div>
+      <div class="texte-fr"><p>Selon Rav Houna, ils ne discutent pas : ici, de l'ouverture vers l'intérieur ; là, de l'ouverture vers l'extérieur.</p></div>
+      <details class="rcom"><summary>📚 Rachi sur ce passage (4)</summary><div class="rnote">לרב הונא - דאמר ליה לבריה מן הלול ולפנים ודאי מן הלול ולחוץ ספקא:</div><div class="rnote">לא פליגי - לא דר' חייא ולא דרב קטינא עליה ואהדדי נמי לא פליגי:</div><div class="rnote">כאן מן הלול ולפנים - דר' חייא:</div><div class="rnote">כאן מן הלול ולחוץ - דרב קטינא:</div></details>
+    </div><div class="seg" id="seg-3">
+      <span class="seg-num">3</span>
+      <div class="texte-heb"><div class="heb-n"><p>אֶלָּא לְרָמֵי בַּר שְׁמוּאֵל וּלְרַב יִצְחָק בְּרֵיהּ דְּרַב יְהוּדָה, דְּאָמְרִי: מִן הַלּוּל וְלַחוּץ — סְפֵקוֹ טָהוֹר, מִן הַלּוּל וְלִפְנִים — סְפֵקוֹ טָמֵא, הָנֵי בְּמַאי מִתּוֹקְמָא? מִן הַלּוּל וְלִפְנִים.</p></div><div class="heb-s"><p>אלא לרמי בר שמואל ולרב יצחק בריה דרב יהודה, דאמרי: מן הלול ולחוץ — ספקו טהור, מן הלול ולפנים — ספקו טמא, הני במאי מתוקמא? מן הלול ולפנים.</p></div></div>
+      <div class="texte-fr"><p>Mais selon Rami bar Chmouel et Rav Yits'hak fils de Rav Yehouda, qui disent : vers l'extérieur, son doute est pur, et vers l'intérieur, son doute est impur, de quel cas parlent ces deux maîtres ? De l'ouverture vers l'intérieur.</p></div>
+      <details class="rcom"><summary>📚 Rachi sur ce passage (1)</summary><div class="rnote">אלא לרמי בר שמואל ולרב יצחק - דאמרי מן הלול ולחוץ ספק טהור - על כרחך הני מתני' דר' חייא ודרב קטינא במאי מיתוקמי במן הלול ולפנים דהא מן הלול ולחוץ אפילו ספקא ליכא דהא טהור קאמרינן ודרב קטינא קיימא כוותייהו אלא רבי חייא דאמר טומאה ודאית לימא פליגא עלייהו דלדידהו ליכא טומאה ודאית: </div></details>
+    </div><div class="seg" id="seg-4">
+      <span class="seg-num">4</span>
+      <div class="texte-heb"><div class="heb-n"><p>לֵימָא פְּלִיגָא דְּרַבִּי חִיָּיא!</p></div><div class="heb-s"><p>לימא פליגא דרבי חייא!</p></div></div>
+      <div class="texte-fr"><p>Dirons-nous qu'ils s'opposent à Rabbi ‘Hiya ?</p></div>
+      
+    </div><div class="seg" id="seg-5">
+      <span class="seg-num">5</span>
+      <div class="texte-heb"><div class="heb-n"><p>לָא קַשְׁיָא, כָּאן — כְּשֶׁנִּמְצָא בַּקַּרְקַע פְּרוֹזְדוֹר, וְכָאן — שֶׁנִּמְצָא בְּגַג פְּרוֹזְדוֹר.</p></div><div class="heb-s"><p>לא קשיא, כאן — כשנמצא בקרקע פרוזדור, וכאן — שנמצא בגג פרוזדור.</p></div></div>
+      <div class="texte-fr"><p>Ce n'est pas une difficulté : ici, on l'a trouvé sur le sol du couloir ; là, on l'a trouvé au plafond du couloir.</p></div>
+      <details class="rcom"><summary>📚 Rachi sur ce passage (1)</summary><div class="rnote">ומשנינן לא פליגי הא דרבי חייא דאמר ודאי במן הלול ולפנים בקרקע פרוזדור דהיינו כדרך יציאתו מן החדר ודרמי ורב יצחק דאמרי ספק טמא בגג פרוזדור שקרוב לעלייה ולעולם בתר חזקה אזלי ומודו בקרקע פרוזדור במתני' וכדרבי חייא אבל בגגו במן הלול ולפנים על כרחך יצא זה ממנהג הילוכו דהבא מן החדר היה לו לימצא בקרקע פרוזדור שהחדר נמוך ושוה לפרוזדור ואם מן העלייה בא הוה לו לימצא מן הלול ולחוץ הלכך איכא למיתליה בתרי ספיקי דילמא מעלייה אתא לפרוזדור ואזדקרה או מחדר אתא לפרוזדור וע"י שנזדקרה עלה הדם מלמטה למעלה כיון דרמי ורב יצחק לא יהבי טעמא למילתייהו איכא לאוקמי בשינוי אבל לאביי ללישנא דבתר חששא ליכא לשנויי הכי ופליג דר' חייא עליה דכיון דאביי תלי טעמא בחששא וכל היכא דאיכא למיחש להאי ולהאי משוי ליה ספק אפילו בקרקע פרוזדור איכא לספוקי בחדר ולעלייה הילכך דרבי חייא פליג עליה:</div></details><details class="rcom"><summary>🔍 Tossafot sur ce passage (1)</summary><div class="rnote">כאן שנמצא בקרקע פרוזדור. פ"ה דלעיל אלישנא דבתר חששא אזלינן דקאמר דפליגא דר' חייא לא מצי לשנויי הכי דכיון דתלי אביי טעמא בחששא איכא למיחש אפילו בקרקע פרוזדור לדם עלייה וקשה לפירושו דנמצא על שלה או על שלו אמאי חייבין בקרבן מי עדיף מנמצא מן הלול ולפנים דלא הויא אלא ספק אפי' בקרקע פרוזדור ונראה לפרש דלאביי ליכא לאוקמי דר' חייא בקרקע פרוזדור דכיון דאפי' מן הלול ולחוץ דבא מן העלייה כדרכו וקרוב חייש לדם המקור אם כן מן הלול ולפנים בקרקע פרוזדור מילתא דפשיטא היא דמן החדר אתא ולא הוה צריך רבי חייא לאשמועינן:</div></details>
+    </div><div class="seg" id="seg-6">
+      <span class="seg-num">6</span>
+      <div class="texte-heb"><div class="heb-n"><p>אָמַר רַבִּי יוֹחָנָן: בִּשְׁלֹשָׁה מְקוֹמוֹת הָלְכוּ בּוֹ חֲכָמִים אַחַר הָרוֹב, וַעֲשָׂאוּם כְּוַדַּאי: מָקוֹר, שִׁלְיָא, חֲתִיכָה. מָקוֹר — הָא דַּאֲמַרַן;</p></div><div class="heb-s"><p>אמר רבי יוחנן: בשלשה מקומות הלכו בו חכמים אחר הרוב, ועשאום כודאי: מקור, שליא, חתיכה. מקור — הא דאמרן;</p></div></div>
+      <div class="texte-fr"><p>Rabbi Yo'hanan a dit : en trois endroits, les Sages ont suivi la majorité et l'ont traitée comme une certitude : la source, le placenta et le membre formé. La source : c'est ce que nous venons de dire.</p></div>
+      <details class="rcom"><summary>📚 Rachi sur ce passage (2)</summary><div class="rnote">ועשאום כודאי - משום דאזלינן בתר רובא:</div><div class="rnote">הא דאמרינן - במתניתין שחזקתו לא בא אלא מן המקור וכדתני רבי חייא אלמא כיון דרוב דמים התם שכיחי מחזקינן ליה מן המקור:</div></details>
+    </div><div class="seg" id="seg-7">
+      <span class="seg-num">7</span>
+      <div class="texte-heb"><div class="heb-n"><p>שִׁלְיָא — דִּתְנַן: שִׁלְיָא בְּבַיִת, הַבַּיִת טָמֵא, וְלֹא שֶׁהַשִּׁלְיָא וָלָד, אֶלָּא שֶׁאֵין שִׁלְיָא בְּלֹא וָלָד. רַבִּי שִׁמְעוֹן אוֹמֵר: נִמּוֹק הַוָּלָד עַד שֶׁלֹּא יָצָא;</p></div><div class="heb-s"><p>שליא — דתנן: שליא בבית, הבית טמא, ולא שהשליא ולד, אלא שאין שליא בלא ולד. רבי שמעון אומר: נמוק הולד עד שלא יצא;</p></div></div>
+      <div class="texte-fr"><p>Le placenta : car nous avons appris : un placenta est dans la maison, la maison est impure ; non que le placenta soit un enfant, mais il n'y a pas de placenta sans enfant. Rabbi Chimon dit : l'enfant s'est dissous avant de sortir.</p></div>
+      <details class="rcom"><summary>📚 Rachi sur ce passage (3)</summary><div class="rnote">הבית טמא - אף אם אין ולד נראה הבית טמא משום אהל המת:</div><div class="rnote">שאין שליא בלא ולד - ושורפין עליה את התרומה. אלמא כיון דרוב שליות אינן בלא ולד מחזקינן לה בטומאה ודאית:</div><div class="rnote">נימוק הולד - ונעשה דם ונתערב בדם הלידה ובטל ברוב והכי מפרש טעמא לקמן בפ' המפלת (נדה דף כז:):</div></details><details class="rcom"><summary>🔍 Tossafot sur ce passage (1)</summary><div class="rnote">שליא בבית כו'. פ"ה דרוב שליות יש להם ולד וקשה דתנן בפ' בהמה המקשה (חולין דף עז.) שליא שיצתה מקצתה אסורה באכילה ואי יש שליא בלא ולד הוה לן למשרי משום דסמוך מיעוטא דאין בה ולד לפלגא שלא יצא רוב הולד וה"ל מחצה שיש בה רוב ולד מיעוטא דסתם שליא שיצתה מקצתה ויש בה ולד מחצה יש בהן רוב ולד ומחצה אין בהן רוב ולד כדמוכח בפ"ק דב"ק (דף יא.) וכה"ג אמר התם סמוך מיעוטא דנדמה למחצה דנקבות וכן בפ"ק דבכורות (דף כ:) סמוך מיעוטא דמפילות למחצה דנקבות ויש לישב פ"ה דהתם מיירי בשליא שיצתה מקצתה ונמצא ולד תוך השליא ונראה לפרש דאין שליא כלל בלא ולד אך מיעוטא נימוק ורובן אין נימוקים עד שיצא לבית החיצון כדאמר בפ' המפלת (לקמן נדה כז.) וא"ת ואמאי לא מייתי הכא מרישא דתנן בהמפלת (שם דף כד:) המפלת סנדל או שליא תשב לזכר ולנקבה אלמא דרובן אין נימוקין קודם יציאה וי"ל דאפי' נמוקין מצינן למימר דטמאה לידה דקאמר קרא אשה כי תזריע אפי' לא ילדה אלא כעין שהזריעה אמו טמאה לידה ואע"ג דההיא דרשא כרבי שמעון בריש יוצא דופן (לקמן נדה דף מ.) ורבנן דרשו לה עד שתלד ממקום שמזריע י"ל דתרתי ש"מ א"נ י"ל מרישא לא מייתי דהו"א דטעמא דרבנן משום שאין שום שליא בלא ולד ואין שום ולד נימוק אפילו מיעוט לכך מייתי סיפא דאמר ר' שמעון נימוק הולד אע"פ שלא יצא וכיון דסבר רבי שמעון דרובן נימוקין ולרבנן אינם נימוקין אלא מיעוטן דאין סברא לומר דלר"ש רובן נימוקין ולרבנן אפילו מיעוטן אין נימוקין וקצת נראה דאדרבה ארישא סמיך וסיפא לא מייתי אלא משום דמינה מוכיח דטעמא דרבנן משום רובא כדפרישית דאי משליא בבית גופה מייתי מאי איריא משום רוב אפי' מחצה על מחצה שורפין דהוה ליה ספק טומאה ברה"י דטמא:</div></details>
+    </div><div class="seg" id="seg-8">
+      <span class="seg-num">8</span>
+      <div class="texte-heb"><div class="heb-n"><p>חֲתִיכָה — דִּתְנַן: הַמַּפֶּלֶת יָד חֲתוּכָה וְרֶגֶל חֲתוּכָה, אִמּוֹ טְמֵאָה לֵידָה, וְאֵין חוֹשְׁשִׁין שֶׁמָּא מִגּוּף אָטוּם בָּאת.</p></div><div class="heb-s"><p>חתיכה — דתנן: המפלת יד חתוכה ורגל חתוכה, אמו טמאה לידה, ואין חוששין שמא מגוף אטום באת.</p></div></div>
+      <div class="texte-fr"><p>Le membre formé : car nous avons appris : une femme a fait une fausse couche, et l'on a trouvé une main formée ou un pied formé : la mère a l'impureté de la naissance, et l'on ne craint pas que cela vienne d'un corps sans forme.</p></div>
+      <details class="rcom"><summary>📚 Rachi sur ce passage (3)</summary><div class="rnote">יד חתוכה - מחותכת בצורתה בחיתוך אצבעות:</div><div class="rnote">אמו טמאה לידה - ותשב חומר זכר לימי טוהר וחומר נקבה לענין טומאה דמחזקינן לה בלידה ודאית ליתן לה ימי טומאה וימי טהרה דאמרינן הלך אחר הרוב ורוב נשים ולד מעליא ילדן אלא שנימוק:</div><div class="rnote">ואין חוששין - לומר לא יהיו לה ימי טוהר שמא אינו ולד דדילמא מגוף אטום הוא בא וקיימא לן בהמפלת (לקמן נדה דף כד.) דאינו ולד והיינו כודאי מדיהבינן לה ימי טוהר הואיל ורוב נשים לאו גוף אטום ילדן:</div></details><details class="rcom"><summary>🔍 Tossafot sur ce passage (1)</summary><div class="rnote">המפלת יד חתוכה. הא דלא מייתי מתני' דהמפלת (לקמן נדה דף כח.) המפלת ואין ידוע מהו ובהמפלת חתיכה מיירי כדמוכח התם בגמרא (דשליא בבית) משום דהכא מפרש בהדיא אין חוששין שמא מגוף אטום באה דמשמע דהוי מטעם דהולכים בתר רובא:</div></details>
+    </div><div class="seg" id="seg-9">
+      <span class="seg-num">9</span>
+      <div class="texte-heb"><div class="heb-n"><p>וְתוּ לֵיכָּא? וְהָאִיכָּא תֵּשַׁע חֲנוּיוֹת!</p></div><div class="heb-s"><p>ותו ליכא? והאיכא תשע חנויות!</p></div></div>
+      <div class="texte-fr"><p>Et n'y en a-t-il pas d'autres ? Il y a pourtant les neuf boutiques !</p></div>
+      <details class="rcom"><summary>🔍 Tossafot sur ce passage (1)</summary><div class="rnote">ותו ליכא. וא"ת והא איכא הא דתנן לקמן בפ' האשה (נדה דף נט:) איש ואשה שעשו צרכיהם בספל ונמצא בו דם רבי שמעון מטמא שחזקת דמים מן האשה ואי משום דרבי שמעון קתני לה הא קאמר שליא אע"ג דרבי מאיר קתני לה כדאמר בהמפלת (לקמן נדה דף כז.) וכ"ת דאין שורפין על אותו רוב תרומה א"כ לקמן דדחיק לאשכוחי למעוטי מאי לימא למעוטי רובא דר' שמעון וי"ל דהתם מסייע חזקת האדם לרוב וא"ת וליחשוב נמי הא דתנן בהרואה (לקמן נדה דף נז:) נמצאת אתה אומר שלש ספקות באשה ובמגעות ובהסיטות הלך אחר רוב ואי אין שורפין עליו תרומה לימא למעוטי הא ויש לומר דשורפין והוי טעמא משום דרוב דמים באין מן המקור דחשיב בג' דברים:</div></details>
+    </div><div class="seg" id="seg-10">
+      <span class="seg-num">10</span>
+      <div class="texte-heb"><div class="heb-n"><p>דְּתַנְיָא: תֵּשַׁע חֲנוּיוֹת, כּוּלָּן מוֹכְרוֹת בְּשַׂר שְׁחוּטָה, וְאַחַת מוֹכֶרֶת בְּשַׂר נְבֵלָה, וְלָקַח מֵאַחַת מֵהֶן וְאֵינוֹ יוֹדֵעַ מֵאֵיזֶה מֵהֶן לָקַח — סְפֵקוֹ אָסוּר.</p></div><div class="heb-s"><p>דתניא: תשע חנויות, כולן מוכרות בשר שחוטה, ואחת מוכרת בשר נבלה, ולקח מאחת מהן ואינו יודע מאיזה מהן לקח — ספקו אסור.</p></div></div>
+      <div class="texte-fr"><p>Car on a enseigné : neuf boutiques vendent toutes de la viande abattue selon la loi, et une seule vend de la viande interdite. Un homme a acheté dans l'une d'elles et ne sait plus dans laquelle : dans le doute, c'est interdit.</p></div>
+      <details class="rcom"><summary>📚 Rachi sur ce passage (1)</summary><div class="rnote">ספקו אסור - דכל קבוע כמחצה על מחצה דמיא וכיון שלקחה ממקום הקביעות מחזקינן לה כמחצה על מחצה:</div></details><details class="rcom"><summary>🔍 Tossafot sur ce passage (1)</summary><div class="rnote">ספקו אסור. בשילהי פ"ק דכתובות (דף טו.) נפקא לן קבוע מוארב לו וא"ת לר"ש דדריש מוארב לו עד שיתכוין לו קבוע מנא ליה וי"ל דמסקינן בפ' הנשרפין (סנהדרין דף עט.) דסבר רבי שמעון כרבי דונתת נפש תחת נפש ממון א"כ מהתם שמעינן עד שיתכוין לו ואייתר וארב לו לקבוע אך לתנא דבי חזקיה דדריש מכה אדם ומכה בהמה דשאינו מתכוין פטור ממיתה וממון ולא דריש ונתת נפש תחת נפש לממון וע"כ עד שיתכוין לו נפקא ליה מוארב לו קשה קבוע מנא ליה:</div></details>
+    </div><div class="seg" id="seg-11">
+      <span class="seg-num">11</span>
+      <div class="texte-heb"><div class="heb-n"><p>וּבַנִּמְצָא — הַלֵּךְ אַחַר הָרוֹב.</p></div><div class="heb-s"><p>ובנמצא — הלך אחר הרוב.</p></div></div>
+      <div class="texte-fr"><p>Et pour un morceau trouvé, suis la majorité.</p></div>
+      <details class="rcom"><summary>📚 Rachi sur ce passage (2)</summary><div class="rnote">ובנמצא - בקרקע דה"ל מופרש מהן ולא לקחו ממקום הקביעות:</div><div class="rnote">הלך אחר הרוב - ומותר דכל דפריש מרובא פריש:
+</div></details><details class="rcom"><summary>🔍 Tossafot sur ce passage (2)</summary><div class="rnote">הלך אחר הרוב. משמע אפי' נמצא קרוב לחנות המוכרת נבלה וא"ת א"כ מאי קמ"ל ר' חנינא דרוב וקרוב הלך אחר הרוב וי"ל דקמ"ל אפי' בקורבה דמוכחא מיהו קשה מקושיא דרבי זירא דהתם תקשי ליה מתני' דט' חנויות:</div><div class="rnote">אחר הרוב. הכא איכא חזקה כנגד הרוב דבהמה בחזקת איסור עומדת וגבי ט' צפרדעים נמי קאמר הלך אחר הרוב ואם רוב שרצים טמאים אע"ג דאיכא חזקת טהרה דאי לא הוי חזקה כנגד הרוב לא הוה פריך מידי דמצינן למימר דרבי יוחנן לא חשיב אלא היכא דאיכא חזקה כנגד הרוב:</div></details>
+    </div><div class="seg" id="seg-12">
+      <span class="seg-num">12</span>
+      <div class="texte-heb"><div class="heb-n"><p>טוּמְאָה קָאָמְרִינַן, אִיסּוּר לָא קָאָמְרִינַן.</p></div><div class="heb-s"><p>טומאה קאמרינן, איסור לא קאמרינן.</p></div></div>
+      <div class="texte-fr"><p>Nous parlons d'impureté ; nous ne parlons pas d'interdits.</p></div>
+      
+    </div><div class="seg" id="seg-13">
+      <span class="seg-num">13</span>
+      <div class="texte-heb"><div class="heb-n"><p>וְהָאִיכָּא תֵּשַׁע צְפַרְדְּעִין וְשֶׁרֶץ אֶחָד בֵּינֵיהֶם, וְנָגַע בְּאֶחָד מֵהֶן, וְאֵינוֹ יוֹדֵעַ בְּאֵיזֶה מֵהֶן נָגַע — בִּרְשׁוּת הַיָּחִיד סְפֵקוֹ טָמֵא, בִּרְשׁוּת הָרַבִּים סְפֵקוֹ טָהוֹר,</p></div><div class="heb-s"><p>והאיכא תשע צפרדעין ושרץ אחד ביניהם, ונגע באחד מהן, ואינו יודע באיזה מהן נגע — ברשות היחיד ספקו טמא, ברשות הרבים ספקו טהור,</p></div></div>
+      <div class="texte-fr"><p>Il y a pourtant le cas de neuf grenouilles et d'un rampant impur au milieu d'elles : il a touché l'un d'eux et ne sait pas lequel. Dans un lieu privé, son doute est impur ; dans un lieu public, son doute est pur.</p></div>
+      <details class="rcom"><summary>📚 Rachi sur ce passage (1)</summary><div class="rnote">
+ברשות היחיד כו' - דהוה ליה ספק ואע"ג דרובא צפרדעים ואין להם טומאה כיון דשרץ קבוע ביניהם הוה ליה מחצה על מחצה:</div></details>
+    </div><div class="seg" id="seg-14">
+      <span class="seg-num">14</span>
+      <div class="texte-heb"><div class="heb-n"><p>וּבַנִּמְצָא — הַלֵּךְ אַחַר הָרוֹב!</p></div><div class="heb-s"><p>ובנמצא — הלך אחר הרוב!</p></div></div>
+      <div class="texte-fr"><p>Et si l'un d'eux a été trouvé à part, suis la majorité !</p></div>
+      <details class="rcom"><summary>📚 Rachi sur ce passage (1)</summary><div class="rnote">ובנמצא - שפירש אחד מהן למקום אחר ונגע בו אדם שם טהור דהשתא לאו קבוע הוי ואמרינן כל דפריש מרובא פריש וצפרדע הוא:</div></details>
+    </div><div class="seg" id="seg-15">
+      <span class="seg-num">15</span>
+      <div class="texte-heb"><div class="heb-n"><p>טוּמְאָה דְּאִשָּׁה קָאָמְרִינַן, טוּמְאָה בְּעָלְמָא לָא קָאָמְרִינַן.</p></div><div class="heb-s"><p>טומאה דאשה קאמרינן, טומאה בעלמא לא קאמרינן.</p></div></div>
+      <div class="texte-fr"><p>Nous parlons de l'impureté de la femme ; nous ne parlons pas de l'impureté en général.</p></div>
+      
+    </div><div class="seg" id="seg-16">
+      <span class="seg-num">16</span>
+      <div class="texte-heb"><div class="heb-n"><p>וְהָאִיכָּא הָא דְּאָמַר רַבִּי יְהוֹשֻׁעַ בֶּן לֵוִי: עָבְרָה בַּנָּהָר</p></div><div class="heb-s"><p>והאיכא הא דאמר רבי יהושע בן לוי: עברה בנהר</p></div></div>
+      <div class="texte-fr"><p>Il y a pourtant ce qu'a dit Rabbi Yehochoua ben Lévi : une femme traversait un fleuve</p></div>
+      
+    </div><div class="page-a-b">Amoud b</div><div class="seg" id="seg-17">
+      <span class="seg-num">17</span>
+      <div class="texte-heb"><div class="heb-n"><p>וְהִפִּילָה — מְבִיאָה קׇרְבָּן וְנֶאֱכָל.</p></div><div class="heb-s"><p>והפילה — מביאה קרבן ונאכל.</p></div></div>
+      <div class="texte-fr"><p>et y a fait une fausse couche : elle apporte une offrande, et elle est mangée.</p></div>
+      <details class="rcom"><summary>📚 Rachi sur ce passage (2)</summary><div class="rnote">והפילה - ואין ידוע אם ולד הוא:</div><div class="rnote">ונאכל - חטאת העוף שלה נאכלת ולא אמרינן על הספק באה ואינה נאכלת דדלמא לאו ולד הוא וחולין מלוקין הן ומליקת חולין נבלה:</div></details>
+    </div><div class="seg" id="seg-18">
+      <span class="seg-num">18</span>
+      <div class="texte-heb"><div class="heb-n"><p>הַלֵּךְ אַחַר רוֹב נָשִׁים, וְרוֹב נָשִׁים — וָלָד מְעַלְּיָא יָלְדָן.</p></div><div class="heb-s"><p>הלך אחר רוב נשים, ורוב נשים — ולד מעליא ילדן.</p></div></div>
+      <div class="texte-fr"><p>On suit la majorité des femmes, et la majorité des femmes mettent au monde un enfant formé.</p></div>
+      
+    </div><div class="seg" id="seg-19">
+      <span class="seg-num">19</span>
+      <div class="texte-heb"><div class="heb-n"><p>מַתְנִיתִין קָאָמְרִינַן, שְׁמַעְתָּתָא לָא קָאָמְרִינַן.</p></div><div class="heb-s"><p>מתניתין קאמרינן, שמעתתא לא קאמרינן.</p></div></div>
+      <div class="texte-fr"><p>Nous parlons de ce qui est dans une michna ; nous ne parlons pas d'un enseignement [plus tardif].</p></div>
+      <details class="rcom"><summary>📚 Rachi sur ce passage (1)</summary><div class="rnote">שמעתתא - ר' יהושע בן לוי אמורא הוא ושלשה מקומות דאמר ר' יוחנן משנה או ברייתא הן:</div></details>
+    </div><div class="seg" id="seg-20">
+      <span class="seg-num">20</span>
+      <div class="texte-heb"><div class="heb-n"><p>וְהָא כִּי אֲתָא רָבִין, אָמַר: מֵתִיב רַבִּי יוֹסֵי בַּר רַבִּי חֲנִינָא טוֹעָה, וְלָא יָדַעְנָא מַאי תְּיוּבְתֵּיהּ.</p></div><div class="heb-s"><p>והא כי אתא רבין, אמר: מתיב רבי יוסי בר רבי חנינא טועה, ולא ידענא מאי תיובתיה.</p></div></div>
+      <div class="texte-fr"><p>Mais quand Ravin est venu, il a dit : Rabbi Yossé fils de Rabbi ‘Hanina a objecté à partir de la femme qui s'est trompée [dans ses comptes], et je ne sais pas quelle est son objection.</p></div>
+      <details class="rcom"><summary>📚 Rachi sur ce passage (2)</summary><div class="rnote">והא כי אתא רבין אמר - בפ' המפלת (לקמן נדה דף כט.):</div><div class="rnote">מתיב רבי יוסי ברבי חנינא - אדרבי יהושע בן לוי מתני' חדא דמיירי באשה טועה שלא ידעה אימתי ילדה והתם קתני לה וקאמר רבין לא ידענא מאי תיובתא דרבי יוסי דלאו תיובתא היא והתם מפרש טעמא:</div></details>
+    </div><div class="seg" id="seg-21">
+      <span class="seg-num">21</span>
+      <div class="texte-heb"><div class="heb-n"><p>מַאי לָאו לָא תְּיוּבְתָּא, אֶלָּא סִיַּיעְתָּא?</p></div><div class="heb-s"><p>מאי לאו לא תיובתא, אלא סייעתא?</p></div></div>
+      <div class="texte-fr"><p>N'est-ce pas que ce n'est pas une objection, mais un soutien ?</p></div>
+      <details class="rcom"><summary>📚 Rachi sur ce passage (1)</summary><div class="rnote">מאי לאו - ה"ק רבין דהא מתני' לאו תיובתא היא דרבי יהושע אלא סייעתא אלמא מתני' אמרה כרבי יהושע ואשכחן ארבעה מקומות בטומאת נשים במתני' שהלכו אחר הרוב וקשיא לר' יוחנן דלא קחשיב אלא תלת:</div></details><details class="rcom"><summary>🔍 Tossafot sur ce passage (1)</summary><div class="rnote">אלא סייעתא. דקתני התם כשהביאה ג' שבועות טהורים ועשרה שבועות אחד טמא ואחד טהור וקאמר דלא משמשת עד אור ל"ה ואי ליתא לדרבי יהושע אמאי והא ספק ספיקא הוא אימר רוח הפילה ואת"ל נפל הפילה אימא הרחיקה לידתה ואע"ג דבלאו הכי איכא כמה ספקות אימא זכר ואת"ל נקבה אימא לא ילדה בזוב ואפילו יולדת נקבה בזוב אימא הרחיקה לידתה מ"מ אי ליתא לדרבי יהושע איכא ספק אחר יותר דאימא לא ילדה כלל והוה לן למישרי ומשני לא דלמא לא תיובתא ולא סייעתא דבלאו הכי איכא ספיקי טובא ואסרינן ה"ה אי ליתא דר' יהושע נמי אסרינן:</div></details>
+    </div><div class="seg" id="seg-22">
+      <span class="seg-num">22</span>
+      <div class="texte-heb"><div class="heb-n"><p>לָא, דִּלְמָא לָא תְּיוּבְתָּא וְלֹא סִיַּיעְתָּא.</p></div><div class="heb-s"><p>לא, דלמא לא תיובתא ולא סייעתא.</p></div></div>
+      <div class="texte-fr"><p>Non ; peut-être n'est-ce ni une objection ni un soutien.</p></div>
+      
+    </div><div class="seg" id="seg-23">
+      <span class="seg-num">23</span>
+      <div class="texte-heb"><div class="heb-n"><p>לְמַעוֹטֵי מַאי?</p></div><div class="heb-s"><p>למעוטי מאי?</p></div></div>
+      <div class="texte-fr"><p>[« Trois endroits »] : pour exclure quoi ?</p></div>
+      <details class="rcom"><summary>📚 Rachi sur ce passage (1)</summary><div class="rnote">למעוטי מאי - ג' מקומות דקאמר רבי יוחנן דמשמע הני ותו לא למעוטי מאי דמשום רובא לא נשוויה כודאי:</div></details>
+    </div><div class="seg" id="seg-24">
+      <span class="seg-num">24</span>
+      <div class="texte-heb"><div class="heb-n"><p>אִילֵּימָא לְמַעוֹטֵי רוּבָּא, דְּאִיכָּא חֲזָקָה בַּהֲדֵיהּ, דְּלָא שָׂרְפִינַן עֲלֵיהּ אֶת הַתְּרוּמָה — וְהָא אַמְרַהּ רַבִּי יוֹחָנָן חֲדָא זִימְנָא!</p></div><div class="heb-s"><p>אילימא למעוטי רובא, דאיכא חזקה בהדיה, דלא שרפינן עליה את התרומה — והא אמרה רבי יוחנן חדא זימנא!</p></div></div>
+      <div class="texte-fr"><p>Si tu dis : pour exclure une majorité qui a contre elle une présomption, et pour laquelle on ne brûle pas la terouma, Rabbi Yo'hanan l'a déjà dit une fois !</p></div>
+      <details class="rcom"><summary>📚 Rachi sur ce passage (3)</summary><div class="rnote">אילימא למעוטי רובא - בטומאת אשה:</div><div class="rnote">דאיכא חזקה בהדיה - כלומר כנגדה דמרעא לה חזקה לרובא וקאתי מניינא למעוטי דלא אזלינן בתר ההוא רובא לשוויה מילתא כודאי ולא שורפין תרומה עלה דההיא טומאה:</div><div class="rnote">הא אמרה רבי יוחנן חדא זימנא - בשאר טומאות דהיכא דסתרה חזקה לרובא דלא אזלינן בתר רובא לשוייה כודאי וממילא שמעינן לטומאת אשה:</div></details><details class="rcom"><summary>🔍 Tossafot sur ce passage (2)</summary><div class="rnote">למעוטי רובא דאיכא חזקה בהדיה. פירוש כנגד הרוב ואם תאמר הלא גם בהני שלשה דברים איכא חזקה דטהרה ושורפין משום רוב ויש לומר דרוב תינוקות מטפחין אינו רוב גמור כמו שאפרש ובהני ג' דברים הוי רוב גמור אי נמי בהני שלשה נמי לא הוי רוב גמור ואשמועינן רבי יוחנן דאפילו הכי שורפין כיון דהריעותא באה מגופה ושליא נמי קרי לה טומאת אשה משום שע"י אשה טומאה באה לבית ולפי זה אפי' אשכחנא גבי אשה שום מתני' דשורפין על הרוב את התרומה הא דלא חשיב לה רבי יוחנן משום דהתם שמא הוא רוב חשוב ולא הוי שום חדוש ומיהו לפירוש זה לא מייתי לעיל אלא מסיפא משליא בבית דאיכא למימר דרוב דאינם נימוקין אינו רוב גמור דברישא דמפלת שליא תשב לזכר ולנקבה על כרחך הוי רוב חשוב מדלא קתני נמי ולנדה כדדייק בהמפלת (לקמן נדה דף כח.) ואם רוב אינן נימוקין אינו רוב גמור הא דקתני לעיל מביאה קרבן ונאכל אינו מטעם רוב אלא אפי' נימוק הויא טמאה לידה:</div><div class="rnote">האמר ר' יוחנן חדא זימנא. תימה אפי' לא אמר היכי מצינן למעוטי הא טומאת אשה דוקא קאמר ומיהו לר"ת דמפרש דהא דתינוק טמא משום דנשים נדות מגפפות אותו ניחא קצת דגם תינוק הוי טומאת אשה: </div></details>
+    </div><div class="seg" id="seg-25">
+      <span class="seg-num">25</span>
+      <div class="texte-heb"><div class="heb-n"><p>דִּתְנַן: תִּינוֹק הַנִּמְצָא בְּצַד הָעִיסָּה, וּבָצֵק בְּיָדוֹ — רַבִּי מֵאִיר מְטַהֵר, וַחֲכָמִים מְטַמְּאִין, שֶׁדַּרְכּוֹ שֶׁל תִּינוֹק לְטַפֵּחַ.</p></div><div class="heb-s"><p>דתנן: תינוק הנמצא בצד העיסה, ובצק בידו — רבי מאיר מטהר, וחכמים מטמאין, שדרכו של תינוק לטפח.</p></div></div>
+      <div class="texte-fr"><p>Car nous avons appris : un petit enfant est trouvé à côté de la pâte, avec de la pâte dans la main : Rabbi Meïr la déclare pure, et les Sages la déclarent impure, car un petit enfant touche à tout.</p></div>
+      <details class="rcom"><summary>📚 Rachi sur ce passage (1)</summary><div class="rnote">לטפח - בשרצים:</div></details>
+    </div><div class="seg" id="seg-26">
+      <span class="seg-num">26</span>
+      <div class="texte-heb"><div class="heb-n"><p>וְאָמְרִינַן: מַאי טַעְמָא דְּרַבִּי מֵאִיר? קָסָבַר: רוֹב תִּינוֹקוֹת מְטַפְּחִין, וּמִיעוּט אֵין מְטַפְּחִין, וְעִיסָּה זוֹ בְּחֶזְקַת טְהוֹרָה עוֹמֶדֶת, סְמוֹךְ מִיעוּטָא לַחֲזָקָה, וְאִיתְּרַע לֵיהּ רוּבָּא.</p></div><div class="heb-s"><p>ואמרינן: מאי טעמא דרבי מאיר? קסבר: רוב תינוקות מטפחין, ומיעוט אין מטפחין, ועיסה זו בחזקת טהורה עומדת, סמוך מיעוטא לחזקה, ואיתרע ליה רובא.</p></div></div>
+      <div class="texte-fr"><p>Et nous avons dit : quelle est la raison de Rabbi Meïr ? Il pense : la majorité des enfants touchent à tout, et une minorité n'y touche pas ; et cette pâte était présumée pure. Joins la minorité à la présomption, et la majorité est affaiblie.</p></div>
+      <details class="rcom"><summary>📚 Rachi sur ce passage (1)</summary><div class="rnote">סמוך מיעוטא לחזקה - והוה להו לטהר תרי ורובא לחודיה לטמא ואין א' עומד במקום שנים:</div></details><details class="rcom"><summary>🔍 Tossafot sur ce passage (2)</summary><div class="rnote">רוב תינוקות מטפחין. פ"ה מטפחין באשפה שיש בה שרצים אבל ודאי נגע בעיסה שהרי בצק בידו ור"ת מפרש רוב תינוקות מטפחין בעיסה דטיפוח שייך באוכל ומשקה כדאמר בפ' רבי ישמעאל (ע"ז דף ס:) או שהיה מטפח על פי החבית מרותחת ובירושלמי איכא מפני שדרכו של תינוק לטפח בעיסה ובתוספתא (פ"ג דטהרות) נמי משמע שאין ידוע אם התינוק נגע בעיסה דקתני אההיא דתינוק א"ר יוסי אם יכול לפשוט ידו וליקח טמא ואם לאו טהור אבל התינוק אומר ר"ת דודאי טמא כדקתני בתוספתא (שם) לפי שנשים נדות מגפפות ומנשקות אותו והא דאמר בפ"ג דטהרות (מ"ז) תינוק בצד הקברות ושושנים בידו אע"פ שאין השושנים אלא ממקום טומאה התינוק טהור שאני אומר אדם טהור כו' היינו טהור מטומאת מת שאינו צריך הזאה ג' וז' אבל טומאת ערב טמא כדין נוגע בנדה א"נ בידוע שהוא בודאי טהור א"נ כשהתינוק מלוכלך כדקתני בתוספתא (שם) תינוק שהניחתו אמו ומצאתו כמו שהוא טהור בד"א שהניחתו מלוכלך אבל הניחתו נקי טמא מפני שנשים נדות מגפפות אותו:</div><div class="rnote">סמוך מיעוטא לחזקה ואיתרע ליה רובא. קשה דבפ' בתרא דיבמות (דף קיט:) אמר סמוך מיעוטא לחזקה והוה ליה פלגא ופלגא ויש לומר דלהכי איתרע הכא רובא משום דתינוק הוי דבר שאין בו דעת לישאל [כמו בפ' י' יוחסין ולא גמרינן מסוטה אלא ביש בו דעת לישאל] ולהכי כי הוי פלגא ופלגא טהור מדרב גידל וא"ש מהאי טעמא הא דאמר ספק נגע ברה"י טמא ולא אמר סמוך פלגא דלא נגע לחזקת טהרה ואיתרע לה פלגא דנגע דאפילו רבנן דלית להו סמוך מיעוטא לחזקה מודו דסמכינן פלגא לחזקה אלא כיון שיש בו דעת לישאל גזרת הכתוב הוא דגמרינן מסוטה לטמא ברה"י אפי' איכא חזקת טהרה אבל בשאין בו דעת לישאל אזלינן בתר רובא ובפלגא ופלגא טהור מדרב גידל:</div></details>
+    </div><div class="seg" id="seg-27">
+      <span class="seg-num">27</span>
+      <div class="texte-heb"><div class="heb-n"><p>וְרַבָּנַן מִיעוּטָא ״כְּמַאן דְּלֵיתֵיהּ דָּמֵי״, וְרוּבָּא וַחֲזָקָה — רוּבָּא עֲדִיף.</p></div><div class="heb-s"><p>ורבנן מיעוטא ״כמאן דליתיה דמי״, ורובא וחזקה — רובא עדיף.</p></div></div>
+      <div class="texte-fr"><p>Et les Sages : la minorité est comme si elle n'existait pas ; il reste la majorité face à la présomption, et la majorité l'emporte.</p></div>
+      <details class="rcom"><summary>🔍 Tossafot sur ce passage (1)</summary><div class="rnote">מיעוטא כמאן דליתא דמי. אע"ג דאמרינן בפ' י' יוחסין (קדושין פ:) דעשו התינוק כמי שיש בו דעת לישאל איצטריך הכא למימר לרבנן מיעוטא כמאן דליתיה דמי לטמא אף ברה"ר אך קשה כיון דמיעוטא כמאן דליתיה דמי ורובא וחזקה רובא עדיף אמאי עשאוהו כמי שיש בו דעת לישאל אפילו אין בו דעת לישאל טמא ברה"ר ועוד דאמאי אין שורפין עליו את התרומה ואומר ר"ת דרוב תינוקות אינו רוב גמור ולא הוי כנגד חזקה אלא כפלגא ופלגא ומן התורה טהור אף ברה"י כיון דאין בו דעת לישאל והא דקאמר התם עשאוהו כאילו יש בו דעת לישאל היינו כלומר עשאוהו כאילו הוא רוב גמור לפי שנראה לעולם שהוא רוב אע"פ שאינו רוב גמור ולכך אין שורפין עליו את התרומה אבל ליכא למימר כיש בו דעת לישאל ממש דאמאי עשאוהו טפי הכא מבחולדה המהלכת ע"ג ככרות דטהור ואפי' אם תמצי לומר דגזרו אטו תינוק גדול שיש בו דעת לישאל אכתי מ"מ ברה"ר אמאי טמא אלא נראה דעשאוהו כאילו הוא רוב גמור כדפרישית ולר"מ טהור ואע"פ שעשאוהו כרוב גמור משום סמוך מיעוטא לחזקה ואיתרע ליה רובא וא"ת לר"מ ל"ל סמוך מיעוטא לחזקה אפי' בלא חזקה יטהר כיון דחייש למיעוטא הוי ספק ואין בו דעת לישאל טהור מדרב גידל ואומר ר"י דנקט חזקה בהדי מיעוטא לאשמועינן דהחזקה אינה מסייעה לרוב דאי הוה חזקה מסייעה לרוב הוי כמו מיעוטא דמיעוטא דלא חייש ר"מ [והא דר"מ דחייש למיעוטא אי הוה דאורייתא או דרבנן אין להאריך כאן]: </div></details>
+    </div><div class="seg" id="seg-28">
+      <span class="seg-num">28</span>
+      <div class="texte-heb"><div class="heb-n"><p>וְאָמַר רֵישׁ לָקִישׁ מִשּׁוּם רַבִּי אוֹשַׁעְיָא: זוֹ הִיא חֲזָקָה שֶׁשּׂוֹרְפִין עָלֶיהָ אֶת הַתְּרוּמָה, וְרַבִּי יוֹחָנָן אָמַר: אֵין זוֹ חֲזָקָה שֶׁשּׂוֹרְפִין עָלֶיהָ אֶת הַתְּרוּמָה!</p></div><div class="heb-s"><p>ואמר ריש לקיש משום רבי אושעיא: זו היא חזקה ששורפין עליה את התרומה, ורבי יוחנן אמר: אין זו חזקה ששורפין עליה את התרומה!</p></div></div>
+      <div class="texte-fr"><p>Et Reich Lakich a dit au nom de Rabbi Ochaya : voilà une présomption pour laquelle on brûle la terouma. Et Rabbi Yo'hanan a dit : ce n'est pas une présomption pour laquelle on brûle la terouma.</p></div>
+      <details class="rcom"><summary>📚 Rachi sur ce passage (1)</summary><div class="rnote">זו היא חזקה כו' - חזקה זו שאנו מחזיקין סתם רוב תינוקות מטפחין חזקה גמורה החזיקוה לעשותה כודאי ולשרוף עליה תרומה:</div></details>
+    </div><div class="seg" id="seg-29">
+      <span class="seg-num">29</span>
+      <div class="texte-heb"><div class="heb-n"><p>אֶלָּא לְמַעוֹטֵי רוּבָּא דְּרַבִּי יְהוּדָה, דִּתְנַן: הַמַּפֶּלֶת חֲתִיכָה — אִם יֵשׁ עִמָּהּ דָּם טְמֵאָה, וְאִם לָאו — טְהוֹרָה. רַבִּי יְהוּדָה אוֹמֵר: בֵּין כָּךְ וּבֵין כָּךְ טְמֵאָה.</p></div><div class="heb-s"><p>אלא למעוטי רובא דרבי יהודה, דתנן: המפלת חתיכה — אם יש עמה דם טמאה, ואם לאו — טהורה. רבי יהודה אומר: בין כך ובין כך טמאה.</p></div></div>
+      <div class="texte-fr"><p>C'est plutôt pour exclure la majorité de Rabbi Yehouda ; car nous avons appris : une femme a perdu un morceau de chair sans forme : s'il y a du sang avec, elle est impure ; sinon, elle est pure. Rabbi Yehouda dit : dans un cas comme dans l'autre, elle est impure.</p></div>
+      <details class="rcom"><summary>📚 Rachi sur ce passage (3)</summary><div class="rnote">אלא למעוטי רובא דרבי יהודה - דאע"ג דאמר זיל בתר רובא הכי גמר לה ר' יוחנן דטמא דקאמר רבי יהודה לתלות קאמר ולא לשרוף:</div><div class="rnote">חתיכה - בלא צורה:</div><div class="rnote">אם יש עמה דם טמאה - האשה טמאה כשאר נדה ולא משום לידה דלאו ולד הוא:</div></details><details class="rcom"><summary>🔍 Tossafot sur ce passage (1)</summary><div class="rnote">למעוטי רוב דרבי יהודה. הוי מצי למיפרך הניחא ללישנא דמפרש רבי יוחנן טעמא דרבי יהודה משום דרוב חתיכות של ד' מיני דמים הן אלא ללישנא אחרינא דהמפלת (לקמן נדה דף כא:) דאמר רבי יוחנן טעמא דרבי יהודה דאי אפשר לפתיחת הקבר בלא דם ולא משום רוב למעוטי מאי דכעין זה פריך לקמן (נדה כב:) בגמ' דהמפלת מין דגים דליכא למימר דה"ק רוב פתיחת הקבר אינו בלא דם ולא שורפין עליה תרומה דהא קאמר התם לרבי יהושע דאמר אי אפשר לפתיחת קבר בלא דם דמביאה קרבן ונאכל אם כן טמא ודאי הוא ושורפין עליו את התרומה:</div></details>
+    </div><div class="seg" id="seg-30">
+      <span class="seg-num">30</span>
+      <div class="texte-heb"><div class="heb-n"><p>וְאָמַר רַב יְהוּדָה אָמַר שְׁמוּאֵל: לֹא טִימֵּא רַבִּי יְהוּדָה אֶלָּא בַּחֲתִיכָה שֶׁל אַרְבַּע מִינֵי דָמִים, אֲבָל שְׁאָר מִינֵי דָמִים — טְהוֹרָה. וְרַבִּי יוֹחָנָן אָמַר: שֶׁל אַרְבַּע מִינֵי דָמִים — דִּבְרֵי הַכֹּל טְמֵאָה, וְשֶׁל שְׁאָר דָמִים — דִּבְרֵי הַכֹּל טְהוֹרָה. לֹא נֶחְלְקוּ אֶלָּא כְּשֶׁהִפִּילָה</p></div><div class="heb-s"><p>ואמר רב יהודה אמר שמואל: לא טימא רבי יהודה אלא בחתיכה של ארבע מיני דמים, אבל שאר מיני דמים — טהורה. ורבי יוחנן אמר: של ארבע מיני דמים — דברי הכל טמאה, ושל שאר דמים — דברי הכל טהורה. לא נחלקו אלא כשהפילה</p></div></div>
+      <div class="texte-fr"><p>Et Rav Yehouda a dit au nom de Chmouel : Rabbi Yehouda ne l'a déclarée impure que si le morceau a l'une des quatre couleurs de sang ; mais pour les autres couleurs, elle est pure. Et Rabbi Yo'hanan a dit : pour les quatre couleurs, tous disent qu'elle est impure ; pour les autres, tous disent qu'elle est pure ; ils ne discutent que si elle l'a perdu</p></div>
+      <details class="rcom"><summary>📚 Rachi sur ce passage (2)</summary><div class="rnote">של ארבע כו' - שהחתיכה מארבע מראות דם טמא השנויין במתני' ואע"ג דחמשה תנן שחור אדום הוא אלא שלקה דכיון דמראה דם טמא יש בה אמרינן כולו דם הוא וטמאה נדה ורבנן סברי אין זה דם אלא בשר:</div><div class="rnote">של שאר מיני דמים - כגון ירוק ולבן שטהורין הן:</div></details>
+    </div>
+  </div>
+</div>
+
+<div class="sec" id="s-t2">
+  <div class="explication-bloc"><p><b>Une page de logique.</b> Le sujet du <a href="guemara_Niddah.17.html">daf 17</a> se termine en quelques lignes. Ensuite vient une grande question : <b>quand une majorité vaut-elle une certitude ?</b> Certains exemples parlent de la perte d'un enfant ; je les ai traduits avec retenue.</p>
+<h4>1. Probable ou certain ?</h4><p>« C'est presque toujours ainsi » n'est pas « c'est ainsi ». Souvent, la loi se contente du probable pour agir, tout en gardant un doute. Rabbi Yo'hanan relève trois cas où les Sages vont plus loin : la majorité est si forte qu'on la traite comme une <b>certitude</b>.</p>
+<h4>2. Les dix boutiques</h4><p>Neuf boutiques vendent de la viande permise, une seule non.</p><ul><li><b>J'ai acheté dans l'une, et j'ai oublié laquelle :</b> interdit. Le doute est né dans la boutique, à sa place fixe. On le compte comme moitié-moitié.</li><li><b>J'ai trouvé un morceau dans la rue :</b> permis. Il a quitté sa place ; on suit le plus grand nombre.</li></ul><p>C'est la règle du « fixe » (<i>kavoua</i>) et du « séparé » (<i>parich</i>). Elle surprend, car la probabilité paraît la même. La Torah donne ici une règle de décision, et non un calcul.</p>
+<h4>3. L'enfant et la pâte</h4><p>Un petit a de la pâte dans la main, à côté d'un pétrin. L'a-t-il prise lui-même ?</p><ul><li><b>Pour :</b> la plupart des enfants touchent à tout.</li><li><b>Contre :</b> certains n'y touchent pas, et la pâte était pure jusque-là.</li></ul><p>Rabbi Meïr additionne les deux arguments « contre ». Les Sages ne comptent pas la minorité, et la majorité gagne. Toute la discussion est de savoir <b>ce que l'on a le droit d'additionner</b>.</p>
+<h4>4. Comment la Guemara délimite une règle</h4><p>« Trois endroits » : pourquoi pas quatre ? La Guemara propose les boutiques, puis les grenouilles, puis le fleuve. À chaque fois, elle précise la règle : il s'agit d'impureté, de celle de la femme, et de ce qui est dans une michna. Chercher des contre-exemples, c'est la meilleure façon de comprendre une règle.</p></div>
+</div>
+
+<div class="sec" id="s-t3">
+  <div class="explication-bloc"><p><b>Rachi sur les boutiques :</b> tout ce qui est fixe est compté comme moitié-moitié ; puisqu'il a acheté à l'endroit fixe, on ne suit pas le nombre.</p>
+<p><b>Tossafot sur le morceau trouvé :</b> on suit la majorité même s'il a été trouvé près de la boutique interdite.</p>
+<p><b>Rachi sur le fleuve :</b> l'offrande est mangée comme une offrande certaine, et l'on ne dit pas qu'elle a été apportée par doute.</p><div class="commentaires-sources">D'après Rashi, Tosafot</div></div>
+</div>
+
+<div class="sec" id="s-t4">
+  <div class="halakha-bloc">
+    <div class="halakha-titre">⚖️ Loi pratique</div>
+    <p><b>La viande achetée ou trouvée :</b> <a href="../choulhan-aroukh/yd_110.html">Yoré Dé'a 110</a>. <b>Attention :</b> le morceau trouvé au marché est permis selon la loi de la Torah, mais les Sages l'ont ensuite interdit. En pratique, on n'achète que de la viande surveillée, avec ses marques.</p><p><b>Le sang, et ce que l'on présume :</b> <a href="../choulhan-aroukh/yd_183.html">Yoré Dé'a 183</a>. <b>Après une fausse couche :</b> <a href="../choulhan-aroukh/yd_194.html">Yoré Dé'a 194</a>. C'est une épreuve ; on consulte un médecin et un rabbin, et l'on n'y reste pas seul.</p>
+    
+  </div>
+</div>
+
+</main>
+
+<!-- chaines:debut --><nav aria-label="Nos chaînes d'études" style="max-width:960px;margin:24px auto 12px;padding:0 14px;text-align:center"><a href="https://www.youtube.com/@TonCoachEtudes" target="_blank" rel="noopener" style="display:inline-block;margin:4px;padding:9px 16px;border:2px solid #58CC02;border-radius:99px;color:inherit;text-decoration:none;font-weight:700;font-size:.88rem">▶ YouTube Ton Coach Études</a><a href="https://www.instagram.com/toncoachetudes/" target="_blank" rel="noopener" style="display:inline-block;margin:4px;padding:9px 16px;border:2px solid #58CC02;border-radius:99px;color:inherit;text-decoration:none;font-weight:700;font-size:.88rem">◈ Instagram @toncoachetudes</a></nav><!-- chaines:fin -->
+<footer>
+  Fait avec soin pour bien réviser ✏️
+  <div class="fc"><strong>© 2026 Ton Coach Scolaire</strong> — Tous droits réservés<br>Sources : <a href="https://www.sefaria.org/Niddah.18" target="_blank">Sefaria</a></div>
+</footer>
+</body>
+</html>
