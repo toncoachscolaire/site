@@ -416,28 +416,46 @@ const data = {
     label: 'Classe de 4ème', color: '#7F9CD4',
     matieres: [
       { id: 'svt-4e', label: 'SVT', ico: '🌿', cls: 'ico-svt', fiches: [
-        { name: 'Le Système Nerveux', href: 'fiche_Le_système_nerveux_quatrieme.html' },
+        { name: 'Les besoins des végétaux', href: 'fiche_besoins_vegetaux_quatrieme.html' },
+        { name: 'Le système nerveux', href: 'fiche_Le_système_nerveux_quatrieme.html' },
         { name: 'Séismes Et Volcans', href: 'fiche_Séismes_Et_Volcans_quatrieme.html' },
-      ]},
+      ],
+      qcms: [
+        { name: 'Les besoins des végétaux', href: 'qcm_besoins_vegetaux_quatrieme.html', nbQuestions: 15 },
+        { name: 'Le système nerveux', href: 'qcm_systeme_nerveux_quatrieme.html', nbQuestions: 15 },
+      ] },
       { id: 'maths-4e', label: 'Maths', ico: '📐', cls: 'ico-maths', fiches: [
-        { name: 'Multiplication & Division des Nombres Relatifs', href: 'fiche_Multiplication_Division_des_nombres_relatifs_quatrieme.html' },
+        { name: 'Multiplier et diviser des nombres relatifs', href: 'fiche_Multiplication_Division_des_nombres_relatifs_quatrieme.html' },
         { name: 'Géométrie dans l\'Espace – Volumes et Conversions', href: 'fiche_Géométrie_dans_l_espace_quatrieme.html' },
         { name: 'Le Rôle de la Lettre et du Signe Égal', href: 'fiche_Role_de_la_lettre_et_du_signe_egal_quatrieme.html' },
         { name: 'Calcul Littéral – Réduire, Factoriser, Développer', href: 'fiche_Calcul_Litteral_quatrieme.html' },
         { name: 'Équations du 1er degré', href: 'fiche_Equations_du_1er_degre.html' },
         { name: 'Statistiques et Probabilités', href: 'fiche_Statistiques_et_Probabilités_quatrieme.html' },
         { name: 'Puissances', href: 'fiche_Puissances_quatrieme.html' },
-      ]},
+      ],
+      qcms: [
+        { name: 'Multiplier et diviser des nombres relatifs', href: 'qcm_relatifs_produit_quotient_quatrieme.html', nbQuestions: 15 },
+      ] },
       { id: 'ang-4e', label: 'Anglais', ico: '🇬🇧', cls: 'ico-anglais', fiches: [
-        { name: 'Prétérit Simple & Prétérit en -ING', href: 'fiche_Prétérit_quatrieme.html' },
+        { name: 'Le prétérit : simple ou en -ING', href: 'fiche_Prétérit_quatrieme.html' },
         { name: 'Passive Voice & Slavery in America', href: 'fiche_Slavery_in_America_Grammar_quatrieme.html' },
-      ]},
+      ],
+      qcms: [
+        { name: 'La voix passive', href: 'qcm_voix_passive_quatrieme.html', nbQuestions: 15 },
+        { name: 'Le prétérit : simple ou en -ING', href: 'qcm_preterit_simple_ing_quatrieme.html', nbQuestions: 15 },
+      ] },
       { id: 'pc-4e', label: 'Physique-Chimie', ico: '⚡', cls: 'ico-physique', fiches: [
+        { name: 'Atomes et transformation chimique', href: 'fiche_atomes_transformation_chimique_quatrieme.html' },
         { name: 'Tension et Intensité : Mesures', href: 'fiche_TensionEtIntensité_Mesure_quatrieme.html' },
         { name: 'Lois de l\'électricité', href: 'fiche_LoisElectricite_quatrieme.html' },
         { name: 'Mouvement et Vitesse', href: 'fiche_Mouvements_Et_Vitesse_quatrieme.html' },
         { name: 'Sources de lumière', href: 'fiche_Les_sources_de_lumière_quatrieme.html' }
-      ]},
+      ],
+      qcms: [
+        { name: 'Les lois de l\'électricité', href: 'qcm_lois_electricite_quatrieme.html', nbQuestions: 15 },
+        { name: 'Mouvement et vitesse', href: 'qcm_mouvement_vitesse_quatrieme.html', nbQuestions: 15 },
+        { name: 'Atomes et transformation chimique', href: 'qcm_atomes_transformation_chimique_quatrieme.html', nbQuestions: 15 },
+      ] },
       { id: 'tech-4e', label: 'Technologie', ico: '🔧', cls: 'ico-techno', fiches: [
         { name: 'TP – Réalisation d\'un Quizz Électrique', href: 'fiche_TP_Quizz_Electrique_quatrieme.html' },
         { name: 'Démarche de projet', href: 'fiche_Démarche_de_projet_et_planification_quatrieme.html' },
@@ -1047,6 +1065,19 @@ const controles = {
     { name: 'La reproduction asexuée (contrôle complet)', href: 'controle_reproduction_asexuee_svt_cinquieme.html' },
     { name: 'La digestion (contrôle complet)', href: 'controle_digestion_svt_cinquieme.html' },
     { name: 'Respiration et effort (contrôle complet)', href: 'controle_respiration_effort_svt_cinquieme.html' },
+  ], },
+  '4e': { 'Anglais': [
+    { name: 'La voix passive (contrôle complet)', href: 'controle_voix_passive_anglais_quatrieme.html' },
+    { name: 'Le prétérit : simple ou en -ING (contrôle complet)', href: 'controle_preterit_simple_ing_anglais_quatrieme.html' },
+  ], 'Maths': [
+    { name: 'Multiplier et diviser des nombres relatifs (contrôle complet)', href: 'controle_relatifs_produit_quotient_maths_quatrieme.html' },
+  ], 'Physique-Chimie': [
+    { name: 'Les lois de l\'électricité (contrôle complet)', href: 'controle_lois_electricite_physique_chimie_quatrieme.html' },
+    { name: 'Mouvement et vitesse (contrôle complet)', href: 'controle_mouvement_vitesse_physique_chimie_quatrieme.html' },
+    { name: 'Atomes et transformation chimique (contrôle complet)', href: 'controle_atomes_transformation_chimique_physique_chimie_quatrieme.html' },
+  ], 'SVT': [
+    { name: 'Les besoins des végétaux (contrôle complet)', href: 'controle_besoins_vegetaux_svt_quatrieme.html' },
+    { name: 'Le système nerveux (contrôle complet)', href: 'controle_systeme_nerveux_svt_quatrieme.html' },
   ], },
 };
 const ctrlMatieres = ['Physique-Chimie', 'Maths', 'SVT', 'Français', 'Histoire-Géographie', 'Anglais', 'Technologie', 'EMC', 'Philosophie'];

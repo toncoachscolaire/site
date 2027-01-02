@@ -3,13 +3,13 @@
 <head>
 <meta charset="UTF-8">
 <!-- seo:debut -->
-<meta name="description" content="SVT 4e – Le système nerveux : fiche de révision interactive avec cours, exercices corrigés et test d&#x27;entraînement. Ton Coach Scolaire.">
+<meta name="description" content="Le système nerveux — SVT 4ème : fiche de révision interactive avec cours, exercices corrigés et test d&#x27;entraînement. Ton Coach Scolaire.">
 <link rel="canonical" href="https://toncoachscolaire.fr/fiche_Le_syst%C3%A8me_nerveux_quatrieme.html">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Ton Coach Scolaire">
 <meta property="og:locale" content="fr_FR">
-<meta property="og:title" content="SVT 4e – Le système nerveux">
-<meta property="og:description" content="SVT 4e – Le système nerveux : fiche de révision interactive avec cours, exercices corrigés et test d&#x27;entraînement. Ton Coach Scolaire.">
+<meta property="og:title" content="Le système nerveux — SVT 4ème">
+<meta property="og:description" content="Le système nerveux — SVT 4ème : fiche de révision interactive avec cours, exercices corrigés et test d&#x27;entraînement. Ton Coach Scolaire.">
 <meta property="og:url" content="https://toncoachscolaire.fr/fiche_Le_syst%C3%A8me_nerveux_quatrieme.html">
 <meta property="og:image" content="https://toncoachscolaire.fr/og-image.png">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
@@ -17,335 +17,808 @@
 <link rel="icon" type="image/png" href="favicon.png">
 <meta name="theme-color" content="#58CC02">
 <!-- seo:fin -->
-<title>SVT 4e – Le système nerveux</title>
-
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="author" content="Ton Coach Scolaire">
+<meta name="copyright" content="© 2025 Ton Coach Scolaire — Tous droits réservés">
+<title>Le système nerveux — SVT 4ème</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-body{font-family:"Segoe UI",Arial,sans-serif;margin:0;background:#f7faff;color:#333}
-header{background:linear-gradient(90deg,#6a5acd,#48c9b0);color:#fff;text-align:center;padding:20px}
-header img{width:120px}
-h1{margin:10px 0}
-section{margin:30px auto;width:85%;max-width:900px}
-.boite{background:#fff;border-radius:12px;padding:20px;margin-bottom:20px;box-shadow:0 4px 8px rgba(0,0,0,.1)}
-h2{color:#6a5acd;margin-bottom:10px}
-h3{color:#48c9b0;margin-bottom:6px}
-ul{margin-left:20px}
-table{border-collapse:collapse;width:100%;margin-top:10px}
-td,th{border:1px solid #ccc;padding:8px;text-align:center}
-.exo{background:#eefaf7;padding:15px;border-radius:10px;margin:15px 0}
-button{margin-top:8px;padding:6px 12px;border:none;border-radius:6px;background:#6a5acd;color:#fff;cursor:pointer}
-button:hover{background:#5848c2}
-.result{margin-top:8px;font-weight:bold}
-.correct{color:green}
-.incorrect{color:red}
-select{padding:6px;margin-top:6px}
-footer{text-align:center;padding:20px;background:#6a5acd;color:#fff;margin-top:40px}
-</style>
 
-<script>
-function checkQCM(id,correct,explain){
-  const el=document.querySelector('[name="'+id+'"]:checked')||document.getElementById(id);
-  const res=document.getElementById(id+"-res");
-  if(!el || el.value===""){
-    res.textContent="Choisis une réponse.";
-    res.className="result incorrect";
-    return;
-  }
-  if(el.value===correct){
-    res.textContent="Bonne réponse ✔";
-    res.className="result correct";
-  }else{
-    res.innerHTML="Mauvaise réponse ✘<br><em>"+explain+"</em>";
-    res.className="result incorrect";
-  }
+:root{
+  --bg:#F7F9FC;--card:#FFFFFF;--surface2:#EEF3F9;--border:#E2E8F0;
+  --ink:#1A2B3C;--ink2:#5B6B7D;--ink3:#94A3B3;
+  --brand:#58CC02;--brand-dark:#3D9401;--brand-light:#E8F9DA;
+  --accent:#FFC800;--accent-light:#FFF6D9;
+  --t1:#1CB0F6;--t2:#58CC02;--t3:#CE82FF;--t4:#FF9600;--t5:#FF4B4B;--t6:#1CB0F6;
+  --t1b:#E3F5FE;--t2b:#E8F9DA;--t3b:#F5E9FE;--t4b:#FFF1DE;--t5b:#FFE8E8;--t6b:#E3F5FE;
+  --texte-f1:#0B6BA8;--texte-f2:#3D9401;--texte-f3:#7B3FA0;--texte-f4:#B35F00;--texte-f5:#C82929;--texte-f6:#0B6BA8;
+  --tc1:#FF4B4B;--tc2:#1CB0F6;--ok:#3D9401;--bad:#EA2B2B;
+  --shadow-card:0 2px 8px rgba(26,43,60,.06);
+  --shadow-pop:0 4px 14px rgba(26,43,60,.1);
+  --shadow-pop-sm:0 2px 8px rgba(26,43,60,.08);
 }
-</script>
-</head>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Plus Jakarta Sans',sans-serif;background:var(--bg);color:var(--ink);min-height:100vh;font-size:17px;line-height:1.65}
+header{background:var(--brand);padding:32px 24px 26px;position:relative;overflow:hidden}
+.hi{max-width:980px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;position:relative;z-index:1}
+.ht img{height:46px;border-radius:14px;margin-bottom:10px;display:block;background:rgba(255,255,255,.15);padding:4px}
+.hbdg{display:inline-block;background:rgba(255,255,255,.2);border-radius:20px;padding:4px 12px;font-size:.66rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#fff;margin-bottom:8px}
+header h1{font-family:'Plus Jakarta Sans',sans-serif;font-size:clamp(1.5rem,3.5vw,2.1rem);font-weight:800;color:#fff;line-height:1.2;margin-bottom:5px}
+header h1 em{font-style:normal;color:#fff}
+header p{font-size:.86rem;color:rgba(255,255,255,.85);font-weight:500}
+.rb{background:rgba(255,255,255,.16);border-radius:16px;padding:14px 18px;text-align:center;min-width:148px;flex-shrink:0}
+.rbl{font-size:.6rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.7);margin-bottom:5px}
+.rs{font-size:1.25rem;letter-spacing:2px;margin-bottom:4px;display:block;color:var(--accent)}
+.rsc{font-family:'Plus Jakarta Sans',sans-serif;font-size:1.4rem;font-weight:800;color:#fff;line-height:1}
+.rst{font-size:.78rem;color:rgba(255,255,255,.65)}
+.rp{font-size:.72rem;color:rgba(255,255,255,.75);margin-top:2px;font-weight:600}
+.rbar{width:100%;height:6px;background:rgba(255,255,255,.2);border-radius:10px;margin-top:7px;overflow:hidden}
+.rbar-f{height:100%;border-radius:10px;background:var(--accent);width:0%;transition:width .5s}
+.cs{background:var(--ink);padding:9px 20px;display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap}
+.cs-t{font-size:.77rem;color:rgba(255,255,255,.85);font-weight:600}
+.cs-b{display:inline-flex;align-items:center;gap:5px;background:var(--accent);color:var(--ink);text-decoration:none;padding:5px 14px;border-radius:20px;font-size:.75rem;font-weight:800;transition:transform .15s}
+.cs-b:hover{transform:scale(1.04)}
+.tw{background:var(--card);position:sticky;top:0;z-index:100;box-shadow:var(--shadow-card)}
+.tabs{display:flex;max-width:980px;margin:auto;padding:0 12px;overflow-x:auto;gap:2px}
+.tab{flex-shrink:0;padding:12px 14px;background:transparent;border:none;border-bottom:3px solid transparent;font-family:'Plus Jakarta Sans',sans-serif;font-size:.78rem;font-weight:700;cursor:pointer;color:var(--ink3);transition:all .2s;white-space:nowrap;border-radius:8px 8px 0 0}
+.tab:hover{color:var(--ink2);background:var(--surface2)}
+.tab.t1.active{color:var(--t1);border-bottom-color:var(--t1);background:var(--t1b)}
+.tab.t2.active{color:var(--t2);border-bottom-color:var(--t2);background:var(--t2b)}
+.tab.t3.active{color:var(--t3);border-bottom-color:var(--t3);background:var(--t3b)}
+.tab.t4.active{color:var(--t4);border-bottom-color:var(--t4);background:var(--t4b)}
+.tab.t5.active{color:var(--t5);border-bottom-color:var(--t5);background:var(--t5b)}
+.tab.t6.active{color:var(--t6);border-bottom-color:var(--t6);background:var(--t6b)}
+.tab.tp.active{color:var(--brand-dark);border-bottom-color:var(--brand);background:var(--brand-light)}
+.tab.tc1.active{color:var(--tc1);border-bottom-color:var(--tc1);background:var(--t5b)}
+.tab.tc2.active{color:var(--tc2);border-bottom-color:var(--tc2);background:var(--t1b)}
+main{max-width:980px;margin:auto;padding:28px 16px 80px}
+.sec{display:none}.sec.active{display:block}
+.si{display:flex;align-items:center;gap:14px;margin-bottom:22px;padding-bottom:18px;border-bottom:2px solid var(--border)}
+.sico{width:52px;height:52px;border-radius:16px;display:flex;align-items:center;justify-content:center;font-size:1.5rem;flex-shrink:0}
+.si1{background:var(--t1b)}.si2{background:var(--t2b)}.si3{background:var(--t3b)}
+.si4{background:var(--t4b)}.si5{background:var(--t5b)}.si6{background:var(--t6b)}
+.sip{background:var(--brand-light);color:var(--brand-dark)}.sic1{background:var(--t5b);color:var(--tc1)}.sic2{background:var(--t1b);color:var(--tc2)}
+.st h2{font-family:'Plus Jakarta Sans',sans-serif;font-size:1.25rem;font-weight:800}
+.st p{color:var(--ink2);font-size:.85rem;margin-top:2px;font-weight:500}
+.cours{background:var(--card);border-radius:18px;padding:18px 22px;margin-bottom:14px;box-shadow:var(--shadow-card);border-left:5px solid}
+.c1{border-left-color:var(--t1)}.c2{border-left-color:var(--t2)}.c3{border-left-color:var(--t3)}
+.c4{border-left-color:var(--t4)}.c5{border-left-color:var(--t5)}.c6{border-left-color:var(--t6)}
+.clbl{font-size:.66rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--ink2);margin-bottom:9px}
+.form{font-family:'Plus Jakarta Sans',sans-serif;font-weight:700;border-radius:12px;padding:10px 15px;font-size:.9rem;margin:6px 0;display:block;line-height:1.8}
+.f1{background:var(--t1b);color:var(--texte-f1)}
+.f2{background:var(--t2b);color:var(--texte-f2)}
+.f3{background:var(--t3b);color:var(--texte-f3)}
+.f4{background:var(--t4b);color:var(--texte-f4)}
+.f5{background:var(--t5b);color:var(--texte-f5)}
+.f6{background:var(--t6b);color:var(--texte-f6)}
+.mn{font-family:'Plus Jakarta Sans',monospace;font-size:.86rem;background:var(--surface2);padding:2px 7px;border-radius:6px;color:var(--ink);display:inline-block;font-weight:700}
+.tip{background:var(--accent-light);border-radius:12px;padding:11px 15px;font-size:.86rem;margin-top:9px;line-height:1.7}
+.tip b{display:block;font-size:.64rem;text-transform:uppercase;letter-spacing:.1em;color:#8A6D00;margin-bottom:3px}
+.ex{background:var(--surface2);border-radius:12px;padding:12px 16px;margin-top:9px;font-size:.86rem;line-height:1.85;white-space:pre-line}
+.ex b{display:block;font-family:'Plus Jakarta Sans',sans-serif;font-size:.64rem;text-transform:uppercase;letter-spacing:.1em;color:var(--ink2);margin-bottom:0}
+.pt{background:var(--t2b);border-radius:12px;padding:11px 15px;margin-top:9px;font-size:.85rem;font-style:normal;color:var(--texte-f2);line-height:1.6}
+.pt::before{content:'✏️ Rédaction attendue : ';font-weight:700;font-size:.63rem;letter-spacing:.1em;text-transform:uppercase;color:var(--ok);display:block;margin-bottom:4px}
+.methode{background:var(--t3b);border-radius:14px;padding:14px 18px;margin:12px 0}
+.mlbl{font-size:.64rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--texte-f3);margin-bottom:9px}
+.steps{list-style:none;padding:0}
+.steps li{font-size:.88rem;padding:6px 0;border-bottom:1px dashed rgba(0,0,0,.08);line-height:1.75;font-weight:500}
+.steps li:last-child{border:none}
+.steps li::before{content:'▸ ';color:var(--texte-f3);font-weight:700}
+.lvl{font-size:.64rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;padding:3px 9px;border-radius:14px;margin-left:5px}
+.le{background:var(--t2b);color:var(--texte-f2)}
+.lm{background:var(--accent-light);color:#8A6D00}
+.lh{background:var(--t5b);color:var(--texte-f5)}
+.div{display:flex;align-items:center;gap:9px;margin:22px 0 13px;font-size:.66rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--ink2)}
+.div::before,.div::after{content:'';flex:1;height:2px;background:var(--border);border-radius:2px}
+.pr{display:flex;align-items:center;gap:10px;margin:16px 0 6px}
+.pb{flex:1;height:8px;background:var(--surface2);border-radius:10px;overflow:hidden}
+.pf{height:100%;border-radius:10px;width:0%;transition:width .4s}
+.pf1{background:var(--t1)}.pf2{background:var(--t2)}.pf3{background:var(--t3)}
+.pf4{background:var(--t4)}.pf5{background:var(--t5)}.pf6{background:var(--t6)}
+.pt2{font-size:.76rem;color:var(--ink2);font-weight:700;white-space:nowrap}
+.ctbl{width:100%;border-collapse:separate;border-spacing:0;font-size:.85rem;margin:10px 0;border-radius:12px;overflow:hidden;box-shadow:var(--shadow-card)}
+.ctbl th{padding:9px 12px;text-align:center;font-size:.7rem;letter-spacing:.06em;text-transform:uppercase;font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;background:var(--brand);color:#fff}
+.ctbl td{padding:9px 12px;border-bottom:1px solid var(--border);text-align:center;font-size:.84rem;background:var(--card)}
+.ctbl td.lab{font-family:'Plus Jakarta Sans',sans-serif;font-size:.84rem;font-weight:700;text-align:left;background:var(--surface2)}
+.ctbl tr:last-child td{border-bottom:none}
+.schema-bloc{background:var(--card);border-radius:16px;padding:18px 20px;margin:12px 0;box-shadow:var(--shadow-card)}
+.schema-titre{font-size:.68rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--ink2);margin-bottom:12px}
+.schema-corps{display:flex;gap:18px;flex-wrap:wrap;align-items:flex-start}
+.schema-svg{flex-shrink:0;max-width:100%;background:var(--surface2);border-radius:12px;padding:10px;display:inline-block}
+.schema-svg svg{display:block;width:260px;max-width:100%;height:auto}
+.schema-legendes{flex:1;min-width:180px;display:flex;flex-direction:column;gap:8px}
+.schema-legende{display:flex;align-items:flex-start;gap:8px;font-size:.86rem;line-height:1.5}
+.schema-num{flex-shrink:0;width:22px;height:22px;border-radius:50%;background:var(--tc1);color:#fff;font-size:.72rem;font-weight:800;display:flex;align-items:center;justify-content:center}
+@media(max-width:520px){.schema-corps{flex-direction:column}.schema-svg{align-self:center}}
+.frise-bloc{background:var(--card);border-radius:16px;padding:18px 20px;margin:12px 0;overflow-x:auto;box-shadow:var(--shadow-card)}
+.frise-titre{font-size:.68rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--ink2);margin-bottom:22px}
+.frise-ligne{display:flex;align-items:flex-start;gap:0;min-width:min-content;position:relative;padding-top:8px}
+.frise-etape{flex:1;min-width:110px;display:flex;flex-direction:column;align-items:center;text-align:center;position:relative;padding:0 8px}
+.frise-date{font-size:.7rem;font-weight:800;color:var(--brand-dark);margin-bottom:11px;white-space:nowrap;position:relative;z-index:1;background:var(--card);padding:0 4px}
+.frise-point-track{position:relative;width:100%;height:14px;display:flex;align-items:center;justify-content:center;margin-bottom:9px}
+.frise-point-track::before{content:'';position:absolute;left:0;right:50%;top:50%;height:3px;background:var(--border);transform:translateY(-50%);border-radius:2px}
+.frise-point-track::after{content:'';position:absolute;left:50%;right:0;top:50%;height:3px;background:var(--border);transform:translateY(-50%);border-radius:2px}
+.frise-etape:first-child .frise-point-track::before{display:none}
+.frise-etape:last-child .frise-point-track::after{display:none}
+.frise-point{width:16px;height:16px;border-radius:50%;background:var(--brand);position:relative;z-index:2;flex-shrink:0;box-shadow:0 0 0 4px var(--brand-light)}
+.frise-label{font-size:.78rem;color:var(--ink2);line-height:1.4;font-weight:500}
+.exo{background:var(--card);border-radius:16px;padding:17px 21px;margin-bottom:11px;box-shadow:var(--shadow-card);transition:box-shadow .15s}
+.exo:hover{box-shadow:var(--shadow-pop-sm)}
+.exo-hd{display:flex;align-items:center;gap:7px;margin-bottom:8px;font-size:.68rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--ink2)}
+.exo>p{font-size:.94rem;font-weight:700;line-height:1.6;margin-bottom:9px}
+.ctx{background:var(--surface2);border-radius:12px;padding:9px 13px;font-size:.86rem;color:var(--ink2);margin-bottom:10px;line-height:1.75;font-weight:500}
+.ctx b{font-family:'Plus Jakarta Sans',sans-serif;font-size:.7rem;text-transform:uppercase;letter-spacing:.08em;color:var(--ink2);display:block;margin-bottom:3px}
+.opts{display:flex;flex-direction:column;gap:6px}
+.opts label{display:flex;align-items:flex-start;gap:9px;padding:11px 14px;background:var(--surface2);border:2px solid transparent;border-radius:14px;cursor:pointer;font-size:.9rem;font-weight:600;transition:all .14s;line-height:1.5}
+.opts label:hover{border-color:var(--brand);background:var(--brand-light)}
+.fi{width:100%;padding:11px 14px;border:2px solid var(--border);border-radius:14px;font-family:'Plus Jakarta Sans',sans-serif;font-size:.9rem;font-weight:600;background:var(--surface2);color:var(--ink);outline:none;transition:border .14s;margin-top:6px}
+.fi:focus{border-color:var(--brand);background:var(--card)}
+.btn{padding:11px 22px;border-radius:14px;border:none;font-family:'Plus Jakarta Sans',sans-serif;font-size:.84rem;font-weight:800;cursor:pointer;transition:all .14s;margin-top:9px;margin-right:6px;box-shadow:0 3px 0 rgba(0,0,0,.15)}
+.btn:hover{filter:brightness(1.05)}
+.btn:active{transform:translateY(2px);box-shadow:none}
+.b1{background:var(--t1);color:#fff}.b2{background:var(--t2);color:#fff}.b3{background:var(--t3);color:#fff}
+.b4{background:var(--t4);color:#fff}.b5{background:var(--t5);color:#fff}.b6{background:var(--t6);color:#fff}
+.bc1{background:var(--tc1);color:#fff}.bc2{background:var(--tc2);color:#fff}
+.bg{background:var(--surface2);border:none;color:var(--ink2);box-shadow:none}
+.bg:hover{background:var(--border);color:var(--ink)}
+.res{display:none;margin-top:9px;padding:11px 15px;border-radius:14px;font-size:.86rem;line-height:1.6;font-weight:600}
+.res.ok{background:var(--t2b)}.res.bad{background:var(--t5b)}
+.ok-l{color:var(--ok);font-weight:800}.bad-l{color:var(--bad);font-weight:800}
+.expl{margin-top:5px;color:var(--ink2);font-size:.83rem;line-height:1.9;font-weight:500}
+.corr{display:none;margin-top:9px;background:var(--surface2);border-radius:14px;padding:13px 17px;font-size:.86rem;line-height:2}
+.corr .s{color:var(--ink2);border-bottom:1px dashed var(--border);padding:4px 0;font-weight:500}
+.corr .s:last-child{border:none;color:var(--ink);font-weight:700}
+.corr .s::before{content:'▸ ';color:var(--ok)}
+.chdr{border-radius:18px;padding:19px 23px;margin-bottom:22px;display:flex;align-items:flex-start;gap:14px;box-shadow:var(--shadow-card)}
+.chdr1{background:var(--t5b)}
+.chdr2{background:var(--t1b)}
+.cbdg{color:#fff;font-size:.64rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;padding:4px 11px;border-radius:14px;white-space:nowrap;flex-shrink:0;margin-top:2px}
+.cbdg1{background:var(--tc1)}.cbdg2{background:var(--tc2)}
+.cinfo h3{font-family:'Plus Jakarta Sans',sans-serif;font-size:1.1rem;font-weight:800;margin-bottom:6px}
+.cinfo p,.cinfo ul{font-size:.85rem;line-height:1.7;font-weight:500}
+.cinfo ul{padding-left:16px;margin-top:6px}
+.cexo{background:var(--card);border-radius:18px;padding:21px 23px;margin-bottom:15px;box-shadow:var(--shadow-card)}
+.cehd{display:flex;align-items:center;justify-content:space-between;margin-bottom:13px;padding-bottom:11px;border-bottom:2px solid var(--border);flex-wrap:wrap;gap:8px}
+.cen{font-family:'Plus Jakarta Sans',sans-serif;font-size:1.1rem;font-weight:800}
+.cen1{color:var(--tc1)}.cen2{color:var(--tc2)}
+.cpts{border-radius:14px;padding:3px 11px;font-size:.76rem;font-weight:800}
+.cpts1{background:var(--t5b);color:var(--tc1)}
+.cpts2{background:var(--t1b);color:var(--tc2)}
+.csub{margin-top:11px;padding:11px 15px;background:var(--surface2);border-radius:12px;font-size:.9rem;line-height:1.9;font-weight:500}
+.csub b{font-family:'Plus Jakarta Sans',sans-serif;font-size:.66rem;text-transform:uppercase;letter-spacing:.1em;color:var(--ink2);display:block;margin-bottom:4px}
+.ans{margin-top:9px;min-height:65px;background:var(--surface2);border-radius:12px;padding:6px 11px;font-size:.87rem;color:var(--ink3);font-style:italic}
+.ans.tall{min-height:105px}
+.ans.xt{min-height:145px}
+.cco{display:none;margin-top:12px;background:var(--t2b);border-radius:14px;padding:14px 18px}
+.ccoh{font-size:.68rem;font-weight:800;text-transform:uppercase;letter-spacing:.12em;color:var(--ok);margin-bottom:10px}
+.ccob .l{display:block;border-bottom:1px dashed rgba(61,148,1,.25);padding:4px 0;color:var(--ink2);font-size:.84rem;font-weight:500}
+.ccob .l:last-child{border:none;color:var(--ink);font-weight:700}
+.ccob .l::before{content:'▸ ';color:var(--ok)}
+.ccob .hi{color:var(--ok);font-weight:700}
+.cta{background:var(--brand);border-radius:22px;padding:28px 24px;margin:32px 0 0;text-align:center;position:relative;overflow:hidden}
+.cta-inner{position:relative;z-index:1}
+.cta-icon{font-size:2rem;margin-bottom:10px;display:block}
+.cta-title{font-family:'Plus Jakarta Sans',sans-serif;font-size:1.15rem;font-weight:800;color:#fff;margin-bottom:8px}
+.cta-title em{font-style:normal;color:var(--accent)}
+.cta-sub{font-size:.85rem;color:rgba(255,255,255,.85);margin-bottom:18px;line-height:1.5;max-width:460px;margin-left:auto;margin-right:auto;font-weight:500}
+.cta-steps{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin-bottom:20px}
+.cta-step{background:rgba(255,255,255,.18);border-radius:20px;padding:6px 14px;font-size:.75rem;color:#fff;font-weight:700}
+.cta-btn{display:inline-flex;align-items:center;gap:7px;background:var(--accent);color:var(--ink);text-decoration:none;padding:12px 28px;border-radius:16px;font-family:'Plus Jakarta Sans',sans-serif;font-size:.88rem;font-weight:800;transition:transform .2s;box-shadow:0 3px 0 rgba(0,0,0,.15)}
+.cta-btn:hover{transform:translateY(-2px)}
+footer{text-align:center;padding:26px;font-size:.78rem;color:var(--ink2);margin-top:24px;line-height:1.9}
+.fc{font-size:.7rem;color:var(--ink3);margin-top:6px}
+.fc strong{color:var(--ink2)}
+footer a{color:var(--brand-dark);text-decoration:none;font-weight:700}
+@media(max-width:600px){header h1{font-size:1.35rem}.hi{flex-direction:column;align-items:flex-start}.rb{align-self:stretch}main{padding:16px 10px 60px}}
 
+
+</style>
+<script>
+
+let ta=0,tc2=0;
+const sc={t1:0,t2:0,t3:0,t4:0,t5:0,t6:0},tot={t1:0,t2:0,t3:0,t4:0,t5:0,t6:0},ans={};
+function showTab(id){
+  document.querySelectorAll('.sec').forEach(s=>s.classList.remove('active'));
+  document.querySelectorAll('.tab').forEach(t=>t.classList.remove('active'));
+  document.getElementById('s-'+id).classList.add('active');
+  document.getElementById('tab-'+id).classList.add('active');
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+function check(id,cor,ex,s){
+  const ch=document.getElementsByName(id);let sel=null;
+  for(let c of ch)if(c.checked)sel=c.value;
+  const r=document.getElementById(id+'-r');
+  if(!sel){r.innerHTML="<span class='bad-l'>&#9888; Choisis une réponse !</span>";r.className='res bad';r.style.display='block';return;}
+  if(ans[id])return;ans[id]=true;tot[s]++;ta++;
+  if(sel===cor){sc[s]++;tc2++;r.innerHTML="<span class='ok-l'>&#10004; Correct !</span><div class='expl'>"+ex+"</div>";r.className='res ok';}
+  else{r.innerHTML="<span class='bad-l'>&#10008; Incorrect. Consulte la correction.</span><div class='expl'>"+ex+"</div>";r.className='res bad';}
+  r.style.display='block';upP(s);upR();
+}
+function checkF(id,cor,ex,s){
+  const inp=document.getElementById(id+'-i'),r=document.getElementById(id+'-r');
+  const val=inp.value.trim().toLowerCase().replace(/\s+/g,'').replace(/,/g,'.');
+  const a=cor.split('|').map(v=>v.trim().toLowerCase().replace(/\s+/g,'').replace(/,/g,'.'));
+  if(!val){r.innerHTML="<span class='bad-l'>&#9888; Écris ta réponse !</span>";r.className='res bad';r.style.display='block';return;}
+  if(ans[id])return;ans[id]=true;tot[s]++;ta++;
+  if(a.includes(val)){sc[s]++;tc2++;r.innerHTML="<span class='ok-l'>&#10004; Correct !</span><div class='expl'>"+ex+"</div>";r.className='res ok';}
+  else{r.innerHTML="<span class='bad-l'>&#10008; Incorrect. Consulte la correction ci-dessous.</span><div class='expl'>"+ex+"</div>";r.className='res bad';}
+  r.style.display='block';upP(s);upR();
+}
+function upP(s){
+  const p=tot[s]>0?Math.round(sc[s]/tot[s]*100):0;
+  const b=document.getElementById('pb-'+s),t=document.getElementById('pt-'+s);
+  if(b)b.style.width=p+'%';if(t)t.textContent=sc[s]+' / '+tot[s]+' . '+p+'%';
+}
+function upR(){
+  const p=ta>0?Math.round(tc2/ta*100):0;
+  document.getElementById('r-c').textContent=tc2;document.getElementById('r-t').textContent=ta;
+  document.getElementById('r-p').textContent=ta>0?p+'%':'-';document.getElementById('r-b').style.width=p+'%';
+  const s=p>=90?5:p>=75?4:p>=55?3:p>=35?2:p>=10?1:0;
+  document.getElementById('r-s').textContent='*'.repeat(s)+'.'.repeat(5-s);
+  const b=document.getElementById('r-b');
+  b.style.background=p>=75?'linear-gradient(90deg,#22c55e,#16a34a)':p>=50?'linear-gradient(90deg,#f59e0b,#ca8a04)':'linear-gradient(90deg,#93c5fd,#2563eb)';
+}
+function toggle(id){const e=document.getElementById(id);e.style.display=(e.style.display==='block')?'none':'block';}
+function showCorr(id){const e=document.getElementById(id);e.style.display='block';e.scrollIntoView({behavior:'smooth',block:'nearest'});}
+window.onload=()=>showTab('t1');
+
+</script>
+<style id="ctp-nav-css">.ctp-nav{max-width:960px;margin:12px auto;padding:0 14px;display:flex;gap:8px;flex-wrap:wrap;justify-content:center}.ctp-nav a{display:inline-block;text-decoration:none;font:700 .85rem 'Plus Jakarta Sans',system-ui,sans-serif;padding:9px 16px;border-radius:99px;border:2px solid #58CC02;background:#fff;color:#3D9401}.ctp-nav a.ctrl{border-color:#7A4BC9;color:#7A4BC9}.ctp-nav a:hover{filter:brightness(.95)}[data-theme=dark] .ctp-nav a{background:#1C2733}</style></head>
 <body>
 
 <header>
-<img src="TonCoachScolaire.png" alt="Ton Coach Scolaire">
-<h1>🧠 SVT – Le système nerveux</h1>
-<h3>Niveau 4e</h3>
+  <div class="hi">
+    <div class="ht">
+      <img src="TonCoachScolaire.png" alt="Ton Coach Scolaire">
+      <div class="hbdg">SVT · 4ème</div>
+      <h1>Le système nerveux</h1>
+      <p>Percevoir, décider, agir : le trajet d'un message nerveux, et comment protéger son cerveau</p>
+    </div>
+    <div class="rb">
+      <div class="rbl">Mon score</div>
+      <span class="rs" id="r-s">SS</span>
+      <div class="rsc"><span id="r-c">0</span><span class="rst"> / <span id="r-t">0</span></span></div>
+      <div class="rp" id="r-p">-</div>
+      <div class="rbar"><div class="rbar-f" id="r-b"></div></div>
+    </div>
+  </div>
 </header>
+<div class="ctp-nav" id="ctp-nav"><a href="qcm_systeme_nerveux_quatrieme.html">📝 Faire le QCM</a><a class="ctrl" href="controle_systeme_nerveux_svt_quatrieme.html">🧪 Faire le contrôle</a></div><span id="lien-vrai-ctrl"></span>
 
-<section class="boite">
-<h2>1️⃣ Rôle du système nerveux</h2>
-<p>Le système nerveux est le <strong>système de commande et de communication</strong> du corps.</p>
-<ul>
-<li>il reçoit des informations provenant de l’environnement,</li>
-<li>il les analyse,</li>
-<li>il produit des réactions rapides et adaptées.</li>
-</ul>
-</section>
 
-<section class="boite">
-<h2>2️⃣ Perception de l’environnement : les organes des sens</h2>
-
-<table>
-<tr><th>Organe</th><th>Sens</th><th>Information perçue</th></tr>
-<tr><td>Œil</td><td>Vue</td><td>Lumière, couleurs, formes</td></tr>
-<tr><td>Oreille</td><td>Ouïe</td><td>Sons</td></tr>
-<tr><td>Peau</td><td>Toucher</td><td>Température, pression, douleur</td></tr>
-<tr><td>Nez</td><td>Odorat</td><td>Odeurs</td></tr>
-<tr><td>Langue</td><td>Goût</td><td>Saveurs</td></tr>
-</table>
-
-<h3>Récepteurs sensoriels</h3>
-<ul>
-<li>Présents dans chaque organe des sens</li>
-<li>Ils transforment une <strong>stimulation</strong> en <strong>message nerveux</strong></li>
-<li>Le message est transmis par les <strong>nerfs sensitifs</strong></li>
-</ul>
-</section>
-
-<section class="boite">
-<h2>3️⃣ Transmission du message nerveux</h2>
-<ul>
-<li>Le message nerveux est de nature <strong>électrique</strong></li>
-<li>Il est <strong>rapide</strong></li>
-<li>Il circule le long des <strong>neurones</strong></li>
-</ul>
-<p>Deux types de nerfs :</p>
-<ul>
-<li><strong>Nerfs sensitifs</strong> : vers le cerveau</li>
-<li><strong>Nerfs moteurs</strong> : du cerveau vers les muscles</li>
-</ul>
-</section>
-
-<section class="boite">
-<h2>4️⃣ Le système nerveux central</h2>
-<ul>
-<li><strong>Cerveau</strong> : centre d’analyse et de décision</li>
-<li><strong>Moelle épinière</strong> : relais entre le cerveau et le reste du corps</li>
-</ul>
-<p>Le cerveau est composé de <strong>zones spécialisées</strong> appelées <strong>aires cérébrales</strong>.</p>
-</section>
-
-<section class="boite">
-<h2>5️⃣ Intégration des informations par le cerveau</h2>
-<ul>
-<li>il reçoit les messages nerveux,</li>
-<li>il les compare avec la mémoire,</li>
-<li>il analyse la situation,</li>
-<li>il élabore une <strong>réponse adaptée</strong>.</li>
-</ul>
-<p>La réponse est envoyée sous forme de <strong>message nerveux moteur</strong>.</p>
-</section>
-
-<section class="boite">
-<h2>6️⃣ Le réseau de neurones</h2>
-<ul>
-<li>Le système nerveux fonctionne grâce à un <strong>réseau de neurones</strong></li>
-<li>Les neurones sont connectés entre eux</li>
-<li>Un message nerveux peut passer par plusieurs neurones successifs</li>
-<li>Ce réseau permet la communication dans tout l’organisme</li>
-</ul>
-</section>
-
-<section class="boite">
-<h2>7️⃣ Communication entre deux neurones : la synapse</h2>
-<ul>
-<li>Les neurones ne se touchent pas directement</li>
-</ul>
-
-<h3>La synapse</h3>
-<ul>
-<li>Zone de communication entre deux neurones</li>
-<li>Entre l’axone du neurone émetteur et la dendrite du neurone récepteur</li>
-</ul>
-
-<h3>Les acteurs de la communication</h3>
-<ul>
-<li><strong>Neurone émetteur</strong> : message électrique</li>
-<li><strong>Neurotransmetteurs</strong> : messagers chimiques</li>
-<li><strong>Neurone récepteur</strong> : reçoit le message</li>
-</ul>
-
-<p><strong>Message : électrique → chimique → électrique</strong></p>
-</section>
-
-<section class="boite">
-<h2>8️⃣ Le réflexe</h2>
-<ul>
-<li>rapide</li>
-<li>automatique</li>
-<li>involontaire</li>
-</ul>
-<p>Dans un réflexe :</p>
-<ul>
-<li>le message passe par la <strong>moelle épinière</strong></li>
-<li>le cerveau n’intervient pas directement</li>
-</ul>
-</section>
-
-<section class="boite">
-<h2>9️⃣ Conditions d’un bon fonctionnement</h2>
-
-<h3>Protection</h3>
-<ul>
-<li>Cerveau → crâne</li>
-<li>Moelle épinière → colonne vertébrale</li>
-</ul>
-
-<h3>Hygiène de vie</h3>
-<ul>
-<li>Sommeil suffisant</li>
-<li>Alimentation équilibrée</li>
-<li>Activité physique régulière</li>
-</ul>
-
-<h3>Éviter les dangers</h3>
-<ul>
-<li>Drogues, alcool, tabac → perturbent les neurotransmetteurs</li>
-<li>Chocs à la tête</li>
-<li>Usage excessif des écrans</li>
-</ul>
-</section>
-
-<section class="boite">
-<h2>✍️ Exercices interactifs</h2>
-
-<!-- EX 1 -->
-<div class="exo">
-<strong>Exercice 1 – Définition</strong><br><br>
-Un récepteur sensoriel est :
-<select id="e1">
-<option value="">---</option>
-<option value="muscle">un muscle</option>
-<option value="cellule">une cellule qui transforme une stimulation en message nerveux</option>
-<option value="nerf">un nerf moteur</option>
-</select>
-<button onclick="checkQCM('e1','cellule','Les récepteurs sensoriels sont des cellules spécialisées qui transforment une information de l’environnement en message nerveux.')">Vérifier</button>
-<div id="e1-res"></div>
+<div class="cs">
+  <span class="cs-t">📲 Nouvelles fiches en story — Abonne-toi &amp; active la 🔔</span>
+  <a href="https://www.instagram.com/toncoachscolaire?igsh=bHo0em05OHk3bDVt&utm_source=qr" target="_blank" class="cs-b">◈ @toncoachscolaire</a>
 </div>
 
-<!-- EX 2 -->
-<div class="exo">
-<strong>Exercice 2 – Types de nerfs</strong><br><br>
-Les nerfs qui transmettent l’information vers le cerveau sont :
-<select id="e2">
-<option value="">---</option>
-<option value="moteur">moteurs</option>
-<option value="sensitif">sensitifs</option>
-<option value="mixtes">mixtes</option>
-</select>
-<button onclick="checkQCM('e2','sensitif','Les nerfs sensitifs transmettent les informations des organes des sens vers le cerveau.')">Vérifier</button>
-<div id="e2-res"></div>
+<div class="tw">
+  <div class="tabs">
+    <button class="tab t1 active" id="tab-t1" onclick="showTab('t1')">👁️ S1 — Percevoir</button>
+<button class="tab t2" id="tab-t2" onclick="showTab('t2')">⚽ S2 — Commander un mouvement</button>
+<button class="tab t3" id="tab-t3" onclick="showTab('t3')">🧠 S3 — Neurones et santé</button>
+<button class="tab tp" id="tab-tp" onclick="showTab('tp')">🔎 Étude de documents</button>
+<button class="tab tc2" id="tab-tc2" onclick="showTab('tc2')">📋 Test</button>
+  </div>
 </div>
 
-<!-- EX 3 -->
+<main>
+
+<div class="sec active" id="s-t1">
+  <div class="si"><div class="sico si1">👁️</div>
+  <div class="st"><h2>Série 1 — Percevoir son environnement</h2><p>Organes des sens, récepteurs, message nerveux</p></div></div>
+
+  <div class="cours c1">
+    <div class="clbl">📖 Les organes des sens</div>
+    <p style="font-size:.89rem;margin-bottom:8px">Tu vois un ballon arriver, tu entends un cri, tu sens une odeur. Chaque organe des sens contient des récepteurs sensoriels : ce sont des cellules sensibles à un seul type d'information, qu'on appelle un stimulus.</p>
+    <table class="ctbl">
+      <tr><th>Organe</th><th>Sens</th><th>Stimulus</th></tr>
+      <tr><td class="lab">Œil</td><td>Vue</td><td>lumière</td></tr>
+      <tr><td class="lab">Oreille</td><td>Ouïe</td><td>sons</td></tr>
+      <tr><td class="lab">Peau</td><td>Toucher</td><td>pression, température, douleur</td></tr>
+      <tr><td class="lab">Nez</td><td>Odorat</td><td>molécules odorantes</td></tr>
+      <tr><td class="lab">Langue</td><td>Goût</td><td>molécules dissoutes dans la salive</td></tr>
+    </table>
+    <div class="pt">"L'œil contient des récepteurs sensibles à la lumière."</div>
+  </div>
+
+  <div class="cours c1">
+    <div class="clbl">📖 Du stimulus au message nerveux</div>
+    <p style="font-size:.89rem;margin-bottom:8px">Quand un récepteur est stimulé, il fait naître un message nerveux. Ce message part de l'organe des sens et circule dans un nerf jusqu'au centre nerveux. On l'appelle message nerveux sensitif.</p>
+    <div class="tip"><b>Ne pas confondre</b>Ce n'est pas la lumière qui circule dans le nerf optique, mais un message nerveux. L'œil ne « voit » pas tout seul : c'est le cerveau qui interprète le message.</div>
+    <div class="pt">"Le récepteur transforme le stimulus en message nerveux sensitif."</div>
+  </div>
+
+  <div class="cours c1">
+    <div class="clbl">📖 Les centres nerveux</div>
+    <p style="font-size:.89rem;margin-bottom:8px">Le cerveau et la moelle épinière sont les centres nerveux. Ils sont protégés par des os : le crâne pour le cerveau, la colonne vertébrale pour la moelle épinière. Les nerfs les relient à tous les organes.</p>
+    <table class="ctbl">
+      <tr><th>Élément</th><th>Rôle</th></tr>
+      <tr><td class="lab">Cerveau</td><td>il analyse les messages et commande les mouvements volontaires</td></tr>
+      <tr><td class="lab">Moelle épinière</td><td>elle transmet les messages entre le cerveau et le corps, et commande certains réflexes</td></tr>
+      <tr><td class="lab">Nerfs</td><td>ils conduisent les messages nerveux</td></tr>
+    </table>
+    <div class="pt">"Le système nerveux comprend les centres nerveux et les nerfs."</div>
+  </div>
+
+  <div class="pr"><div class="pb"><div class="pf pf1" id="pb-t1"></div></div><div class="pt2" id="pt-t1">0 / 0</div></div>
+  <div class="div">⭐ Facile</div>
 <div class="exo">
-<strong>Exercice 3 – Ordre de transmission</strong><br><br>
-Quel est le bon enchaînement ?
-<select id="e3">
-<option value="">---</option>
-<option value="1">Organe → nerf moteur → cerveau → muscle</option>
-<option value="2">Organe → nerf sensitif → cerveau → nerf moteur → muscle</option>
-<option value="3">Cerveau → organe → nerf → muscle</option>
-</select>
-<button onclick="checkQCM('e3','2','L’information va de l’organe au cerveau par un nerf sensitif, puis du cerveau au muscle par un nerf moteur.')">Vérifier</button>
-<div id="e3-res"></div>
+    <div class="exo-hd"> <span class="lvl le">Facile</span></div>
+    <p>Quel organe contient des récepteurs sensibles à la lumière ?</p>
+    <div class="opts">
+      <label><input type="radio" name="q11" value="A"> La langue</label>
+      <label><input type="radio" name="q11" value="B"> L'œil</label>
+      <label><input type="radio" name="q11" value="C"> L'oreille</label>
+    </div>
+    <button class="btn b1" onclick="check('q11','B','Ces récepteurs sont au fond de l'œil, dans la rétine.','t1')">Vérifier</button>
+    <div class="res" id="q11-r"></div>
+  </div>
+<div class="exo">
+    <div class="exo-hd"> <span class="lvl le">Facile</span></div>
+    <p>Qu'est-ce qu'un stimulus ?</p>
+    <div class="opts">
+      <label><input type="radio" name="q12" value="A"> Un muscle</label>
+      <label><input type="radio" name="q12" value="B"> Un os du crâne</label>
+      <label><input type="radio" name="q12" value="C"> Une information de l'environnement qui fait réagir un récepteur</label>
+    </div>
+    <button class="btn b1" onclick="check('q12','C','Par exemple la lumière, un son ou une piqûre.','t1')">Vérifier</button>
+    <div class="res" id="q12-r"></div>
+  </div>
+<div class="exo">
+    <div class="exo-hd"> <span class="lvl le">Facile</span></div>
+    <p>Quels sont les centres nerveux ?</p>
+    <div class="opts">
+      <label><input type="radio" name="q13" value="A"> Le cerveau et la moelle épinière</label>
+      <label><input type="radio" name="q13" value="B"> Le cœur et les poumons</label>
+      <label><input type="radio" name="q13" value="C"> Les muscles et les os</label>
+    </div>
+    <button class="btn b1" onclick="check('q13','A','Les nerfs les relient aux organes.','t1')">Vérifier</button>
+    <div class="res" id="q13-r"></div>
+  </div>
+<div class="div">⭐⭐ Intermédiaire</div>
+<div class="exo">
+    <div class="exo-hd"> <span class="lvl lm">Intermédiaire</span></div>
+    <p>Que conduit le nerf optique ?</p>
+    <div class="opts">
+      <label><input type="radio" name="q14" value="A"> Du son</label>
+      <label><input type="radio" name="q14" value="B"> Un message nerveux</label>
+      <label><input type="radio" name="q14" value="C"> De la lumière</label>
+    </div>
+    <button class="btn b1" onclick="check('q14','B','La lumière s arrête dans l'œil.','t1')">Vérifier</button>
+    <div class="res" id="q14-r"></div>
+  </div>
+<div class="exo">
+    <div class="exo-hd"> <span class="lvl lm">Intermédiaire</span></div>
+    <p>Un message sensitif va…</p>
+    <div class="opts">
+      <label><input type="radio" name="q15" value="A"> du cerveau vers un muscle</label>
+      <label><input type="radio" name="q15" value="B"> d'un muscle vers un os</label>
+      <label><input type="radio" name="q15" value="C"> d'un organe des sens vers un centre nerveux</label>
+    </div>
+    <button class="btn b1" onclick="check('q15','C','Il informe le centre nerveux.','t1')">Vérifier</button>
+    <div class="res" id="q15-r"></div>
+  </div>
+<div class="div">⭐⭐⭐ Avancé</div>
+<div class="exo">
+    <div class="exo-hd"> <span class="lvl lh">Avancé</span></div>
+    <p>Le nerf optique d'une personne est coupé, mais son œil est intact. Que se passe-t-il ?</p>
+    <div class="opts">
+      <label><input type="radio" name="q16" value="A"> Elle ne voit plus avec cet œil</label>
+      <label><input type="radio" name="q16" value="B"> Elle voit normalement</label>
+      <label><input type="radio" name="q16" value="C"> Elle voit plus flou de l'autre œil</label>
+    </div>
+    <button class="btn b1" onclick="check('q16','A','Le message ne peut plus atteindre le cerveau.','t1')">Vérifier</button>
+    <div class="res" id="q16-r"></div>
+  </div>
+<div class="exo">
+    <div class="exo-hd"> <span class="lvl lh">Avancé</span></div>
+    <p>Explique, dans l'ordre, ce qui se passe entre le moment où un son arrive à ton oreille et celui où tu l'entends.</p>
+    <button class="bg btn" onclick="toggle('q17')">📋 Correction</button>
+    <div class="corr" id="q17">
+      <div class="s">Le son stimule les récepteurs de l'oreille.</div>
+      <div class="s">Les récepteurs font naître un message nerveux sensitif.</div>
+      <div class="s">Un nerf conduit ce message au cerveau.</div>
+      <div class="s">Le cerveau l'analyse : tu entends le son.</div>
+    </div>
+  </div>
 </div>
 
-<!-- EX 4 -->
+
+<div class="sec" id="s-t2">
+  <div class="si"><div class="sico si2">⚽</div>
+  <div class="st"><h2>Série 2 — Commander un mouvement</h2><p>Cerveau, nerf moteur, muscle, réflexe</p></div></div>
+
+  <div class="cours c2">
+    <div class="clbl">📖 Le trajet du message</div>
+    <p style="font-size:.89rem;margin-bottom:8px">Tu vois le ballon et tu décides de tirer. Ton cerveau reçoit le message sensitif, l'analyse, puis envoie un message nerveux moteur. Ce message passe par la moelle épinière, puis par un nerf, et arrive aux muscles. Le muscle se contracte : il est l'organe effecteur.</p>
+    <div class="methode">
+      <div class="mlbl">🔢 Décrire une commande</div>
+      <ul class="steps">
+        <li>Je cite le stimulus et l'organe des sens.</li>
+        <li>Je suis le message sensitif jusqu'au centre nerveux.</li>
+        <li>Je suis le message moteur jusqu'au muscle.</li>
+        <li>Je termine par le mouvement.</li>
+      </ul>
+    </div>
+    <div class="pt">"Récepteur, nerf sensitif, centre nerveux, nerf moteur, muscle : c'est le trajet du message."</div>
+  <!-- schema:debut:nerf4 --><div class="schema-bloc"><div class="schema-titre">🔍 Schéma : Du ballon vu au ballon frappé</div><div class="schema-corps"><div class="schema-svg" style="width:100%;max-width:520px;padding:6px;margin:0 auto;box-sizing:border-box"><svg style="width:100%" viewBox="0 0 480 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="L'œil envoie un message sensitif au cerveau ; le cerveau envoie un message moteur par la moelle épinière jusqu'au muscle."><rect x="0" y="0" width="480" height="300" rx="10" fill="#f8fafc" stroke="none" stroke-width="2" opacity="1"/><rect x="14" y="30" width="120" height="84" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2" opacity="1"/><text x="74" y="62" font-size="34" text-anchor="middle" dominant-baseline="central">👁️</text><text x="74" y="102" font-size="13" font-weight="700" fill="#1e293b" text-anchor="middle" font-family="Outfit,sans-serif">Récepteur : œil</text><rect x="190" y="20" width="130" height="104" rx="10" fill="#fce7f3" stroke="#db2777" stroke-width="2" opacity="1"/><text x="255" y="60" font-size="46" text-anchor="middle" dominant-baseline="central">🧠</text><text x="255" y="112" font-size="15" font-weight="700" fill="#1e293b" text-anchor="middle" font-family="Outfit,sans-serif">Cerveau</text><rect x="238" y="150" width="34" height="84" rx="10" fill="#fde68a" stroke="#d97706" stroke-width="2" opacity="1"/><text x="228" y="196" font-size="13" font-weight="700" fill="#1e293b" text-anchor="end" font-family="Outfit,sans-serif">Moelle épinière</text><rect x="346" y="196" width="120" height="84" rx="10" fill="#fee2e2" stroke="#dc2626" stroke-width="2" opacity="1"/><text x="406" y="228" font-size="34" text-anchor="middle" dominant-baseline="central">💪</text><text x="406" y="268" font-size="14" font-weight="700" fill="#1e293b" text-anchor="middle" font-family="Outfit,sans-serif">Muscle</text><path d="M138 72 L173 72" fill="none" stroke="#2563eb" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" /><polygon points="186,72 170,64 170,80" fill="#2563eb"/><path d="M255 128 L255 133" fill="none" stroke="#dc2626" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" /><polygon points="255,146 263,130 247,130" fill="#dc2626"/><path d="M276 222 L330 233" fill="none" stroke="#dc2626" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" /><polygon points="342,236 328,225 325,240" fill="#dc2626"/><text x="162" y="52" font-size="13" font-weight="700" fill="#2563eb" text-anchor="middle" font-family="Outfit,sans-serif">sensitif</text><text x="312" y="206" font-size="13" font-weight="700" fill="#dc2626" text-anchor="middle" font-family="Outfit,sans-serif">moteur</text><circle cx="24" cy="30" r="13" fill="#1e293b" stroke="#fff" stroke-width="2"/><text x="24" y="30" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" font-family="Outfit,sans-serif">1</text><circle cx="200" cy="20" r="13" fill="#1e293b" stroke="#fff" stroke-width="2"/><text x="200" y="20" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" font-family="Outfit,sans-serif">2</text><circle cx="272" cy="150" r="13" fill="#1e293b" stroke="#fff" stroke-width="2"/><text x="272" y="150" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" font-family="Outfit,sans-serif">3</text><circle cx="356" cy="196" r="13" fill="#1e293b" stroke="#fff" stroke-width="2"/><text x="356" y="196" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" font-family="Outfit,sans-serif">4</text></svg></div><div class="schema-legendes" style="flex-basis:100%"><div class="schema-legende"><span class="schema-num" style="background:#1e293b">1</span><span><b>L'œil</b> capte la lumière ; un message sensitif (en bleu) part vers le cerveau.</span></div>
+<div class="schema-legende"><span class="schema-num" style="background:#1e293b">2</span><span><b>Le cerveau</b> analyse et décide.</span></div>
+<div class="schema-legende"><span class="schema-num" style="background:#1e293b">3</span><span><b>La moelle épinière</b> transmet le message moteur (en rouge).</span></div>
+<div class="schema-legende"><span class="schema-num" style="background:#1e293b">4</span><span><b>Le muscle</b> se contracte : tu frappes le ballon.</span></div><p style="font-size:.8rem;margin:4px 0 0">Dessin simplifié : les organes ne sont pas à l'échelle.</p></div></div></div><!-- schema:fin:nerf4 -->
+  </div>
+
+  <div class="cours c2">
+    <div class="clbl">📖 Le temps de réaction</div>
+    <p style="font-size:.89rem;margin-bottom:8px">Entre le stimulus et le mouvement, il se passe un court moment : c'est le temps de réaction. Il est d'environ 0,2 seconde pour attraper une règle qui tombe, et d'environ 1 seconde pour freiner en voiture. La fatigue, l'alcool, certains médicaments et le téléphone l'allongent.</p>
+    <div class="pt">"Plus le temps de réaction est long, plus on réagit tard."</div>
+  </div>
+
+  <div class="cours c2">
+    <div class="clbl">📖 Le réflexe</div>
+    <p style="font-size:.89rem;margin-bottom:8px">Si tu touches un plat brûlant, ta main se retire avant que tu aies mal. Ce mouvement est un réflexe : il est rapide, automatique et involontaire. C'est la moelle épinière qui le commande. Le cerveau est informé un peu après.</p>
+    <table class="ctbl">
+      <tr><th></th><th>Mouvement volontaire</th><th>Réflexe de retrait</th></tr>
+      <tr><td class="lab">Décidé ?</td><td>oui</td><td>non</td></tr>
+      <tr><td class="lab">Centre nerveux qui commande</td><td>cerveau</td><td>moelle épinière</td></tr>
+      <tr><td class="lab">Exemple</td><td>lancer un ballon</td><td>retirer sa main d'un plat brûlant</td></tr>
+    </table>
+    <div class="pt">"Un réflexe est un mouvement involontaire, commandé ici par la moelle épinière."</div>
+  </div>
+
+  <div class="pr"><div class="pb"><div class="pf pf2" id="pb-t2"></div></div><div class="pt2" id="pt-t2">0 / 0</div></div>
+  <div class="div">⭐ Facile</div>
 <div class="exo">
-<strong>Exercice 4 – Neurone</strong><br><br>
-La partie du neurone qui transmet le message est :
-<select id="e4">
-<option value="">---</option>
-<option value="dendrite">dendrite</option>
-<option value="axone">axone</option>
-<option value="synapse">synapse</option>
-</select>
-<button onclick="checkQCM('e4','axone','L’axone conduit le message nerveux vers le neurone suivant.')">Vérifier</button>
-<div id="e4-res"></div>
+    <div class="exo-hd"> <span class="lvl le">Facile</span></div>
+    <p>Quel organe réalise le mouvement ?</p>
+    <div class="opts">
+      <label><input type="radio" name="q21" value="A"> L'œil</label>
+      <label><input type="radio" name="q21" value="B"> Le muscle</label>
+      <label><input type="radio" name="q21" value="C"> Le nerf</label>
+    </div>
+    <button class="btn b2" onclick="check('q21','B','Il se contracte quand il reçoit le message moteur.','t2')">Vérifier</button>
+    <div class="res" id="q21-r"></div>
+  </div>
+<div class="exo">
+    <div class="exo-hd"> <span class="lvl le">Facile</span></div>
+    <p>Quel centre nerveux commande un mouvement volontaire ?</p>
+    <div class="opts">
+      <label><input type="radio" name="q22" value="A"> Le cœur</label>
+      <label><input type="radio" name="q22" value="B"> Le muscle</label>
+      <label><input type="radio" name="q22" value="C"> Le cerveau</label>
+    </div>
+    <button class="btn b2" onclick="check('q22','C','Il analyse et décide.','t2')">Vérifier</button>
+    <div class="res" id="q22-r"></div>
+  </div>
+<div class="exo">
+    <div class="exo-hd"> <span class="lvl le">Facile</span></div>
+    <p>Un message moteur va…</p>
+    <div class="opts">
+      <label><input type="radio" name="q23" value="A"> d'un centre nerveux vers un muscle</label>
+      <label><input type="radio" name="q23" value="B"> de l'œil vers le cerveau</label>
+      <label><input type="radio" name="q23" value="C"> d'un muscle à un os</label>
+    </div>
+    <button class="btn b2" onclick="check('q23','A','Il transporte l ordre.','t2')">Vérifier</button>
+    <div class="res" id="q23-r"></div>
+  </div>
+<div class="div">⭐⭐ Intermédiaire</div>
+<div class="exo">
+    <div class="exo-hd"> <span class="lvl lm">Intermédiaire</span></div>
+    <p>Qu'est-ce qui allonge le temps de réaction ?</p>
+    <div class="opts">
+      <label><input type="radio" name="q24" value="A"> L'entraînement</label>
+      <label><input type="radio" name="q24" value="B"> La fatigue</label>
+      <label><input type="radio" name="q24" value="C"> Le repos</label>
+    </div>
+    <button class="btn b2" onclick="check('q24','B','On réagit plus tard quand on est fatigué.','t2')">Vérifier</button>
+    <div class="res" id="q24-r"></div>
+  </div>
+<div class="exo">
+    <div class="exo-hd"> <span class="lvl lm">Intermédiaire</span></div>
+    <p>Dans le réflexe de retrait de la main, quel centre nerveux commande ?</p>
+    <div class="opts">
+      <label><input type="radio" name="q25" value="A"> L'estomac</label>
+      <label><input type="radio" name="q25" value="B"> L'œil</label>
+      <label><input type="radio" name="q25" value="C"> La moelle épinière</label>
+    </div>
+    <button class="btn b2" onclick="check('q25','C','Le cerveau est informé ensuite.','t2')">Vérifier</button>
+    <div class="res" id="q25-r"></div>
+  </div>
+<div class="div">⭐⭐⭐ Avancé</div>
+<div class="exo">
+    <div class="exo-hd"> <span class="lvl lh">Avancé</span></div>
+    <p>Une personne sent une piqûre au pied, mais ne peut plus bouger sa jambe. Qu'est-ce qui peut être atteint ?</p>
+    <div class="opts">
+      <label><input type="radio" name="q26" value="A"> Le trajet du message moteur</label>
+      <label><input type="radio" name="q26" value="B"> Le trajet du message sensitif</label>
+      <label><input type="radio" name="q26" value="C"> Les récepteurs de la peau</label>
+    </div>
+    <button class="btn b2" onclick="check('q26','A','Le message sensitif arrive, puisqu elle sent la piqûre.','t2')">Vérifier</button>
+    <div class="res" id="q26-r"></div>
+  </div>
+<div class="exo">
+    <div class="exo-hd"> <span class="lvl lh">Avancé</span></div>
+    <p>Un gardien voit le ballon et plonge. Décris le trajet des messages nerveux.</p>
+    <button class="bg btn" onclick="toggle('q27')">📋 Correction</button>
+    <div class="corr" id="q27">
+      <div class="s">Les récepteurs de l'œil sont stimulés par la lumière venant du ballon.</div>
+      <div class="s">Un message sensitif va au cerveau par le nerf optique.</div>
+      <div class="s">Le cerveau analyse et envoie un message moteur.</div>
+      <div class="s">Ce message passe par la moelle épinière et les nerfs.</div>
+      <div class="s">Les muscles se contractent : le gardien plonge.</div>
+    </div>
+  </div>
 </div>
 
-<!-- EX 5 -->
+
+<div class="sec" id="s-t3">
+  <div class="si"><div class="sico si3">🧠</div>
+  <div class="st"><h2>Série 3 — Les neurones et la santé du cerveau</h2><p>Neurone, synapse, sommeil, substances dangereuses</p></div></div>
+
+  <div class="cours c3">
+    <div class="clbl">📖 Le neurone</div>
+    <p style="font-size:.89rem;margin-bottom:8px">Le système nerveux est fait de cellules : les neurones. Un neurone a un corps cellulaire et des prolongements, dont un long, l'axone. Un nerf est un paquet de ces longs prolongements. Le message y circule sous forme de signaux électriques, très vite : jusqu'à environ 100 mètres par seconde.</p>
+    <div class="pt">"Dans un neurone, le message nerveux est de nature électrique."</div>
+  </div>
+
+  <div class="cours c3">
+    <div class="clbl">📖 La synapse</div>
+    <p style="font-size:.89rem;margin-bottom:8px">Deux neurones ne se touchent pas : il y a un petit espace entre eux. Cette zone de communication s'appelle une synapse. Le premier neurone y libère des molécules, les neurotransmetteurs. Elles se fixent sur le second neurone et font naître un nouveau message.</p>
+    <table class="ctbl">
+      <tr><th>Lieu</th><th>Nature du message</th></tr>
+      <tr><td class="lab">Le long du neurone</td><td>électrique</td></tr>
+      <tr><td class="lab">Dans la synapse</td><td>chimique</td></tr>
+      <tr><td class="lab">Dans le neurone suivant</td><td>électrique</td></tr>
+    </table>
+    <div class="pt">"Au niveau de la synapse, le message devient chimique."</div>
+  </div>
+
+  <div class="cours c3">
+    <div class="clbl">📖 Protéger son cerveau</div>
+    <p style="font-size:.89rem;margin-bottom:8px">L'alcool, le cannabis et les autres drogues agissent sur les synapses. Ils modifient les messages : on perçoit mal, on réagit tard, et l'on peut devenir dépendant. Le sommeil, lui, aide le cerveau à se reposer et à retenir ce que l'on a appris. À ton âge, il faut environ 9 heures de sommeil par nuit.</p>
+    <div class="tip"><b>Si tu as une question</b>Drogues Info Service répond au 0 800 23 13 13, gratuitement et sans demander ton nom. Après un choc à la tête, préviens toujours un adulte.</div>
+    <div class="pt">"L'alcool et les drogues perturbent la communication entre les neurones."</div>
+  </div>
+
+  <div class="pr"><div class="pb"><div class="pf pf3" id="pb-t3"></div></div><div class="pt2" id="pt-t3">0 / 0</div></div>
+  <div class="div">⭐ Facile</div>
 <div class="exo">
-<strong>Exercice 5 – Synapse</strong><br><br>
-Une synapse est :
-<select id="e5">
-<option value="">---</option>
-<option value="cellule">une cellule</option>
-<option value="zone">une zone de communication entre deux neurones</option>
-<option value="nerf">un nerf</option>
-</select>
-<button onclick="checkQCM('e5','zone','Les neurones ne se touchent pas : ils communiquent par des synapses grâce aux neurotransmetteurs.')">Vérifier</button>
-<div id="e5-res"></div>
+    <div class="exo-hd"> <span class="lvl le">Facile</span></div>
+    <p>Comment s'appellent les cellules du système nerveux ?</p>
+    <div class="opts">
+      <label><input type="radio" name="q31" value="A"> Les alvéoles</label>
+      <label><input type="radio" name="q31" value="B"> Les neurones</label>
+      <label><input type="radio" name="q31" value="C"> Les globules</label>
+    </div>
+    <button class="btn b3" onclick="check('q31','B','Le cerveau en contient des dizaines de milliards.','t3')">Vérifier</button>
+    <div class="res" id="q31-r"></div>
+  </div>
+<div class="exo">
+    <div class="exo-hd"> <span class="lvl le">Facile</span></div>
+    <p>Qu'est-ce qu'une synapse ?</p>
+    <div class="opts">
+      <label><input type="radio" name="q32" value="A"> Un os</label>
+      <label><input type="radio" name="q32" value="B"> Un muscle</label>
+      <label><input type="radio" name="q32" value="C"> La zone de communication entre deux neurones</label>
+    </div>
+    <button class="btn b3" onclick="check('q32','C','Les deux neurones y sont séparés par un petit espace.','t3')">Vérifier</button>
+    <div class="res" id="q32-r"></div>
+  </div>
+<div class="exo">
+    <div class="exo-hd"> <span class="lvl le">Facile</span></div>
+    <p>Dans la synapse, le message est…</p>
+    <div class="opts">
+      <label><input type="radio" name="q33" value="A"> chimique</label>
+      <label><input type="radio" name="q33" value="B"> électrique</label>
+      <label><input type="radio" name="q33" value="C"> lumineux</label>
+    </div>
+    <button class="btn b3" onclick="check('q33','A','Il est porté par des molécules.','t3')">Vérifier</button>
+    <div class="res" id="q33-r"></div>
+  </div>
+<div class="div">⭐⭐ Intermédiaire</div>
+<div class="exo">
+    <div class="exo-hd"> <span class="lvl lm">Intermédiaire</span></div>
+    <p>Comment appelle-t-on les molécules libérées dans la synapse ?</p>
+    <div class="opts">
+      <label><input type="radio" name="q34" value="A"> Des récepteurs</label>
+      <label><input type="radio" name="q34" value="B"> Des neurotransmetteurs</label>
+      <label><input type="radio" name="q34" value="C"> Des nutriments</label>
+    </div>
+    <button class="btn b3" onclick="check('q34','B','Elles se fixent sur le neurone suivant.','t3')">Vérifier</button>
+    <div class="res" id="q34-r"></div>
+  </div>
+<div class="exo">
+    <div class="exo-hd"> <span class="lvl lm">Intermédiaire</span></div>
+    <p>Où agissent l'alcool et les drogues ?</p>
+    <div class="opts">
+      <label><input type="radio" name="q35" value="A"> Seulement dans l'estomac</label>
+      <label><input type="radio" name="q35" value="B"> Seulement dans les os</label>
+      <label><input type="radio" name="q35" value="C"> Au niveau des synapses</label>
+    </div>
+    <button class="btn b3" onclick="check('q35','C','Ils modifient la communication entre neurones.','t3')">Vérifier</button>
+    <div class="res" id="q35-r"></div>
+  </div>
+<div class="div">⭐⭐⭐ Avancé</div>
+<div class="exo">
+    <div class="exo-hd"> <span class="lvl lh">Avancé</span></div>
+    <p>Un message parcourt 1,5 m à 50 m/s. Combien de temps met-il ?</p>
+    <div class="opts">
+      <label><input type="radio" name="q36" value="A"> 0,03 s</label>
+      <label><input type="radio" name="q36" value="B"> 75 s</label>
+      <label><input type="radio" name="q36" value="C"> 0,3 s</label>
+    </div>
+    <button class="btn b3" onclick="check('q36','A','1,5 ÷ 50 = 0,03 s.','t3')">Vérifier</button>
+    <div class="res" id="q36-r"></div>
+  </div>
+<div class="exo">
+    <div class="exo-hd"> <span class="lvl lh">Avancé</span></div>
+    <p>Explique pourquoi un conducteur qui a bu de l'alcool freine plus tard.</p>
+    <button class="bg btn" onclick="toggle('q37')">📋 Correction</button>
+    <div class="corr" id="q37">
+      <div class="s">L'alcool agit sur les synapses du cerveau.</div>
+      <div class="s">Les messages nerveux sont perturbés : l'analyse est plus lente.</div>
+      <div class="s">Le temps de réaction augmente.</div>
+      <div class="s">La voiture avance donc plus longtemps avant que le conducteur freine.</div>
+    </div>
+  </div>
 </div>
 
-<!-- EX 6 -->
+
+<div class="sec" id="s-tp">
+  <div class="si"><div class="sico sip">🔎</div>
+  <div class="st"><h2>Étude de documents — Analyser et expliquer</h2><p>Pour chaque document : prélève les informations utiles, puis explique-les avec le cours</p></div></div>
+
+  <div class="div">Document 1 — Document 1 — La règle qui tombe</div>
 <div class="exo">
-<strong>Exercice 6 – Nature du message</strong><br><br>
-Le message nerveux est :
-<select id="e6">
-<option value="">---</option>
-<option value="elec">uniquement électrique</option>
-<option value="chim">uniquement chimique</option>
-<option value="mixte">électrique dans le neurone et chimique dans la synapse</option>
-</select>
-<button onclick="checkQCM('e6','mixte','Dans le neurone le message est électrique, mais il devient chimique au niveau de la synapse.')">Vérifier</button>
-<div id="e6-res"></div>
+    <div class="exo-hd"> <span class="lvl le">Facile</span></div>
+    <p>Un élève lâche une règle ; son camarade la rattrape dès qu'il la voit tomber. Reposé, il la rattrape après 15 cm de chute. Le lendemain, après une nuit courte, il la rattrape après 24 cm (valeurs choisies pour l'exercice). a) Quel est le stimulus ? b) Quel organe réalise le mouvement ? c) Que montre la comparaison des deux mesures ?</p>
+    <button class="bg btn" onclick="toggle('pb1')">📋 Correction</button>
+    <div class="corr" id="pb1">
+      <div class="s">a) La vue de la règle qui tombe, donc la lumière qui arrive à l'œil.</div>
+      <div class="s">b) Les muscles des doigts.</div>
+      <div class="s">c) Fatigué, il rattrape la règle plus tard : son temps de réaction est plus long.</div>
+    </div>
+  </div>
+<div class="div">Document 2 — Document 2 — Une expérience du XIXe siècle</div>
+<div class="exo">
+    <div class="exo-hd"> <span class="lvl lm">Intermédiaire</span></div>
+    <p>On stimule un nerf relié à un muscle : le muscle se contracte. On coupe le nerf entre l'endroit stimulé et le muscle, puis on stimule de nouveau : le muscle ne bouge plus. On stimule directement le muscle : il se contracte. a) Le muscle est-il abîmé ? Justifie. b) Quel est le rôle du nerf ? c) Rédige une conclusion.</p>
+    <button class="bg btn" onclick="toggle('pb2')">📋 Correction</button>
+    <div class="corr" id="pb2">
+      <div class="s">a) Non : il se contracte encore quand on le stimule directement.</div>
+      <div class="s">b) Il conduit le message jusqu'au muscle.</div>
+      <div class="s">c) Le nerf transmet le message nerveux ; s'il est coupé, le message n'arrive plus et le muscle ne reçoit pas d'ordre.</div>
+    </div>
+  </div>
+<div class="div">Document 3 — Document 3 — La distance de réaction</div>
+<div class="exo">
+    <div class="exo-hd"> <span class="lvl lm">Intermédiaire</span></div>
+    <p>Une voiture roule à 50 km/h, soit environ 14 m à chaque seconde. Un conducteur attentif réagit en 1 s ; un conducteur qui lit un message, en 2 s (valeurs arrondies). a) Quelle distance la voiture parcourt-elle avant que le conducteur attentif freine ? b) Et l'autre ? c) Un enfant traverse à 20 m. Que peux-tu conclure ?</p>
+    <button class="bg btn" onclick="toggle('pb3')">📋 Correction</button>
+    <div class="corr" id="pb3">
+      <div class="s">a) 14 × 1 = 14 m.</div>
+      <div class="s">b) 14 × 2 = 28 m.</div>
+      <div class="s">c) Le second conducteur n'a pas encore commencé à freiner quand il arrive à la hauteur de l'enfant. Le premier a commencé, mais il lui faut encore de la distance pour s'arrêter.</div>
+    </div>
+  </div>
+<div class="div">Document 4 — Document 4 — Dormir pour apprendre</div>
+<div class="exo">
+    <div class="exo-hd"> <span class="lvl lh">Avancé</span></div>
+    <p>Deux groupes d'élèves apprennent la même liste de 20 mots le soir. Le groupe A dort 9 heures, le groupe B dort 5 heures. Le lendemain, le groupe A retrouve en moyenne 15 mots, et le groupe B 10 mots (valeurs choisies pour l'exercice). a) Quelle est la seule différence entre les groupes ? b) Compare les résultats. c) Quel conseil donnerais-tu à un élève la veille d'un contrôle ?</p>
+    <button class="bg btn" onclick="toggle('pb4')">📋 Correction</button>
+    <div class="corr" id="pb4">
+      <div class="s">a) La durée du sommeil.</div>
+      <div class="s">b) Le groupe A retrouve 5 mots de plus : 15 au lieu de 10.</div>
+      <div class="s">c) Dormir assez plutôt que réviser tard : le sommeil aide à retenir.</div>
+    </div>
+  </div>
 </div>
 
-<!-- EX 7 -->
-<div class="exo">
-<strong>Exercice 7 – Réflexe</strong><br><br>
-Dans un réflexe, le message passe par :
-<select id="e7">
-<option value="">---</option>
-<option value="cerveau">le cerveau</option>
-<option value="moelle">la moelle épinière</option>
-<option value="coeur">le cœur</option>
-</select>
-<button onclick="checkQCM('e7','moelle','Le réflexe est rapide car il passe par la moelle épinière sans passer par le cerveau.')">Vérifier</button>
-<div id="e7-res"></div>
+
+<div class="sec" id="s-tc2">
+  <div class="si"><div class="sico sic2">📋</div>
+  <div class="st"><h2>Test — Le système nerveux</h2><p>Percevoir, commander, communiquer</p></div></div>
+
+  <div class="chdr chdr2">
+    <div class="cbdg cbdg2">📋 Test d'entraînement · 20 points</div>
+    <div class="cinfo">
+      <h3>Test d'entraînement corrigé — Le système nerveux</h3>
+      <p>Ce test corrigé sert à t'entraîner. Ensuite, fais le vrai contrôle : le <a href="controle_systeme_nerveux_svt_quatrieme.html">contrôle complet en ligne</a>, que tu envoies au coach pour être noté.</p>
+      <ul>
+        <li>Durée : 30 min · Sans calculatrice</li>
+        <li>Réponds par des phrases complètes · Justifie avec le cours ou les documents</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="cexo">
+    <div class="cehd"><div class="cen cen2">Exercice 1 — Le cours</div><div class="cpts cpts2">5 pts</div></div>
+    
+    <div class="csub">
+      <b>a) — 2 pts</b>Cite les deux centres nerveux.
+      <div class="ans tall">Ta réponse…</div>
+    </div>
+    <button class="btn bc1" onclick="showCorr('cc1a')">📋 Correction a)</button>
+    <div class="cco" id="cc1a"><div class="ccoh">✔ Correction — Barème : 1 pt chacun</div><div class="ccob">
+      <span class="l">Le <span class="hi">cerveau</span> et la <span class="hi">moelle épinière</span>.</span>
+    </div></div>
+
+    <div class="csub">
+      <b>b) — 3 pts</b>Complète : récepteur, nerf …, centre nerveux, nerf …, …
+      <div class="ans tall">Ta réponse…</div>
+    </div>
+    <button class="btn bc1" onclick="showCorr('cc1b')">📋 Correction b)</button>
+    <div class="cco" id="cc1b"><div class="ccoh">✔ Correction — Barème : 1 pt par mot</div><div class="ccob">
+      <span class="l"><span class="hi">sensitif</span>, <span class="hi">moteur</span>, <span class="hi">muscle</span>.</span>
+    </div></div>
+  </div>
+
+  <div class="cexo">
+    <div class="cehd"><div class="cen cen2">Exercice 2 — Le réflexe</div><div class="cpts cpts2">4 pts</div></div>
+    
+    <div class="csub">
+      <b>a) — 4 pts</b>Tu marches pieds nus sur une punaise et ton pied se retire aussitôt. Ce mouvement est-il volontaire ? Quel centre nerveux le commande ?
+      <div class="ans tall">Ta réponse…</div>
+    </div>
+    <button class="btn bc1" onclick="showCorr('cc2a')">📋 Correction a)</button>
+    <div class="cco" id="cc2a"><div class="ccoh">✔ Correction — Barème : 2 pts par réponse</div><div class="ccob">
+      <span class="l">Non, c'est un <span class="hi">réflexe</span>.</span>
+      <span class="l">Il est commandé par la <span class="hi">moelle épinière</span>.</span>
+    </div></div>
+  </div>
+
+  <div class="cexo">
+    <div class="cehd"><div class="cen cen2">Exercice 3 — La synapse</div><div class="cpts cpts2">5 pts</div></div>
+    
+    <div class="csub">
+      <b>a) — 5 pts</b>Explique comment un message passe d'un neurone au suivant.
+      <div class="ans tall">Ta réponse…</div>
+    </div>
+    <button class="btn bc1" onclick="showCorr('cc3a')">📋 Correction a)</button>
+    <div class="cco" id="cc3a"><div class="ccoh">✔ Correction — Barème : 2 pts neurotransmetteurs, 2 pts trajet, 1 pt nature chimique</div><div class="ccob">
+      <span class="l">Le premier neurone libère des <span class="hi">neurotransmetteurs</span> dans la synapse.</span>
+      <span class="l">Ils se fixent sur le second neurone et font naître un nouveau message.</span>
+      <span class="l">Le message y est <span class="hi">chimique</span>.</span>
+    </div></div>
+  </div>
+
+  <div class="cexo">
+    <div class="cehd"><div class="cen cen2">Exercice 4 — Sur la route</div><div class="cpts cpts2">6 pts</div></div>
+    
+    <div class="csub">
+      <b>a) — 6 pts</b>Un cycliste roule à 5 m/s. Son temps de réaction est de 1 s, puis de 2 s quand il porte un casque audio. Calcule la distance parcourue avant qu'il freine dans chaque cas, et conclus.
+      <div class="ans tall">Ta réponse…</div>
+    </div>
+    <button class="btn bc1" onclick="showCorr('cc4a')">📋 Correction a)</button>
+    <div class="cco" id="cc4a"><div class="ccoh">✔ Correction — Barème : 2 pts par distance, 2 pts conclusion</div><div class="ccob">
+      <span class="l">5 × 1 = <span class="hi">5 m</span> ; 5 × 2 = <span class="hi">10 m</span>.</span>
+      <span class="l">Avec le casque, il réagit plus tard : il parcourt deux fois plus de distance avant de freiner.</span>
+    </div></div>
+  </div>
 </div>
 
-<!-- EX 8 -->
-<div class="exo">
-<strong>Exercice 8 – Organe effecteur</strong><br><br>
-L’organe qui réalise la réponse est :
-<select id="e8">
-<option value="">---</option>
-<option value="muscle">le muscle</option>
-<option value="cerveau">le cerveau</option>
-<option value="nerf">le nerf</option>
-</select>
-<button onclick="checkQCM('e8','muscle','Le muscle est l’organe effecteur : il réalise le mouvement.')">Vérifier</button>
-<div id="e8-res"></div>
+</main>
+
+
+<div style="max-width:980px;margin:auto;padding:0 16px">
+  <div class="cta">
+    <div class="cta-inner">
+      <span class="cta-icon">📲</span>
+      <div class="cta-title">Tu veux être le premier à recevoir les <em>prochaines fiches</em> ?</div>
+      <p class="cta-sub">Abonne-toi et active les notifications 🔔 — nouvelles fiches en story</p>
+      <div class="cta-steps"><span class="cta-step">1️⃣ Clique</span><span class="cta-step">2️⃣ Abonne-toi</span><span class="cta-step">3️⃣ Active la 🔔</span></div>
+      <a href="https://www.instagram.com/toncoachscolaire?igsh=bHo0em05OHk3bDVt&utm_source=qr" target="_blank" class="cta-btn">◈ Suivre @toncoachscolaire</a>
+    </div>
+  </div>
 </div>
-
-<!-- EX 9 -->
-<div class="exo">
-<strong>Exercice 9 – Bon fonctionnement</strong><br><br>
-Ce qui perturbe la communication nerveuse :
-<select id="e9">
-<option value="">---</option>
-<option value="sport">le sport</option>
-<option value="alcool">l’alcool et les drogues</option>
-<option value="sommeil">le sommeil</option>
-</select>
-<button onclick="checkQCM('e9','alcool','L’alcool et les drogues perturbent les neurotransmetteurs et le message nerveux.')">Vérifier</button>
-<div id="e9-res"></div>
-</div>
-
-</section>
-
-<section class="boite">
-<h2>💡 Conseil du coach</h2>
-<p>Pour le contrôle, mémorise la chaîne :
-<strong>organe → nerf sensitif → cerveau → nerf moteur → muscle</strong>.</p>
-</section>
-
-
-
 
 <footer>
-✅ Bonne révision ! Tu as une fiche complète et prête pour le contrôle de SVT.
+  Fait avec soin pour bien réviser ✏️ ·
+  <a href="https://www.youtube.com/@TonCoachScolaire" target="_blank">YouTube</a> ·
+  <a href="https://www.instagram.com/toncoachscolaire?igsh=bHo0em05OHk3bDVt&utm_source=qr" target="_blank">Instagram</a>
+  <div class="fc">
+    <strong>© 2025 Ton Coach Scolaire</strong> — Tous droits réservés · Reproduction interdite · L.111-1 CPI<br>Sources : <a href="https://www.education.gouv.fr" target="_blank">Programme de SVT du cycle 4, Bulletin officiel n° 31 du 30 juillet 2020</a> · <a href="https://www.lumni.fr" target="_blank">Lumni, le système nerveux</a>
+  </div>
 </footer>
-
+<div class="ctp-nav" id="ctp-nav"><a href="qcm_systeme_nerveux_quatrieme.html">📝 Faire le QCM</a><a class="ctrl" href="controle_systeme_nerveux_svt_quatrieme.html">🧪 Faire le contrôle</a></div>
 </body>
 </html>

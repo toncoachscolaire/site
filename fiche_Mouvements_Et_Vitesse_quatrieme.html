@@ -295,7 +295,7 @@ function updateFcStat(cat){const s=fcState[cat];const p=s.tot>0?Math.round(s.cor
 function setFcMode(cat,mode){fcState[cat].mode=mode;renderFC(cat);}
 window.onload=function(){showTab('t1');['t1','t2','t3','t4'].forEach(c=>initFC(c));};
 </script>
-</head>
+<style id="ctp-nav-css">.ctp-nav{max-width:960px;margin:12px auto;padding:0 14px;display:flex;gap:8px;flex-wrap:wrap;justify-content:center}.ctp-nav a{display:inline-block;text-decoration:none;font:700 .85rem 'Plus Jakarta Sans',system-ui,sans-serif;padding:9px 16px;border-radius:99px;border:2px solid #58CC02;background:#fff;color:#3D9401}.ctp-nav a.ctrl{border-color:#7A4BC9;color:#7A4BC9}.ctp-nav a:hover{filter:brightness(.95)}[data-theme=dark] .ctp-nav a{background:#1C2733}</style></head>
 <body>
 
 <header>
@@ -315,6 +315,8 @@ window.onload=function(){showTab('t1');['t1','t2','t3','t4'].forEach(c=>initFC(c
     </div>
   </div>
 </header>
+<div class="ctp-nav" id="ctp-nav"><a href="qcm_mouvement_vitesse_quatrieme.html">📝 Faire le QCM</a><a class="ctrl" href="controle_mouvement_vitesse_physique_chimie_quatrieme.html">🧪 Faire le contrôle</a></div><span id="lien-vrai-ctrl"></span>
+
 
 <div class="cta-strip">
   <span class="cta-strip-text">📲 Nouvelles fiches annoncées en story — Abonne-toi &amp; active la 🔔</span>
@@ -327,7 +329,7 @@ window.onload=function(){showTab('t1');['t1','t2','t3','t4'].forEach(c=>initFC(c
     <button class="tab t2" id="tab-t2" onclick="showTab('t2')">📊 2. Caractériser un mouvement</button>
     <button class="tab t3" id="tab-t3" onclick="showTab('t3')">⚡ 3. La vitesse</button>
     <button class="tab t4" id="tab-t4" onclick="showTab('t4')">📐 4. Représenter un mouvement</button>
-    <button class="tab tc" id="tab-tc" onclick="showTab('tc')">📝 Contrôle</button>
+    <button class="tab tc" id="tab-tc" onclick="showTab('tc')">📝 Test</button>
   </div>
 </div>
 
@@ -555,14 +557,14 @@ window.onload=function(){showTab('t1');['t1','t2','t3','t4'].forEach(c=>initFC(c
 
   <div class="exo">
     <div class="exo-meta">Q4 <span class="lvl lvl-m">Intermédiaire</span></div>
-    <div class="context">Une bille descend une pente puis roule sur une surface horizontale. On observe que les espaces entre les positions diminuent sur la pente, puis sont égaux sur la surface.</div>
+    <div class="context">Une bille descend une pente puis roule sur une surface horizontale. On observe que les espaces entre les positions augmentent sur la pente, puis sont égaux sur la surface.</div>
     <p>Décris le mouvement de la bille dans chaque phase.</p>
     <button class="btn-ghost btn" onclick="toggle('t2c4')">📋 Correction</button>
     <div class="correction" id="t2c4">
-      <div class="step">Sur la pente : espaces qui diminuent → vitesse qui diminue → mouvement DÉCÉLÉRÉ (ralenti)</div>
+      <div class="step">Sur la pente : espaces qui augmentent → vitesse qui augmente → mouvement ACCÉLÉRÉ</div>
       <div class="step">Sur la surface horizontale : espaces égaux → vitesse constante → mouvement UNIFORME</div>
       <div class="step">Trajectoire dans les deux cas : rectiligne (la bille suit une ligne droite)</div>
-      <div class="step">Mouvement complet : rectiligne décéléré puis rectiligne uniforme</div>
+      <div class="step">Mouvement complet : rectiligne accéléré puis rectiligne uniforme</div>
     </div>
   </div>
 
@@ -1109,5 +1111,6 @@ window.onload=function(){showTab('t1');['t1','t2','t3','t4'].forEach(c=>initFC(c
     Ce contenu est protégé par le droit d'auteur (L.111-1 du Code de la propriété intellectuelle).
   </div>
 </footer>
+<div class="ctp-nav" id="ctp-nav"><a href="qcm_mouvement_vitesse_quatrieme.html">📝 Faire le QCM</a><a class="ctrl" href="controle_mouvement_vitesse_physique_chimie_quatrieme.html">🧪 Faire le contrôle</a></div>
 </body>
 </html>

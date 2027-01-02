@@ -1,11 +1,11 @@
 {
- "mis_a_jour": "2027-01-01",
+ "mis_a_jour": "2027-01-02",
  "site": "https://toncoachscolaire.fr/",
  "description": "Catalogue de toncoachscolaire.fr, généré depuis l'accueil par site_seo.py. Ne pas modifier à la main.",
  "totaux": {
-  "fiches": 205,
-  "qcms": 213,
-  "controles": 75,
+  "fiches": 207,
+  "qcms": 221,
+  "controles": 83,
   "etudes": {
    "choulhan-aroukh": 2553,
    "daf-yomi": 1343,
@@ -1626,7 +1626,11 @@
      "page": "revisions-4eme-svt.html",
      "fiches": [
       {
-       "titre": "Le Système Nerveux",
+       "titre": "Les besoins des végétaux",
+       "url": "fiche_besoins_vegetaux_quatrieme.html"
+      },
+      {
+       "titre": "Le système nerveux",
        "url": "fiche_Le_système_nerveux_quatrieme.html"
       },
       {
@@ -1634,8 +1638,34 @@
        "url": "fiche_Séismes_Et_Volcans_quatrieme.html"
       }
      ],
-     "qcms": [],
-     "controles": []
+     "qcms": [
+      {
+       "titre": "Les besoins des végétaux",
+       "url": "qcm_besoins_vegetaux_quatrieme.html",
+       "nbQuestions": 15
+      },
+      {
+       "titre": "Le système nerveux",
+       "url": "qcm_systeme_nerveux_quatrieme.html",
+       "nbQuestions": 15
+      }
+     ],
+     "controles": [
+      {
+       "titre": "Les besoins des végétaux (contrôle complet)",
+       "url": "controle_besoins_vegetaux_svt_quatrieme.html",
+       "type": "contrôle",
+       "duree": "50 minutes",
+       "bareme": "20 points"
+      },
+      {
+       "titre": "Le système nerveux (contrôle complet)",
+       "url": "controle_systeme_nerveux_svt_quatrieme.html",
+       "type": "contrôle",
+       "duree": "50 minutes",
+       "bareme": "20 points"
+      }
+     ]
     },
     {
      "id": "maths-4e",
@@ -1644,7 +1674,7 @@
      "page": "revisions-4eme-maths.html",
      "fiches": [
       {
-       "titre": "Multiplication & Division des Nombres Relatifs",
+       "titre": "Multiplier et diviser des nombres relatifs",
        "url": "fiche_Multiplication_Division_des_nombres_relatifs_quatrieme.html"
       },
       {
@@ -1672,8 +1702,22 @@
        "url": "fiche_Puissances_quatrieme.html"
       }
      ],
-     "qcms": [],
-     "controles": []
+     "qcms": [
+      {
+       "titre": "Multiplier et diviser des nombres relatifs",
+       "url": "qcm_relatifs_produit_quotient_quatrieme.html",
+       "nbQuestions": 15
+      }
+     ],
+     "controles": [
+      {
+       "titre": "Multiplier et diviser des nombres relatifs (contrôle complet)",
+       "url": "controle_relatifs_produit_quotient_maths_quatrieme.html",
+       "type": "contrôle",
+       "duree": "50 minutes",
+       "bareme": "20 points"
+      }
+     ]
     },
     {
      "id": "ang-4e",
@@ -1682,7 +1726,7 @@
      "page": "revisions-4eme-anglais.html",
      "fiches": [
       {
-       "titre": "Prétérit Simple & Prétérit en -ING",
+       "titre": "Le prétérit : simple ou en -ING",
        "url": "fiche_Prétérit_quatrieme.html"
       },
       {
@@ -1690,8 +1734,34 @@
        "url": "fiche_Slavery_in_America_Grammar_quatrieme.html"
       }
      ],
-     "qcms": [],
-     "controles": []
+     "qcms": [
+      {
+       "titre": "La voix passive",
+       "url": "qcm_voix_passive_quatrieme.html",
+       "nbQuestions": 15
+      },
+      {
+       "titre": "Le prétérit : simple ou en -ING",
+       "url": "qcm_preterit_simple_ing_quatrieme.html",
+       "nbQuestions": 15
+      }
+     ],
+     "controles": [
+      {
+       "titre": "La voix passive (contrôle complet)",
+       "url": "controle_voix_passive_anglais_quatrieme.html",
+       "type": "contrôle",
+       "duree": "50 minutes",
+       "bareme": "20 points"
+      },
+      {
+       "titre": "Le prétérit : simple ou en -ING (contrôle complet)",
+       "url": "controle_preterit_simple_ing_anglais_quatrieme.html",
+       "type": "contrôle",
+       "duree": "50 minutes",
+       "bareme": "20 points"
+      }
+     ]
     },
     {
      "id": "pc-4e",
@@ -1699,6 +1769,10 @@
      "ico": "⚡",
      "page": "revisions-4eme-physique-chimie.html",
      "fiches": [
+      {
+       "titre": "Atomes et transformation chimique",
+       "url": "fiche_atomes_transformation_chimique_quatrieme.html"
+      },
       {
        "titre": "Tension et Intensité : Mesures",
        "url": "fiche_TensionEtIntensité_Mesure_quatrieme.html"
@@ -1716,8 +1790,46 @@
        "url": "fiche_Les_sources_de_lumière_quatrieme.html"
       }
      ],
-     "qcms": [],
-     "controles": []
+     "qcms": [
+      {
+       "titre": "Les lois de l'électricité",
+       "url": "qcm_lois_electricite_quatrieme.html",
+       "nbQuestions": 15
+      },
+      {
+       "titre": "Mouvement et vitesse",
+       "url": "qcm_mouvement_vitesse_quatrieme.html",
+       "nbQuestions": 15
+      },
+      {
+       "titre": "Atomes et transformation chimique",
+       "url": "qcm_atomes_transformation_chimique_quatrieme.html",
+       "nbQuestions": 15
+      }
+     ],
+     "controles": [
+      {
+       "titre": "Les lois de l'électricité (contrôle complet)",
+       "url": "controle_lois_electricite_physique_chimie_quatrieme.html",
+       "type": "contrôle",
+       "duree": "50 minutes",
+       "bareme": "20 points"
+      },
+      {
+       "titre": "Mouvement et vitesse (contrôle complet)",
+       "url": "controle_mouvement_vitesse_physique_chimie_quatrieme.html",
+       "type": "contrôle",
+       "duree": "50 minutes",
+       "bareme": "20 points"
+      },
+      {
+       "titre": "Atomes et transformation chimique (contrôle complet)",
+       "url": "controle_atomes_transformation_chimique_physique_chimie_quatrieme.html",
+       "type": "contrôle",
+       "duree": "50 minutes",
+       "bareme": "20 points"
+      }
+     ]
     },
     {
      "id": "tech-4e",
