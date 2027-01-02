@@ -1,15 +1,15 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-  <meta charset="UTF-8" />
+<meta charset="UTF-8">
 <!-- seo:debut -->
-<meta name="description" content="Fiche Révision – Transformations Physiques : fiche de révision interactive avec cours, exercices corrigés et test d&#x27;entraînement. Ton Coach Scolaire.">
+<meta name="description" content="Transformations physiques et masse volumique — Physique-Chimie Seconde : fiche de révision interactive avec cours, exercices corrigés et test d&#x27;entraînement.…">
 <link rel="canonical" href="https://toncoachscolaire.fr/fiche_transformationPhysique_seconde.html">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Ton Coach Scolaire">
 <meta property="og:locale" content="fr_FR">
-<meta property="og:title" content="Fiche Révision – Transformations Physiques">
-<meta property="og:description" content="Fiche Révision – Transformations Physiques : fiche de révision interactive avec cours, exercices corrigés et test d&#x27;entraînement. Ton Coach Scolaire.">
+<meta property="og:title" content="Transformations physiques et masse volumique — Physique-Chimie Seconde">
+<meta property="og:description" content="Transformations physiques et masse volumique — Physique-Chimie Seconde : fiche de révision interactive avec cours, exercices corrigés et test d&#x27;entraînement.…">
 <meta property="og:url" content="https://toncoachscolaire.fr/fiche_transformationPhysique_seconde.html">
 <meta property="og:image" content="https://toncoachscolaire.fr/og-image.png">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
@@ -17,224 +17,824 @@
 <link rel="icon" type="image/png" href="favicon.png">
 <meta name="theme-color" content="#58CC02">
 <!-- seo:fin -->
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Fiche Révision – Transformations Physiques</title>
-  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
-  <style>
-    body {
-      font-family: 'Roboto', sans-serif;
-      background: #f5f9ff;
-      margin: 0;
-      padding: 20px;
-      color: #333;
-    }
-    header {
-      background-color: #0073e6;
-      color: white;
-      padding: 20px;
-      text-align: center;
-      border-radius: 12px;
-    }
-    section {
-      background: white;
-      border-radius: 12px;
-      box-shadow: 0 4px 12px rgba(0,0,0,0.05);
-      margin-top: 20px;
-      padding: 20px;
-    }
-    h2 {
-      color: #0073e6;
-      margin-top: 0;
-    }
-    .icon {
-      font-size: 1.4em;
-      margin-right: 8px;
-    }
-    ul {
-      padding-left: 20px;
-    }
-    .correction {
-      background-color: #e6f7ff;
-      padding: 10px;
-      border-left: 4px solid #00aaff;
-      margin-top: 10px;
-      border-radius: 6px;
-    }
-    .exercice {
-      margin-bottom: 20px;
-    }
-    table {
-      width: 100%;
-      border-collapse: collapse;
-      margin-top: 10px;
-    }
-    table, th, td {
-      border: 1px solid #ccc;
-    }
-    th, td {
-      padding: 10px;
-      text-align: center;
-    }
-    th {
-      background-color: #e0f0ff;
-    }
-    .video {
-      text-align: center;
-      margin-top: 30px;
-    }
-    .video iframe {
-      width: 90%;
-      max-width: 560px;
-      height: 315px;
-      border-radius: 12px;
-    }	
-  </style>
-</head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="author" content="Ton Coach Scolaire">
+<meta name="copyright" content="© 2025 Ton Coach Scolaire — Tous droits réservés">
+<title>Transformations physiques et masse volumique — Physique-Chimie Seconde</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+
+:root{
+  --bg:#F7F9FC;--card:#FFFFFF;--surface2:#EEF3F9;--border:#E2E8F0;
+  --ink:#1A2B3C;--ink2:#5B6B7D;--ink3:#94A3B3;
+  --brand:#58CC02;--brand-dark:#3D9401;--brand-light:#E8F9DA;
+  --accent:#FFC800;--accent-light:#FFF6D9;
+  --t1:#1CB0F6;--t2:#58CC02;--t3:#CE82FF;--t4:#FF9600;--t5:#FF4B4B;--t6:#1CB0F6;
+  --t1b:#E3F5FE;--t2b:#E8F9DA;--t3b:#F5E9FE;--t4b:#FFF1DE;--t5b:#FFE8E8;--t6b:#E3F5FE;
+  --texte-f1:#0B6BA8;--texte-f2:#3D9401;--texte-f3:#7B3FA0;--texte-f4:#B35F00;--texte-f5:#C82929;--texte-f6:#0B6BA8;
+  --tc1:#FF4B4B;--tc2:#1CB0F6;--ok:#3D9401;--bad:#EA2B2B;
+  --shadow-card:0 2px 8px rgba(26,43,60,.06);
+  --shadow-pop:0 4px 14px rgba(26,43,60,.1);
+  --shadow-pop-sm:0 2px 8px rgba(26,43,60,.08);
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Plus Jakarta Sans',sans-serif;background:var(--bg);color:var(--ink);min-height:100vh;font-size:17px;line-height:1.65}
+header{background:var(--brand);padding:32px 24px 26px;position:relative;overflow:hidden}
+.hi{max-width:980px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;position:relative;z-index:1}
+.ht img{height:46px;border-radius:14px;margin-bottom:10px;display:block;background:rgba(255,255,255,.15);padding:4px}
+.hbdg{display:inline-block;background:rgba(255,255,255,.2);border-radius:20px;padding:4px 12px;font-size:.66rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#fff;margin-bottom:8px}
+header h1{font-family:'Plus Jakarta Sans',sans-serif;font-size:clamp(1.5rem,3.5vw,2.1rem);font-weight:800;color:#fff;line-height:1.2;margin-bottom:5px}
+header h1 em{font-style:normal;color:#fff}
+header p{font-size:.86rem;color:rgba(255,255,255,.85);font-weight:500}
+.rb{background:rgba(255,255,255,.16);border-radius:16px;padding:14px 18px;text-align:center;min-width:148px;flex-shrink:0}
+.rbl{font-size:.6rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.7);margin-bottom:5px}
+.rs{font-size:1.25rem;letter-spacing:2px;margin-bottom:4px;display:block;color:var(--accent)}
+.rsc{font-family:'Plus Jakarta Sans',sans-serif;font-size:1.4rem;font-weight:800;color:#fff;line-height:1}
+.rst{font-size:.78rem;color:rgba(255,255,255,.65)}
+.rp{font-size:.72rem;color:rgba(255,255,255,.75);margin-top:2px;font-weight:600}
+.rbar{width:100%;height:6px;background:rgba(255,255,255,.2);border-radius:10px;margin-top:7px;overflow:hidden}
+.rbar-f{height:100%;border-radius:10px;background:var(--accent);width:0%;transition:width .5s}
+.cs{background:var(--ink);padding:9px 20px;display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap}
+.cs-t{font-size:.77rem;color:rgba(255,255,255,.85);font-weight:600}
+.cs-b{display:inline-flex;align-items:center;gap:5px;background:var(--accent);color:var(--ink);text-decoration:none;padding:5px 14px;border-radius:20px;font-size:.75rem;font-weight:800;transition:transform .15s}
+.cs-b:hover{transform:scale(1.04)}
+.tw{background:var(--card);position:sticky;top:0;z-index:100;box-shadow:var(--shadow-card)}
+.tabs{display:flex;max-width:980px;margin:auto;padding:0 12px;overflow-x:auto;gap:2px}
+.tab{flex-shrink:0;padding:12px 14px;background:transparent;border:none;border-bottom:3px solid transparent;font-family:'Plus Jakarta Sans',sans-serif;font-size:.78rem;font-weight:700;cursor:pointer;color:var(--ink3);transition:all .2s;white-space:nowrap;border-radius:8px 8px 0 0}
+.tab:hover{color:var(--ink2);background:var(--surface2)}
+.tab.t1.active{color:var(--t1);border-bottom-color:var(--t1);background:var(--t1b)}
+.tab.t2.active{color:var(--t2);border-bottom-color:var(--t2);background:var(--t2b)}
+.tab.t3.active{color:var(--t3);border-bottom-color:var(--t3);background:var(--t3b)}
+.tab.t4.active{color:var(--t4);border-bottom-color:var(--t4);background:var(--t4b)}
+.tab.t5.active{color:var(--t5);border-bottom-color:var(--t5);background:var(--t5b)}
+.tab.t6.active{color:var(--t6);border-bottom-color:var(--t6);background:var(--t6b)}
+.tab.tp.active{color:var(--brand-dark);border-bottom-color:var(--brand);background:var(--brand-light)}
+.tab.tc1.active{color:var(--tc1);border-bottom-color:var(--tc1);background:var(--t5b)}
+.tab.tc2.active{color:var(--tc2);border-bottom-color:var(--tc2);background:var(--t1b)}
+main{max-width:980px;margin:auto;padding:28px 16px 80px}
+.sec{display:none}.sec.active{display:block}
+.si{display:flex;align-items:center;gap:14px;margin-bottom:22px;padding-bottom:18px;border-bottom:2px solid var(--border)}
+.sico{width:52px;height:52px;border-radius:16px;display:flex;align-items:center;justify-content:center;font-size:1.5rem;flex-shrink:0}
+.si1{background:var(--t1b)}.si2{background:var(--t2b)}.si3{background:var(--t3b)}
+.si4{background:var(--t4b)}.si5{background:var(--t5b)}.si6{background:var(--t6b)}
+.sip{background:var(--brand-light);color:var(--brand-dark)}.sic1{background:var(--t5b);color:var(--tc1)}.sic2{background:var(--t1b);color:var(--tc2)}
+.st h2{font-family:'Plus Jakarta Sans',sans-serif;font-size:1.25rem;font-weight:800}
+.st p{color:var(--ink2);font-size:.85rem;margin-top:2px;font-weight:500}
+.cours{background:var(--card);border-radius:18px;padding:18px 22px;margin-bottom:14px;box-shadow:var(--shadow-card);border-left:5px solid}
+.c1{border-left-color:var(--t1)}.c2{border-left-color:var(--t2)}.c3{border-left-color:var(--t3)}
+.c4{border-left-color:var(--t4)}.c5{border-left-color:var(--t5)}.c6{border-left-color:var(--t6)}
+.clbl{font-size:.66rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--ink2);margin-bottom:9px}
+.form{font-family:'Plus Jakarta Sans',sans-serif;font-weight:700;border-radius:12px;padding:10px 15px;font-size:.9rem;margin:6px 0;display:block;line-height:1.8}
+.f1{background:var(--t1b);color:var(--texte-f1)}
+.f2{background:var(--t2b);color:var(--texte-f2)}
+.f3{background:var(--t3b);color:var(--texte-f3)}
+.f4{background:var(--t4b);color:var(--texte-f4)}
+.f5{background:var(--t5b);color:var(--texte-f5)}
+.f6{background:var(--t6b);color:var(--texte-f6)}
+.mn{font-family:'Plus Jakarta Sans',monospace;font-size:.86rem;background:var(--surface2);padding:2px 7px;border-radius:6px;color:var(--ink);display:inline-block;font-weight:700}
+.tip{background:var(--accent-light);border-radius:12px;padding:11px 15px;font-size:.86rem;margin-top:9px;line-height:1.7}
+.tip b{display:block;font-size:.64rem;text-transform:uppercase;letter-spacing:.1em;color:#8A6D00;margin-bottom:3px}
+.ex{background:var(--surface2);border-radius:12px;padding:12px 16px;margin-top:9px;font-size:.86rem;line-height:1.85;white-space:pre-line}
+.ex b{display:block;font-family:'Plus Jakarta Sans',sans-serif;font-size:.64rem;text-transform:uppercase;letter-spacing:.1em;color:var(--ink2);margin-bottom:0}
+.pt{background:var(--t2b);border-radius:12px;padding:11px 15px;margin-top:9px;font-size:.85rem;font-style:normal;color:var(--texte-f2);line-height:1.6}
+.pt::before{content:'✏️ Rédaction attendue : ';font-weight:700;font-size:.63rem;letter-spacing:.1em;text-transform:uppercase;color:var(--ok);display:block;margin-bottom:4px}
+.methode{background:var(--t3b);border-radius:14px;padding:14px 18px;margin:12px 0}
+.mlbl{font-size:.64rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--texte-f3);margin-bottom:9px}
+.steps{list-style:none;padding:0}
+.steps li{font-size:.88rem;padding:6px 0;border-bottom:1px dashed rgba(0,0,0,.08);line-height:1.75;font-weight:500}
+.steps li:last-child{border:none}
+.steps li::before{content:'▸ ';color:var(--texte-f3);font-weight:700}
+.lvl{font-size:.64rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;padding:3px 9px;border-radius:14px;margin-left:5px}
+.le{background:var(--t2b);color:var(--texte-f2)}
+.lm{background:var(--accent-light);color:#8A6D00}
+.lh{background:var(--t5b);color:var(--texte-f5)}
+.div{display:flex;align-items:center;gap:9px;margin:22px 0 13px;font-size:.66rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--ink2)}
+.div::before,.div::after{content:'';flex:1;height:2px;background:var(--border);border-radius:2px}
+.pr{display:flex;align-items:center;gap:10px;margin:16px 0 6px}
+.pb{flex:1;height:8px;background:var(--surface2);border-radius:10px;overflow:hidden}
+.pf{height:100%;border-radius:10px;width:0%;transition:width .4s}
+.pf1{background:var(--t1)}.pf2{background:var(--t2)}.pf3{background:var(--t3)}
+.pf4{background:var(--t4)}.pf5{background:var(--t5)}.pf6{background:var(--t6)}
+.pt2{font-size:.76rem;color:var(--ink2);font-weight:700;white-space:nowrap}
+.ctbl{width:100%;border-collapse:separate;border-spacing:0;font-size:.85rem;margin:10px 0;border-radius:12px;overflow:hidden;box-shadow:var(--shadow-card)}
+.ctbl th{padding:9px 12px;text-align:center;font-size:.7rem;letter-spacing:.06em;text-transform:uppercase;font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;background:var(--brand);color:#fff}
+.ctbl td{padding:9px 12px;border-bottom:1px solid var(--border);text-align:center;font-size:.84rem;background:var(--card)}
+.ctbl td.lab{font-family:'Plus Jakarta Sans',sans-serif;font-size:.84rem;font-weight:700;text-align:left;background:var(--surface2)}
+.ctbl tr:last-child td{border-bottom:none}
+.schema-bloc{background:var(--card);border-radius:16px;padding:18px 20px;margin:12px 0;box-shadow:var(--shadow-card)}
+.schema-titre{font-size:.68rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--ink2);margin-bottom:12px}
+.schema-corps{display:flex;gap:18px;flex-wrap:wrap;align-items:flex-start}
+.schema-svg{flex-shrink:0;max-width:100%;background:var(--surface2);border-radius:12px;padding:10px;display:inline-block}
+.schema-svg svg{display:block;width:260px;max-width:100%;height:auto}
+.schema-legendes{flex:1;min-width:180px;display:flex;flex-direction:column;gap:8px}
+.schema-legende{display:flex;align-items:flex-start;gap:8px;font-size:.86rem;line-height:1.5}
+.schema-num{flex-shrink:0;width:22px;height:22px;border-radius:50%;background:var(--tc1);color:#fff;font-size:.72rem;font-weight:800;display:flex;align-items:center;justify-content:center}
+@media(max-width:520px){.schema-corps{flex-direction:column}.schema-svg{align-self:center}}
+.frise-bloc{background:var(--card);border-radius:16px;padding:18px 20px;margin:12px 0;overflow-x:auto;box-shadow:var(--shadow-card)}
+.frise-titre{font-size:.68rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--ink2);margin-bottom:22px}
+.frise-ligne{display:flex;align-items:flex-start;gap:0;min-width:min-content;position:relative;padding-top:8px}
+.frise-etape{flex:1;min-width:110px;display:flex;flex-direction:column;align-items:center;text-align:center;position:relative;padding:0 8px}
+.frise-date{font-size:.7rem;font-weight:800;color:var(--brand-dark);margin-bottom:11px;white-space:nowrap;position:relative;z-index:1;background:var(--card);padding:0 4px}
+.frise-point-track{position:relative;width:100%;height:14px;display:flex;align-items:center;justify-content:center;margin-bottom:9px}
+.frise-point-track::before{content:'';position:absolute;left:0;right:50%;top:50%;height:3px;background:var(--border);transform:translateY(-50%);border-radius:2px}
+.frise-point-track::after{content:'';position:absolute;left:50%;right:0;top:50%;height:3px;background:var(--border);transform:translateY(-50%);border-radius:2px}
+.frise-etape:first-child .frise-point-track::before{display:none}
+.frise-etape:last-child .frise-point-track::after{display:none}
+.frise-point{width:16px;height:16px;border-radius:50%;background:var(--brand);position:relative;z-index:2;flex-shrink:0;box-shadow:0 0 0 4px var(--brand-light)}
+.frise-label{font-size:.78rem;color:var(--ink2);line-height:1.4;font-weight:500}
+.exo{background:var(--card);border-radius:16px;padding:17px 21px;margin-bottom:11px;box-shadow:var(--shadow-card);transition:box-shadow .15s}
+.exo:hover{box-shadow:var(--shadow-pop-sm)}
+.exo-hd{display:flex;align-items:center;gap:7px;margin-bottom:8px;font-size:.68rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--ink2)}
+.exo>p{font-size:.94rem;font-weight:700;line-height:1.6;margin-bottom:9px}
+.ctx{background:var(--surface2);border-radius:12px;padding:9px 13px;font-size:.86rem;color:var(--ink2);margin-bottom:10px;line-height:1.75;font-weight:500}
+.ctx b{font-family:'Plus Jakarta Sans',sans-serif;font-size:.7rem;text-transform:uppercase;letter-spacing:.08em;color:var(--ink2);display:block;margin-bottom:3px}
+.opts{display:flex;flex-direction:column;gap:6px}
+.opts label{display:flex;align-items:flex-start;gap:9px;padding:11px 14px;background:var(--surface2);border:2px solid transparent;border-radius:14px;cursor:pointer;font-size:.9rem;font-weight:600;transition:all .14s;line-height:1.5}
+.opts label:hover{border-color:var(--brand);background:var(--brand-light)}
+.fi{width:100%;padding:11px 14px;border:2px solid var(--border);border-radius:14px;font-family:'Plus Jakarta Sans',sans-serif;font-size:.9rem;font-weight:600;background:var(--surface2);color:var(--ink);outline:none;transition:border .14s;margin-top:6px}
+.fi:focus{border-color:var(--brand);background:var(--card)}
+.btn{padding:11px 22px;border-radius:14px;border:none;font-family:'Plus Jakarta Sans',sans-serif;font-size:.84rem;font-weight:800;cursor:pointer;transition:all .14s;margin-top:9px;margin-right:6px;box-shadow:0 3px 0 rgba(0,0,0,.15)}
+.btn:hover{filter:brightness(1.05)}
+.btn:active{transform:translateY(2px);box-shadow:none}
+.b1{background:var(--t1);color:#fff}.b2{background:var(--t2);color:#fff}.b3{background:var(--t3);color:#fff}
+.b4{background:var(--t4);color:#fff}.b5{background:var(--t5);color:#fff}.b6{background:var(--t6);color:#fff}
+.bc1{background:var(--tc1);color:#fff}.bc2{background:var(--tc2);color:#fff}
+.bg{background:var(--surface2);border:none;color:var(--ink2);box-shadow:none}
+.bg:hover{background:var(--border);color:var(--ink)}
+.res{display:none;margin-top:9px;padding:11px 15px;border-radius:14px;font-size:.86rem;line-height:1.6;font-weight:600}
+.res.ok{background:var(--t2b)}.res.bad{background:var(--t5b)}
+.ok-l{color:var(--ok);font-weight:800}.bad-l{color:var(--bad);font-weight:800}
+.expl{margin-top:5px;color:var(--ink2);font-size:.83rem;line-height:1.9;font-weight:500}
+.corr{display:none;margin-top:9px;background:var(--surface2);border-radius:14px;padding:13px 17px;font-size:.86rem;line-height:2}
+.corr .s{color:var(--ink2);border-bottom:1px dashed var(--border);padding:4px 0;font-weight:500}
+.corr .s:last-child{border:none;color:var(--ink);font-weight:700}
+.corr .s::before{content:'▸ ';color:var(--ok)}
+.chdr{border-radius:18px;padding:19px 23px;margin-bottom:22px;display:flex;align-items:flex-start;gap:14px;box-shadow:var(--shadow-card)}
+.chdr1{background:var(--t5b)}
+.chdr2{background:var(--t1b)}
+.cbdg{color:#fff;font-size:.64rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;padding:4px 11px;border-radius:14px;white-space:nowrap;flex-shrink:0;margin-top:2px}
+.cbdg1{background:var(--tc1)}.cbdg2{background:var(--tc2)}
+.cinfo h3{font-family:'Plus Jakarta Sans',sans-serif;font-size:1.1rem;font-weight:800;margin-bottom:6px}
+.cinfo p,.cinfo ul{font-size:.85rem;line-height:1.7;font-weight:500}
+.cinfo ul{padding-left:16px;margin-top:6px}
+.cexo{background:var(--card);border-radius:18px;padding:21px 23px;margin-bottom:15px;box-shadow:var(--shadow-card)}
+.cehd{display:flex;align-items:center;justify-content:space-between;margin-bottom:13px;padding-bottom:11px;border-bottom:2px solid var(--border);flex-wrap:wrap;gap:8px}
+.cen{font-family:'Plus Jakarta Sans',sans-serif;font-size:1.1rem;font-weight:800}
+.cen1{color:var(--tc1)}.cen2{color:var(--tc2)}
+.cpts{border-radius:14px;padding:3px 11px;font-size:.76rem;font-weight:800}
+.cpts1{background:var(--t5b);color:var(--tc1)}
+.cpts2{background:var(--t1b);color:var(--tc2)}
+.csub{margin-top:11px;padding:11px 15px;background:var(--surface2);border-radius:12px;font-size:.9rem;line-height:1.9;font-weight:500}
+.csub b{font-family:'Plus Jakarta Sans',sans-serif;font-size:.66rem;text-transform:uppercase;letter-spacing:.1em;color:var(--ink2);display:block;margin-bottom:4px}
+.ans{margin-top:9px;min-height:65px;background:var(--surface2);border-radius:12px;padding:6px 11px;font-size:.87rem;color:var(--ink3);font-style:italic}
+.ans.tall{min-height:105px}
+.ans.xt{min-height:145px}
+.cco{display:none;margin-top:12px;background:var(--t2b);border-radius:14px;padding:14px 18px}
+.ccoh{font-size:.68rem;font-weight:800;text-transform:uppercase;letter-spacing:.12em;color:var(--ok);margin-bottom:10px}
+.ccob .l{display:block;border-bottom:1px dashed rgba(61,148,1,.25);padding:4px 0;color:var(--ink2);font-size:.84rem;font-weight:500}
+.ccob .l:last-child{border:none;color:var(--ink);font-weight:700}
+.ccob .l::before{content:'▸ ';color:var(--ok)}
+.ccob .hi{color:var(--ok);font-weight:700}
+.cta{background:var(--brand);border-radius:22px;padding:28px 24px;margin:32px 0 0;text-align:center;position:relative;overflow:hidden}
+.cta-inner{position:relative;z-index:1}
+.cta-icon{font-size:2rem;margin-bottom:10px;display:block}
+.cta-title{font-family:'Plus Jakarta Sans',sans-serif;font-size:1.15rem;font-weight:800;color:#fff;margin-bottom:8px}
+.cta-title em{font-style:normal;color:var(--accent)}
+.cta-sub{font-size:.85rem;color:rgba(255,255,255,.85);margin-bottom:18px;line-height:1.5;max-width:460px;margin-left:auto;margin-right:auto;font-weight:500}
+.cta-steps{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin-bottom:20px}
+.cta-step{background:rgba(255,255,255,.18);border-radius:20px;padding:6px 14px;font-size:.75rem;color:#fff;font-weight:700}
+.cta-btn{display:inline-flex;align-items:center;gap:7px;background:var(--accent);color:var(--ink);text-decoration:none;padding:12px 28px;border-radius:16px;font-family:'Plus Jakarta Sans',sans-serif;font-size:.88rem;font-weight:800;transition:transform .2s;box-shadow:0 3px 0 rgba(0,0,0,.15)}
+.cta-btn:hover{transform:translateY(-2px)}
+footer{text-align:center;padding:26px;font-size:.78rem;color:var(--ink2);margin-top:24px;line-height:1.9}
+.fc{font-size:.7rem;color:var(--ink3);margin-top:6px}
+.fc strong{color:var(--ink2)}
+footer a{color:var(--brand-dark);text-decoration:none;font-weight:700}
+@media(max-width:600px){header h1{font-size:1.35rem}.hi{flex-direction:column;align-items:flex-start}.rb{align-self:stretch}main{padding:16px 10px 60px}}
+
+
+</style>
+<script>
+
+let ta=0,tc2=0;
+const sc={t1:0,t2:0,t3:0,t4:0,t5:0,t6:0},tot={t1:0,t2:0,t3:0,t4:0,t5:0,t6:0},ans={};
+function showTab(id){
+  document.querySelectorAll('.sec').forEach(s=>s.classList.remove('active'));
+  document.querySelectorAll('.tab').forEach(t=>t.classList.remove('active'));
+  document.getElementById('s-'+id).classList.add('active');
+  document.getElementById('tab-'+id).classList.add('active');
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+function check(id,cor,ex,s){
+  const ch=document.getElementsByName(id);let sel=null;
+  for(let c of ch)if(c.checked)sel=c.value;
+  const r=document.getElementById(id+'-r');
+  if(!sel){r.innerHTML="<span class='bad-l'>&#9888; Choisis une réponse !</span>";r.className='res bad';r.style.display='block';return;}
+  if(ans[id])return;ans[id]=true;tot[s]++;ta++;
+  if(sel===cor){sc[s]++;tc2++;r.innerHTML="<span class='ok-l'>&#10004; Correct !</span><div class='expl'>"+ex+"</div>";r.className='res ok';}
+  else{r.innerHTML="<span class='bad-l'>&#10008; Incorrect. Consulte la correction.</span><div class='expl'>"+ex+"</div>";r.className='res bad';}
+  r.style.display='block';upP(s);upR();
+}
+function checkF(id,cor,ex,s){
+  const inp=document.getElementById(id+'-i'),r=document.getElementById(id+'-r');
+  const val=inp.value.trim().toLowerCase().replace(/\s+/g,'').replace(/,/g,'.');
+  const a=cor.split('|').map(v=>v.trim().toLowerCase().replace(/\s+/g,'').replace(/,/g,'.'));
+  if(!val){r.innerHTML="<span class='bad-l'>&#9888; Écris ta réponse !</span>";r.className='res bad';r.style.display='block';return;}
+  if(ans[id])return;ans[id]=true;tot[s]++;ta++;
+  if(a.includes(val)){sc[s]++;tc2++;r.innerHTML="<span class='ok-l'>&#10004; Correct !</span><div class='expl'>"+ex+"</div>";r.className='res ok';}
+  else{r.innerHTML="<span class='bad-l'>&#10008; Incorrect. Consulte la correction ci-dessous.</span><div class='expl'>"+ex+"</div>";r.className='res bad';}
+  r.style.display='block';upP(s);upR();
+}
+function upP(s){
+  const p=tot[s]>0?Math.round(sc[s]/tot[s]*100):0;
+  const b=document.getElementById('pb-'+s),t=document.getElementById('pt-'+s);
+  if(b)b.style.width=p+'%';if(t)t.textContent=sc[s]+' / '+tot[s]+' . '+p+'%';
+}
+function upR(){
+  const p=ta>0?Math.round(tc2/ta*100):0;
+  document.getElementById('r-c').textContent=tc2;document.getElementById('r-t').textContent=ta;
+  document.getElementById('r-p').textContent=ta>0?p+'%':'-';document.getElementById('r-b').style.width=p+'%';
+  const s=p>=90?5:p>=75?4:p>=55?3:p>=35?2:p>=10?1:0;
+  document.getElementById('r-s').textContent='*'.repeat(s)+'.'.repeat(5-s);
+  const b=document.getElementById('r-b');
+  b.style.background=p>=75?'linear-gradient(90deg,#22c55e,#16a34a)':p>=50?'linear-gradient(90deg,#f59e0b,#ca8a04)':'linear-gradient(90deg,#93c5fd,#2563eb)';
+}
+function toggle(id){const e=document.getElementById(id);e.style.display=(e.style.display==='block')?'none':'block';}
+function showCorr(id){const e=document.getElementById(id);e.style.display='block';e.scrollIntoView({behavior:'smooth',block:'nearest'});}
+window.onload=()=>showTab('t1');
+
+</script>
+<style id="ctp-nav-css">.ctp-nav{max-width:960px;margin:12px auto;padding:0 14px;display:flex;gap:8px;flex-wrap:wrap;justify-content:center}.ctp-nav a{display:inline-block;text-decoration:none;font:700 .85rem 'Plus Jakarta Sans',system-ui,sans-serif;padding:9px 16px;border-radius:99px;border:2px solid #58CC02;background:#fff;color:#3D9401}.ctp-nav a.ctrl{border-color:#7A4BC9;color:#7A4BC9}.ctp-nav a:hover{filter:brightness(.95)}[data-theme=dark] .ctp-nav a{background:#1C2733}</style></head>
 <body>
 
 <header>
-  <h1>🌟 Fiche de Révision – Transformations Physiques & Changement d’État</h1>
-  <p>Tout ce qu’il faut savoir pour réussir ton contrôle !</p>
+  <div class="hi">
+    <div class="ht">
+      <img src="TonCoachScolaire.png" alt="Ton Coach Scolaire">
+      <div class="hbdg">Physique-Chimie · Seconde</div>
+      <h1>Transformations physiques et masse volumique</h1>
+      <p>Changements d'état, énergie Q = m × L, masse volumique et flottaison</p>
+    </div>
+    <div class="rb">
+      <div class="rbl">Mon score</div>
+      <span class="rs" id="r-s">SS</span>
+      <div class="rsc"><span id="r-c">0</span><span class="rst"> / <span id="r-t">0</span></span></div>
+      <div class="rp" id="r-p">-</div>
+      <div class="rbar"><div class="rbar-f" id="r-b"></div></div>
+    </div>
+  </div>
 </header>
+<div class="ctp-nav" id="ctp-nav"><a href="qcm_transformations_physiques_seconde.html">📝 Faire le QCM</a><a class="ctrl" href="controle_transformations_physiques_physique_chimie_seconde.html">🧪 Faire le contrôle</a></div><span id="lien-vrai-ctrl"></span>
 
-<div class="video">
-    <h2>🎥 Introduction en vidéo</h2>
-    <iframe width="560" height="315" src="https://www.youtube.com/embed/7_fYx8F_pPY?si=IG5wmAPL94xcElbJ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-	<p><small>📌 Retrouve la fiche complète ci-dessous !</small></p>
+
+<div class="cs">
+  <span class="cs-t">📲 Nouvelles fiches en story — Abonne-toi &amp; active la 🔔</span>
+  <a href="https://www.instagram.com/toncoachscolaire?igsh=bHo0em05OHk3bDVt&utm_source=qr" target="_blank" class="cs-b">◈ @toncoachscolaire</a>
 </div>
 
-<section>
-  <h2>📘 Définitions essentielles</h2>
-  <ul>
-    <li>🔁 <strong>Transformation physique</strong> : changement d'état sans modification chimique.</li>
-    <li>💧 <strong>Changement d'état</strong> : passage d’un état (solide, liquide, gaz) à un autre.</li>
-    <li>🌡️ <strong>Endothermique</strong> : le système <em>absorbe</em> de l’énergie (fusion, vaporisation, etc).</li>
-    <li>🔥 <strong>Exothermique</strong> : le système <em>libère</em> de l’énergie (solidification, liquéfaction, etc).</li>
-    <li>📏 <strong>Énergie massique de changement d’état</strong> : quantité d’énergie absorbée ou cédée par 1 kg de matière pendant le changement d’état.</li>
-  </ul>
-</section>
+<div class="tw">
+  <div class="tabs">
+    <button class="tab t1 active" id="tab-t1" onclick="showTab('t1')">🧊 S1 — Les changements d'état</button>
+<button class="tab t2" id="tab-t2" onclick="showTab('t2')">🔥 S2 — L'énergie</button>
+<button class="tab t3" id="tab-t3" onclick="showTab('t3')">⚖️ S3 — La masse volumique</button>
+<button class="tab tp" id="tab-tp" onclick="showTab('tp')">🔎 Étude de documents</button>
+<button class="tab tc2" id="tab-tc2" onclick="showTab('tc2')">📋 Test</button>
+  </div>
+</div>
 
-<section>
-  <h2>📊 Les 6 changements d’état à connaître</h2>
-  <table>
-    <tr>
-      <th>Changement d’état</th>
-      <th>État initial</th>
-      <th>État final</th>
-      <th>Type</th>
-    </tr>
-    <tr>
-      <td>Fusion</td>
-      <td>Solide</td>
-      <td>Liquide</td>
-      <td>Endothermique</td>
-    </tr>
-    <tr>
-      <td>Solidification</td>
-      <td>Liquide</td>
-      <td>Solide</td>
-      <td>Exothermique</td>
-    </tr>
-    <tr>
-      <td>Vaporisation</td>
-      <td>Liquide</td>
-      <td>Gaz</td>
-      <td>Endothermique</td>
-    </tr>
-    <tr>
-      <td>Condensation</td>
-      <td>Gaz</td>
-      <td>Liquide</td>
-      <td>Exothermique</td>
-    </tr>
-    <tr>
-      <td>Sublimation</td>
-      <td>Solide</td>
-      <td>Gaz</td>
-      <td>Endothermique</td>
-    </tr>
-    <tr>
-      <td>Condensation solide</td>
-      <td>Gaz</td>
-      <td>Solide</td>
-      <td>Exothermique</td>
-    </tr>
-  </table>
-</section>
+<!-- video:debut --><section id="video-lecon" aria-label="Vidéo de la leçon" style="max-width:980px;margin:16px auto 0;padding:0 16px"><a href="https://www.youtube.com/watch?v=7_fYx8F_pPY" target="_blank" rel="noopener" data-v="7_fYx8F_pPY" style="display:flex;flex-wrap:wrap;gap:14px;align-items:center;padding:12px;border:2px solid #58CC02;border-radius:16px;color:inherit;text-decoration:none"><img src="images/videos/v7_fYx8F_pPY.jpg" alt="" width="200" height="113" loading="lazy" style="width:200px;height:auto;border-radius:10px"><span style="flex:1 1 190px;min-width:0"><b style="display:block;font-size:.98rem;line-height:1.35">Transformations physiques niveau seconde | Tout comprendre en 60 secondes + Fiche offerte !</b><span style="display:inline-block;margin-top:8px;font-weight:700;font-size:.88rem">▶ Regarder la vidéo</span></span></a><script>(function(){var a=document.querySelector("#video-lecon a");a.addEventListener("click",function(e){if(e.ctrlKey||e.metaKey)return;e.preventDefault();var d=document.createElement("div");d.style.cssText="position:relative;padding-top:56.25%;border-radius:16px;overflow:hidden;background:#000";var f=document.createElement("iframe");f.src="https://www.youtube-nocookie.com/embed/"+a.dataset.v+"?autoplay=1&rel=0";f.title="Vidéo de la leçon";f.allow="autoplay; encrypted-media; picture-in-picture; fullscreen";f.allowFullscreen=true;f.referrerPolicy="strict-origin-when-cross-origin";f.style.cssText="position:absolute;inset:0;width:100%;height:100%;border:0";d.appendChild(f);a.replaceWith(d)})})();</script></section><!-- video:fin -->
+<main>
 
-<section>
-  <h2>🧪 Exercices types</h2>
-  <div class="exercice">
-    <h3>🔹 Exercice 1 : Identifier le changement d’état</h3>
-    <p>Un glaçon fond et est placé dans un congélateur. Que se passe-t-il ?</p>
+<div class="sec active" id="s-t1">
+  <div class="si"><div class="sico si1">🧊</div>
+  <div class="st"><h2>Série 1 — Les changements d'état</h2><p>Vocabulaire, modèle microscopique, masse et volume</p></div></div>
+
+  <div class="cours c1">
+    <div class="clbl">📖 Six changements à connaître</div>
+    <p style="font-size:.89rem;margin-bottom:8px">Un corps peut être solide, liquide ou gazeux. Quand il passe d'un état à l'autre, l'espèce chimique reste la même : c'est une transformation physique. L'eau reste de l'eau, de formule H₂O.</p>
+    <table class="ctbl">
+      <tr><th>Changement</th><th>De… vers…</th><th>Changement inverse</th></tr>
+      <tr><td class="lab">Fusion</td><td>solide → liquide</td><td>Solidification</td></tr>
+      <tr><td class="lab">Vaporisation</td><td>liquide → gaz</td><td>Liquéfaction</td></tr>
+      <tr><td class="lab">Sublimation</td><td>solide → gaz</td><td>Condensation solide</td></tr>
+    </table>
+    <div class="tip"><b>Dissoudre n'est pas fondre</b>Le sucre se dissout dans l'eau : il faut un solvant. Le beurre fond dans la poêle : il suffit de chauffer.</div>
+    <div class="pt">"L'état change, mais l'espèce chimique ne change pas : la transformation est physique."</div>
   </div>
 
-  <div class="exercice">
-    <h3>🔹 Exercice 2 : Calculer l’énergie de fusion</h3>
-    <p>Faire fondre 300 g de glace (L = 334×10³ J/kg).</p>
+  <div class="cours c1">
+    <div class="clbl">📖 Ce que font les molécules</div>
+    <p style="font-size:.89rem;margin-bottom:8px">Dans un solide, les molécules sont liées, rangées et presque immobiles. Dans un liquide, elles se touchent mais glissent. Dans un gaz, elles sont éloignées et très agitées. Pendant un changement d'état, les liaisons entre molécules se rompent ou se forment ; les molécules, elles, restent entières.</p>
+    <div class="pt">"Pendant la fusion, des liaisons entre molécules se rompent, mais les molécules ne changent pas."</div>
+  <!-- schema:debut:etat2 --><div class="schema-bloc"><div class="schema-titre">🔍 Schéma : Les trois états et leurs changements</div><div class="schema-corps"><div class="schema-svg" style="width:100%;max-width:520px;padding:6px;margin:0 auto;box-sizing:border-box"><svg style="width:100%" viewBox="0 0 480 262" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Solide, liquide, gaz. Vers la droite, fusion puis vaporisation : le corps reçoit de l'énergie. Vers la gauche, liquéfaction puis solidification : il en cède."><rect x="0" y="0" width="480" height="262" rx="10" fill="#f8fafc" stroke="none" stroke-width="2" opacity="1"/><rect x="14" y="84" width="110" height="84" rx="10" fill="#dbeafe" stroke="#1e293b" stroke-width="2" opacity="1"/><circle cx="45" cy="112" r="7" fill="#2563eb" stroke="none" stroke-width="2"/><circle cx="45" cy="128" r="7" fill="#2563eb" stroke="none" stroke-width="2"/><circle cx="45" cy="144" r="7" fill="#2563eb" stroke="none" stroke-width="2"/><circle cx="61" cy="112" r="7" fill="#2563eb" stroke="none" stroke-width="2"/><circle cx="61" cy="128" r="7" fill="#2563eb" stroke="none" stroke-width="2"/><circle cx="61" cy="144" r="7" fill="#2563eb" stroke="none" stroke-width="2"/><circle cx="77" cy="112" r="7" fill="#2563eb" stroke="none" stroke-width="2"/><circle cx="77" cy="128" r="7" fill="#2563eb" stroke="none" stroke-width="2"/><circle cx="77" cy="144" r="7" fill="#2563eb" stroke="none" stroke-width="2"/><circle cx="93" cy="112" r="7" fill="#2563eb" stroke="none" stroke-width="2"/><circle cx="93" cy="128" r="7" fill="#2563eb" stroke="none" stroke-width="2"/><circle cx="93" cy="144" r="7" fill="#2563eb" stroke="none" stroke-width="2"/><text x="69" y="192" font-size="17" font-weight="700" fill="#1e293b" text-anchor="middle" font-family="Outfit,sans-serif">Solide</text><rect x="185" y="84" width="110" height="84" rx="10" fill="#e0f2fe" stroke="#1e293b" stroke-width="2" opacity="1"/><circle cx="199" cy="158" r="7" fill="#2563eb" stroke="none" stroke-width="2"/><circle cx="217" cy="154" r="7" fill="#2563eb" stroke="none" stroke-width="2"/><circle cx="235" cy="159" r="7" fill="#2563eb" stroke="none" stroke-width="2"/><circle cx="253" cy="153" r="7" fill="#2563eb" stroke="none" stroke-width="2"/><circle cx="271" cy="158" r="7" fill="#2563eb" stroke="none" stroke-width="2"/><circle cx="207" cy="140" r="7" fill="#2563eb" stroke="none" stroke-width="2"/><circle cx="227" cy="138" r="7" fill="#2563eb" stroke="none" stroke-width="2"/><circle cx="246" cy="138" r="7" fill="#2563eb" stroke="none" stroke-width="2"/><circle cx="265" cy="139" r="7" fill="#2563eb" stroke="none" stroke-width="2"/><circle cx="282" cy="142" r="7" fill="#2563eb" stroke="none" stroke-width="2"/><text x="240" y="192" font-size="17" font-weight="700" fill="#1e293b" text-anchor="middle" font-family="Outfit,sans-serif">Liquide</text><rect x="356" y="84" width="110" height="84" rx="10" fill="#f8fafc" stroke="#1e293b" stroke-width="2" opacity="1"/><circle cx="372" cy="102" r="7" fill="#2563eb" stroke="none" stroke-width="2"/><circle cx="410" cy="118" r="7" fill="#2563eb" stroke="none" stroke-width="2"/><circle cx="450" cy="98" r="7" fill="#2563eb" stroke="none" stroke-width="2"/><circle cx="384" cy="150" r="7" fill="#2563eb" stroke="none" stroke-width="2"/><circle cx="440" cy="150" r="7" fill="#2563eb" stroke="none" stroke-width="2"/><text x="411" y="192" font-size="17" font-weight="700" fill="#1e293b" text-anchor="middle" font-family="Outfit,sans-serif">Gaz</text><path d="M74 72 L74 46 L230 46 L230 66" fill="none" stroke="#dc2626" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><polygon points="230,76 236,63 224,63" fill="#dc2626"/><path d="M250 72 L250 46 L410 46 L410 66" fill="none" stroke="#dc2626" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><polygon points="410,76 416,63 404,63" fill="#dc2626"/><text x="152" y="36" font-size="15" font-weight="700" fill="#dc2626" text-anchor="middle" font-family="Outfit,sans-serif">fusion</text><text x="330" y="36" font-size="15" font-weight="700" fill="#dc2626" text-anchor="middle" font-family="Outfit,sans-serif">vaporisation</text><path d="M226 202 L226 226 L74 226 L74 212" fill="none" stroke="#2563eb" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><polygon points="74,202 68,215 80,215" fill="#2563eb"/><path d="M410 202 L410 226 L254 226 L254 212" fill="none" stroke="#2563eb" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><polygon points="254,202 248,215 260,215" fill="#2563eb"/><text x="150" y="248" font-size="15" font-weight="700" fill="#2563eb" text-anchor="middle" font-family="Outfit,sans-serif">solidification</text><text x="332" y="248" font-size="15" font-weight="700" fill="#2563eb" text-anchor="middle" font-family="Outfit,sans-serif">liquéfaction</text><circle cx="20" cy="24" r="13" fill="#1e293b" stroke="#fff" stroke-width="2"/><text x="20" y="24" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" font-family="Outfit,sans-serif">1</text><circle cx="20" cy="236" r="13" fill="#1e293b" stroke="#fff" stroke-width="2"/><text x="20" y="236" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central" font-family="Outfit,sans-serif">2</text></svg></div><div class="schema-legendes" style="flex-basis:100%"><div class="schema-legende"><span class="schema-num" style="background:#1e293b">1</span><span><b>En rouge :</b> le corps reçoit de l'énergie (endothermique).</span></div>
+<div class="schema-legende"><span class="schema-num" style="background:#1e293b">2</span><span><b>En bleu :</b> le corps cède de l'énergie (exothermique).</span></div><p style="font-size:.8rem;margin:4px 0 0">Une boule représente une molécule. La sublimation et la condensation solide relient directement le solide et le gaz.</p></div></div></div><!-- schema:fin:etat2 -->
   </div>
 
-  <div class="exercice">
-    <h3>🔹 Exercice 3 : Masse inconnue</h3>
-    <p>Q = 4,2 × 10⁴ J ; L = 210 × 10³ J/kg → Trouver m ?</p>
+  <div class="cours c1">
+    <div class="clbl">📖 Masse, volume, palier</div>
+    <p style="font-size:.89rem;margin-bottom:8px">La masse se conserve, car le nombre de molécules ne change pas. Le volume change presque toujours. Pour un corps pur, à pression constante, la température reste fixe pendant tout le changement d'état : on voit un palier sur la courbe. Pour un mélange, il n'y a pas de palier horizontal.</p>
+    <div class="methode">
+      <div class="mlbl">🔢 Lire une courbe de chauffage</div>
+      <ul class="steps">
+        <li>Je repère le palier.</li>
+        <li>Avant : un seul état. Pendant : deux états ensemble. Après : un autre état.</li>
+        <li>Je lis la température du palier : elle aide à identifier l'espèce.</li>
+      </ul>
+    </div>
+    <div class="pt">"La température reste constante : il y a un palier, le corps est pur."</div>
   </div>
 
-  <div class="exercice">
-    <h3>🔹 Exercice 4 : Identifier les étapes d’un graphique</h3>
-    <p>A → Fusion ; B → Échauffement liquide ; C → Vaporisation.</p>
+  <div class="pr"><div class="pb"><div class="pf pf1" id="pb-t1"></div></div><div class="pt2" id="pt-t1">0 / 0</div></div>
+  <div class="div">⭐ Facile</div>
+<div class="exo">
+    <div class="exo-hd"> <span class="lvl le">Facile</span></div>
+    <p>Comment s'appelle le passage de l'état gazeux à l'état liquide ?</p>
+    <div class="opts">
+      <label><input type="radio" name="q11" value="A"> La sublimation</label>
+      <label><input type="radio" name="q11" value="B"> La liquéfaction</label>
+      <label><input type="radio" name="q11" value="C"> La fusion</label>
+    </div>
+    <button class="btn b1" onclick="check('q11','B','Exemple : la buée.','t1')">Vérifier</button>
+    <div class="res" id="q11-r"></div>
   </div>
-</section>
-
-<section>
-  <h2>✅ Corrections des exercices</h2>
-  <div class="correction">
-    <strong>Exercice 1 :</strong> Solidification (liquide → solide), c’est une transformation <strong>exothermique</strong> car le système libère de l’énergie.
+<div class="exo">
+    <div class="exo-hd"> <span class="lvl le">Facile</span></div>
+    <p>Pendant la fusion de la glace, la masse…</p>
+    <div class="opts">
+      <label><input type="radio" name="q12" value="A"> augmente</label>
+      <label><input type="radio" name="q12" value="B"> diminue</label>
+      <label><input type="radio" name="q12" value="C"> reste la même</label>
+    </div>
+    <button class="btn b1" onclick="check('q12','C','Le nombre de molécules ne change pas.','t1')">Vérifier</button>
+    <div class="res" id="q12-r"></div>
   </div>
-  <div class="correction">
-    <strong>Exercice 2 :</strong> Q = 0,3 × 334 000 = <strong>100 200 J</strong> — Transformation <strong>endothermique</strong>.
+<div class="exo">
+    <div class="exo-hd"> <span class="lvl le">Facile</span></div>
+    <p>Du sucre disparaît dans un café chaud. C'est…</p>
+    <div class="opts">
+      <label><input type="radio" name="q13" value="A"> une dissolution</label>
+      <label><input type="radio" name="q13" value="B"> une fusion</label>
+      <label><input type="radio" name="q13" value="C"> une sublimation</label>
+    </div>
+    <button class="btn b1" onclick="check('q13','A','Le café est le solvant.','t1')">Vérifier</button>
+    <div class="res" id="q13-r"></div>
   </div>
-  <div class="correction">
-    <strong>Exercice 3 :</strong> m = Q / L = 4,2×10⁴ / 210×10³ = <strong>0,2 kg</strong>
+<div class="div">⭐⭐ Intermédiaire</div>
+<div class="exo">
+    <div class="exo-hd"> <span class="lvl lm">Intermédiaire</span></div>
+    <p>À quel palier reconnaît-on l'ébullition de l'eau pure, à pression normale ?</p>
+    <div class="opts">
+      <label><input type="radio" name="q14" value="A"> 37 °C</label>
+      <label><input type="radio" name="q14" value="B"> 100 °C</label>
+      <label><input type="radio" name="q14" value="C"> 0 °C</label>
+    </div>
+    <button class="btn b1" onclick="check('q14','B','La température reste fixe.','t1')">Vérifier</button>
+    <div class="res" id="q14-r"></div>
   </div>
-  <div class="correction">
-    <strong>Exercice 4 :</strong> A et C sont des transformations <strong>endothermiques</strong>, car le système absorbe de l’énergie pour changer d’état.
+<div class="exo">
+    <div class="exo-hd"> <span class="lvl lm">Intermédiaire</span></div>
+    <p>Pendant le palier de fusion, on trouve…</p>
+    <div class="opts">
+      <label><input type="radio" name="q15" value="A"> du liquide seulement</label>
+      <label><input type="radio" name="q15" value="B"> du gaz seulement</label>
+      <label><input type="radio" name="q15" value="C"> du solide et du liquide</label>
+    </div>
+    <button class="btn b1" onclick="check('q15','C','Les deux états coexistent.','t1')">Vérifier</button>
+    <div class="res" id="q15-r"></div>
   </div>
-</section>
+<div class="div">⭐⭐⭐ Avancé</div>
+<div class="exo">
+    <div class="exo-hd"> <span class="lvl lh">Avancé</span></div>
+    <p>Une courbe de refroidissement n'a aucun palier horizontal. Que peut-on dire ?</p>
+    <div class="opts">
+      <label><input type="radio" name="q16" value="A"> C'est probablement un mélange</label>
+      <label><input type="radio" name="q16" value="B"> C'est un corps pur</label>
+      <label><input type="radio" name="q16" value="C"> Il n'y a pas de matière</label>
+    </div>
+    <button class="btn b1" onclick="check('q16','A','Le palier est la marque d un corps pur.','t1')">Vérifier</button>
+    <div class="res" id="q16-r"></div>
+  </div>
+<div class="exo">
+    <div class="exo-hd"> <span class="lvl lh">Avancé</span></div>
+    <p>De la neige carbonique (CO₂ solide) disparaît à l'air sans laisser de liquide. Nomme le changement et dis ce que deviennent les molécules.</p>
+    <button class="bg btn" onclick="toggle('q17')">📋 Correction</button>
+    <div class="corr" id="q17">
+      <div class="s">C'est une sublimation : solide vers gaz.</div>
+      <div class="s">Les molécules CO₂ s'éloignent les unes des autres, mais restent des molécules CO₂.</div>
+    </div>
+  </div>
+</div>
 
-<section>
-  <h2>🧠 Astuces pour réussir</h2>
-  <ul>
-    <li>✔️ Toujours repérer l’état initial et l’état final.</li>
-    <li>✔️ Indiquer si l’énergie est <strong>reçue</strong> ou <strong>cédée</strong>.</li>
-    <li>✔️ Utilise la formule <code>Q = m × L</code> pour les calculs.</li>
-    <li>✔️ Utilise les unités : kg pour la masse, J pour l’énergie.</li>
-  </ul>
-</section>
 
-<section>
-  <h2>📚 Vocabulaire à maîtriser</h2>
-  <p><strong>Mots-clés</strong> : transformation physique, changement d’état, fusion, vaporisation, sublimation, condensation, solidification, endothermique, exothermique, température constante, énergie thermique, masse, Q, L.</p>
-</section>
+<div class="sec" id="s-t2">
+  <div class="si"><div class="sico si2">🔥</div>
+  <div class="st"><h2>Série 2 — L'énergie d'un changement d'état</h2><p>Endothermique, exothermique, Q = m × L</p></div></div>
 
-<section>
-  <h2>📝 Phrases types</h2>
-  <ul>
-    <li>📌 « Il s’agit d’un <strong>changement d’état</strong>, donc d’une <strong>transformation physique</strong>. »</li>
-    <li>📌 « Le système <strong>reçoit de l’énergie</strong> pour effectuer ce changement d’état : c’est une transformation <strong>endothermique</strong>. »</li>
-    <li>📌 « J’utilise la formule <code>Q = m × L</code> car la température est constante pendant le changement d’état. »</li>
-    <li>📌 « Le passage de l’état liquide à solide est une <strong>solidification</strong>. »</li>
-  </ul>
-</section>
+  <div class="cours c2">
+    <div class="clbl">📖 Recevoir ou céder</div>
+    <p style="font-size:.89rem;margin-bottom:8px">Pour rompre les liaisons entre molécules, le système doit recevoir de l'énergie : la transformation est endothermique. Quand les liaisons se forment, il en cède : elle est exothermique.</p>
+    <table class="ctbl">
+      <tr><th>Endothermique (reçoit)</th><th>Exothermique (cède)</th></tr>
+      <tr><td class="lab">fusion</td><td>solidification</td></tr>
+      <tr><td class="lab">vaporisation</td><td>liquéfaction</td></tr>
+      <tr><td class="lab">sublimation</td><td>condensation solide</td></tr>
+    </table>
+    <div class="pt">"La fusion est endothermique : le système reçoit de l'énergie."</div>
+  </div>
 
-<section>
-  <h2>📌 Conseils de révision</h2>
-  <ul>
-    <li>🎯 Apprends par cœur les définitions (fusion, vaporisation, etc.).</li>
-    <li>✏️ Entraîne-toi à utiliser la formule Q = m × L.</li>
-    <li>🧪 Refais les exercices du cours + ceux ici !</li>
-    <li>📖 Revois la fiche 10 min tous les soirs avant le contrôle.</li>
-  </ul>
-</section>
+  <div class="cours c2">
+    <div class="clbl">📖 La relation Q = m × L</div>
+    <p style="font-size:.89rem;margin-bottom:8px">L'énergie échangée dépend de la masse m et de l'énergie massique de changement d'état L. Q est en joules (J), m en kilogrammes (kg) et L en joules par kilogramme (J/kg).</p>
+    <div class="methode">
+      <div class="mlbl">🔢 Calculer une énergie</div>
+      <ul class="steps">
+        <li>J'écris la relation : Q = m × L.</li>
+        <li>Je convertis la masse en kg.</li>
+        <li>Je calcule, avec l'unité.</li>
+        <li>Je conclus : reçue ou cédée.</li>
+      </ul>
+    </div>
+    <table class="ctbl">
+      <tr><th>Espèce</th><th>Changement</th><th>L (J/kg)</th></tr>
+      <tr><td class="lab">Eau</td><td>fusion, à 0 °C</td><td>3,34 × 10⁵</td></tr>
+      <tr><td class="lab">Eau</td><td>vaporisation, à 100 °C</td><td>2,26 × 10⁶</td></tr>
+      <tr><td class="lab">Aluminium</td><td>fusion, à 660 °C</td><td>3,97 × 10⁵</td></tr>
+    </table>
+    <div class="tip"><b>Trouver m ou L</b>m = Q ÷ L et L = Q ÷ m.</div>
+    <div class="pt">"Q = 0,300 × 3,34 × 10⁵ = 1,0 × 10⁵ J."</div>
+  </div>
 
+  <div class="cours c2">
+    <div class="clbl">📖 Dans la vie courante</div>
+    <p style="font-size:.89rem;margin-bottom:8px">La sueur s'évapore en prenant de l'énergie à la peau : elle nous rafraîchit. Un glaçon refroidit une boisson surtout parce qu'il fond, en prenant de l'énergie à la boisson. La vapeur brûle plus que l'eau à la même température, car elle cède de l'énergie en se liquéfiant sur la peau.</p>
+    <div class="pt">"L'eau qui s'évapore reçoit de l'énergie de la peau : la peau se refroidit."</div>
+  </div>
+
+  <div class="pr"><div class="pb"><div class="pf pf2" id="pb-t2"></div></div><div class="pt2" id="pt-t2">0 / 0</div></div>
+  <div class="div">⭐ Facile</div>
+<div class="exo">
+    <div class="exo-hd"> <span class="lvl le">Facile</span></div>
+    <p>La vaporisation est…</p>
+    <div class="opts">
+      <label><input type="radio" name="q21" value="A"> sans échange d'énergie</label>
+      <label><input type="radio" name="q21" value="B"> endothermique</label>
+      <label><input type="radio" name="q21" value="C"> exothermique</label>
+    </div>
+    <button class="btn b2" onclick="check('q21','B','Le liquide reçoit de l énergie.','t2')">Vérifier</button>
+    <div class="res" id="q21-r"></div>
+  </div>
+<div class="exo">
+    <div class="exo-hd"> <span class="lvl le">Facile</span></div>
+    <p>Quelle relation est correcte ?</p>
+    <div class="opts">
+      <label><input type="radio" name="q22" value="A"> Q = m ÷ L</label>
+      <label><input type="radio" name="q22" value="B"> Q = L ÷ m</label>
+      <label><input type="radio" name="q22" value="C"> Q = m × L</label>
+    </div>
+    <button class="btn b2" onclick="check('q22','C','Plus la masse est grande, plus Q est grande.','t2')">Vérifier</button>
+    <div class="res" id="q22-r"></div>
+  </div>
+<div class="exo">
+    <div class="exo-hd"> <span class="lvl le">Facile</span></div>
+    <p>Pour utiliser cette relation avec L en J/kg, on met la masse en…</p>
+    <div class="opts">
+      <label><input type="radio" name="q23" value="A"> kilogrammes</label>
+      <label><input type="radio" name="q23" value="B"> grammes</label>
+      <label><input type="radio" name="q23" value="C"> litres</label>
+    </div>
+    <button class="btn b2" onclick="check('q23','A','300 g = 0,300 kg.','t2')">Vérifier</button>
+    <div class="res" id="q23-r"></div>
+  </div>
+<div class="div">⭐⭐ Intermédiaire</div>
+<div class="exo">
+    <div class="exo-hd"> <span class="lvl lm">Intermédiaire</span></div>
+    <p>Quelle énergie faut-il pour faire fondre 200 g de glace à 0 °C ? (L = 3,34 × 10⁵ J/kg)</p>
+    <div class="opts">
+      <label><input type="radio" name="q24" value="A"> 1 670 000 J</label>
+      <label><input type="radio" name="q24" value="B"> 66 800 J</label>
+      <label><input type="radio" name="q24" value="C"> 66 800 000 J</label>
+    </div>
+    <button class="btn b2" onclick="check('q24','B','0,200 × 334 000 = 66 800.','t2')">Vérifier</button>
+    <div class="res" id="q24-r"></div>
+  </div>
+<div class="exo">
+    <div class="exo-hd"> <span class="lvl lm">Intermédiaire</span></div>
+    <p>Q = 4,2 × 10⁴ J et L = 2,1 × 10⁵ J/kg. Que vaut m ?</p>
+    <div class="opts">
+      <label><input type="radio" name="q25" value="A"> 5,0 kg</label>
+      <label><input type="radio" name="q25" value="B"> 2,0 kg</label>
+      <label><input type="radio" name="q25" value="C"> 0,20 kg</label>
+    </div>
+    <button class="btn b2" onclick="check('q25','C','42 000 ÷ 210 000 = 0,2.','t2')">Vérifier</button>
+    <div class="res" id="q25-r"></div>
+  </div>
+<div class="div">⭐⭐⭐ Avancé</div>
+<div class="exo">
+    <div class="exo-hd"> <span class="lvl lh">Avancé</span></div>
+    <p>Pourquoi la sueur refroidit-elle la peau ?</p>
+    <div class="opts">
+      <label><input type="radio" name="q26" value="A"> Elle prend de l'énergie en s'évaporant</label>
+      <label><input type="radio" name="q26" value="B"> Elle est toujours glacée</label>
+      <label><input type="radio" name="q26" value="C"> Elle cède de l'énergie en s'évaporant</label>
+    </div>
+    <button class="btn b2" onclick="check('q26','A','L évaporation est endothermique.','t2')">Vérifier</button>
+    <div class="res" id="q26-r"></div>
+  </div>
+<div class="exo">
+    <div class="exo-hd"> <span class="lvl lh">Avancé</span></div>
+    <p>On vaporise 50 g d'eau à 100 °C. Calcule l'énergie reçue (L = 2,26 × 10⁶ J/kg), puis compare avec la fusion de 50 g de glace.</p>
+    <button class="bg btn" onclick="toggle('q27')">📋 Correction</button>
+    <div class="corr" id="q27">
+      <div class="s">Vaporisation : 0,050 × 2,26 × 10⁶ = 1,13 × 10⁵ J.</div>
+      <div class="s">Fusion : 0,050 × 3,34 × 10⁵ = 1,67 × 10⁴ J.</div>
+      <div class="s">La vaporisation demande presque 7 fois plus d'énergie.</div>
+    </div>
+  </div>
+</div>
+
+
+<div class="sec" id="s-t3">
+  <div class="si"><div class="sico si3">⚖️</div>
+  <div class="st"><h2>Série 3 — La masse volumique</h2><p>Définition, unités, identification, flottaison</p></div></div>
+
+  <div class="cours c3">
+    <div class="clbl">📖 Définition</div>
+    <p style="font-size:.89rem;margin-bottom:8px">La masse volumique ρ (rho) est la masse d'un volume donné d'une espèce : ρ = m ÷ V. Elle ne dépend pas de la taille de l'échantillon : un petit et un gros clou de fer ont la même.</p>
+    <table class="ctbl">
+      <tr><th>Espèce</th><th>ρ en g/cm³ (ou g/mL)</th></tr>
+      <tr><td class="lab">Éthanol</td><td>0,79</td></tr>
+      <tr><td class="lab">Glace</td><td>0,92</td></tr>
+      <tr><td class="lab">Eau liquide</td><td>1,00</td></tr>
+      <tr><td class="lab">Aluminium</td><td>2,70</td></tr>
+      <tr><td class="lab">Fer</td><td>7,87</td></tr>
+      <tr><td class="lab">Cuivre</td><td>8,96</td></tr>
+      <tr><td class="lab">Or</td><td>19,3</td></tr>
+    </table>
+    <div class="pt">"ρ = m ÷ V = 54 ÷ 20 = 2,7 g/cm³ : c'est peut-être de l'aluminium."</div>
+  </div>
+
+  <div class="cours c3">
+    <div class="clbl">📖 Les unités</div>
+    <p style="font-size:.89rem;margin-bottom:8px">1 mL = 1 cm³ et 1 L = 1 dm³. Pour passer de g/cm³ à kg/m³, on multiplie par 1 000. Ainsi, pour l'eau : 1,00 g/cm³ = 1 000 kg/m³ = 1,00 kg/L.</p>
+    <div class="methode">
+      <div class="mlbl">🔢 Identifier un métal</div>
+      <ul class="steps">
+        <li>Je pèse l'objet : m.</li>
+        <li>Je mesure V par déplacement d'eau dans une éprouvette.</li>
+        <li>Je calcule ρ = m ÷ V.</li>
+        <li>Je compare avec les valeurs de référence.</li>
+      </ul>
+    </div>
+    <div class="pt">"7,87 g/cm³ = 7 870 kg/m³."</div>
+  </div>
+
+  <div class="cours c3">
+    <div class="clbl">📖 Flotter ou couler</div>
+    <p style="font-size:.89rem;margin-bottom:8px">Un corps plein flotte sur un liquide s'il a une masse volumique plus petite. La glace flotte sur l'eau : en gelant, l'eau occupe plus de place pour la même masse, donc ρ diminue. L'eau est une exception : la plupart des solides coulent dans leur propre liquide.</p>
+    <div class="tip"><b>La bouteille au congélateur</b>L'eau prend environ 9 % de volume en plus quand elle gèle : une bouteille pleine peut éclater.</div>
+    <div class="pt">"ρ(glace) &lt; ρ(eau), donc la glace flotte."</div>
+  </div>
+
+  <div class="pr"><div class="pb"><div class="pf pf3" id="pb-t3"></div></div><div class="pt2" id="pt-t3">0 / 0</div></div>
+  <div class="div">⭐ Facile</div>
+<div class="exo">
+    <div class="exo-hd"> <span class="lvl le">Facile</span></div>
+    <p>Quelle est la définition de la masse volumique ?</p>
+    <div class="opts">
+      <label><input type="radio" name="q31" value="A"> ρ = V ÷ m</label>
+      <label><input type="radio" name="q31" value="B"> ρ = m ÷ V</label>
+      <label><input type="radio" name="q31" value="C"> ρ = m × V</label>
+    </div>
+    <button class="btn b3" onclick="check('q31','B','Une masse divisée par un volume.','t3')">Vérifier</button>
+    <div class="res" id="q31-r"></div>
+  </div>
+<div class="exo">
+    <div class="exo-hd"> <span class="lvl le">Facile</span></div>
+    <p>Un liquide de 50 mL a une masse de 40 g. Que vaut ρ ?</p>
+    <div class="opts">
+      <label><input type="radio" name="q32" value="A"> 1,25 g/mL</label>
+      <label><input type="radio" name="q32" value="B"> 2 000 g/mL</label>
+      <label><input type="radio" name="q32" value="C"> 0,80 g/mL</label>
+    </div>
+    <button class="btn b3" onclick="check('q32','C','40 ÷ 50 = 0,80.','t3')">Vérifier</button>
+    <div class="res" id="q32-r"></div>
+  </div>
+<div class="exo">
+    <div class="exo-hd"> <span class="lvl le">Facile</span></div>
+    <p>1,00 g/cm³ est égal à…</p>
+    <div class="opts">
+      <label><input type="radio" name="q33" value="A"> 1 000 kg/m³</label>
+      <label><input type="radio" name="q33" value="B"> 1 kg/m³</label>
+      <label><input type="radio" name="q33" value="C"> 100 kg/m³</label>
+    </div>
+    <button class="btn b3" onclick="check('q33','A','C est l eau : une tonne par mètre cube.','t3')">Vérifier</button>
+    <div class="res" id="q33-r"></div>
+  </div>
+<div class="div">⭐⭐ Intermédiaire</div>
+<div class="exo">
+    <div class="exo-hd"> <span class="lvl lm">Intermédiaire</span></div>
+    <p>Un objet en cuivre a un volume de 10 cm³. Quelle est sa masse ?</p>
+    <div class="opts">
+      <label><input type="radio" name="q34" value="A"> 1,1 g</label>
+      <label><input type="radio" name="q34" value="B"> 89,6 g</label>
+      <label><input type="radio" name="q34" value="C"> 0,896 g</label>
+    </div>
+    <button class="btn b3" onclick="check('q34','B','m = ρ × V = 8,96 × 10.','t3')">Vérifier</button>
+    <div class="res" id="q34-r"></div>
+  </div>
+<div class="exo">
+    <div class="exo-hd"> <span class="lvl lm">Intermédiaire</span></div>
+    <p>L'huile (0,92 g/mL) et l'eau ne se mélangent pas. Que voit-on ?</p>
+    <div class="opts">
+      <label><input type="radio" name="q35" value="A"> L'huile est au-dessous</label>
+      <label><input type="radio" name="q35" value="B"> Un seul liquide</label>
+      <label><input type="radio" name="q35" value="C"> L'huile est au-dessus</label>
+    </div>
+    <button class="btn b3" onclick="check('q35','C','L huile a la plus petite masse volumique.','t3')">Vérifier</button>
+    <div class="res" id="q35-r"></div>
+  </div>
+<div class="div">⭐⭐⭐ Avancé</div>
+<div class="exo">
+    <div class="exo-hd"> <span class="lvl lh">Avancé</span></div>
+    <p>50 g d'eau liquide gèlent. Quel volume de glace obtient-on ? (0,92 g/cm³)</p>
+    <div class="opts">
+      <label><input type="radio" name="q36" value="A"> environ 54 cm³</label>
+      <label><input type="radio" name="q36" value="B"> 50 cm³</label>
+      <label><input type="radio" name="q36" value="C"> 46 cm³</label>
+    </div>
+    <button class="btn b3" onclick="check('q36','A','50 ÷ 0,92 ≈ 54.','t3')">Vérifier</button>
+    <div class="res" id="q36-r"></div>
+  </div>
+<div class="exo">
+    <div class="exo-hd"> <span class="lvl lh">Avancé</span></div>
+    <p>Une statuette de 158 g fait monter l'eau d'une éprouvette de 50 mL à 70 mL. Trouve le métal probable.</p>
+    <button class="bg btn" onclick="toggle('q37')">📋 Correction</button>
+    <div class="corr" id="q37">
+      <div class="s">V = 70 - 50 = 20 mL = 20 cm³.</div>
+      <div class="s">ρ = 158 ÷ 20 = 7,9 g/cm³.</div>
+      <div class="s">C'est proche de 7,87 : probablement du fer.</div>
+    </div>
+  </div>
+</div>
+
+
+<div class="sec" id="s-tp">
+  <div class="si"><div class="sico sip">🔎</div>
+  <div class="st"><h2>Étude de documents — Analyser et expliquer</h2><p>Pour chaque document : prélève les informations utiles, puis explique-les avec le cours</p></div></div>
+
+  <div class="div">Document 1 — Document 1 — Le givre et la buée</div>
+<div class="exo">
+    <div class="exo-hd"> <span class="lvl le">Facile</span></div>
+    <p>Un matin d'hiver, on voit de la buée à l'intérieur de la vitre et du givre sur la voiture. Le givre s'est formé directement à partir de la vapeur d'eau de l'air. a) Nomme le changement d'état de la buée. b) Nomme celui du givre. c) Ces transformations sont-elles endothermiques ou exothermiques ?</p>
+    <button class="bg btn" onclick="toggle('pb1')">📋 Correction</button>
+    <div class="corr" id="pb1">
+      <div class="s">a) Liquéfaction : gaz vers liquide.</div>
+      <div class="s">b) Condensation solide : gaz vers solide.</div>
+      <div class="s">c) Exothermiques : la vapeur cède de l'énergie.</div>
+    </div>
+  </div>
+<div class="div">Document 2 — Document 2 — La courbe de chauffage</div>
+<div class="exo">
+    <div class="exo-hd"> <span class="lvl lm">Intermédiaire</span></div>
+    <p>On chauffe un solide. Températures relevées toutes les deux minutes : 20 °C ; 50 °C ; 80 °C ; 80 °C ; 80 °C ; 95 °C. a) Que se passe-t-il à 80 °C ? b) Le solide est-il un corps pur ? c) Le naphtalène fond à 80 °C, le soufre à 115 °C. Lequel est-ce probablement ?</p>
+    <button class="bg btn" onclick="toggle('pb2')">📋 Correction</button>
+    <div class="corr" id="pb2">
+      <div class="s">a) Il fond : la température ne change plus.</div>
+      <div class="s">b) Oui, probablement, car il y a un palier.</div>
+      <div class="s">c) Le naphtalène.</div>
+    </div>
+  </div>
+<div class="div">Document 3 — Document 3 — Le glaçon dans le jus</div>
+<div class="exo">
+    <div class="exo-hd"> <span class="lvl lm">Intermédiaire</span></div>
+    <p>On met un glaçon de 20 g, à 0 °C, dans un verre de jus. On donne L = 3,34 × 10⁵ J/kg. a) Calcule l'énergie reçue par le glaçon pour fondre. b) Qui lui donne cette énergie ? c) Que devient la température du jus ?</p>
+    <button class="bg btn" onclick="toggle('pb3')">📋 Correction</button>
+    <div class="corr" id="pb3">
+      <div class="s">a) 0,020 × 3,34 × 10⁵ = 6 680 J.</div>
+      <div class="s">b) Surtout le jus, un peu l'air.</div>
+      <div class="s">c) Elle baisse : le jus cède de l'énergie.</div>
+    </div>
+  </div>
+<div class="div">Document 4 — Document 4 — La fausse couronne</div>
+<div class="exo">
+    <div class="exo-hd"> <span class="lvl lh">Avancé</span></div>
+    <p>On raconte qu'Archimède devait savoir si une couronne était en or pur. Ici, la couronne pèse 1 000 g et déplace 64 cm³ d'eau. a) Calcule sa masse volumique. b) Est-elle en or pur ? c) Quel volume occuperaient 1 000 g d'or pur ?</p>
+    <button class="bg btn" onclick="toggle('pb4')">📋 Correction</button>
+    <div class="corr" id="pb4">
+      <div class="s">a) 1 000 ÷ 64 ≈ 15,6 g/cm³.</div>
+      <div class="s">b) Non : l'or pur a une masse volumique de 19,3 g/cm³.</div>
+      <div class="s">c) 1 000 ÷ 19,3 ≈ 51,8 cm³.</div>
+    </div>
+  </div>
+</div>
+
+
+<div class="sec" id="s-tc2">
+  <div class="si"><div class="sico sic2">📋</div>
+  <div class="st"><h2>Test — Transformations physiques et masse volumique</h2><p>Changements d'état, énergie, masse volumique</p></div></div>
+
+  <div class="chdr chdr2">
+    <div class="cbdg cbdg2">📋 Test d'entraînement · 20 points</div>
+    <div class="cinfo">
+      <h3>Test d'entraînement corrigé — Transformations physiques et masse volumique</h3>
+      <p>Ce test corrigé sert à t'entraîner. Ensuite, fais le vrai contrôle : le <a href="controle_transformations_physiques_physique_chimie_seconde.html">contrôle complet en ligne</a>, que tu envoies au coach pour être noté.</p>
+      <ul>
+        <li>Durée : 30 min · Sans calculatrice</li>
+        <li>Réponds par des phrases complètes · Justifie avec le cours ou les documents</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="cexo">
+    <div class="cehd"><div class="cen cen2">Exercice 1 — Le cours</div><div class="cpts cpts2">5 pts</div></div>
+    
+    <div class="csub">
+      <b>a) — 3 pts</b>Nomme : solide vers liquide ; liquide vers gaz ; gaz vers solide.
+      <div class="ans tall">Ta réponse…</div>
+    </div>
+    <button class="btn bc1" onclick="showCorr('cc1a')">📋 Correction a)</button>
+    <div class="cco" id="cc1a"><div class="ccoh">✔ Correction — Barème : 1 pt chacun</div><div class="ccob">
+      <span class="l"><span class="hi">Fusion, vaporisation, condensation solide</span>.</span>
+    </div></div>
+
+    <div class="csub">
+      <b>b) — 2 pts</b>Pourquoi la masse se conserve-t-elle pendant un changement d'état ?
+      <div class="ans tall">Ta réponse…</div>
+    </div>
+    <button class="btn bc1" onclick="showCorr('cc1b')">📋 Correction b)</button>
+    <div class="cco" id="cc1b"><div class="ccoh">✔ Correction — Barème : 2 pts</div><div class="ccob">
+      <span class="l">Le <span class="hi">nombre de molécules</span> ne change pas.</span>
+    </div></div>
+  </div>
+
+  <div class="cexo">
+    <div class="cehd"><div class="cen cen2">Exercice 2 — L'énergie</div><div class="cpts cpts2">7 pts</div></div>
+    
+    <div class="csub">
+      <b>a) — 4 pts</b>Calcule l'énergie nécessaire pour faire fondre 500 g de glace à 0 °C. (L = 3,34 × 10⁵ J/kg)
+      <div class="ans tall">Ta réponse…</div>
+    </div>
+    <button class="btn bc1" onclick="showCorr('cc2a')">📋 Correction a)</button>
+    <div class="cco" id="cc2a"><div class="ccoh">✔ Correction — Barème : 1 pt relation, 1 pt conversion, 2 pts résultat et unité</div><div class="ccob">
+      <span class="l">Q = m × L = 0,500 × 3,34 × 10⁵ = <span class="hi">1,67 × 10⁵ J</span>.</span>
+    </div></div>
+
+    <div class="csub">
+      <b>b) — 3 pts</b>Cette transformation est-elle endothermique ? Justifie.
+      <div class="ans tall">Ta réponse…</div>
+    </div>
+    <button class="btn bc1" onclick="showCorr('cc2b')">📋 Correction b)</button>
+    <div class="cco" id="cc2b"><div class="ccoh">✔ Correction — Barème : 1 pt réponse, 2 pts raison</div><div class="ccob">
+      <span class="l"><span class="hi">Oui</span> : la glace reçoit de l'énergie pour rompre des liaisons entre molécules.</span>
+    </div></div>
+  </div>
+
+  <div class="cexo">
+    <div class="cehd"><div class="cen cen2">Exercice 3 — La masse volumique</div><div class="cpts cpts2">8 pts</div></div>
+    
+    <div class="csub">
+      <b>a) — 4 pts</b>Un bloc de 135 g a un volume de 50 cm³. Calcule ρ et identifie le métal.
+      <div class="ans tall">Ta réponse…</div>
+    </div>
+    <button class="btn bc1" onclick="showCorr('cc3a')">📋 Correction a)</button>
+    <div class="cco" id="cc3a"><div class="ccoh">✔ Correction — Barème : 1 pt relation, 2 pts calcul, 1 pt métal</div><div class="ccob">
+      <span class="l">ρ = 135 ÷ 50 = <span class="hi">2,7 g/cm³</span> : aluminium.</span>
+    </div></div>
+
+    <div class="csub">
+      <b>b) — 4 pts</b>Explique pourquoi un glaçon flotte.
+      <div class="ans tall">Ta réponse…</div>
+    </div>
+    <button class="btn bc1" onclick="showCorr('cc3b')">📋 Correction b)</button>
+    <div class="cco" id="cc3b"><div class="ccoh">✔ Correction — Barème : 2 pts comparaison, 2 pts explication</div><div class="ccob">
+      <span class="l"><span class="hi">ρ(glace) &lt; ρ(eau)</span>.</span>
+      <span class="l">Une même masse d'eau occupe plus de volume quand elle est gelée.</span>
+    </div></div>
+  </div>
+</div>
+
+</main>
+
+
+<div style="max-width:980px;margin:auto;padding:0 16px">
+  <div class="cta">
+    <div class="cta-inner">
+      <span class="cta-icon">📲</span>
+      <div class="cta-title">Tu veux être le premier à recevoir les <em>prochaines fiches</em> ?</div>
+      <p class="cta-sub">Abonne-toi et active les notifications 🔔 — nouvelles fiches en story</p>
+      <div class="cta-steps"><span class="cta-step">1️⃣ Clique</span><span class="cta-step">2️⃣ Abonne-toi</span><span class="cta-step">3️⃣ Active la 🔔</span></div>
+      <a href="https://www.instagram.com/toncoachscolaire?igsh=bHo0em05OHk3bDVt&utm_source=qr" target="_blank" class="cta-btn">◈ Suivre @toncoachscolaire</a>
+    </div>
+  </div>
+</div>
+
+<footer>
+  Fait avec soin pour bien réviser ✏️ ·
+  <a href="https://www.youtube.com/@TonCoachScolaire" target="_blank">YouTube</a> ·
+  <a href="https://www.instagram.com/toncoachscolaire?igsh=bHo0em05OHk3bDVt&utm_source=qr" target="_blank">Instagram</a>
+  <div class="fc">
+    <strong>© 2025 Ton Coach Scolaire</strong> — Tous droits réservés · Reproduction interdite · L.111-1 CPI<br>Sources : <a href="https://www.education.gouv.fr" target="_blank">Programme de physique-chimie de Seconde, ministère de l'Éducation nationale</a> · <a href="https://www.lumni.fr" target="_blank">Lumni, physique-chimie en Seconde</a>
+  </div>
+</footer>
+<div class="ctp-nav" id="ctp-nav"><a href="qcm_transformations_physiques_seconde.html">📝 Faire le QCM</a><a class="ctrl" href="controle_transformations_physiques_physique_chimie_seconde.html">🧪 Faire le contrôle</a></div>
 </body>
 </html>

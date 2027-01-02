@@ -659,6 +659,8 @@ const data = {
     label: 'Classe de Seconde', color: '#E0A85F',
     matieres: [
       { id: 'pc-2nd', label: 'Physique-Chimie', ico: '⚗️', cls: 'ico-physique', fiches: [
+        { name: 'Transformations physiques et masse volumique', href: 'fiche_transformationPhysique_seconde.html' },
+        { name: 'Les transformations nucléaires', href: 'fiche_transformationNucleaire_seconde.html' },
         { name: 'Le Modèle de l\'Atome', href: 'fiche_modele_atome_seconde.html' },
         { name: 'Corps Purs et Mélanges', href: 'fiche_corps_purs_melanges_seconde.html' },
         { name: 'Le Tableau Périodique', href: 'fiche_tableau_periodique_seconde.html' },
@@ -771,6 +773,7 @@ const data = {
         { name: 'Le Monologue au Théâtre : Formes et Fonctions', href: 'qcm_monologue_theatre_seconde.html', nbQuestions: 13 },
       ]},
       { id: 'ang-2nd', label: 'Anglais', ico: '🇬🇧', cls: 'ico-anglais', fiches: [
+        { name: 'Present simple ou present continuous', href: 'fiche_present_simple_continuous_seconde.html' },
         { name: 'Identities and Exchanges — Identités et Échanges', href: 'fiche_identities_exchanges_seconde.html' },
         { name: 'Private and Public Spaces — Espace Privé et Espace Public', href: 'fiche_private_public_spaces_seconde.html' },
         { name: 'Art and Power — Art et Pouvoir', href: 'fiche_art_and_power_seconde.html' },
@@ -833,13 +836,18 @@ const data = {
     label: 'Classe de Première', color: '#D97F8D',
     matieres: [
       { id: 'maths-1re', label: 'Maths', ico: '📐', cls: 'ico-maths', fiches: [
+        { name: 'Dérivée et tangente', href: 'fiche_derivee_tangente_premiere.html' },
         { name: 'Probabilités', href: 'fiche_probabilites_premiere.html' },
         { name: 'Suites Numériques', href: 'fiche_SuiteNumérique_premiere.html' },
         { name: 'Variable Aléatoire', href: 'fiche_VariableAleatoire_premiere.html' },
         { name: 'Trigonométrie', href: 'fiche_Trigonometrie_premiere.html' },
         { name: 'Fonction Exponentielle', href: 'fiche_Fonction_exponentielle_premiere.html' },
         { name: 'Equation cartesienne droite et cercle', href: 'fiche_Equation_cartesienne_droite_et_cercle_premiere.html' },
-      ]},
+      ],
+      qcms: [
+        { name: 'Les suites numériques', href: 'qcm_suites_numeriques_premiere.html', nbQuestions: 15 },
+        { name: 'Dérivée et tangente', href: 'qcm_derivee_tangente_premiere.html', nbQuestions: 15 },
+      ] },
     ]
   },
   'term': {
@@ -1078,6 +1086,16 @@ const controles = {
   ], 'SVT': [
     { name: 'Les besoins des végétaux (contrôle complet)', href: 'controle_besoins_vegetaux_svt_quatrieme.html' },
     { name: 'Le système nerveux (contrôle complet)', href: 'controle_systeme_nerveux_svt_quatrieme.html' },
+  ], },
+  '2nd': { 'Anglais': [
+    { name: 'Present simple ou present continuous (contrôle complet)', href: 'controle_present_simple_continuous_anglais_seconde.html' },
+  ], 'Physique-Chimie': [
+    { name: 'Transformations physiques et masse volumique (contrôle complet)', href: 'controle_transformations_physiques_physique_chimie_seconde.html' },
+    { name: 'Les transformations nucléaires (contrôle complet)', href: 'controle_transformations_nucleaires_physique_chimie_seconde.html' },
+  ], },
+  '1re': { 'Maths': [
+    { name: 'Les suites numériques (contrôle complet)', href: 'controle_suites_numeriques_maths_premiere.html' },
+    { name: 'Dérivée et tangente (contrôle complet)', href: 'controle_derivee_tangente_maths_premiere.html' },
   ], },
 };
 const ctrlMatieres = ['Physique-Chimie', 'Maths', 'SVT', 'Français', 'Histoire-Géographie', 'Anglais', 'Technologie', 'EMC', 'Philosophie'];

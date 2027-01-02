@@ -405,7 +405,7 @@ function toggle(id) {
   el.style.display = (el.style.display === 'block') ? 'none' : 'block';
 }
 </script>
-</head>
+<style id="ctp-nav-css">.ctp-nav{max-width:960px;margin:12px auto;padding:0 14px;display:flex;gap:8px;flex-wrap:wrap;justify-content:center}.ctp-nav a{display:inline-block;text-decoration:none;font:700 .85rem 'Plus Jakarta Sans',system-ui,sans-serif;padding:9px 16px;border-radius:99px;border:2px solid #58CC02;background:#fff;color:#3D9401}.ctp-nav a.ctrl{border-color:#7A4BC9;color:#7A4BC9}.ctp-nav a:hover{filter:brightness(.95)}[data-theme=dark] .ctp-nav a{background:#1C2733}</style></head>
 <body>
 
 <header>
@@ -414,6 +414,8 @@ function toggle(id) {
   <h1>Suites numériques – Fiche complète</h1>
   <p>5 thèmes · Cours + Mémo formules + Exercices gradués</p>
 </header>
+<div class="ctp-nav" id="ctp-nav"><a href="qcm_suites_numeriques_premiere.html">📝 Faire le QCM</a><a class="ctrl" href="controle_suites_numeriques_maths_premiere.html">🧪 Faire le contrôle</a></div><span id="lien-vrai-ctrl"></span>
+
 
 <div class="tabs">
   <button class="tab t1 active" id="tab1" onclick="showTab(1)">📐 Notion de suite</button>
@@ -1051,5 +1053,6 @@ function toggle(id) {
 </footer>
 
 <script>showTab(1);</script>
+<div class="ctp-nav" id="ctp-nav"><a href="qcm_suites_numeriques_premiere.html">📝 Faire le QCM</a><a class="ctrl" href="controle_suites_numeriques_maths_premiere.html">🧪 Faire le contrôle</a></div>
 </body>
 </html>

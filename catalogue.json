@@ -3,9 +3,9 @@
  "site": "https://toncoachscolaire.fr/",
  "description": "Catalogue de toncoachscolaire.fr, généré depuis l'accueil par site_seo.py. Ne pas modifier à la main.",
  "totaux": {
-  "fiches": 207,
-  "qcms": 221,
-  "controles": 83,
+  "fiches": 211,
+  "qcms": 223,
+  "controles": 88,
   "etudes": {
    "choulhan-aroukh": 2553,
    "daf-yomi": 1343,
@@ -1873,6 +1873,14 @@
      "page": "revisions-seconde-physique-chimie.html",
      "fiches": [
       {
+       "titre": "Transformations physiques et masse volumique",
+       "url": "fiche_transformationPhysique_seconde.html"
+      },
+      {
+       "titre": "Les transformations nucléaires",
+       "url": "fiche_transformationNucleaire_seconde.html"
+      },
+      {
        "titre": "Le Modèle de l'Atome",
        "url": "fiche_modele_atome_seconde.html"
       },
@@ -1988,7 +1996,22 @@
        "nbQuestions": 13
       }
      ],
-     "controles": []
+     "controles": [
+      {
+       "titre": "Transformations physiques et masse volumique (contrôle complet)",
+       "url": "controle_transformations_physiques_physique_chimie_seconde.html",
+       "type": "contrôle",
+       "duree": "50 minutes",
+       "bareme": "20 points"
+      },
+      {
+       "titre": "Les transformations nucléaires (contrôle complet)",
+       "url": "controle_transformations_nucleaires_physique_chimie_seconde.html",
+       "type": "contrôle",
+       "duree": "50 minutes",
+       "bareme": "20 points"
+      }
+     ]
     },
     {
      "id": "maths-2nd",
@@ -2353,6 +2376,10 @@
      "page": "revisions-seconde-anglais.html",
      "fiches": [
       {
+       "titre": "Present simple ou present continuous",
+       "url": "fiche_present_simple_continuous_seconde.html"
+      },
+      {
        "titre": "Identities and Exchanges — Identités et Échanges",
        "url": "fiche_identities_exchanges_seconde.html"
       },
@@ -2447,7 +2474,15 @@
        "nbQuestions": 13
       }
      ],
-     "controles": []
+     "controles": [
+      {
+       "titre": "Present simple ou present continuous (contrôle complet)",
+       "url": "controle_present_simple_continuous_anglais_seconde.html",
+       "type": "contrôle",
+       "duree": "50 minutes",
+       "bareme": "20 points"
+      }
+     ]
     },
     {
      "id": "hist-geo-2nd",
@@ -2604,6 +2639,10 @@
      "page": "revisions-premiere-maths.html",
      "fiches": [
       {
+       "titre": "Dérivée et tangente",
+       "url": "fiche_derivee_tangente_premiere.html"
+      },
+      {
        "titre": "Probabilités",
        "url": "fiche_probabilites_premiere.html"
       },
@@ -2628,8 +2667,34 @@
        "url": "fiche_Equation_cartesienne_droite_et_cercle_premiere.html"
       }
      ],
-     "qcms": [],
-     "controles": []
+     "qcms": [
+      {
+       "titre": "Les suites numériques",
+       "url": "qcm_suites_numeriques_premiere.html",
+       "nbQuestions": 15
+      },
+      {
+       "titre": "Dérivée et tangente",
+       "url": "qcm_derivee_tangente_premiere.html",
+       "nbQuestions": 15
+      }
+     ],
+     "controles": [
+      {
+       "titre": "Les suites numériques (contrôle complet)",
+       "url": "controle_suites_numeriques_maths_premiere.html",
+       "type": "contrôle",
+       "duree": "50 minutes",
+       "bareme": "20 points"
+      },
+      {
+       "titre": "Dérivée et tangente (contrôle complet)",
+       "url": "controle_derivee_tangente_maths_premiere.html",
+       "type": "contrôle",
+       "duree": "50 minutes",
+       "bareme": "20 points"
+      }
+     ]
     }
    ]
   },
@@ -3116,8 +3181,6 @@
  "pages_hors_catalogue": [
   "fiche_SuiteNumérique_premiere_2.html",
   "fiche_SuiteNumérique_premiere_3.html",
-  "fiche_transformationChimique_seconde.html",
-  "fiche_transformationNucleaire_seconde.html",
-  "fiche_transformationPhysique_seconde.html"
+  "fiche_transformationChimique_seconde.html"
  ]
 }
